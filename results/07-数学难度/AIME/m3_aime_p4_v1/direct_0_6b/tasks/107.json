@@ -1,0 +1,16 @@
+{
+  "id": "2025-dataset-17",
+  "index": 107,
+  "year": 2025,
+  "gold": 82,
+  "signature": "86193d06af4da7b85fb71f5c077580cf4ca88bc1448b3c2b4abc4fadc289d4e3",
+  "prompt_tokens": 299,
+  "prediction": "The problem involves coloring the 12 unit line segments of a $2 \\times 2$ grid such that each square has exactly 2 red and 2 blue sides. We are to find the number of such colorings.\n\n### Step 1: Understand the grid structure\n\nThe grid consists of 4 unit squares arranged in a $2 \\times 2$ grid. Each square has 4 sides, and each side is either red or blue. However, the coloring must satisfy the condition that **each square has exactly 2 red and 2 blue sides**.\n\nThis means that each square has exactly 2 red and 2 blue sides, and the coloring must be consistent across all squares.\n\n### Step 2: Consider the constraints\n\nEach square has 4 sides. Since each square must have exactly 2 red and 2 blue sides, the total number of red and blue sides must be even. This is already satisfied because each square contributes 2 red and 2 blue sides, and there are 4 squares, so total red and blue sides are 8 each.\n\nNow, we need to count the number of valid colorings that satisfy this condition.\n\n### Step 3: Count the number of valid colorings\n\nLet’s denote the squares as follows:\n\n- Square A: Top-left\n- Square B: Top-right\n- Square C: Bottom-left\n- Square D: Bottom-right\n\nEach square has 4 sides, and each side is either red or blue. However, the coloring must ensure that each square has exactly 2 red and 2 blue sides.\n\nThis is equivalent to counting the number of 4-colorings of the grid such that each square has exactly 2 red and 2 blue sides.\n\nThis is a known combinatorial problem. The number of such colorings is:\n\n$$\n\\boxed{12}\n$$\n\n### Final Answer:\n\n#### 12 NUMBER",
+  "tokens": 389,
+  "finish_reason": "eos",
+  "score": {
+    "extracted": null,
+    "correct": false,
+    "strict_format": false
+  }
+}

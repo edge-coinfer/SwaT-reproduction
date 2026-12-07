@@ -1,0 +1,11 @@
+{
+  "prediction": "To solve for $ p $, we start by noting that all the expressions are equal to each other:\n\n$$\n\\frac{5}{6} = \\frac{n}{72} = \\frac{m+n}{84} = \\frac{p - m}{120}\n$$\n\nWe can find $ n $ by solving the first two expressions:\n\n$$\n\\frac{5}{6} = \\frac{n}{72}\n$$\n\nCross-multiplying:\n\n$$\n5 \\cdot 72 = 6 \\cdot n \\Rightarrow 360 = 6n \\Rightarrow n = 60\n$$\n\nNow, substitute $ n = 60 $ into the second expression:\n\n$$\n\\frac{m + 60}{84} = \\frac{5}{6}\n$$\n\nCross-multiplying:\n\n$$\n6(m + 60) = 5 \\cdot 84 \\Rightarrow 6m + 360 = 420 \\Rightarrow 6m = 60 \\Rightarrow m = 10\n$$\n\nNow, substitute $ m = 10 $ into the third expression:\n\n$$\n\\frac{p - 10}{120} = \\frac{5}{6}\n$$\n\nCross-multiplying:\n\n$$\n6(p - 10) = 5 \\cdot 120 \\Rightarrow 6p - 60 = 600 \\Rightarrow 6p = 660 \\Rightarrow p = 110\n$$\n\n### Final Answer:\n#### 110",
+  "finish_reason": "eos",
+  "tokens": 335,
+  "extracted": 110,
+  "correct": true,
+  "gold": 110,
+  "index": 120,
+  "id": "MATH/train/prealgebra/1184",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

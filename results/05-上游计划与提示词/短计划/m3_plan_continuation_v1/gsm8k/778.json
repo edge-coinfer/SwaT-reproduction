@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 778,
+  "record_id": "gsm8k:test:00778",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Winston spent $2.00 per pound on peaches, $1.00 per pound on plums, and $3.00 per pound on apricots. \n\n- Peaches: 6 pounds × $2.00 = $12.00\n- Plums: 8 pounds × $1.00 = $8.00\n- Apricots: 6 pounds × $3.00 = $18.00\n\nTotal cost: $12.00 + $8.00 + $18.00 = $40.00\n\nAnswer: 40",
+        "finish_reason": "eos",
+        "tokens": 137,
+        "metrics": {
+          "parsed_prediction": "40",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Winston spent $2.00 per pound on peaches, $1.00 per pound on plums, and $3.00 per pound on apricots. \n\n- Peaches: $2.00 × 6 pounds = $12.00\n- Plums: $1.00 × 8 pounds = $8.00\n- Apricots: $3.00 × 6 pounds = $18.00\n\nTotal cost: $12.00 + $8.00 + $18.00 = $44.00\n\nAnswer: 44",
+        "finish_reason": "eos",
+        "tokens": 137,
+        "metrics": {
+          "parsed_prediction": "44",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

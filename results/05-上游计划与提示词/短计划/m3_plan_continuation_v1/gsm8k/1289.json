@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1289,
+  "record_id": "gsm8k:test:01289",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The quilt is made from 11 small shirts (3 square feet each), 8 medium shirts (4 square feet each), and 6 large shirts (6 square feet each). \n\nCalculating the total area:\n- Small shirts: 11 × 3 = 33 square feet\n- Medium shirts: 8 × 4 = 32 square feet\n- Large shirts: 6 × 6 = 36 square feet\n\nTotal area = 33 + 32 + 36 = 101 square feet\n\nAnswer: 101",
+        "finish_reason": "eos",
+        "tokens": 121,
+        "metrics": {
+          "parsed_prediction": "101",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The quilt is made from 11 small shirts (3 square feet each) + 8 medium shirts (4 square feet each) + 6 large shirts (6 square feet each). \n\nCalculating the total area:\n- Small shirts: 11 × 3 = 33 square feet\n- Medium shirts: 8 × 4 = 32 square feet\n- Large shirts: 6 × 6 = 36 square feet\n\nTotal area = 33 + 32 + 36 = 101 square feet\n\nAnswer: 101",
+        "finish_reason": "eos",
+        "tokens": 122,
+        "metrics": {
+          "parsed_prediction": "101",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

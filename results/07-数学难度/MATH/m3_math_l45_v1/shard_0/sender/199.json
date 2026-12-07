@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nJanice bought 30 items each priced at 30 cents, 2 dollars, or 3 dollars. If her total purchase price was $\\$$30.00, how many 30-cent items did she purchase?\n</TASK>\n\n<ANALYSIS>\nLet $ x $ be the number of 30-cent items, $ y $ be the number of $2 items, and $ z $ be the number of $3 items. We know that:\n\n1. $ x + y + z = 30 $ (total number of items)\n2. $ 0.30x + 2y + 3z = 30 $ (total cost in dollars)\n\nWe can use these two equations to solve for $ x $, the number of 30-cent items. A useful consistency check is to ensure that the total number of items and the total cost are both satisfied with non-negative integer values for $ x $, $ y $, and $ z $. This helps verify that the solution is valid.",
+  "finish_reason": "eos",
+  "tokens": 217,
+  "index": 199,
+  "id": "MATH/train/algebra/613",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

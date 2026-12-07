@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1123,
+  "record_id": "gsm8k:test:01123",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Kory’s dog is 60 pounds. Elijah’s dog is one-fourth the weight of Kory’s dog, so 60 / 4 = 15 pounds. Elijah’s dog is half the weight of Kory’s dog, so 60 / 2 = 30 pounds. Adding these together: 60 + 15 + 30 = 105. The answer is 105.",
+        "finish_reason": "eos",
+        "tokens": 93,
+        "metrics": {
+          "parsed_prediction": "105",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Kory’s dog is 60 pounds. Elijah’s dog is one-fourth the weight of Kory’s dog, so 60 / 4 = 15 pounds. Elijah’s second dog is half the weight of Kory’s dog, so 60 / 2 = 30 pounds. Adding these together: 60 + 15 + 30 = 105. The answer is 105.",
+        "finish_reason": "eos",
+        "tokens": 94,
+        "metrics": {
+          "parsed_prediction": "105",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

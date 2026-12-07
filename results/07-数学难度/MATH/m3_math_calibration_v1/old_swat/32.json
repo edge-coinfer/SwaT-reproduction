@@ -1,0 +1,12 @@
+{
+  "prediction": "The cost of one CD is $28 / 2 = $14.  \nThe cost of five CDs is $14 * 5 = $70.  \n\nFinal answer: 70",
+  "tokens": 42,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 70,
+  "correct": true,
+  "gold": 70,
+  "index": 32,
+  "id": "MATH/train/prealgebra/679",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 639,
+  "record_id": "gsm8k:test:00639",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Calculate the volume of the hole: \n   Volume = length × width × depth = 6 × 4 × 3 = 72 cubic feet.\n\n2. Calculate the time required to shovel the volume: \n   Time = Volume / Shovel Speed = 72 / 3 = 24 seconds.\n\nAnswer: 24",
+        "finish_reason": "eos",
+        "tokens": 72,
+        "metrics": {
+          "parsed_prediction": "24",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "To determine how long it will take Bob to dig the hole, we first calculate the volume of the hole and then divide it by the time it takes to shovel one cubic foot of earth.\n\n1. **Calculate the volume of the hole:**\n   $$\n   \\text{Volume} = \\text{length} \\times \\text{width} \\times \\text{depth} = 6 \\, \\text{ft} \\times 4 \\, \\text{ft} \\times 3 \\, \\text{ft} = 72 \\, \\text{cubic feet}\n   $$\n\n2. **Calculate the time required to shovel the volume:**\n   $$\n   \\text{Time} = \\frac{\\text{Volume}}{\\text{Shovel time per cubic foot}} = \\frac{72 \\, \\text{cubic feet}}{3 \\, \\text{seconds per cubic foot}} = 24 \\, \\text{seconds}\n   $$\n\nThe answer is 24 seconds.",
+        "finish_reason": "eos",
+        "tokens": 215,
+        "metrics": {
+          "parsed_prediction": "24",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

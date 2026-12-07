@@ -1,0 +1,11 @@
+{
+  "prediction": "The smallest composite number that has no prime factors less than 10 is 25. \n\n#### 25",
+  "finish_reason": "eos",
+  "tokens": 24,
+  "extracted": 25,
+  "correct": false,
+  "gold": 121,
+  "index": 4,
+  "id": "MATH/train/prealgebra/203",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "2023-I-3",
+  "index": 38,
+  "year": 2023,
+  "gold": 607,
+  "signature": "3fb232d76af2d499162e361ab8f14750e6ba11f246189d5a0b2e8cb08fdd1eb7",
+  "prompt_tokens": 170,
+  "prediction": "We are given a plane with 40 lines, no two of which are parallel. This means that every pair of lines intersects at exactly one point. The total number of intersection points from all pairs of lines is:\n\n$$\n\\binom{40}{2} = 780\n$$\n\nHowever, some of these intersection points are not unique — that is, more than two lines may intersect at the same point. We are told:\n\n- 3 points where exactly 3 lines intersect,\n- 4 points where exactly 4 lines intersect,\n- 5 points where exactly 5 lines intersect,\n- 6 points where exactly 6 lines intersect,\n- No points where more than 6 lines intersect.\n\nLet $ x $ be the number of points where exactly 2 lines intersect.\n\nWe now compute the total number of intersection points, counting how many times each point is counted based on how many lines intersect there.\n\n- At a point where 3 lines intersect, it is counted 3 times (since 3 lines intersect there).\n- At a point where 4 lines intersect, it is counted 4 times.\n- At a point where 5 lines intersect, it is counted 5 times.\n- At a point where 6 lines intersect, it is counted 6 times.\n- At a point where 2 lines intersect, it is counted 2 times.\n\nSo the total number of intersections (counting multiplicity) is:\n\n$$\n3 \\cdot 3 + 4 \\cdot 4 + 5 \\cdot 5 + 6 \\cdot 6 + 2x = 780\n$$\n\n$$\n9 + 16 + 25 + 36 + 2x = 780\n$$\n\n$$\n86 + 2x = 780\n$$\n\n$$\n2x = 694\n$$\n\n$$\nx = 347\n$$\n\n### Final Answer:\n#### 347",
+  "tokens": 410,
+  "finish_reason": "eos",
+  "score": {
+    "extracted": 347,
+    "correct": false,
+    "strict_format": true
+  }
+}

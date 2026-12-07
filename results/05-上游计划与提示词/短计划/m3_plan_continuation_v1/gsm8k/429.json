@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 429,
+  "record_id": "gsm8k:test:00429",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Indras' name has 6 letters, so half of that is 3. Her sister's name has 4 more letters than half of Indras' name, so 3 + 4 = 7. Adding both names together, 6 + 7 = 13. The answer is 13.",
+        "finish_reason": "eos",
+        "tokens": 66,
+        "metrics": {
+          "parsed_prediction": "13",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Indras has 6 letters, so half of that is 3. Her sister has 4 more letters than half of Indras' name, so 3 + 4 = 7. Adding both names together, 6 + 7 = 13. The answer is 13.",
+        "finish_reason": "eos",
+        "tokens": 62,
+        "metrics": {
+          "parsed_prediction": "13",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

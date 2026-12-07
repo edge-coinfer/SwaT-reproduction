@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nThe number of white balls and red balls in a jar is in the ratio of $3:2$. If there are 9 white balls, how many red balls are there?\n</TASK>\n\n<ANALYSIS>\nThe ratio of white to red balls is 3:2. This means for every 3 white balls, there are 2 red balls. Since there are 9 white balls, we can determine how many groups of 3 white balls there are (9 ÷ 3 = 3), and then multiply that by the corresponding number of red balls per group (2). This gives the total number of red balls.\n\nA useful consistency check is to ensure that the ratio of white to red balls remains 3:2 after calculating the number of red balls. For example, if there are 6 red balls, the ratio of white to red balls is 9:6, which simplifies to 3:2, confirming the solution is consistent.",
+  "finish_reason": "eos",
+  "tokens": 199,
+  "index": 84,
+  "id": "MATH/train/prealgebra/21",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

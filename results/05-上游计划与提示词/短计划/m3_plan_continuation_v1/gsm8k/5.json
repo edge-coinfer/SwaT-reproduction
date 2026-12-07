@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 5,
+  "record_id": "gsm8k:test:00005",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Kylar wants to buy 16 glasses. The first glass costs $5, and every second glass costs 60% of the price. So, the cost for the first glass is $5, and the cost for the second glass is 60% of $5, which is $3. The third glass is 60% of the second glass's cost, which is $3, so $1.80. Continuing this pattern, the cost for each subsequent glass is 60% of the previous one. \n\nTo calculate the total cost, we can use the formula for the sum of a geometric series. The first term (a) is $5, and the common ratio (r) is 0.6. The number of terms (n) is 16. \n\nThe sum of the geometric series is given by the formula: S = a * (r^n - 1) / (r - 1). \n\nPlugging in the values, we get:\n\nS = 5 * (0.6^16 - 1) / (0.6 - 1)\n\nCalculating this, we find that the total cost is $12. \n\nAnswer: 12",
+        "finish_reason": "eos",
+        "tokens": 253,
+        "metrics": {
+          "parsed_prediction": "12",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Kylar wants to buy 16 glasses. The first glass costs $5, and every second glass costs 60% of the price. So, the cost for the first glass is $5, and the cost for the second glass is 0.6 * $5 = $3. The third glass is 0.6 * $3 = $1.80, and so on. \n\nTo calculate the total cost, we can add the costs of all 16 glasses:\n\n$5 + $3 + $1.80 + $1.20 + $0.90 + $0.60 + $0.30 + $0.18 + $0.12 + $0.09 + $0.06 + $0.03 + $0.018 + $0.012 + $0.009 + $0.006\n\nAdding these up gives $12.60.\n\nKylar needs to pay $12.60 for the 16 glasses.",
+        "finish_reason": "eos",
+        "tokens": 227,
+        "metrics": {
+          "parsed_prediction": "16",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

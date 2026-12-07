@@ -1,0 +1,11 @@
+{
+  "prediction": "Since 5 coins are worth $12 in total, we can find the value of one coin by dividing $12 by 5. This gives us:\n\n$$\n\\frac{12}{5} = 2.4\n$$\n\nNow, to find the total value of Adam's collection, we multiply the value of one coin by the number of coins he has:\n\n$$\n2.4 \\times 15 = 36\n$$\n\nThus, the entire collection is worth $36. \n\n#### 36",
+  "finish_reason": "eos",
+  "tokens": 111,
+  "extracted": 36,
+  "correct": true,
+  "gold": 36,
+  "index": 128,
+  "id": "MATH/train/prealgebra/825",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

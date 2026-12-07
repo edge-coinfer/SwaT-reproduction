@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 39,
+  "record_id": "gsm8k:test:00039",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Let's solve the problem step by step:\n\n1. **Dana's speed**:\n   - She can run at a rate of speed four times faster than she can walk.\n   - She can skip at a rate of speed half as fast as she can run.\n   - If she can skip at 3 miles per hour, then her running speed is 3 × 2 = 6 miles per hour.\n   - Her walking speed is 6 / 4 = 1.5 miles per hour.\n\n2. **Time spent**:\n   - She spends one-third of the time running and two-thirds of the time walking.\n   - Total time = 6 hours.\n   - Time spent running = 6 × (1/3) = 2 hours.\n   - Time spent walking = 6 × (2/3) = 4 hours.\n\n3. **Distance traveled**:\n   - Distance = Speed × Time.\n   - Distance running = 6 × 2 = 12 miles.\n   - Distance walking = 1.5 × 4 = 6 miles.\n\n4. **Total distance**:\n   - Total distance = 12 + 6 = 18 miles.\n\nAnswer: 18",
+        "finish_reason": "eos",
+        "tokens": 253,
+        "metrics": {
+          "parsed_prediction": "18",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Let's break down the problem step by step:\n\n1. **Dana's walking speed**:  \n   She can skip at a rate of 3 miles per hour.  \n   Since she can skip at a rate that is half as fast as she can run, her running speed is $3 \\times 2 = 6$ miles per hour.  \n   Her walking speed is $6 \\div 2 = 3$ miles per hour.\n\n2. **Time spent running and walking**:  \n   She spends one-third of the time running and two-thirds of the time walking.  \n   Let the total time be $T$.  \n   Then, the time spent running is $\\frac{1}{3}T$ and walking is $\\frac{2}{3}T$.\n\n3. **Distance traveled**:  \n   - Distance running: $3 \\times \\frac{1}{3}T = T$  \n   - Distance walking: $3 \\times \\frac{2}{3}T = 2T$\n\n4. **Total distance**:  \n   $T + 2T = 3T$\n\n5. **Total time**:  \n   $T = 6$ hours\n\n6. **Total distance**:  \n   $3T = 3 \\times 6 = 18$ miles\n\n### Final Answer:\n**18**",
+        "finish_reason": "eos",
+        "tokens": 277,
+        "metrics": {
+          "parsed_prediction": "18",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

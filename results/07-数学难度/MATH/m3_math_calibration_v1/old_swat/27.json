@@ -1,0 +1,12 @@
+{
+  "prediction": "We are given the functions $ f(x) = x^3 + 3 $ and $ g(x) = 2x^2 + 2x + 1 $. We are to find $ g(f(-2)) $.\n\n1. Calculate $ f(-2) $:\n   $$\n   f(-2) = (-2)^3 + 3 = -8 + 3 = -5\n   $$\n\n2. Substitute $ f(-2) $ into $ g(x) $:\n   $$\n   g(f(-2)) = g(-5) = 2(-5)^2 + 2(-5) + 1 = 2(25) - 10 + 1 = 50 - 10 + 1 = 41\n   $$\n\nFinal answer: 41",
+  "tokens": 172,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 41,
+  "correct": true,
+  "gold": 41,
+  "index": 27,
+  "id": "MATH/train/algebra/14",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

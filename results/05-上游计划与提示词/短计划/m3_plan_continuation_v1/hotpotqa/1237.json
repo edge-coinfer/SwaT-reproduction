@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 1237,
+  "record_id": "hotpotqa_bridge:validation:5ae54b4f5542990ba0bbb261",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "neuro-orthopaedic",
+        "finish_reason": "eos",
+        "tokens": 6,
+        "metrics": {
+          "parsed_prediction": "neuroorthopaedic",
+          "exact_match": 1.0,
+          "f1": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "neuro-orthopaedic",
+        "finish_reason": "eos",
+        "tokens": 6,
+        "metrics": {
+          "parsed_prediction": "neuroorthopaedic",
+          "exact_match": 1.0,
+          "f1": 1.0
+        }
+      }
+    }
+  }
+}

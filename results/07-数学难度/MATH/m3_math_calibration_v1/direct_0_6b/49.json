@@ -1,0 +1,11 @@
+{
+  "prediction": "To find the greatest possible positive integer value of $ x $ such that:\n\n$$\n\\frac{x^4}{x^2} < 10\n$$\n\nSimplify the expression:\n\n$$\n\\frac{x^4}{x^2} = x^2\n$$\n\nSo the inequality becomes:\n\n$$\nx^2 < 10\n$$\n\nSolving for $ x $:\n\n$$\nx^2 < 10 \\Rightarrow x < \\sqrt{10} \\approx 3.162\n$$\n\nSince $ x $ must be a positive integer, the greatest possible value of $ x $ is:\n\n$$\n\\boxed{3}\n$$",
+  "finish_reason": "eos",
+  "tokens": 140,
+  "extracted": 3,
+  "correct": true,
+  "gold": 3,
+  "index": 49,
+  "id": "MATH/train/algebra/1477",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

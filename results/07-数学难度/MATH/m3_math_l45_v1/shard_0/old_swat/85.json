@@ -1,0 +1,12 @@
+{
+  "prediction": "The least integer value of $x$ such that $\\lvert2x+ 7\\rvert\\le 16$ is $x = 2$.",
+  "tokens": 33,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": -11,
+  "index": 85,
+  "id": "MATH/train/algebra/1419",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

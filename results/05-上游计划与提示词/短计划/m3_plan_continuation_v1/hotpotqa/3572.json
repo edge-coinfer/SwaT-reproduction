@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 3572,
+  "record_id": "hotpotqa_bridge:validation:5a73ae3b55429978a71e907c",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Battle of Wake Island",
+        "finish_reason": "eos",
+        "tokens": 4,
+        "metrics": {
+          "parsed_prediction": "battle of wake island",
+          "exact_match": 1.0,
+          "f1": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Battle of Wake Island",
+        "finish_reason": "eos",
+        "tokens": 4,
+        "metrics": {
+          "parsed_prediction": "battle of wake island",
+          "exact_match": 1.0,
+          "f1": 1.0
+        }
+      }
+    }
+  }
+}

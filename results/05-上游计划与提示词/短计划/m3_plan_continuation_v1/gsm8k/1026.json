@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1026,
+  "record_id": "gsm8k:test:01026",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "# Calculate the total ore mined by 40 dwarves with steel pickaxes\ntotal_ore = 40 * 50 * 30  # 40 dwarves * 50 pounds per iron pickaxe * 30 days\ntotal_ore = total_ore / 2  # 50% more than iron pickaxe\n\n# Calculate the total ore mined by 40 dwarves with steel pickaxes\ntotal_ore = total_ore / 2  # 50% more than iron pickaxe\n\n# Calculate the total ore mined by 40 dwarves with steel pickaxes\ntotal_ore = total_ore / 2  # 50% more than iron pickaxe\n\n# Calculate the total ore mined by 40 dwarves with steel pickaxes\ntotal_ore = total_ore / 2  # 50% more than iron pickaxe\n\n# Calculate the total ore mined by 40 dwarves with steel pickaxes\ntotal_ore = total_ore / 2  # 50% more than iron pickaxe\n\n# Calculate the total ore mined by 40 dwarves with steel pickaxes\ntotal_ore = total_ore / 2  # 50% more than iron pickaxe\n\n# Calculate the total ore mined by 40 dwarves with steel pickaxes\ntotal_ore = total_ore / 2  # 50% more than iron pickaxe\n\n# Calculate the total ore mined by 40 dwarves with steel pickaxes\ntotal_ore = total_ore / 2  # 50% more than iron pickaxe\n\n# Calculate the total ore mined by 40 dwarves with steel pickaxes\ntotal_ore = total_ore / 2  # 50% more than iron pickaxe\n\n# Calculate the total ore mined by 40 dwarves with steel pickaxes\ntotal_ore = total_ore / 2  # 50% more than iron pickaxe\n\n# Calculate the total ore mined by 40 dwarves with steel pickaxes\ntotal_ore = total_ore / 2  # 50% more than iron pickaxe\n\n# Calculate the total ore mined by 40 dwarves with steel pickaxes\ntotal_ore = total_ore / 2  # 50% more than iron pickaxe\n\n# Calculate the total ore mined by",
+        "finish_reason": "cutoff",
+        "tokens": 512,
+        "metrics": {
+          "parsed_prediction": "50",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. A single dwarf can mine 12 pounds of ore per day with his bare hands.\n2. With an iron pickaxe, he can mine 24 pounds per day.\n3. With a steel pickaxe, he can mine 24 + 50% = 30 pounds per day.\n4. In 30 days, a single dwarf can mine 30 * 12 = 360 pounds.\n5. With 40 dwarves, the total ore mined is 40 * 360 = 14,400 pounds.\n\nAnswer: 14400",
+        "finish_reason": "eos",
+        "tokens": 132,
+        "metrics": {
+          "parsed_prediction": "14400",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 894,
+  "record_id": "gsm8k:test:00894",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Let's solve the problem step by step:\n\n1. Let the number of times Tasha mowed Joe's lawn be $ x $.\n2. The first week, she mowed Kamala's lawn thrice as many times as Joe's: $ 3x $.\n3. The following week, she mowed Alba's lawn five times as many as Joe's: $ 5x $.\n4. The total number of times she mowed lawns is $ 3x + 5x = 8x $.\n5. Joe paid Tasha $6 for his work, so the total number of times she mowed lawns is $ 8x $.\n6. Since Joe paid $6, the total amount she made from lemonade sales is $ 8x \\times 6 = 48x $.\n\nWe are told that Tasha made $80 from lemonade sales, so:\n\n$$ 48x = 80 $$\n$$ x = \\frac{80}{48} = 1.666... $$\n\nSince the number of times she mowed lawns must be a whole number, this suggests that there might be a mistake in the problem setup. However, assuming the problem is correct, the answer is:\n\n$$ \\boxed{48} $$",
+        "finish_reason": "eos",
+        "tokens": 272,
+        "metrics": {
+          "parsed_prediction": "48",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Let's solve the problem step by step:\n\n1. Let the number of times Tasha mowed Joe's lawn be $ x $.\n2. The first week, she mowed Kamala's lawn thrice as many times as Joe's: $ 3x $.\n3. The following week, she mowed Alba's lawn five times as many as Joe's: $ 5x $.\n4. The total number of times she mowed lawns is $ 3x + 5x = 8x $.\n5. Joe paid Tasha $6 for his work, so the total number of times she mowed lawns is $ 8x $.\n6. Since Joe paid $6, the total number of times she mowed lawns is $ 8x = 8 $, so $ x = 1 $.\n7. The total number of times she mowed lawns is $ 8x = 8 $, so the total amount she made from lemonade sales is $ 8 $.\n\nAnswer: 8",
+        "finish_reason": "eos",
+        "tokens": 218,
+        "metrics": {
+          "parsed_prediction": "8",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

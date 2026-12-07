@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 390,
+  "record_id": "gsm8k:test:00390",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "144 / 10 = 14.4 inches",
+        "finish_reason": "eos",
+        "tokens": 14,
+        "metrics": {
+          "parsed_prediction": "14.4",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "144 inches of ribbon is the total length available for all gifts. Monica has 6 gifts for her family, 4 for her friends, and 2 for her teachers. The total number of gifts is 6 + 4 + 2 = 12 gifts.\n\nTo find the length of ribbon needed for each gift bow, divide the total ribbon length by the number of gifts:\n\n144 inches ÷ 12 gifts = 12 inches per gift.\n\nAnswer: 12",
+        "finish_reason": "eos",
+        "tokens": 103,
+        "metrics": {
+          "parsed_prediction": "12",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

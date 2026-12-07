@@ -1,0 +1,11 @@
+{
+  "prediction": "To find the 125th digit beyond the decimal point in the decimal representation of $\\frac{4}{7}$, we first perform the division:\n\n$$\n\\frac{4}{7} = 0.\\overline{571428}\n$$\n\nThis means the repeating decimal is $0.571428571428\\ldots$, with the repeating block \"571428\".\n\nSince the repeating block is 6 digits long, the 125th digit can be found by taking the position modulo 6:\n\n$$\n125 \\mod 6 = 5\n$$\n\nThe 5th digit in the repeating block \"571428\" is **2**.\n\nThus, the 125th digit beyond the decimal point in the decimal representation of $\\frac{4}{7}$ is:\n\n#### 2",
+  "finish_reason": "eos",
+  "tokens": 189,
+  "extracted": 2,
+  "correct": true,
+  "gold": 2,
+  "index": 100,
+  "id": "MATH/train/prealgebra/820",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

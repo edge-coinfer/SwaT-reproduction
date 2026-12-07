@@ -1,0 +1,19 @@
+{
+  "contracts_sha": "bc641c290b06b038e078bbb6918b241ce6b58707f302e43c4d78e1d6a3416b28",
+  "runner_sha": "a8068b4db63c2f223d717b556dabe89d687c0eb601a543a2bae4fee8cf55c947",
+  "tokens_sha": "19425b48f43666012d0d445b414d2349a859a1edacab052b3612f660733d7e59",
+  "checkpoint": "/mnt/hd2/lewis/SwaT-MathQA-Code/outputs/m3_t2t_prompt_continuation_v1/checkpoint-1350/prefill/renderer.pt",
+  "historical_group": "aligned 44/164, decode_prefill_trained",
+  "checkpoint_sha256": "d8fa14ca4dc4250ac62ed93a8552544bb3a03fa09e9472fd24b9d3bc5d026f10",
+  "template": "m3_t2t_prompts_kv_v1",
+  "precision": "BF16",
+  "receiver_budget": 512,
+  "upstream_natural_budget": 2048,
+  "primary": "B minus A first divergent code token logit. Bidirectional success requires A < 0 and B > 0.",
+  "full_likelihood": "Also save the summed log probabilities after the shared candidate prefix. Candidate lengths may differ.",
+  "repeats": "One greedy generation per condition. A,B each have their own rule and executable tests.",
+  "sources": {
+    "N": "Qwen3-0.6B native",
+    "C": "Qwen3-4B through frozen renderer"
+  }
+}

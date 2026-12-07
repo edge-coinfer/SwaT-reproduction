@@ -1,0 +1,16 @@
+{
+  "id": "2024-I-7",
+  "index": 72,
+  "year": 2024,
+  "gold": 540,
+  "signature": "86193d06af4da7b85fb71f5c077580cf4ca88bc1448b3c2b4abc4fadc289d4e3",
+  "prompt_tokens": 123,
+  "prediction": "To find the largest possible real part of the expression:\n\n$$\n(75 + 117i)z + \\frac{96 + 144i}{z}\n$$\n\nwhere $ z $ is a complex number with $ |z| = 4 $, we can proceed as follows:\n\n---\n\n### Step 1: Let $ z = 4e^{i\\theta} $, since $ |z| = 4 $.\n\nThen:\n\n$$\nz = 4(\\cos\\theta + i\\sin\\theta)\n$$\n\nNow compute:\n\n$$\n(75 + 117i)z = (75 + 117i)(4(\\cos\\theta + i\\sin\\theta)) = 4(75\\cos\\theta + 75i\\sin\\theta + 117i\\cos\\theta - 117\\sin\\theta)\n$$\n\n$$\n= 4(75\\cos\\theta - 117\\sin\\theta + i(75\\sin\\theta + 117\\cos\\theta))\n$$\n\nSo:\n\n$$\n(75 + 117i)z = 4(75\\cos\\theta - 117\\sin\\theta) + i(75\\sin\\theta + 117\\cos\\theta)\n$$\n\nNow compute:\n\n$$\n\\frac{96 + 144i}{z} = \\frac{96 + 144i}{4(\\cos\\theta + i\\sin\\theta)} = \\frac{96 + 144i}{4} \\cdot \\frac{1}{\\cos\\theta + i\\sin\\theta}\n$$\n\n$$\n= 24 + 36i \\cdot \\frac{1}{\\cos\\theta + i\\sin\\theta}\n$$\n\nWe can simplify this using the identity:\n\n$$\n\\frac{1}{\\cos\\theta + i\\sin\\theta} = \\frac{1}{4e^{i\\theta}} = \\frac{1}{4}e^{-i\\theta}\n$$\n\nSo:\n\n$$\n\\frac{96 + 144i}{z} = (24 + 36i)\\cdot \\frac{1}{4}e^{-i\\theta} = 6 + 9i e^{-i\\theta}\n$$\n\nNow add the two expressions:\n\n$$\n(75 + 117i)z + \\frac{96 + 144i}{z} = \\left[4(75\\cos\\theta - 117\\sin\\theta) + i(75\\sin\\theta + 117\\cos\\theta)\\right] + \\left[6 + 9i e^{-i\\theta}\\right]\n$$\n\nLet’s compute the real and imaginary parts separately.\n\n---\n\n### Step 2: Compute the real part\n\n$$\n\\text{Real part} = 4(75\\cos\\theta - 117\\sin\\theta) + 6\n$$\n\n$$\n= 300\\cos\\theta - 468\\sin\\theta + 6\n$$\n\n---\n\n### Step 3: Maximize the real part\n\nWe want to maximize:\n\n$$\n300\\cos\\theta - 468\\sin\\theta + 6\n$$\n\nThis is a linear combination of sine and cosine. The maximum value of $ a\\cos\\theta + b\\sin\\theta $ is $ \\sqrt{a^2 + b^2} $, so the maximum value of the expression is:\n\n$$\n\\sqrt{300^2 + (-468)^2} + 6\n$$\n\n$$\n= \\sqrt{90000 + 219024} + 6 = \\sqrt{309024} + 6\n$$\n\n$$\n= 556 + 6 = 562\n$$\n\n---\n\n### Final Answer:\n\n$$\n\\boxed{562}\n$$",
+  "tokens": 882,
+  "finish_reason": "eos",
+  "score": {
+    "extracted": null,
+    "correct": false,
+    "strict_format": false
+  }
+}

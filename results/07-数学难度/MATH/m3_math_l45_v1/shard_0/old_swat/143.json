@@ -1,0 +1,12 @@
+{
+  "prediction": "We are given that $\\Phi$ and $\\varphi$ are the two distinct solutions to the equation $x^2 = x + 1$. To find $(\\Phi - \\varphi)^2$, we can use the identity:\n\n$$\n(\\Phi - \\varphi)^2 = (\\Phi + \\varphi)^2 - 4\\Phi \\varphi\n$$\n\nWe know that $\\Phi + \\varphi = 2$ and $\\Phi \\varphi = 1$. Substituting these values:\n\n$$\n(\\Phi - \\varphi)^2 = 2^2 - 4(1) = 4 - 4 = 0\n$$\n\nTherefore, the value of $(\\Phi - \\varphi)^2$ is $\\boxed{0}$.",
+  "tokens": 162,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 0,
+  "correct": false,
+  "gold": 5,
+  "index": 143,
+  "id": "MATH/train/algebra/662",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

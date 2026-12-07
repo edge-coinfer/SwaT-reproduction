@@ -1,0 +1,36 @@
+{
+  "id": "2025-dataset-1",
+  "gold": 588,
+  "year": 2025,
+  "signature": "9879bf4d445f9ff4f3497c79254652bf66bf50981bfe97ffdd3df2b1226856fc",
+  "t2t": {
+    "prediction": "#### 288\n\n#### 288",
+    "tokens": 11,
+    "finish_reason": "eos",
+    "sender": {
+      "prediction": "<TASK>\nIn $\\triangle ABC$ points $D$ and $E$ lie on $\\overline{AB}$ so that $AD < AE < AB$, while points $F$ and $G$ lie on $\\overline{AC}$ so that $AF < AG < AC$. Suppose $AD = 4$, $DE = 16$, $EB = 8$, $AF = 13$, $FG = 52$, and $GC = 26$. Let $M$ be the reflection of $D$ through $F$, and let $N$ be the reflection of $G$ through $E$. The area of quadrilateral $DEGF$ is $288$. Find the area of heptagon $AFNBCEM$.\n</TASK>\n\n<ANALYSIS>\nWe are given a triangle $ABC$ with points $D$, $E$ on $\\overline{AB}$ and points $F$, $G$ on $\\overline{AC}$. The positions of these points are specified with distances: $AD = 4$, $DE = 16$, $EB = 8$, $AF = 13$, $FG = 52$, and $GC = 26$. From this, we can compute the total lengths of $\\overline{AB}$ and $\\overline{AC}$:\n\n- $AB = AD + DE + EB = 4 + 16 + 8 = 28$\n- $AC = AF + FG + GC = 13 + 52 + 26 = 91$\n\nWe are also told that $M$ is the reflection of $D$ through $F$, and $N$ is the reflection of $G$ through $E$. This means:\n\n- $M$ lies on the line through $D$ and $F$, such that $FM = FD$\n- $N$ lies on the line through $G$ and $E$, such that $EN = EG$\n\nFrom the given distances, we can compute the coordinates of $D$, $E$, $F$, and $G$ if we place the triangle in a coordinate system. However, since the problem is purely geometric and we are given the area of quadrilateral $DEGF$, we can use that to find the area of the heptagon $AFNBCEM$ by subtracting the areas of the regions not included in the heptagon.\n\nA useful consistency check is to verify that the total area of the triangle $ABC$ can be computed in two ways: once using the given area of $DEGF$ and the areas of the other regions, and once using the coordinates or other known properties. This can help confirm that the configuration is consistent and that the reflections $M$ and $N$ are correctly placed.",
+      "tokens": 582,
+      "finish_reason": "eos"
+    },
+    "score": {
+      "extracted": 288,
+      "correct": false,
+      "strict_format": true
+    }
+  },
+  "old_swat": {
+    "prediction": "The area of quadrilateral $DEGF$ is $288$. The area of the heptagon $AFNBCEM$ is $128$.",
+    "tokens": 34,
+    "finish_reason": "eos",
+    "sender_generated_tokens": 0,
+    "score": {
+      "extracted": null,
+      "correct": false,
+      "strict_format": false
+    }
+  },
+  "checkpoint_stat": [
+    3033320675,
+    1795264359211874167
+  ]
+}

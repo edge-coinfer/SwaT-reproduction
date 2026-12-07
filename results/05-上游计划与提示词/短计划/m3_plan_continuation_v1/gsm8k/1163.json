@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1163,
+  "record_id": "gsm8k:test:01163",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Tyrion changes his face mask two times every time he goes out.  \n2. He goes out three times a day.  \n3. Multiply the number of times he changes the mask by the number of times he goes out: 2 * 3 = 6.  \n4. Multiply the result by the number of days: 6 * 2 = 12.  \n5. The answer is 12.",
+        "finish_reason": "eos",
+        "tokens": 89,
+        "metrics": {
+          "parsed_prediction": "12",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Tyrion changes his face mask two times every time he goes out.  \n2. He goes out three times a day.  \n3. Multiply the number of times he changes the mask by the number of times he goes out: 2 × 3 = 6.  \n4. Multiply the result by the number of days: 6 × 2 = 12.  \n\nAnswer: 12",
+        "finish_reason": "eos",
+        "tokens": 85,
+        "metrics": {
+          "parsed_prediction": "12",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

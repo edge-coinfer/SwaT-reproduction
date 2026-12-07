@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 397,
+  "record_id": "gsm8k:test:00397",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Start with $50 in Mark's bank account.\n2. Mark earns $10 per day at his work.\n3. To buy a bike that costs $300, he needs to save $300.\n4. Calculate the number of days required: $300 / $10 per day = 30 days.\n5. Mark has $50 initially, so he needs to save $250 more.\n6. $250 / $10 per day = 25 days.\n7. Total days: 30 + 25 = 55 days.\n\nAnswer: 55",
+        "finish_reason": "eos",
+        "tokens": 134,
+        "metrics": {
+          "parsed_prediction": "55",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Mark starts with $50 in his bank account.\n2. He earns $10 per day at his work.\n3. To buy a bike that costs $300, he needs $300 - $50 = $250.\n4. He needs to save $250 over the days he works.\n5. Since he earns $10 per day, he needs $250 / $10 = 25 days.\n\nAnswer: 25",
+        "finish_reason": "eos",
+        "tokens": 103,
+        "metrics": {
+          "parsed_prediction": "25",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

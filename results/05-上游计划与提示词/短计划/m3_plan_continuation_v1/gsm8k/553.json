@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 553,
+  "record_id": "gsm8k:test:00553",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "He has 2 cases of water with 24 bottles each, so 2 * 24 = 48 bottles. He wants 2 bottles for each guest, and there are 70 guests. So, 70 * 2 = 140 bottles. He needs 140 - 48 = 92 additional bottles.",
+        "finish_reason": "eos",
+        "tokens": 76,
+        "metrics": {
+          "parsed_prediction": "92",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "He has 2 cases of water, each with 24 bottles, so he has 2 × 24 = 48 bottles. He wants to give 2 bottles for each guest, and there are 70 guests. So, he needs 70 × 2 = 140 bottles. He already has 48, so he needs 140 - 48 = 92 additional bottles. \n\nAnswer: 92",
+        "finish_reason": "eos",
+        "tokens": 97,
+        "metrics": {
+          "parsed_prediction": "92",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

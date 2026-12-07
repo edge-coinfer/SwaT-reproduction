@@ -1,0 +1,73 @@
+{
+  "task": "HumanEval/109",
+  "function": "move_one_ball",
+  "assertions": 5,
+  "passed": 3,
+  "failed": 2,
+  "full_exception": "AssertionError",
+  "finish_reason": "eos",
+  "rows": [
+    {
+      "line": 4,
+      "condition": "assert candidate([3, 4, 5, 1, 2]) == True, 'This prints if this assert fails 1 (good for debugging!)'",
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "converted": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    {
+      "line": 5,
+      "condition": "assert candidate([3, 5, 10, 1, 2]) == True",
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "converted": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    {
+      "line": 6,
+      "condition": "assert candidate([4, 3, 1, 2]) == False",
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "converted": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    {
+      "line": 8,
+      "condition": "assert candidate([3, 5, 4, 1, 2]) == False, 'This prints if this assert fails 2 (also good for debugging!)'",
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "converted": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    {
+      "line": 9,
+      "condition": "assert candidate([]) == True",
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "converted": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    }
+  ]
+}

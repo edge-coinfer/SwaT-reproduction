@@ -1,0 +1,11 @@
+{
+  "prediction": "To find the distance $ AB $, we first determine the distance between the centers of the two circles, which is the difference in their x-coordinates since they have the same x-coordinate: $ |2 - 2| = 0 $. The radius of each circle is given as 4 and $ \\sqrt{10} $, respectively.\n\nThe distance between the centers is $ 0 $, and the distance between the points $ A $ and $ B $ is the sum of the radii of the two circles:\n\n$$\nAB^2 = 4^2 + (\\sqrt{10})^2 = 16 + 10 = 26\n$$\n\nThus, the final answer is:\n\n#### 26",
+  "finish_reason": "eos",
+  "tokens": 152,
+  "extracted": 26,
+  "correct": false,
+  "gold": 15,
+  "index": 83,
+  "id": "MATH/train/algebra/444",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

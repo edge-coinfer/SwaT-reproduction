@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nWhen a number is divided by 3, the result is 50 more than if the number had been divided by 4.  What is the number?\n</TASK>\n\n<ANALYSIS>\nLet the number be $ x $. According to the problem, $ \\frac{x}{3} = \\frac{x}{4} + 50 $. To solve this equation, find a common denominator for the fractions and solve for $ x $. A useful consistency check is to substitute the value of $ x $ back into the original equation to ensure both sides are equal.",
+  "finish_reason": "eos",
+  "tokens": 118,
+  "index": 24,
+  "id": "MATH/train/prealgebra/826",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

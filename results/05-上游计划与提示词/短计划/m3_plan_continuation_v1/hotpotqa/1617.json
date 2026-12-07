@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 1617,
+  "record_id": "hotpotqa_bridge:validation:5a7be1ab5542997c3ec972a9",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "unidentified flying objects",
+        "finish_reason": "eos",
+        "tokens": 4,
+        "metrics": {
+          "parsed_prediction": "unidentified flying objects",
+          "exact_match": 0.0,
+          "f1": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "unidentified flying objects",
+        "finish_reason": "eos",
+        "tokens": 4,
+        "metrics": {
+          "parsed_prediction": "unidentified flying objects",
+          "exact_match": 0.0,
+          "f1": 0.0
+        }
+      }
+    }
+  }
+}

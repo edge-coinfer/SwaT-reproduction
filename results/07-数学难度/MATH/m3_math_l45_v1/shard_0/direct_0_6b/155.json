@@ -1,0 +1,11 @@
+{
+  "prediction": "To find the product of all positive integer values of $ c $ such that the quadratic equation $ 8x^2 + 15x + c = 0 $ has two real roots, we use the **discriminant**:\n\n$$\n\\Delta = b^2 - 4ac\n$$\n\nFor the equation to have two real roots, the discriminant must be **positive**:\n\n$$\n15^2 - 4 \\cdot 8 \\cdot c > 0\n$$\n\n$$\n225 - 32c > 0\n$$\n\n$$\n32c < 225\n$$\n\n$$\nc < \\frac{225}{32} \\approx 7.03125\n$$\n\nSince $ c $ must be a **positive integer**, the only possible value of $ c $ is:\n\n$$\n\\boxed{7}\n$$\n\n#### 7",
+  "finish_reason": "eos",
+  "tokens": 193,
+  "extracted": 7,
+  "correct": false,
+  "gold": 5040,
+  "index": 155,
+  "id": "MATH/train/algebra/489",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

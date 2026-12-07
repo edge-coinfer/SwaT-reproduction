@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nThe graphs of $2y + x + 3 = 0$  and $3y + ax + 2 = 0$ are perpendicular. Solve for $a.$\n</TASK>\n\n<ANALYSIS>\nTo determine the value of $a$ such that the two lines are perpendicular, first find the slopes of each line. For a line in the form $Ax + By + C = 0$, the slope is $-A/B$. \n\nFor the first line $2y + x + 3 = 0$, rewrite it in slope-intercept form $y = mx + b$ to find the slope. Similarly, for the second line $3y + ax + 2 = 0$, find its slope. \n\nTwo lines are perpendicular if the product of their slopes is $-1$. Use this condition to set up an equation and solve for $a$.\n\nUseful consistency check: After finding $a$, substitute it back into both equations and verify that the product of the slopes is indeed $-1$. This ensures that the lines are perpendicular.",
+  "finish_reason": "eos",
+  "tokens": 224,
+  "index": 145,
+  "id": "MATH/train/algebra/1042",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

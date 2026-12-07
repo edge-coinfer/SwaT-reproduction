@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 963,
+  "record_id": "gsm8k:test:00963",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Let's solve the problem step by step:\n\nLet:\n- Stan's number of Pokemon = S\n- Adelwolfe's number of Pokemon = A\n- Alex's number of Pokemon = A + 5\n\nWe are told:\n- Together, they have caught 339 Pokemon.\n- Alex has caught 5 more than Stan: A + 5 = S\n- Stan has caught 13 less than 4 times as many as Adelwolfe: S = 4A - 13\n\nWe can now solve these equations:\n\n1. A + 5 = S\n2. S = 4A - 13\n\nSubstitute equation 1 into equation 2:\nS = 4A - 13\nA + 5 = 4A - 13\n\nSolve for A:\nA + 5 = 4A - 13\n5 + 13 = 4A - A\n18 = 3A\nA = 6\n\nNow, substitute A = 6 into equation 1 to find S:\nS = 4A - 13 = 4(6) - 13 = 24 - 13 = 11\n\nSo, Stan has caught 11 Pokemon.\n\nFinal answer: 11",
+        "finish_reason": "eos",
+        "tokens": 275,
+        "metrics": {
+          "parsed_prediction": "11",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Let's solve the problem step by step:\n\nLet:\n- $ S $ = number of Pokemon Stan has caught\n- $ A $ = number of Pokemon Adelwolfe has caught\n- $ E $ = number of Pokemon Alex has caught\n\nWe are given:\n1. Together, they have caught 339 Pokemon: $ S + A + E = 339 $\n2. Alex has caught 5 more than Stan: $ E = S + 5 $\n3. Stan has caught 13 less than 4 times as many as Adelwolfe has caught: $ S = 4A - 13 $\n\nWe can solve these equations:\n\nFrom equation 3: $ S = 4A - 13 $\n\nSubstitute into equation 2: $ E = (4A - 13) + 5 = 4A - 8 $\n\nNow substitute $ E $ and $ S $ into equation 1:\n\n$ (4A - 8) + A + (4A - 13) = 339 $\n\nCombine like terms:\n\n$ 4A + A + 4A - 8 - 13 = 339 $\n\n$ 9A - 21 = 339 $\n\nAdd 21 to both sides:\n\n$ 9A = 360 $\n\nDivide by 9:\n\n$ A = 40 $\n\nSo, Stan has caught 40 Pokemon.",
+        "finish_reason": "eos",
+        "tokens": 306,
+        "metrics": {
+          "parsed_prediction": "40",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

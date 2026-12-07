@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 115,
+  "record_id": "gsm8k:test:00115",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "# Calculate the total cost of the lumber\ntotal_cost = 10 * 10 + 16 * 5\n# Calculate the total revenue from selling the lumber\ntotal_revenue = 10 * 10 + 16 * 5\n# Calculate the profit\nprofit = total_revenue - total_cost\n# Output the result\nprint(profit)",
+        "finish_reason": "eos",
+        "tokens": 79,
+        "metrics": {
+          "parsed_prediction": "5",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Calculate the total cost of the lumber:\n   - 10 boards of 2 x 4 x 10 cost $10 each: $10 x 10 = $100\n   - 5 boards of 4 x 4 x 10 cost $16 each: $16 x 5 = $80\n\n2. Total cost: $100 + $80 = $180\n\n3. Calculate the total revenue from selling all the lumber:\n   - 10 boards sold: $10 each = $100\n   - 5 boards sold: $16 each = $80\n\n4. Total revenue: $100 + $80 = $180\n\n5. Profit: $180 - $180 = $0\n\nAnswer: 100",
+        "finish_reason": "eos",
+        "tokens": 184,
+        "metrics": {
+          "parsed_prediction": "100",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

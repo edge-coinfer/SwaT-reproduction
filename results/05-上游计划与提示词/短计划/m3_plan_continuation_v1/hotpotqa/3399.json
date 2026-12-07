@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 3399,
+  "record_id": "hotpotqa_bridge:validation:5a832f9d5542993344745fe4",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "One Life to Live",
+        "finish_reason": "eos",
+        "tokens": 4,
+        "metrics": {
+          "parsed_prediction": "one life to live",
+          "exact_match": 0.0,
+          "f1": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The Bang-Bang Club",
+        "finish_reason": "eos",
+        "tokens": 5,
+        "metrics": {
+          "parsed_prediction": "bangbang club",
+          "exact_match": 0.0,
+          "f1": 0.0
+        }
+      }
+    }
+  }
+}

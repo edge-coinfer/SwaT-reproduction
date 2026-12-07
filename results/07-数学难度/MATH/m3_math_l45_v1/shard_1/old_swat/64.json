@@ -1,0 +1,12 @@
+{
+  "prediction": "The smallest number of hot dog packages she can buy is 16.",
+  "tokens": 15,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 4,
+  "index": 64,
+  "id": "MATH/train/prealgebra/1105",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

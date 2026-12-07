@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 458,
+  "record_id": "gsm8k:test:00458",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Calculate the total number of puppies:  \n   Jennifer's dog has 8 puppies, Brandon's dog has 12 puppies.  \n   Total = 8 + 12 = 20 puppies.\n\n2. Calculate the number of puppies with spots:  \n   Jennifer's dog has 3 puppies with spots, Brandon's dog has 4 puppies with spots.  \n   Total with spots = 3 + 4 = 7 puppies.\n\n3. Calculate the percentage of all puppies with spots:  \n   Percentage = (7 / 20) * 100 = 35.\n\nAnswer: 35",
+        "finish_reason": "eos",
+        "tokens": 129,
+        "metrics": {
+          "parsed_prediction": "35",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Jennifer's dog has 8 puppies, 3 of which have spots. So, 3 out of 8 puppies have spots.\n2. Brandon's dog has 12 puppies, 4 of which have spots. So, 4 out of 12 puppies have spots.\n3. To find the percentage of all the puppies that have spots, we add the two percentages together: 3/8 + 4/12.\n4. Simplify the fractions: 3/8 + 4/12 = 9/24 + 8/24 = 17/24.\n5. Convert 17/24 to a percentage: 17/24 * 100 = 70.8333...\n6. Round to the nearest whole number: 71.\n\nAnswer: 71",
+        "finish_reason": "eos",
+        "tokens": 181,
+        "metrics": {
+          "parsed_prediction": "71",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

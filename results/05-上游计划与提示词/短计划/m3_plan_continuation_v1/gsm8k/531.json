@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 531,
+  "record_id": "gsm8k:test:00531",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Start with 48 passengers.\n2. On the first stop, 8 passengers get off. So, 48 - 8 = 40 passengers remain.\n3. On the second stop, 5 times as many passengers get off as the number who got off from the first stop. So, 5 * 8 = 40 passengers get off. Thus, 40 passengers get on. So, 40 + 40 = 80 passengers remain.\n4. On the second stop, 21 passengers get off. So, 80 - 21 = 59 passengers remain.\n5. On the second stop, 3 times fewer passengers get on than the number who got off. So, 3 * 21 = 63 passengers get on. Thus, 63 passengers get on. So, 59 + 63 = 122 passengers remain.\n\nAnswer: 122",
+        "finish_reason": "eos",
+        "tokens": 202,
+        "metrics": {
+          "parsed_prediction": "122",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "After the first stop, 8 passengers get off, and 5 times as many as the number who got off get into the bus. So, 5 × 8 = 40 passengers get into the bus. The total number of passengers is 48, so after the first stop, there are 48 - 8 = 40 passengers.\n\nOn the second stop, 21 passengers get off, and 3 times fewer passengers get on. So, 3 × fewer passengers = 3 × 21 = 63 passengers get on. The total number of passengers is 40, so after the second stop, there are 40 - 21 = 19 passengers.\n\nThe answer is 19.",
+        "finish_reason": "eos",
+        "tokens": 156,
+        "metrics": {
+          "parsed_prediction": "19",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

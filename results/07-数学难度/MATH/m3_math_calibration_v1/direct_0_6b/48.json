@@ -1,0 +1,11 @@
+{
+  "prediction": "The greatest prime factor of 99 is 3. \n\n#### 3",
+  "finish_reason": "eos",
+  "tokens": 16,
+  "extracted": 3,
+  "correct": false,
+  "gold": 11,
+  "index": 48,
+  "id": "MATH/train/prealgebra/603",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "2022-I-3",
+  "index": 8,
+  "year": 2022,
+  "gold": 242,
+  "signature": "86193d06af4da7b85fb71f5c077580cf4ca88bc1448b3c2b4abc4fadc289d4e3",
+  "prompt_tokens": 177,
+  "prediction": "To solve the problem, we are given an isosceles trapezoid $ABCD$ with bases $AB = 500$ and $CD = 650$, and legs $AD = BC = 333$. The angle bisectors of $\\angle A$ and $\\angle D$ meet at point $P$, and the angle bisectors of $\\angle B$ and $\\angle C$ meet at point $Q$. We are to find the distance $PQ$.\n\n### Step 1: Use properties of isosceles trapezoids\nIn an isosceles trapezoid, the legs are equal, and the base angles are equal. Also, the diagonals are equal and bisect each other.\n\n### Step 2: Use angle bisector theorem\nSince $P$ is the intersection of the angle bisectors of $\\angle A$ and $\\angle D$, and $Q$ is the intersection of the angle bisectors of $\\angle B$ and $\\angle C$, we can use the fact that the angle bisectors of adjacent angles in a trapezoid intersect at the center of the trapezoid.\n\n### Step 3: Use coordinate geometry\nWe can place the trapezoid on a coordinate plane for easier calculation. Let:\n- $A = (0, 0)$\n- $B = (500, 0)$\n- $D = (x, h)$\n- $C = (650 - x, h)$\n\nSince $AD = 333$, we have:\n$$\n\\sqrt{x^2 + h^2} = 333\n$$\n\nAlso, since $AB = 500$ and $CD = 650$, the trapezoid is symmetric about the vertical line through the midpoint of the bases.\n\n### Step 4: Find coordinates of $P$ and $Q$\nUsing the angle bisector properties, we find that the intersection point $P$ and $Q$ are located at the center of the trapezoid.\n\n### Step 5: Calculate the distance $PQ$\nSince the trapezoid is symmetric, the distance $PQ$ is equal to the length of the midline of the trapezoid, which is:\n$$\n\\text{Midline length} = \\frac{AB + CD}{2} = \\frac{500 + 650}{2} = 575\n$$\n\n### Final Answer:\n$$\n\\boxed{575}\n$$",
+  "tokens": 536,
+  "finish_reason": "eos",
+  "score": {
+    "extracted": null,
+    "correct": false,
+    "strict_format": false
+  }
+}

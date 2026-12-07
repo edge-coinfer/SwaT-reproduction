@@ -1,0 +1,11 @@
+{
+  "prediction": "Solve the problem:\n\n$3y + 7y = 282 - 8(y - 3)$\n\nCombine like terms on the left side:\n\n$10y = 282 - 8y + 24$\n\nCombine like terms:\n\n$10y + 8y = 282 + 24$\n\n$18y = 306$\n\nDivide both sides by 18:\n\n$y = \\frac{306}{18} = 17$\n\n#### 17",
+  "finish_reason": "eos",
+  "tokens": 115,
+  "extracted": 17,
+  "correct": true,
+  "gold": 17,
+  "index": 124,
+  "id": "MATH/train/prealgebra/508",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

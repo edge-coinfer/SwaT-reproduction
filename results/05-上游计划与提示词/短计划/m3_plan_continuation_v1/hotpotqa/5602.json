@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 5602,
+  "record_id": "hotpotqa_bridge:validation:5aba7fd055429955dce3ee5e",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Nikolai Nikolai Sergeyevich Trubetzkoyevich",
+        "finish_reason": "eos",
+        "tokens": 16,
+        "metrics": {
+          "parsed_prediction": "nikolai nikolai sergeyevich trubetzkoyevich",
+          "exact_match": 0.0,
+          "f1": 0.3333333333333333
+        }
+      },
+      "plan": {
+        "prediction": "Nikolai Sergeyevich Trubetzkoy",
+        "finish_reason": "eos",
+        "tokens": 12,
+        "metrics": {
+          "parsed_prediction": "nikolai sergeyevich trubetzkoy",
+          "exact_match": 0.0,
+          "f1": 0.8
+        }
+      }
+    }
+  }
+}

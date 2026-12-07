@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 2355,
+  "record_id": "hotpotqa_bridge:validation:5ae71d87554299572ea546fa",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Hechingen",
+        "finish_reason": "eos",
+        "tokens": 3,
+        "metrics": {
+          "parsed_prediction": "hechingen",
+          "exact_match": 0.0,
+          "f1": 0.5
+        }
+      },
+      "plan": {
+        "prediction": "Hechingen",
+        "finish_reason": "eos",
+        "tokens": 3,
+        "metrics": {
+          "parsed_prediction": "hechingen",
+          "exact_match": 0.0,
+          "f1": 0.5
+        }
+      }
+    }
+  }
+}

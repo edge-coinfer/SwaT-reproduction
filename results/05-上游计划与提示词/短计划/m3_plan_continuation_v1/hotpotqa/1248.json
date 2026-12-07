@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 1248,
+  "record_id": "hotpotqa_bridge:validation:5a8f7a135542992414482adc",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Alba Longa",
+        "finish_reason": "eos",
+        "tokens": 4,
+        "metrics": {
+          "parsed_prediction": "alba longa",
+          "exact_match": 0.0,
+          "f1": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Alba Longa",
+        "finish_reason": "eos",
+        "tokens": 4,
+        "metrics": {
+          "parsed_prediction": "alba longa",
+          "exact_match": 0.0,
+          "f1": 0.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1225,
+  "record_id": "gsm8k:test:01225",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Let $ x $ be the number of cupcakes. Then, according to the problem, Carly makes 2 less than three times as many brownies as cupcakes. So, the number of brownies is $ 3x - 2 $.\n\nSince Carly's class has five people and each person gets two treats, the total number of treats is $ 5 \\times 2 = 10 $. Therefore, the total number of cupcakes and brownies is $ x + (3x - 2) = 4x - 2 $.\n\nWe are told that the total number of treats is 10, so:\n\n$$\n4x - 2 = 10\n$$\n\nSolving for $ x $:\n\n$$\n4x = 12 \\Rightarrow x = 3\n$$\n\nSo, Carly made 3 cupcakes.",
+        "finish_reason": "eos",
+        "tokens": 173,
+        "metrics": {
+          "parsed_prediction": "3",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Let $ x $ be the number of cupcakes. Since Carly makes 2 less than three times as many brownies as cupcakes, the number of brownies is $ 3x - 2 $. The total number of treats is 5 people, each getting 2 treats, so the total number of treats is $ 5 \\times 2 = 10 $.\n\nWe can set up the equation:\n$$\nx + (3x - 2) = 10\n$$\n$$\n4x - 2 = 10\n$$\n$$\n4x = 12\n$$\n$$\nx = 3\n$$\n\nTherefore, Carly made 3 cupcakes.",
+        "finish_reason": "eos",
+        "tokens": 143,
+        "metrics": {
+          "parsed_prediction": "3",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

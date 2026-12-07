@@ -1,0 +1,12 @@
+{
+  "prediction": "The 125th digit beyond the decimal point in the decimal representation of $\\frac{4}{7}$ is 2.",
+  "tokens": 27,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 2,
+  "index": 100,
+  "id": "MATH/train/prealgebra/820",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

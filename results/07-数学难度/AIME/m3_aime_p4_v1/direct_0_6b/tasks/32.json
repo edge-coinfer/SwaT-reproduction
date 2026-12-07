@@ -1,0 +1,16 @@
+{
+  "id": "2023-I-11",
+  "index": 32,
+  "year": 2023,
+  "gold": 235,
+  "signature": "86193d06af4da7b85fb71f5c077580cf4ca88bc1448b3c2b4abc4fadc289d4e3",
+  "prompt_tokens": 150,
+  "prediction": "To find the number of subsets of $\\{1, 2, 3, \\ldots, 10\\}$ that contain exactly one pair of consecutive integers, we can follow these steps:\n\n1. **Choose two consecutive integers**: There are 9 pairs of consecutive integers in the set $\\{1, 2, 3, \\ldots, 10\\}$: $(1,2), (2,3), \\ldots, (9,10)$.\n\n2. **Include the third element**: For each such pair, we can choose any element from the remaining 8 elements of the set. This gives us $8$ choices for the third element.\n\n3. **Total number of subsets**: Since there are 9 pairs and for each pair, there are 8 choices for the third element, the total number of such subsets is:\n\n$$\n9 \\times 8 = 72\n$$\n\nThus, the number of subsets of $\\{1, 2, 3, \\ldots, 10\\}$ that contain exactly one pair of consecutive integers is:\n\n#### 72",
+  "tokens": 232,
+  "finish_reason": "eos",
+  "score": {
+    "extracted": 72,
+    "correct": false,
+    "strict_format": true
+  }
+}

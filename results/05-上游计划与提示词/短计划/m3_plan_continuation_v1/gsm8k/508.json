@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 508,
+  "record_id": "gsm8k:test:00508",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The farm has 30 cows and the zoo has 20 sheep. The zoo has twice as many cows as the farm, so it has 2 * 30 = 60 cows. The farm has half as many sheep as the zoo, so it has 20 / 2 = 10 sheep. The total number of animals is 30 cows + 60 cows + 10 sheep + 20 sheep = 120 animals.",
+        "finish_reason": "eos",
+        "tokens": 100,
+        "metrics": {
+          "parsed_prediction": "120",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The farm has 30 cows and the zoo has 20 sheep. The zoo has twice as many cows as the farm, so it has 60 cows. The farm has half as many sheep as the zoo, so it has 10 sheep. Together, they have 30 + 60 + 10 = 100 animals.",
+        "finish_reason": "eos",
+        "tokens": 76,
+        "metrics": {
+          "parsed_prediction": "100",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

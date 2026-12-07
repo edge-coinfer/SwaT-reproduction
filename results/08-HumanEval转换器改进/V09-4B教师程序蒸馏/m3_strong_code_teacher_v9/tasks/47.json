@@ -1,0 +1,38 @@
+{
+  "task_id": "HumanEval/47",
+  "protocol": "a7b33ba43306c41093c7fd749a270e77be5c813467eeed5a70e3fc7ab3c2fa65",
+  "selected_sha": "281fd80071d74e7e5747a1263b1b28b04e0eb762ab4611291dfb3693c9c45455",
+  "student": {
+    "answer_ids": [
+      750,
+      22553,
+      2333,
+      982,
+      262,
+      326,
+      10614,
+      741,
+      262,
+      470,
+      326,
+      24693,
+      2333,
+      8,
+      442,
+      220,
+      17,
+      60
+    ],
+    "prediction": "def median(l):\n    l.sort()\n    return l[len(l) // 2]",
+    "finish_reason": "eos",
+    "execution": {
+      "pass@1": 0.0,
+      "status": "failed",
+      "exception_type": "AssertionError"
+    }
+  },
+  "original_pass": 0.0,
+  "native_pass": 0.0,
+  "round1_pass": 0.0,
+  "parent_replay": null
+}

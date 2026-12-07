@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 999,
+  "record_id": "gsm8k:test:00999",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The family of 6 (2 adults and 4 kids) are to divide a watermelon such that each adult gets a slice that is twice as big as that of each kid. \n\nEach adult gets a slice that is twice as big as each kid. \n\nLet the size of each kid's slice be $ x $. Then, each adult's slice is $ 2x $. \n\nThe total size of the watermelon is $ 6 \\times 2x = 12x $. \n\nSince there are 4 kids, each kid gets $ x $, and the total size is $ 4x $. \n\nThe remaining watermelon is $ 12x - 4x = 8x $. \n\nEach adult gets $ 2x $, and there are 2 adults, so the total size is $ 2 \\times 2x = 4x $. \n\nThe remaining watermelon is $ 8x - 4x = 4x $. \n\nThe percentage of the watermelon that each adult gets is $ \\frac{4x}{12x} \\times 100 = 33.33\\% $. \n\nThe answer is 33.33.",
+        "finish_reason": "eos",
+        "tokens": 249,
+        "metrics": {
+          "parsed_prediction": "33.33",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The family of 6 (2 adults and 4 kids) are to divide a watermelon such that each adult gets a slice that is twice as big as that of each kid. \n\nLet the size of each kid's slice be $ x $. Then each adult's slice is $ 2x $. \n\nThe total size of the watermelon is $ 2x + 4x = 6x $. \n\nEach adult gets $ 2x $, so the total amount each adult gets is $ 2x \\times 2 = 4x $. \n\nThe total amount each kid gets is $ 4x $. \n\nThe percentage of the watermelon each adult gets is $ \\frac{4x}{6x} \\times 100 = 66.67\\% $. \n\nThe answer is $ \\boxed{66.67} $.",
+        "finish_reason": "eos",
+        "tokens": 179,
+        "metrics": {
+          "parsed_prediction": "66.67",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "prediction": "Let's denote the two positive integers as $ x $ and $ y $. \n\n- Juan subtracted by mistake and got 2, so $ x - y = 2 $.\n- Maria mistakenly multiplied and got 120, so $ x \\cdot y = 120 $.\n\nWe now have two equations:\n\n1. $ x - y = 2 $\n2. $ x \\cdot y = 120 $\n\nFrom the first equation, we can express $ x $ in terms of $ y $:\n\n$$\nx = y + 2\n$$\n\nSubstitute this into the second equation:\n\n$$\n(y + 2) \\cdot y = 120\n$$\n\n$$\ny^2 + 2y - 120 = 0\n$$\n\nSolving this quadratic equation:\n\n$$\ny = \\frac{-2 \\pm \\sqrt{4 + 480}}{2} = \\frac{-2 \\pm \\sqrt{484}}{2} = \\frac{-2 \\pm 22}{2}\n$$\n\n$$\ny = \\frac{20}{2} = 10 \\quad \\text{or} \\quad y = \\frac{-24}{2} = -12\n$$\n\nSince $ y $ is a positive integer, we take $ y = 10 $.\n\nThen, $ x = y + 2 = 10 + 2 = 12 $.\n\nThe correct answer is:\n\n#### 12",
+  "finish_reason": "eos",
+  "tokens": 318,
+  "extracted": 12,
+  "correct": false,
+  "gold": 22,
+  "index": 9,
+  "id": "MATH/train/algebra/1118",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

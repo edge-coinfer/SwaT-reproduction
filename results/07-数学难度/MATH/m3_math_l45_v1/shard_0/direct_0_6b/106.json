@@ -1,0 +1,11 @@
+{
+  "prediction": "The problem is to determine how many different ways we can choose who cooks and who cleans, given that each weekend two of us cook and the other two clean. \n\nSince there are 3 friends, we need to choose 2 to cook and 1 to clean. The number of ways to choose 2 out of 3 is given by the combination formula:\n\n$$\n\\binom{3}{2} = 3\n$$\n\nThus, there are 3 different ways to choose who cooks and who cleans.\n\n#### NUMBER, 3",
+  "finish_reason": "eos",
+  "tokens": 110,
+  "extracted": null,
+  "correct": false,
+  "gold": 6,
+  "index": 106,
+  "id": "MATH/train/prealgebra/670",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

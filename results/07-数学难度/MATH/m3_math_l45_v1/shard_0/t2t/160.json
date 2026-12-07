@@ -1,0 +1,16 @@
+{
+  "prediction": "#### 1",
+  "tokens": 3,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nIn a set of five consecutive integers, the largest integer is less than twice the average of the five integers. What is the smallest integer that could be in the set?\n</TASK>\n\n<ANALYSIS>\nLet the five consecutive integers be $ n-2, n-1, n, n+1, n+2 $, where $ n $ is the middle integer. The largest integer is $ n+2 $, and the average of the five integers is $ \\frac{(n-2) + (n-1) + n + (n+1) + (n+2)}{5} = \\frac{5n}{5} = n $. \n\nThe condition given is that the largest integer is less than twice the average, so:\n$$\nn + 2 < 2n\n$$\nSimplifying this inequality:\n$$\nn + 2 < 2n \\implies 2 < n\n$$\nThis means $ n > 2 $. Since $ n $ is the middle integer of the five consecutive integers, the smallest integer in the set is $ n - 2 $. To find the smallest possible value of $ n - 2 $, we take the smallest integer greater than 2, which is 3. Therefore, the smallest integer in the set is $ 3 - 2 = 1 $.\n\nA useful consistency check: If the smallest integer is 1, the set is $ 1, 2, 3, 4, 5 $. The largest integer is 5, and the average is 3. Twice the average is 6. Since 5 < 6, the condition is satisfied.",
+    "tokens": 347,
+    "finish_reason": "eos"
+  },
+  "extracted": 1,
+  "correct": true,
+  "gold": 1,
+  "index": 160,
+  "id": "MATH/train/prealgebra/214",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

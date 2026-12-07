@@ -1,0 +1,11 @@
+{
+  "prediction": "We are given the values $ f(3) = 4 $, $ f(5) = 1 $, and $ f(2) = 5 $. We are to evaluate $ f^{-1}(f^{-1}(5) + f^{-1}(4)) $.\n\n1. From $ f(2) = 5 $, we know $ f^{-1}(5) = 2 $.\n2. From $ f(3) = 4 $, we know $ f^{-1}(4) = 3 $.\n3. Adding these values: $ f^{-1}(5) + f^{-1}(4) = 2 + 3 = 5 $.\n4. Therefore, $ f^{-1}(f^{-1}(5) + f^{-1}(4)) = f^{-1}(5) = 2 $.\n\n#### 2",
+  "finish_reason": "eos",
+  "tokens": 181,
+  "extracted": 2,
+  "correct": true,
+  "gold": 2,
+  "index": 17,
+  "id": "MATH/train/algebra/257",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

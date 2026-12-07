@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 5361,
+  "record_id": "hotpotqa_bridge:validation:5a8c8828554299653c1aa0ae",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Miles Fitzalan-Howard Stapleton Fitzalan-Howard",
+        "finish_reason": "eos",
+        "tokens": 12,
+        "metrics": {
+          "parsed_prediction": "miles fitzalanhoward stapleton fitzalanhoward",
+          "exact_match": 0.0,
+          "f1": 0.4
+        }
+      },
+      "plan": {
+        "prediction": "Bernard Fitzalan-Howard, 3rd Baron Howard of Glossop",
+        "finish_reason": "eos",
+        "tokens": 15,
+        "metrics": {
+          "parsed_prediction": "bernard fitzalanhoward 3rd baron howard of glossop",
+          "exact_match": 0.0,
+          "f1": 0.30769230769230765
+        }
+      }
+    }
+  }
+}

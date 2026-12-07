@@ -1,0 +1,11 @@
+{
+  "prediction": "To find the measure of the acute angle formed by the minute and hour hands at 9:40:\n\n1. **Calculate the position of the hour hand**:\n   - Each hour mark is 360° / 12 = 30°.\n   - At 9:40, the hour hand is 9 hours and 40 minutes.\n   - The hour hand moves 30° per hour, so in 40 minutes, it moves 40/60 = 2/3 of an hour.\n   - Therefore, the hour hand is at $ 9 \\times 30 + \\frac{2}{3} \\times 30 = 270 + 20 = 290° $.\n\n2. **Calculate the position of the minute hand**:\n   - At 40 minutes, the minute hand is at 40 minutes, which is $ 40 \\times 6 = 240° $.\n\n3. **Find the absolute difference** between the two positions:\n   - $ |290° - 240°| = 50° $.\n\n4. **Determine the acute angle**:\n   - Since 50° is less than 180°, it is the acute angle.\n\nThe measure of the acute angle is $ 50° $.\n\n#### 50",
+  "finish_reason": "eos",
+  "tokens": 294,
+  "extracted": 50,
+  "correct": true,
+  "gold": 50,
+  "index": 96,
+  "id": "MATH/train/prealgebra/378",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

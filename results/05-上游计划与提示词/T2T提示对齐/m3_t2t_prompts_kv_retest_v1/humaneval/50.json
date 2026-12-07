@@ -1,0 +1,121 @@
+{
+  "task_id": "HumanEval/50",
+  "manifest": "ed5f43e8ce76b307c19eab9e205781dcc4e6222d5f5ed835114cd4d4305e1760",
+  "source_ids_digest": "71a6527b1b6267578b6c2e0ea45dd6366a28767a65518bc62f4fb45543e0f162",
+  "groups": {
+    "prefill_prefill_trained": {
+      "answer_ids": [
+        262,
+        470,
+        44907,
+        5987,
+        2561,
+        16789,
+        1188,
+        539,
+        7520,
+        8,
+        488,
+        220,
+        20,
+        481,
+        6013,
+        492,
+        64,
+        3789,
+        1018,
+        220,
+        17,
+        21,
+        488,
+        6013,
+        492,
+        64,
+        3789,
+        369,
+        521,
+        304,
+        274,
+        2546
+      ],
+      "prediction": "    return \"\".join([chr((ord(ch) + 5 - ord('a')) % 26 + ord('a')) for ch in s])\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 31997952,
+      "transferred_tokens": 279,
+      "execution": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "decode_prefill_trained": {
+      "answer_ids": [
+        262,
+        470,
+        44907,
+        5987,
+        2561,
+        16789,
+        1188,
+        539,
+        7520,
+        8,
+        481,
+        220,
+        20,
+        481,
+        6013,
+        492,
+        64,
+        3789,
+        1018,
+        220,
+        17,
+        21,
+        488,
+        6013,
+        492,
+        64,
+        3789,
+        369,
+        521,
+        304,
+        274,
+        2546
+      ],
+      "prediction": "    return \"\".join([chr((ord(ch) - 5 - ord('a')) % 26 + ord('a')) for ch in s])\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 90488832,
+      "transferred_tokens": 789,
+      "execution": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "decode_decode_trained": {
+      "answer_ids": [
+        262,
+        470,
+        28131,
+        79625,
+        1141,
+        58,
+        15,
+        2467,
+        488,
+        220,
+        20,
+        340
+      ],
+      "prediction": "    return chr(ord(s[0]) + 5)\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 90488832,
+      "transferred_tokens": 789,
+      "execution": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 1281,
+  "record_id": "hotpotqa_bridge:validation:5abbdc3f55429931dba145af",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "University of Nebraskabraska",
+        "finish_reason": "eos",
+        "tokens": 4,
+        "metrics": {
+          "parsed_prediction": "university of nebraskabraska",
+          "exact_match": 0.0,
+          "f1": 0.3333333333333333
+        }
+      },
+      "plan": {
+        "prediction": "University of Nebraska",
+        "finish_reason": "eos",
+        "tokens": 3,
+        "metrics": {
+          "parsed_prediction": "university of nebraska",
+          "exact_match": 0.0,
+          "f1": 0.3333333333333333
+        }
+      }
+    }
+  }
+}

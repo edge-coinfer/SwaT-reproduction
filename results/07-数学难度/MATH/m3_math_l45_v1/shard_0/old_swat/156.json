@@ -1,0 +1,12 @@
+{
+  "prediction": "After her sixth try, her median time down to 92 seconds.  \nWe know that the median is the middle value when the times are arranged in order.  \nThe times are: 86, 94, 97, 88, 96.  \nSorted: 86, 88, 94, 96, 97.  \nThe median is the middle value: 94.  \nSo, her sixth attempt was 94 seconds.",
+  "tokens": 105,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 90,
+  "index": 156,
+  "id": "MATH/train/prealgebra/772",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

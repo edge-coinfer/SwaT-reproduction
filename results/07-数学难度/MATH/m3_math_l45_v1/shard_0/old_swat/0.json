@@ -1,0 +1,12 @@
+{
+  "prediction": "Solve for $c$:  \n$$\n\\frac{c-23}{2} = \\frac{2c + 5}{7}\n$$  \nMultiply both sides by 14:  \n$$\n7(c - 23) = 2(2c + 5)  \n$$  \nDistribute:  \n$$\n7c - 161 = 4c + 10  \n$$  \nSubtract $4c$:  \n$$\n3c = 171  \n$$  \nDivide by 3:  \n$$\nc = 57\n$$",
+  "tokens": 123,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 57,
+  "index": 0,
+  "id": "MATH/train/prealgebra/195",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

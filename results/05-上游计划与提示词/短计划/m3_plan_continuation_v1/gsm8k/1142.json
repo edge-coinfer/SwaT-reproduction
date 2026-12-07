@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1142,
+  "record_id": "gsm8k:test:01142",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The problem states that there are 17 green jelly beans and twice as many red jelly beans. The rest of the jellybeans are blue. The total number of jellybeans is 60.\n\n1. Calculate the number of red jelly beans: 17 green jelly beans * 2 = 34 red jelly beans.\n2. Add the green and red jelly beans: 17 + 34 = 51.\n3. Subtract from the total to find the number of blue jellybeans: 60 - 51 = 9.\n\nAnswer: 9",
+        "finish_reason": "eos",
+        "tokens": 119,
+        "metrics": {
+          "parsed_prediction": "9",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The total number of jellybeans is 60. Jess sees that there are 17 green jellybeans and twice as many red jellybeans, which is 34. The rest are blue jellybeans. So, the number of blue jellybeans is 60 - 17 - 34 = 19. \n\nAnswer: 19",
+        "finish_reason": "eos",
+        "tokens": 74,
+        "metrics": {
+          "parsed_prediction": "19",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

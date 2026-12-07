@@ -1,0 +1,11 @@
+{
+  "prediction": "We are given that the arithmetic mean of $ x $ and $ y $ is 18, and the geometric mean is $ \\sqrt{92} $. Let's find $ x^2 + y^2 $.\n\n1. The arithmetic mean of $ x $ and $ y $ is:\n   $$\n   \\frac{x + y}{2} = 18 \\implies x + y = 36\n   $$\n\n2. The geometric mean of $ x $ and $ y $ is:\n   $$\n   \\sqrt{xy} = \\sqrt{92} \\implies xy = 92\n   $$\n\n3. We are to find $ x^2 + y^2 $. Recall the identity:\n   $$\n   x^2 + y^2 = (x + y)^2 - 2xy\n   $$\n\n4. Substituting the known values:\n   $$\n   x^2 + y^2 = 36^2 - 2 \\cdot 92 = 1296 - 184 = 1112\n   $$\n\n#### 1112",
+  "finish_reason": "eos",
+  "tokens": 240,
+  "extracted": 1112,
+  "correct": true,
+  "gold": 1112,
+  "index": 205,
+  "id": "MATH/train/algebra/937",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

@@ -1,0 +1,11 @@
+{
+  "prediction": "We are given the following equations:\n\n- $ xy = 20\\sqrt[3]{2} $\n- $ xz = 35\\sqrt[3]{2} $\n- $ yz = 14\\sqrt[3]{2} $\n\nWe are to find $ xyz $.\n\nLet's find $ xyz $ by multiplying all three equations together:\n\n$$\n(xy)(xz)(yz) = (20\\sqrt[3]{2})(35\\sqrt[3]{2})(14\\sqrt[3]{2})\n$$\n\n$$\nxyz \\cdot xyz = (20 \\cdot 35 \\cdot 14) \\cdot (\\sqrt[3]{2})^3\n$$\n\n$$\nxyz \\cdot xyz = (20 \\cdot 35 \\cdot 14) \\cdot 2\n$$\n\n$$\nxyz = \\frac{20 \\cdot 35 \\cdot 14 \\cdot 2}{1}\n$$\n\n$$\nxyz = 1960\n$$\n\n#### 1960",
+  "finish_reason": "eos",
+  "tokens": 223,
+  "extracted": 1960,
+  "correct": false,
+  "gold": 140,
+  "index": 101,
+  "id": "MATH/train/algebra/1146",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

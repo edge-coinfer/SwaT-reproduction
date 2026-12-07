@@ -1,0 +1,11 @@
+{
+  "prediction": "3 · 5 · 7 + 15 ÷ 3  \n= 105 + 5  \n= 110\n\n#### 110",
+  "finish_reason": "eos",
+  "tokens": 36,
+  "extracted": 110,
+  "correct": true,
+  "gold": 110,
+  "index": 18,
+  "id": "MATH/train/prealgebra/415",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

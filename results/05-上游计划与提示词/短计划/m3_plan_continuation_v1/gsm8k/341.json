@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 341,
+  "record_id": "gsm8k:test:00341",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The pink frog weighs 50 pounds. The pink frog weighs the same as a blue beetle, the same as a green toad, and 10 pounds less than a yellow snake. The pink frog also weighs 20 pounds more than a red bird. The container also weighs 20 pounds. \n\nThe total weight of the container carrying one of each animal is 50 + 50 + 50 + 20 = 170 pounds. \n\nThe answer is 170.",
+        "finish_reason": "eos",
+        "tokens": 107,
+        "metrics": {
+          "parsed_prediction": "170",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The pink frog weighs 50 pounds. The pink frog weighs the same as a blue beetle, the same as a green toad, and 10 pounds less than a yellow snake. The pink frog also weighs 20 pounds more than a red bird. \n\nThe container weighs 20 pounds. \n\nThe total weight of the container is 20 pounds. \n\nThe total weight of the animals is 50 pounds (pink frog) + 50 pounds (blue beetle) + 50 pounds (green toad) + 50 pounds (yellow snake) + 50 pounds (red bird) = 250 pounds. \n\nThe total weight of the container is 20 pounds. \n\nThe total weight of the container and the animals is 250 + 20 = 270 pounds. \n\nThe answer is 270.",
+        "finish_reason": "eos",
+        "tokens": 184,
+        "metrics": {
+          "parsed_prediction": "270",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

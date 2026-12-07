@@ -1,0 +1,11 @@
+{
+  "prediction": "A multiple of every integer is a number that is divisible by every integer. However, there is no such number that is a multiple of every integer. Therefore, the answer is:\n\n#### 0",
+  "finish_reason": "eos",
+  "tokens": 39,
+  "extracted": 0,
+  "correct": true,
+  "gold": 0,
+  "index": 134,
+  "id": "MATH/train/prealgebra/1076",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

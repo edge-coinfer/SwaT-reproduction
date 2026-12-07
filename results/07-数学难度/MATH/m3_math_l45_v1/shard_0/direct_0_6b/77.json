@@ -1,0 +1,11 @@
+{
+  "prediction": "The equation is $ y = x^2 + 12x + 5 $. To find the minimum value of $ y $, we can complete the square.\n\n1. Factor out the coefficient of $ x^2 $ from the first two terms:\n   $$\n   y = x^2 + 12x + 5 = (x^2 + 12x + 36) - 36 + 5 = (x + 6)^2 - 31\n   $$\n\n2. The minimum value of $ y $ occurs when $ (x + 6)^2 $ is minimized, which is 0. Therefore, the minimum value of $ y $ is:\n   $$\n   y = 0 - 31 = -31\n   $$\n\n#### -31",
+  "finish_reason": "eos",
+  "tokens": 170,
+  "extracted": -31,
+  "correct": true,
+  "gold": -31,
+  "index": 77,
+  "id": "MATH/train/algebra/1438",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

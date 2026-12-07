@@ -1,0 +1,16 @@
+{
+  "prediction": "#### 12\n\nThe number of handshakes that occurred is 12.",
+  "tokens": 18,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nAt a women's doubles tennis tournament, there were three teams of  two women. After the tournament, each woman shook hands once with each of the other players except her partner. What is the number of handshakes that occurred?\n</TASK>\n\n<ANALYSIS>\nThe problem involves calculating the number of handshakes among six women, with the constraint that each woman does not shake hands with her partner. First, we can calculate the total number of handshakes if all women shook hands with each other, then subtract the handshakes that did not occur due to the partnership constraint.\n\nThe total number of handshakes among six people, if everyone shakes hands with everyone else, is given by the combination formula C(n, 2) = n(n-1)/2, where n is the number of people. For six people, this would be 6*5/2 = 15 handshakes.\n\nHowever, each of the three teams has two women who are partners and do not shake hands. So, we need to subtract the three handshakes that did not occur (one for each team).\n\nA useful consistency check is to consider that each woman shakes hands with 4 other women (since she doesn't shake hands with her partner). With 6 women, this would suggest 6*4 = 24 handshakes, but since each handshake is counted twice in this method, we divide by 2, resulting in 12 handshakes. This matches the result from the previous method (15 - 3 = 12), confirming the consistency of the solution.",
+    "tokens": 331,
+    "finish_reason": "eos"
+  },
+  "extracted": null,
+  "correct": false,
+  "gold": 12,
+  "index": 58,
+  "id": "MATH/train/prealgebra/817",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

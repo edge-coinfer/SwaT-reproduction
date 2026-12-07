@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nSolve  $\\frac{x+4}{x-2}=3$ for $x$.\n</TASK>\n\n<ANALYSIS>\nTo solve the equation $\\frac{x+4}{x-2}=3$, start by eliminating the denominator by multiplying both sides of the equation by $x-2$. This gives $x+4 = 3(x-2)$. Next, expand the right-hand side and simplify the equation to solve for $x$. A useful consistency check is to substitute the solution back into the original equation to ensure both sides are equal. Be cautious of any potential restrictions on the domain, such as $x \\neq 2$, since the denominator cannot be zero.",
+  "finish_reason": "eos",
+  "tokens": 144,
+  "index": 97,
+  "id": "MATH/train/algebra/1272",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

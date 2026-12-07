@@ -1,0 +1,114 @@
+{
+  "task_id": "HumanEval/16",
+  "manifest": "ed5f43e8ce76b307c19eab9e205781dcc4e6222d5f5ed835114cd4d4305e1760",
+  "source_ids_digest": "d2f064abf2191cb854c97b58c9bb16ed7b3cfcbc4885fd19183046a2e1b05fc9",
+  "groups": {
+    "prefill_prefill_trained": {
+      "answer_ids": [
+        262,
+        12460,
+        79060,
+        284,
+        738,
+        741,
+        262,
+        369,
+        1161,
+        304,
+        914,
+        510,
+        286,
+        12460,
+        79060,
+        1364,
+        6933,
+        340,
+        262,
+        470,
+        2422,
+        36168,
+        7800,
+        79060,
+        340
+      ],
+      "prediction": "    distinct_characters = set()\n    for char in string:\n        distinct_characters.add(char)\n    return len(distinct_characters)\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 29589504,
+      "transferred_tokens": 258,
+      "execution": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "decode_prefill_trained": {
+      "answer_ids": [
+        262,
+        470,
+        2422,
+        14171,
+        3609,
+        18073,
+        12145
+      ],
+      "prediction": "    return len(set(string.lower()))\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 72597504,
+      "transferred_tokens": 633,
+      "execution": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "decode_decode_trained": {
+      "answer_ids": [
+        262,
+        1760,
+        284,
+        220,
+        15,
+        198,
+        262,
+        369,
+        1161,
+        304,
+        914,
+        510,
+        286,
+        421,
+        1161,
+        2079,
+        14772,
+        3932,
+        310,
+        1760,
+        1421,
+        220,
+        16,
+        198,
+        286,
+        770,
+        510,
+        310,
+        1760,
+        1421,
+        220,
+        16,
+        198,
+        262,
+        470,
+        1760,
+        198
+      ],
+      "prediction": "    count = 0\n    for char in string:\n        if char.islower():\n            count += 1\n        else:\n            count += 1\n    return count\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 72597504,
+      "transferred_tokens": 633,
+      "execution": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    }
+  }
+}

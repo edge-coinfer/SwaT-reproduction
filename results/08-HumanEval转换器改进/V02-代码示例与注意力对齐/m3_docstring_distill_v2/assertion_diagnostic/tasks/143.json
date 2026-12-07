@@ -1,0 +1,100 @@
+{
+  "task": "HumanEval/143",
+  "function": "words_in_sentence",
+  "assertions": 7,
+  "passed": 2,
+  "failed": 5,
+  "full_exception": "AssertionError",
+  "finish_reason": "eos",
+  "rows": [
+    {
+      "line": 4,
+      "condition": "assert candidate('This is a test') == 'is'",
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "converted": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    {
+      "line": 5,
+      "condition": "assert candidate('lets go for swimming') == 'go for'",
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "converted": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    {
+      "line": 6,
+      "condition": "assert candidate('there is no place available here') == 'there is no place'",
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "converted": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    {
+      "line": 7,
+      "condition": "assert candidate('Hi I am Hussein') == 'Hi am Hussein'",
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "converted": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    {
+      "line": 8,
+      "condition": "assert candidate('go for it') == 'go for it'",
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "converted": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    {
+      "line": 11,
+      "condition": "assert candidate('here') == ''",
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "converted": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    {
+      "line": 12,
+      "condition": "assert candidate('here is') == 'is'",
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "converted": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    }
+  ]
+}

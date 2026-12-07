@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 693,
+  "record_id": "hotpotqa_bridge:validation:5ab840e255429934fafe6d3b",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "New Jewel Movement",
+        "finish_reason": "eos",
+        "tokens": 3,
+        "metrics": {
+          "parsed_prediction": "new jewel movement",
+          "exact_match": 1.0,
+          "f1": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "New Jewel Movement",
+        "finish_reason": "eos",
+        "tokens": 3,
+        "metrics": {
+          "parsed_prediction": "new jewel movement",
+          "exact_match": 1.0,
+          "f1": 1.0
+        }
+      }
+    }
+  }
+}

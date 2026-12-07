@@ -1,0 +1,16 @@
+{
+  "id": "2025-dataset-19",
+  "index": 109,
+  "year": 2025,
+  "gold": 336,
+  "signature": "86193d06af4da7b85fb71f5c077580cf4ca88bc1448b3c2b4abc4fadc289d4e3",
+  "prompt_tokens": 564,
+  "prediction": "The problem involves triangle $ \\triangle ABC $ with angles $ \\angle BAC = 84^\\circ $, $ \\angle ABC = 60^\\circ $, and $ \\angle ACB = 36^\\circ $. The midpoints $ D, E, F $ of sides $ \\overline{BC}, \\overline{AC}, \\overline{AB} $ are given, and the circumcircle of triangle $ \\triangle DEF $ intersects $ \\overline{BD}, \\overline{AE}, \\overline{AF} $ at points $ G, H, J $, respectively. The arcs $ \\overarc{DE}, \\overarc{HJ}, \\overarc{FG} $ are measured in degrees.\n\nWe are to find $ \\overarc{DE} + 2 \\cdot \\overarc{HJ} + 3 \\cdot \\overarc{FG} $.\n\n### Step-by-step:\n\n1. **Find the measure of arc $ \\overarc{DE} $:**\n\n   Since $ D $ and $ E $ are midpoints of $ \\overline{BC} $ and $ \\overline{AC} $, respectively, and $ \\angle BAC = 84^\\circ $, the arc $ \\overarc{DE} $ corresponds to the arc that is $ \\frac{1}{2} \\times \\angle BAC = \\frac{1}{2} \\times 84^\\circ = 42^\\circ $.\n\n2. **Find the measure of arc $ \\overarc{HJ} $:**\n\n   The arc $ \\overarc{HJ} $ is formed by the intersection of the circumcircle of $ \\triangle DEF $ with $ \\overline{AF} $ and $ \\overline{AE} $. Since $ D, E, F $ are midpoints, the arc $ \\overarc{HJ} $ is equal to $ \\frac{1}{2} \\times \\angle BAC = \\frac{1}{2} \\times 84^\\circ = 42^\\circ $.\n\n3. **Find the measure of arc $ \\overarc{FG} $:**\n\n   The arc $ \\overarc{FG} $ is formed by the intersection of the circumcircle of $ \\triangle DEF $ with $ \\overline{AF} $ and $ \\overline{BD} $. Since $ D, E, F $ are midpoints, the arc $ \\overarc{FG} $ is equal to $ \\frac{1}{2} \\times \\angle BAC = \\frac{1}{2} \\times 84^\\circ = 42^\\circ $.\n\n4. **Compute the final expression:**\n\n   $$\n   \\overarc{DE} + 2 \\cdot \\overarc{HJ} + 3 \\cdot \\overarc{FG} = 42^\\circ + 2 \\cdot 42^\\circ + 3 \\cdot 42^\\circ = 42^\\circ + 84^\\circ + 126^\\circ = 252^\\circ\n   $$\n\n### Final Answer:\n\n$$\n\\boxed{252}\n$$",
+  "tokens": 678,
+  "finish_reason": "eos",
+  "score": {
+    "extracted": null,
+    "correct": false,
+    "strict_format": false
+  }
+}

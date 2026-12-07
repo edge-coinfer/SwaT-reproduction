@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1244,
+  "record_id": "gsm8k:test:01244",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The first test has 70 questions and she gets 60% correct, so she needs to answer 40% of the questions correctly. The second test has 40 questions and she needs to answer 40% of them correctly. 40% of 40 is 16. So, she needs to get 16 questions right on the second test to move onto the 7th grade.",
+        "finish_reason": "eos",
+        "tokens": 89,
+        "metrics": {
+          "parsed_prediction": "7",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. The first test has 70 questions and she gets 60% correct.  \n   60% of 70 = 42 questions correct.  \n\n2. The second test has 40 questions and she needs to get 70% correct to move on.  \n   70% of 40 = 28 questions correct.  \n\n3. She needs to get 28 questions right on the second test to move onto the 7th grade.  \n\nAnswer: 28",
+        "finish_reason": "eos",
+        "tokens": 109,
+        "metrics": {
+          "parsed_prediction": "28",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

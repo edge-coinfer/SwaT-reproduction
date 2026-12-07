@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nThe quadratic $ax^2 + bx + c$ can be expressed in the form $2(x - 4)^2 + 8$.  When the quadratic $3ax^2 + 3bx + 3c$ is expressed in the form $n(x - h)^2 + k$, what is $h$?\n</TASK>\n\n<ANALYSIS>\nThe given quadratic $ax^2 + bx + c$ is expressed in vertex form as $2(x - 4)^2 + 8$. This tells us that the vertex of the original quadratic is at $(4, 8)$, and the leading coefficient $a$ is related to the factor 2 in the vertex form.\n\nWhen the quadratic is scaled by a factor of 3, resulting in $3ax^2 + 3bx + 3c$, the vertex form will also be scaled. However, the x-coordinate of the vertex (which is $h$) remains unchanged because scaling the quadratic does not affect the location of the vertex along the x-axis. Therefore, the value of $h$ in the new vertex form $n(x - h)^2 + k$ will be the same as in the original quadratic, which is 4.\n\nA useful consistency check is to note that the x-coordinate of the vertex in a quadratic in the form $a(x - h)^2 + k$ is always $h$, and scaling the quadratic by a constant factor does not change the location of the vertex. Thus, $h$ remains 4.",
+  "finish_reason": "eos",
+  "tokens": 316,
+  "index": 87,
+  "id": "MATH/train/algebra/1037",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

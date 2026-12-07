@@ -1,0 +1,12 @@
+{
+  "prediction": "The probability of earning an A is 0.7, the probability of earning a B is 0.3, and the probability of earning a C is 0.4. \n\nThe total probability of all grades is 1. \n\nWe are told that all grades are A, B, or C, and the total number of students is 31. \n\nLet the number of B's be $ x $. \n\nThe number of A's is $ 0.7 \\times 31 = 21.7 $, which is not an integer, so we round to the nearest whole number. \n\nThe number of C's is $ 0.4 \\times 31 = 12.4 $, which is not an integer, so we round to the nearest whole number. \n\nThe number of B's is $ 31 - 21.7 - 12.4 = 7.9 $, which is not an integer, so we round to the nearest whole number. \n\nThe number of B's is 7. \n\nFinal answer: 7",
+  "tokens": 226,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 7,
+  "correct": false,
+  "gold": 10,
+  "index": 150,
+  "id": "MATH/train/prealgebra/624",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

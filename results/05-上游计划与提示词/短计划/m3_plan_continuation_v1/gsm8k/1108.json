@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1108,
+  "record_id": "gsm8k:test:01108",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "19 + 26 = 45\n45 - 7 = 38\n\nAnswer: 38",
+        "finish_reason": "eos",
+        "tokens": 26,
+        "metrics": {
+          "parsed_prediction": "38",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The total amount spent at the gardening shop is $19 + $26 = $45. After applying the coupon for $7 off, the total is $45 - $7 = $38. \n\nThe final answer is 38.",
+        "finish_reason": "eos",
+        "tokens": 53,
+        "metrics": {
+          "parsed_prediction": "38",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

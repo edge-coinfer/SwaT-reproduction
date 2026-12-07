@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 4301,
+  "record_id": "hotpotqa_bridge:validation:5a9070dd5542995b442420b5",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Iftikhar Ali Khan Pataudi was the former Secretary of Defense and the captain of the Indian cricket team.",
+        "finish_reason": "eos",
+        "tokens": 24,
+        "metrics": {
+          "parsed_prediction": "iftikhar ali khan pataudi was former secretary of defense and captain of indian cricket team",
+          "exact_match": 0.0,
+          "f1": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Iftikhar Ali Khan Pataudi was the former Secretary of Defense and Chief of General Staff of the Pakistan Army.",
+        "finish_reason": "eos",
+        "tokens": 25,
+        "metrics": {
+          "parsed_prediction": "iftikhar ali khan pataudi was former secretary of defense and chief of general staff of pakistan army",
+          "exact_match": 0.0,
+          "f1": 0.0
+        }
+      }
+    }
+  }
+}

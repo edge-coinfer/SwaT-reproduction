@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 136,
+  "record_id": "gsm8k:test:00136",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. The total number of unicorns is 27.\n2. One third are in the Scottish Highlands: $ \\frac{1}{3} \\times 27 = 9 $.\n3. Two thirds of the Scottish unicorns are female: $ \\frac{2}{3} \\times 9 = 6 $.\n\nAnswer: 6",
+        "finish_reason": "eos",
+        "tokens": 74,
+        "metrics": {
+          "parsed_prediction": "6",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "We are given that there are 27 unicorns left in the world. One third are in the Scottish Highlands, and two thirds of the Scottish unicorns are female.\n\n1. One third of 27 unicorns are in the Scottish Highlands:  \n   $ \\frac{1}{3} \\times 27 = 9 $ unicorns.\n\n2. Two thirds of the Scottish unicorns are female:  \n   $ \\frac{2}{3} \\times 9 = 6 $ female Scottish unicorns.\n\nAnswer: 6",
+        "finish_reason": "eos",
+        "tokens": 112,
+        "metrics": {
+          "parsed_prediction": "6",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

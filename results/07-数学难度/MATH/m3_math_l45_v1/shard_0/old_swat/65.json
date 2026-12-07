@@ -1,0 +1,12 @@
+{
+  "prediction": "The quadratic equation $x^2 + 5x + c$ has roots in the form of $x = \\frac{-5 \\pm \\sqrt{c}}{2}$. To find the value of $c$, we can use the fact that the sum of the roots is $-5$ and the product of the roots is $c$. \n\nThe sum of the roots is $-5$, so:\n$$\n\\frac{-5 + \\sqrt{c}}{2} + \\frac{-5 - \\sqrt{c}}{2} = -5\n$$\n$$\n\\frac{-10}{2} = -5\n$$\n\nThe product of the roots is $c$, so:\n$$\n\\left(\\frac{-5 + \\sqrt{c}}{2}\\right) \\left(\\frac{-5 - \\sqrt{c}}{2}\\right) = c\n$$\n$$\n\\frac{25 - c}{4} = c\n$$\n\nSolving for $c$:\n$$\n25 - c = 4c\n$$\n$$\n25 = 5c\n$$\n$$\nc = 5\n$$\n\nThe value of $c$ is $5$.",
+  "tokens": 255,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 5,
+  "index": 65,
+  "id": "MATH/train/algebra/885",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

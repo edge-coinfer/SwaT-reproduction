@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 880,
+  "record_id": "gsm8k:test:00880",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Sarah's rope is 20 meters long. Her friend wants to buy the rope for $2 per meter. Sarah plans to use the profit to buy a new rope that costs $1.5 per meter. \n\n1. Calculate the total cost of the rope: \n   $20 meters × $2 per meter = $40\n\n2. Calculate the total cost of the new rope: \n   $1.5 meters × $1.5 per meter = $1.5\n\n3. Subtract the cost of the new rope from the total cost of the rope: \n   $40 - $1.5 = $38.5\n\n4. The answer is $38.5. \n\nFinal answer: 38.5",
+        "finish_reason": "eos",
+        "tokens": 155,
+        "metrics": {
+          "parsed_prediction": "38.5",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Sarah's rope is 20 meters long. Her friend wants to buy it for $2 per meter, so she will spend 20 * 2 = $40. After buying the rope, she plans to use the profit to buy a new rope for $1.5 per meter. The new rope costs $1.5 per meter, so she will spend 20 * 1.5 = $30. The profit from the rope is $40 - $30 = $10. Therefore, she will have $10 left over after buying the new rope.",
+        "finish_reason": "eos",
+        "tokens": 123,
+        "metrics": {
+          "parsed_prediction": "10",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

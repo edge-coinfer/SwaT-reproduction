@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 878,
+  "record_id": "hotpotqa_bridge:validation:5ac2ba4855429921a00ab048",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Magnus Carlsen",
+        "finish_reason": "eos",
+        "tokens": 4,
+        "metrics": {
+          "parsed_prediction": "magnus carlsen",
+          "exact_match": 0.0,
+          "f1": 0.5
+        }
+      },
+      "plan": {
+        "prediction": "Espen Lie",
+        "finish_reason": "eos",
+        "tokens": 3,
+        "metrics": {
+          "parsed_prediction": "espen lie",
+          "exact_match": 0.0,
+          "f1": 0.0
+        }
+      }
+    }
+  }
+}

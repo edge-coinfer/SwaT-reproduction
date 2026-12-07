@@ -1,0 +1,102 @@
+{
+  "task_id": "HumanEval/58",
+  "manifest": "ed5f43e8ce76b307c19eab9e205781dcc4e6222d5f5ed835114cd4d4305e1760",
+  "source_ids_digest": "47002852f45c96e83dd2fa714dc5603fe851de2084372a07d8eb16f00ed05388",
+  "groups": {
+    "prefill_prefill_trained": {
+      "answer_ids": [
+        262,
+        592,
+        284,
+        738,
+        741,
+        262,
+        369,
+        600,
+        304,
+        326,
+        16,
+        510,
+        286,
+        369,
+        502,
+        304,
+        326,
+        17,
+        510,
+        310,
+        421,
+        600,
+        621,
+        502,
+        510,
+        394,
+        592,
+        1364,
+        1956,
+        340,
+        262,
+        470,
+        10615,
+        4590,
+        340
+      ],
+      "prediction": "    res = set()\n    for i in l1:\n        for j in l2:\n            if i == j:\n                res.add(i)\n    return sorted(res)\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 35667968,
+      "transferred_tokens": 311,
+      "execution": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "decode_prefill_trained": {
+      "answer_ids": [
+        262,
+        470,
+        10615,
+        14171,
+        2333,
+        16,
+        8,
+        609,
+        738,
+        2333,
+        17,
+        1171
+      ],
+      "prediction": "    return sorted(set(l1) & set(l2))\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 91521024,
+      "transferred_tokens": 798,
+      "execution": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "decode_decode_trained": {
+      "answer_ids": [
+        262,
+        470,
+        10615,
+        7307,
+        14171,
+        2333,
+        16,
+        609,
+        326,
+        17,
+        5929
+      ],
+      "prediction": "    return sorted(list(set(l1 & l2)))\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 91521024,
+      "transferred_tokens": 798,
+      "execution": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "TypeError"
+      }
+    }
+  }
+}

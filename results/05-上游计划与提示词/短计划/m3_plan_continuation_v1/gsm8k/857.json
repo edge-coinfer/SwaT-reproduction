@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 857,
+  "record_id": "gsm8k:test:00857",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The amount of water passing through the river at that point in time is 4000 gallons. After a day of heavy rain, the amount of water passing through the river doubles at the same point. If the volume of water passing through the river at that point increases by 6000 gallons on the third day, the total amount of water passing through the river at that point is 4000 + 6000 = 10000 gallons. \n\nThe answer is 10000.",
+        "finish_reason": "eos",
+        "tokens": 111,
+        "metrics": {
+          "parsed_prediction": "10000",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The amount of water passing through the river at that point is 4000 gallons. After a day of heavy rain, the amount doubles, so it becomes 8000 gallons. On the third day, the amount increases by 6000 gallons, so it becomes 14000 gallons. The total amount of water passing through the river at that point is 14000 gallons.",
+        "finish_reason": "eos",
+        "tokens": 88,
+        "metrics": {
+          "parsed_prediction": "14000",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

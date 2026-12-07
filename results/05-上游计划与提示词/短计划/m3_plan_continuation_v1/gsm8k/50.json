@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 50,
+  "record_id": "gsm8k:test:00050",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Lloyd's chickens produce 252 eggs per day and he sells them for $2 per dozen. To find out how much he makes per week, we first calculate the daily earnings and then multiply by 7 (since there are 7 days in a week).\n\n1. Calculate daily earnings:\n   - 252 eggs/day × $2 per dozen = $504 per day\n\n2. Calculate weekly earnings:\n   - $504/day × 7 days/week = $3528\n\n3. The answer is $3528.\n\nAnswer: 3528",
+        "finish_reason": "eos",
+        "tokens": 126,
+        "metrics": {
+          "parsed_prediction": "3528",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Lloyd's chickens produce 252 eggs per day and he sells them for $2 per dozen. To find out how much he makes per week, we first calculate the daily earnings and then multiply by the number of days in a week.\n\n1. **Daily earnings**:  \n   $252 eggs/day × $2 per dozen = $504/day\n\n2. **Weekly earnings**:  \n   $504/day × 7 days/week = $3528\n\nAnswer: 3528",
+        "finish_reason": "eos",
+        "tokens": 109,
+        "metrics": {
+          "parsed_prediction": "3528",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

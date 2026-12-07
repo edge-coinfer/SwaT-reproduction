@@ -1,0 +1,47 @@
+﻿task,condition,native,converted
+HumanEval/11,"candidate('010', '110') == '100'",1,0
+HumanEval/21,"candidate([1.0, 2.0, 3.0, 4.0, 5.0]) == [0.0, 0.25, 0.5, 0.75, 1.0]",1,0
+HumanEval/25,"candidate(8) == [2, 2, 2]",1,0
+HumanEval/25,"candidate(25) == [5, 5]",1,0
+HumanEval/25,"candidate(70) == [2, 5, 7]",1,1
+HumanEval/36,candidate(50) == 0,1,1
+HumanEval/36,candidate(78) == 2,1,0
+HumanEval/36,candidate(79) == 3,1,1
+HumanEval/56,candidate('<') == False,1,0
+HumanEval/56,candidate('<>') == True,1,1
+HumanEval/56,candidate('<<><>>') == True,1,1
+HumanEval/56,candidate('><<>') == False,1,1
+HumanEval/71,"candidate(3, 4, 5) == 6.0",1,0
+HumanEval/71,"candidate(1, 2, 10) == -1",1,1
+HumanEval/74,"candidate([], []) == []",1,1
+HumanEval/74,"candidate(['hi', 'admin'], ['hI', 'Hi']) == ['hI', 'Hi']",1,1
+HumanEval/74,"candidate(['hi', 'admin'], ['hi', 'hi', 'admin', 'project']) == ['hi', 'admin']",1,1
+HumanEval/74,"candidate(['hi', 'admin'], ['hI', 'hi', 'hi']) == ['hI', 'hi', 'hi']",1,1
+HumanEval/74,"candidate(['4'], ['1', '2', '3', '4', '5']) == ['4']",1,1
+HumanEval/75,candidate(30) == True,1,0
+HumanEval/76,"candidate(1, 4) == True",1,0
+HumanEval/76,"candidate(2, 2) == True",1,0
+HumanEval/76,"candidate(8, 2) == True",1,0
+HumanEval/76,"candidate(3, 2) == False",1,1
+HumanEval/76,"candidate(3, 1) == False",1,1
+HumanEval/76,"candidate(5, 3) == False",1,1
+HumanEval/79,candidate(15) == 'db1111db',1,1
+HumanEval/79,candidate(32) == 'db100000db',1,1
+HumanEval/88,candidate([]) == [],1,0
+HumanEval/88,candidate([5]) == [5],1,1
+HumanEval/88,"candidate([2, 4, 3, 0, 1, 5]) == [0, 1, 2, 3, 4, 5]",1,1
+HumanEval/88,"candidate([2, 4, 3, 0, 1, 5, 6]) == [6, 5, 4, 3, 2, 1, 0]",1,1
+HumanEval/98,candidate('aBCdEf') == 1,1,0
+HumanEval/98,candidate('abcdefg') == 0,1,1
+HumanEval/98,candidate('dBBE') == 0,1,0
+HumanEval/104,"candidate([15, 33, 1422, 1]) == [1, 15, 33]",1,1
+HumanEval/104,"candidate([152, 323, 1422, 10]) == []",1,0
+HumanEval/109,"candidate([3, 4, 5, 1, 2]) == True",1,1
+HumanEval/109,"candidate([3, 5, 4, 1, 2]) == False",1,0
+HumanEval/119,"candidate(['()(', ')']) == 'Yes'",1,0
+HumanEval/119,"candidate([')', ')']) == 'No'",1,1
+HumanEval/135,"candidate([1, 2, 4, 3, 5]) == 3",1,1
+HumanEval/135,"candidate([1, 2, 3]) == -1",1,1
+HumanEval/136,"candidate([2, 4, 1, 3, 5, 7]) == (None, 1)",1,0
+HumanEval/136,"candidate([]) == (None, None)",1,1
+HumanEval/136,"candidate([0]) == (None, None)",1,1

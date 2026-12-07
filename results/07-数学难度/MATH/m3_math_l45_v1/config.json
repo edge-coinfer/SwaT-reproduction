@@ -1,0 +1,34 @@
+{
+  "signature_inputs": {
+    "sample_sha256": "7a2e00ec56c108a93196f4e8ebb24996c0bddff810178653582771aebe2a1104",
+    "script_sha256": "25483424c9056ad18a7e8844751deda7bc480eeae630249d4a0adeaa84ecadfa",
+    "scorer_sha256": "b12e013d10f178dd1a1e1d630e2082b212c64976d51972a53ec3ab0e86c12572",
+    "reference_evaluator": "d221216fe4dd4713f6048fa7a1edf0f47d2e784fb340b6f4356971d622600ff0",
+    "swat_source_sha256": "2bacc58cae69389f90822cfae9c6d39b117f5abce8606c6aa1c12acce60e12d6",
+    "checkpoint": [
+      "/mnt/hd2/lewis/SwaT-MathQA-Code/outputs/m3_qwen3_4b_to_qwen3_0.6b/stage2_balanced_mqc/exit-checkpoint-24000/renderer.pt",
+      3033320675,
+      1795264359211874167
+    ],
+    "prompts_sha256": "7cf8e435d5c4f89eb56ef8c9d78abe3fe83ed92bee98e504e7a3b0443ff9fe6e",
+    "models": [
+      "/mnt/hd2/lewis/SwaTReproduction/models/qwen/Qwen3-4B",
+      "/mnt/hd2/lewis/SwaTReproduction/models/qwen/Qwen3-0.6B"
+    ],
+    "extension_sha256": "de8d76edad84afb9a70e787a843b5953f0ca55e6d5f3c59ab2084c1bd37b4637"
+  },
+  "sender_limit": 4096,
+  "receiver_limit": 2048,
+  "batch": 24,
+  "thinking": false,
+  "greedy": true,
+  "precision": "bfloat16",
+  "attention": "sdpa",
+  "swat": "original MathQA-Code 24000, original serial no-AM complete prefill KV",
+  "t2t": "P4 sender restatement and hint, serial split-prefill receiver",
+  "native": "M3 receiver reads original full task",
+  "score": "terminal signed integer, supports marked answers, terminal boxes, standalone integers and explicit conclusions",
+  "whole_batch_workers": 2,
+  "paired_reference_difference_pp": -19.51219512195122,
+  "review": "Original integer extractor and separate blinded review of explicit integer answers in unparsed EOS outputs."
+}

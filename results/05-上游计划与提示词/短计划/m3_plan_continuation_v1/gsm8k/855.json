@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 855,
+  "record_id": "gsm8k:test:00855",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Let's solve the problem step by step:\n\nLet:\n- My brother's age = B\n- My sister's age = S\n- My age = A\n\nWe are told:\n1. A = B - 3\n2. A = S + 2\n3. A + B + S = 87\n\nWe can substitute the expressions for A and S into the third equation:\n\nA + B + S = (B - 3) + B + (S + 2) = 87\n\nSimplify:\nB - 3 + B + S + 2 = 87  \n2B + S - 1 = 87\n\nNow, we have two equations:\n1. A = B - 3\n2. A = S + 2\n3. 2B + S - 1 = 87\n\nWe can solve for B and S:\n\nFrom equation 2: S = A - 2\n\nSubstitute into equation 3:\n2B + (A - 2) - 1 = 87  \n2B + A - 3 = 87  \n2B + A = 90\n\nNow, from equation 1: A = B - 3\n\nSubstitute into the above equation:\n2B + (B - 3) = 90  \n3B - 3 = 90  \n3B = 93  \nB = 31\n\nNow, find A:\nA = B - 3 = 31 - 3 = 28\n\nSo, I am 28 years old.\n\nAnswer: 28",
+        "finish_reason": "eos",
+        "tokens": 339,
+        "metrics": {
+          "parsed_prediction": "28",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Let's solve the problem step by step:\n\nLet:\n- My brother's age = $ x $\n- My sister's age = $ x + 2 $\n- My age = $ x - 3 $\n\nWe are told that the sum of all our ages is 87.\n\nSo:\n$$\n(x - 3) + (x + 2) + x = 87\n$$\n\nSimplify:\n$$\n3x - 1 = 87\n$$\n\nSolve for $ x $:\n$$\n3x = 88\n$$\n$$\nx = 29\n$$\n\nTherefore, my age is:\n$$\nx - 3 = 29 - 3 = 26\n$$\n\nAnswer: 26",
+        "finish_reason": "eos",
+        "tokens": 158,
+        "metrics": {
+          "parsed_prediction": "26",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "prediction": "To find the area of the square, we first need to determine the side length. Since the points $(-1,4)$ and $(2,-3)$ are adjacent vertices, we can calculate the distance between them using the distance formula:\n\n$$\n\\text{Distance} = \\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}\n$$\n\nSubstituting the coordinates:\n\n$$\n\\text{Distance} = \\sqrt{(2 - (-1))^2 + (-3 - 4)^2} = \\sqrt{(3)^2 + (-7)^2} = \\sqrt{9 + 49} = \\sqrt{58}\n$$\n\nThe side length of the square is $\\sqrt{58}$. Therefore, the area of the square is:\n\n$$\n\\text{Area} = (\\text{Side Length})^2 = (\\sqrt{58})^2 = 58\n$$\n\n#### 58",
+  "finish_reason": "eos",
+  "tokens": 205,
+  "extracted": 58,
+  "correct": true,
+  "gold": 58,
+  "index": 109,
+  "id": "MATH/train/algebra/25",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

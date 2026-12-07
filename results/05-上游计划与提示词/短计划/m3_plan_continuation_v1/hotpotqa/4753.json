@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 4753,
+  "record_id": "hotpotqa_bridge:validation:5add7c9c5542990dbb2f7e60",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "For Love Alone!",
+        "finish_reason": "eos",
+        "tokens": 4,
+        "metrics": {
+          "parsed_prediction": "for love alone",
+          "exact_match": 1.0,
+          "f1": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "For Love Alone Alone",
+        "finish_reason": "eos",
+        "tokens": 4,
+        "metrics": {
+          "parsed_prediction": "for love alone alone",
+          "exact_match": 0.0,
+          "f1": 0.8571428571428571
+        }
+      }
+    }
+  }
+}

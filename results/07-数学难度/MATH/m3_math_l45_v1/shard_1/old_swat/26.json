@@ -1,0 +1,12 @@
+{
+  "prediction": "The first seven prime numbers that have a units digit of 7 are: 7, 17, 27, 37, 47, 57, 67. The sum of these numbers is 7 + 17 + 27 + 37 + 47 + 57 + 67 = 254.",
+  "tokens": 80,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 379,
+  "index": 26,
+  "id": "MATH/train/prealgebra/18",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

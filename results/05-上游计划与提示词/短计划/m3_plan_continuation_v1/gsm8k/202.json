@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 202,
+  "record_id": "gsm8k:test:00202",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Josie's farm produces 10 * 5 * 2 = 100 barrels of wine per year.",
+        "finish_reason": "eos",
+        "tokens": 25,
+        "metrics": {
+          "parsed_prediction": "100",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Josie's farm produces 10 acres × 5 tons/acre = 50 tons of grapes per year. Each ton of grapes makes 2 barrels of wine, so 50 tons × 2 barrels/ton = 100 barrels of wine per year. \n\nAnswer: 100",
+        "finish_reason": "eos",
+        "tokens": 65,
+        "metrics": {
+          "parsed_prediction": "100",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

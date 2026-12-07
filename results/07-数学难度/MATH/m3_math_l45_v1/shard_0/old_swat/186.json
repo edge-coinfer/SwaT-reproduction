@@ -1,0 +1,12 @@
+{
+  "prediction": "The number of diagonals in a convex polygon with 23 sides is calculated as follows:\n\n1. A convex polygon with $ n $ sides has $ n(n-3)/2 $ diagonals.\n2. Substituting $ n = 23 $ into the formula:\n   $$\n   \\frac{23 \\times (23 - 3)}{2} = \\frac{23 \\times 20}{2} = \\frac{460}{2} = 230\n   $$\n3. Therefore, the number of diagonals is 230.\n\nFinal answer: 230",
+  "tokens": 133,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 230,
+  "correct": true,
+  "gold": 230,
+  "index": 186,
+  "id": "MATH/train/prealgebra/1036",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

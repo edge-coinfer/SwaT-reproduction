@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 925,
+  "record_id": "gsm8k:test:00925",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The tank is initially filled with 1000 gallons of water. Anthony and his father fill a tank with half the amount of water in the pool, so the tank has 500 gallons of water. They use water from the tank to water their vegetable garden. The tank is emptied at a rate of 500 gallons per day. After 6 days, the tank will have 1000 - 500 * 6 = 100 gallons of water remaining in the tank.",
+        "finish_reason": "eos",
+        "tokens": 107,
+        "metrics": {
+          "parsed_prediction": "100",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. The pool contains 10,000 gallons of water.\n2. Anthony and his father fill a tank with half the amount of water in the pool. So, the tank contains 5,000 gallons.\n3. They use the water from the tank to water their vegetable garden. The tank is emptied at a rate of 500 gallons per day.\n4. After 6 days, the tank will have 5,000 gallons - (500 gallons/day * 6 days) = 5,000 - 3,000 = 2,000 gallons remaining.\n\nAnswer: 2000",
+        "finish_reason": "eos",
+        "tokens": 140,
+        "metrics": {
+          "parsed_prediction": "2000",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

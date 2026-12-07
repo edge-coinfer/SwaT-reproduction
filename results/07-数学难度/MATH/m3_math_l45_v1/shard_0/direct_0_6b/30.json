@@ -1,0 +1,11 @@
+{
+  "prediction": "To solve the problem, we use the Pythagorean theorem for a right triangle:\n\n$$\na^2 + b^2 = c^2\n$$\n\nWhere $ a $ and $ b $ are the legs, and $ c $ is the hypotenuse. Given that the hypotenuse $ c = 39 $, we need to find the length of the shorter leg.\n\nLet the shorter leg be $ a $, and the longer leg be $ b $. Then:\n\n$$\na^2 + b^2 = 39^2 = 1521\n$$\n\nWe need to find integer values of $ a $ and $ b $ such that this equation holds. Since the problem specifies that the triangle has integer sides, we can test possible values of $ a $ and solve for $ b $.\n\nLet’s try $ a = 15 $:\n\n$$\n15^2 + b^2 = 1521 \\\\\n225 + b^2 = 1521 \\\\\nb^2 = 1521 - 225 = 1296 \\\\\nb = \\sqrt{1296} = 36\n$$\n\nSo the shorter leg is $ 15 $ units.\n\n#### 15",
+  "finish_reason": "eos",
+  "tokens": 266,
+  "extracted": 15,
+  "correct": true,
+  "gold": 15,
+  "index": 30,
+  "id": "MATH/train/prealgebra/84",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

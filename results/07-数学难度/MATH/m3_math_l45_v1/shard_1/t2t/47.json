@@ -1,0 +1,16 @@
+{
+  "prediction": "#### 10\n\n#### 10",
+  "tokens": 9,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "< TASK >\nGiven the system of equations \n$$\n\\begin{align*}\nxy &= 6 - 2x - 3y,\\\\\nyz &= 6 - 4y - 2z,\\\\\nxz &= 30 - 4x - 3z,\n\\end{align*}\n$$\nfind the positive solution of $x$.\n</ TASK >\n\n< ANALYSIS >\nTo solve this system, we can rearrange each equation to isolate terms involving the variables on one side. For example, starting with the first equation:\n\n$$\nxy + 2x + 3y = 6\n$$\n\nWe can factor terms involving $x$ and $y$:\n\n$$\nx(y + 2) + 3y = 6\n$$\n\nSimilarly, for the second equation:\n\n$$\nyz + 4y + 2z = 6\n$$\n\nFactoring terms:\n\n$$\ny(z + 4) + 2z = 6\n$$\n\nAnd for the third equation:\n\n$$\nxz + 4x + 3z = 30\n$$\n\nFactoring terms:\n\n$$\nx(z + 4) + 3z = 30\n$$\n\nNow, we have a system of three equations in three variables $x$, $y$, and $z$. We can attempt to solve this system by substitution or elimination. A useful consistency check is to ensure that the values of $x$, $y$, and $z$ satisfy all three original equations. This will help verify that the solution is correct.",
+    "tokens": 327,
+    "finish_reason": "eos"
+  },
+  "extracted": 10,
+  "correct": false,
+  "gold": 3,
+  "index": 47,
+  "id": "MATH/train/algebra/810",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

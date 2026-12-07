@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 795,
+  "record_id": "gsm8k:test:00795",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Mike pays with a $50.00 bill.  The original price of the jeans was $40.00.  The jeans were advertised 25% off, so the discounted price is $40.00 * 0.75 = $30.00.  Mike pays with a $50.00 bill, so he will have $50.00 - $30.00 = $20.00 left over.  The answer is 20.",
+        "finish_reason": "eos",
+        "tokens": 111,
+        "metrics": {
+          "parsed_prediction": "20",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The original price of the jeans was $40. The jeans were advertised 25% off, so the discounted price is $40 * 0.75 = $30. Mike pays with a $50.00 bill, so the amount he has left is $50.00 - $30.00 = $20.00. \n\nThe answer is 20.",
+        "finish_reason": "eos",
+        "tokens": 88,
+        "metrics": {
+          "parsed_prediction": "20",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

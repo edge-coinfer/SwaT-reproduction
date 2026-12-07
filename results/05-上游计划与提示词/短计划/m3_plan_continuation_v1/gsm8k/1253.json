@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1253,
+  "record_id": "gsm8k:test:01253",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Tim spends 6 hours each day at work answering phones. 6 hours is 6 * 60 = 360 minutes. 360 minutes / 15 minutes per call = 24 calls per day. 24 calls per day * 5 days = 120 calls during his 5 day work week.",
+        "finish_reason": "eos",
+        "tokens": 73,
+        "metrics": {
+          "parsed_prediction": "5",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Tim spends 6 hours at work answering phones. 6 hours is equal to 6 * 60 = 360 minutes. 360 minutes takes him 15 minutes to deal with a call. 360 / 15 = 24 calls. 24 calls during his 5 day work week.",
+        "finish_reason": "eos",
+        "tokens": 72,
+        "metrics": {
+          "parsed_prediction": "5",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

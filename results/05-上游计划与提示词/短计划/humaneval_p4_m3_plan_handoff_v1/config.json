@@ -1,0 +1,15 @@
+{
+  "script_sha256": "1e7610b3357f06ccf55c685b1121fd7693d7a30a6f9bd0a32dfc0e0a69dad0a9",
+  "dataset_sha256": "2a019466a344b88f7baaebff8235c26d64534be49f71114039dcad13c02ecad6",
+  "checkpoint": "/mnt/hd2/lewis/SwaT-MathQA-Code/outputs/m3_qwen3_4b_to_qwen3_0.6b/stage2_balanced_mqc/exit-checkpoint-24000/renderer.pt",
+  "checkpoint_size": 3033320675,
+  "checkpoint_mtime_ns": 1795264359211874167,
+  "plan_limit": 128,
+  "answer_limit": 512,
+  "shards": 3,
+  "conditions": [
+    "empty",
+    "plan",
+    "neutral"
+  ]
+}

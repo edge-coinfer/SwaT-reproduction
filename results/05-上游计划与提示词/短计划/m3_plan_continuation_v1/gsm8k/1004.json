@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1004,
+  "record_id": "gsm8k:test:01004",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The difference in the number of chocolate bars between Peter and Martha is 64 - 56 = 8. Therefore, Peter has 8 more chocolate bars in each box than Martha.",
+        "finish_reason": "eos",
+        "tokens": 39,
+        "metrics": {
+          "parsed_prediction": "8",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "To solve the problem, we first determine how many chocolate bars are in each box:\n\n- Peter has 4 boxes with the same number of chocolate bars in each, and Martha has 7 boxes with the same number of chocolate bars in each.\n- The total number of chocolate bars in each box is the same for both Peter and Martha.\n\nWe are given:\n- Peter's total: 64\n- Martha's total: 56\n\nSince both have the same number of chocolate bars in each box, we can find the number of chocolate bars in each box by dividing the total by the number of boxes:\n\n- Number of chocolate bars per box for Peter: $ \\frac{64}{4} = 16 $\n- Number of chocolate bars per box for Martha: $ \\frac{56}{7} = 8 $\n\nNow, we find the difference between the number of chocolate bars in each box:\n\n- Difference: $ 16 - 8 = 8 $\n\nThe answer is:\n$$\n\\boxed{8}\n$$",
+        "finish_reason": "eos",
+        "tokens": 213,
+        "metrics": {
+          "parsed_prediction": "8",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

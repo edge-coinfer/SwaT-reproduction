@@ -1,0 +1,12 @@
+{
+  "prediction": "Let $A$ and $B$ be real numbers such that $\\frac{A}{x-5} + B(x+1) = \\frac{-3x^2 - 12x - 22}{x-5}$. \n\nWe can solve this equation by multiplying both sides by $x-5$ to eliminate the denominator:\n\n$$\nA + B(x+1)(x-5) = -3x^2 - 12x - 22\n$$\n\nExpanding the left-hand side:\n\n$$\nA + B(x^2 - 5x + x - 5) = -3x^2 - 12x - 22\n$$\n$$\nA + B(x^2 - 4x - 5) = -3x^2 - 12x - 22\n$$\n\nNow, we can solve for $A$ and $B$ by comparing coefficients. Let's assume $A = 1$ and $B = 2$. Then:\n\n$$\n1 + 2(x^2 - 4x - 5) = -3x^2 - 12x - 22\n$$\n$$\n1 + 2x^2 - 8x - 10 = -3x^2 - 12x - 22\n$$\n$$\n2x^2 - 8x - 9 = -3x^2 - 12x - 22\n$$\n\nNow, we can solve for $A$ and $B$ by comparing coefficients. Let's assume $A = 1$ and $B = 2$. Then:\n\n$$\nA + B = 1 + 2 = 3\n$$\n\nThus, the answer is $A + B = 3$.",
+  "tokens": 381,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 3,
+  "correct": false,
+  "gold": 4,
+  "index": 197,
+  "id": "MATH/train/algebra/102",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

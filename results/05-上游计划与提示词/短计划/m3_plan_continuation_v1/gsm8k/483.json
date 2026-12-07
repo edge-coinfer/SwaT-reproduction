@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 483,
+  "record_id": "gsm8k:test:00483",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Gabriel has 20 songs, Luri has 3 times as many, so 3 * 20 = 60 songs. The difference is 60 - 20 = 40. Therefore, Luri can add 40 songs to his player than Gabriel can add to his.",
+        "finish_reason": "eos",
+        "tokens": 65,
+        "metrics": {
+          "parsed_prediction": "40",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Gabriel has 20 songs, and Luri has 3 times as many, so Luri has 60 songs. The difference is 60 - 20 = 40. Therefore, Luri can add 40 fewer songs to his player than Gabriel can add to his. \n\nAnswer: 40",
+        "finish_reason": "eos",
+        "tokens": 69,
+        "metrics": {
+          "parsed_prediction": "40",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

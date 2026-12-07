@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 3750,
+  "record_id": "hotpotqa_bridge:validation:5ae0ec48554299422ee9955a",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Lady Charlotte Mary Bacon",
+        "finish_reason": "eos",
+        "tokens": 4,
+        "metrics": {
+          "parsed_prediction": "lady charlotte mary bacon",
+          "exact_match": 0.0,
+          "f1": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Lady Charlotte Mary Bacon was the second daughter of Edward Harley, 5th Earl of Oxford and Earl of Mortimer.",
+        "finish_reason": "eos",
+        "tokens": 24,
+        "metrics": {
+          "parsed_prediction": "lady charlotte mary bacon was second daughter of edward harley 5th earl of oxford and earl of mortimer",
+          "exact_match": 0.0,
+          "f1": 0.09999999999999999
+        }
+      }
+    }
+  }
+}

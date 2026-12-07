@@ -1,0 +1,11 @@
+{
+  "prediction": "$361 + 2(19)(6) + 36 = x$\n\nFirst, calculate $2(19) = 38$.\n\nThen, calculate $38 \\times 6 = 228$.\n\nNow add all the terms:\n\n$361 + 228 + 36 = x$\n\nFinal answer: #### 625",
+  "finish_reason": "eos",
+  "tokens": 82,
+  "extracted": 625,
+  "correct": true,
+  "gold": 625,
+  "index": 43,
+  "id": "MATH/train/algebra/503",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

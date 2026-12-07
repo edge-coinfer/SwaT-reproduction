@@ -1,0 +1,61 @@
+{
+  "task_id": "HumanEval/53",
+  "manifest": "ed5f43e8ce76b307c19eab9e205781dcc4e6222d5f5ed835114cd4d4305e1760",
+  "source_ids_digest": "be727c6955c35c02a2170c594d63464bf2a47dabeac08ab04afd48e7a6f2f132",
+  "groups": {
+    "prefill_prefill_trained": {
+      "answer_ids": [
+        262,
+        470,
+        856,
+        488,
+        379,
+        198
+      ],
+      "prediction": "    return x + y\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 27754496,
+      "transferred_tokens": 242,
+      "execution": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "decode_prefill_trained": {
+      "answer_ids": [
+        262,
+        470,
+        856,
+        488,
+        379,
+        198
+      ],
+      "prediction": "    return x + y\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 56311808,
+      "transferred_tokens": 491,
+      "execution": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "decode_decode_trained": {
+      "answer_ids": [
+        262,
+        470,
+        856,
+        488,
+        379,
+        198
+      ],
+      "prediction": "    return x + y\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 56311808,
+      "transferred_tokens": 491,
+      "execution": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    }
+  }
+}

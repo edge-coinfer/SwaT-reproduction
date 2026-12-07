@@ -1,0 +1,11 @@
+{
+  "prediction": "Let the three integers be $ x $, $ 3x $, and $ 4x $. Their sum is given as 72:\n\n$$\nx + 3x + 4x = 72\n$$\n\n$$\n8x = 72\n$$\n\n$$\nx = 9\n$$\n\nThe least of the three integers is $ \\boxed{9} $.",
+  "finish_reason": "eos",
+  "tokens": 82,
+  "extracted": 9,
+  "correct": true,
+  "gold": 9,
+  "index": 19,
+  "id": "MATH/train/algebra/955",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

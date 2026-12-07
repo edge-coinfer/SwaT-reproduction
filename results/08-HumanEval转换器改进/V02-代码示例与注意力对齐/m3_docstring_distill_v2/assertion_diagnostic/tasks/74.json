@@ -1,0 +1,120 @@
+{
+  "task": "HumanEval/74",
+  "function": "total_match",
+  "assertions": 9,
+  "passed": 8,
+  "failed": 1,
+  "full_exception": "AssertionError",
+  "finish_reason": "eos",
+  "rows": [
+    {
+      "line": 5,
+      "condition": "assert candidate([], []) == []",
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "converted": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    {
+      "line": 6,
+      "condition": "assert candidate(['hi', 'admin'], ['hi', 'hi']) == ['hi', 'hi']",
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "converted": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    {
+      "line": 7,
+      "condition": "assert candidate(['hi', 'admin'], ['hi', 'hi', 'admin', 'project']) == ['hi', 'admin']",
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "converted": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    {
+      "line": 8,
+      "condition": "assert candidate(['4'], ['1', '2', '3', '4', '5']) == ['4']",
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "converted": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    {
+      "line": 9,
+      "condition": "assert candidate(['hi', 'admin'], ['hI', 'Hi']) == ['hI', 'Hi']",
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "converted": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    {
+      "line": 10,
+      "condition": "assert candidate(['hi', 'admin'], ['hI', 'hi', 'hi']) == ['hI', 'hi', 'hi']",
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "converted": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    {
+      "line": 11,
+      "condition": "assert candidate(['hi', 'admin'], ['hI', 'hi', 'hii']) == ['hi', 'admin']",
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "converted": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    {
+      "line": 16,
+      "condition": "assert candidate([], ['this']) == []",
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "converted": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    {
+      "line": 17,
+      "condition": "assert candidate(['this'], []) == []",
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "converted": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    }
+  ]
+}

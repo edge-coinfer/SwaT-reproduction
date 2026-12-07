@@ -1,0 +1,11 @@
+{
+  "prediction": "To solve the equation $3^{x^2 + 4x + 4} = 9^{x + 2}$, we can rewrite $9^{x + 2}$ as $3^{2(x + 2)}$, since $9 = 3^2$. This gives:\n\n$$\n3^{x^2 + 4x + 4} = 3^{2(x + 2)}\n$$\n\nSince the bases are the same, we can equate the exponents:\n\n$$\nx^2 + 4x + 4 = 2(x + 2)\n$$\n\nSimplify the right-hand side:\n\n$$\nx^2 + 4x + 4 = 2x + 4\n$$\n\nSubtract $2x + 4$ from both sides:\n\n$$\nx^2 + 4x + 4 - 2x - 4 = 0\n$$\n\n$$\nx^2 + 2x = 0\n$$\n\nFactor:\n\n$$\nx(x + 2) = 0\n$$\n\nThis gives two solutions:\n\n$$\nx = 0 \\quad \\text{or} \\quad x = -2\n$$\n\nNow, sum the possible values of $x$:\n\n$$\n0 + (-2) = -2\n$$\n\nThus, the sum of all possible values of $x$ is:\n\n#### -2",
+  "finish_reason": "eos",
+  "tokens": 292,
+  "extracted": -2,
+  "correct": true,
+  "gold": -2,
+  "index": 133,
+  "id": "MATH/train/algebra/340",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

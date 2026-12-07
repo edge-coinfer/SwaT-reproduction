@@ -1,0 +1,12 @@
+{
+  "prediction": "The sum of two numbers is 6. The difference of their squares is 12. Let the two numbers be $ x $ and $ y $. Then:\n\n$$\nx + y = 6 \\\\\nx^2 - y^2 = 12\n$$\n\nUsing the identity $ x^2 - y^2 = (x - y)(x + y) $, we have:\n\n$$\n(x - y)(6) = 12 \\\\\nx - y = 2\n$$\n\nThe positive difference of the two numbers is 2. \n\nAnswer: 2",
+  "tokens": 120,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 2,
+  "correct": true,
+  "gold": 2,
+  "index": 25,
+  "id": "MATH/train/algebra/1153",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

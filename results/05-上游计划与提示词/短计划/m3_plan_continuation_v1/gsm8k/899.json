@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 899,
+  "record_id": "gsm8k:test:00899",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "100 // 6 = 16\n16 * 4 = 64\n64 - 4 = 60\n60 // 6 = 10\n10 * 4 = 40\n40 - 4 = 36\n36 // 6 = 6\n6 * 4 = 24\n24 - 4 = 20\n20 // 6 = 3\n3 * 4 = 12\n12 - 4 = 8\n8 // 6 = 1\n1 * 4 = 4\n4 - 4 = 0\n0 // 6 = 0\n0 * 4 = 0\n0 - 4 = -4\n-4 // 6 = -1\n-1 * 4 = -4\n-4 - 4 = -8\n-8 // 6 = -2\n-2 * 4 = -8\n-8 - 4 = -12\n-12 // 6 = -2\n-2 * 4 = -8\n-8 - 4 = -12\n-12 // 6 = -2\n-2 * 4 = -8\n-8 - 4 = -12\n-12 // 6 = -2\n-2 * 4 = -8\n-8 - 4 = -12\n-12 // 6 = -2\n-2 * 4 = -8\n-8 - 4 = -12\n-12 // 6 = -2\n-2 * 4 = -8\n-8 - 4 = -12\n-12 // 6 = -2\n-2 * 4 = -8\n-8 - 4 = -12\n-12 // 6 = -2\n-2 * 4 = -8\n-8 - 4 = -12\n-12 // 6 = -2\n-2 * 4 = -8\n-8 - 4 = -12\n-12 // 6 = -2\n-2 * 4 = -8\n-8 - 4 = -12\n-12 // 6 = -2\n-2 * 4 = -8\n-8 - 4 = -12\n-12",
+        "finish_reason": "cutoff",
+        "tokens": 512,
+        "metrics": {
+          "parsed_prediction": "-12",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Susan made 100 cookies for Christmas and was going to divide them equally between her 6 nephews. Before she could package them, her husband snuck 4 cookies for himself. \n\nEach nephew would get $ \\frac{100 - 4}{6} = 14 $ cookies.\n\nAnswer: 14",
+        "finish_reason": "eos",
+        "tokens": 69,
+        "metrics": {
+          "parsed_prediction": "14",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

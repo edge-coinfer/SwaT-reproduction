@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 402,
+  "record_id": "gsm8k:test:00402",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The normal recipe calls for 3 cups of flour and 1 cup of milk. If flour is sold in 2-cup bags and milk in 2-cup bottles, then the number of bags of flour and bottles of milk Mark has to buy is 2 bags of flour and 2 bottles of milk. Therefore, the difference is 2 bags of flour minus 2 bottles of milk, which is 2. \n\nAnswer: 2",
+        "finish_reason": "eos",
+        "tokens": 91,
+        "metrics": {
+          "parsed_prediction": "2",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. The normal recipe requires 3 cups of flour and 1 cup of milk.\n2. The flour is sold in 2-cup bags, so the number of bags needed is 3 / 2 = 1.5 bags.\n3. The milk is sold in 2-cup bottles, so the number of bottles needed is 1 / 2 = 0.5 bottles.\n4. The difference between the number of bags and bottles is 1.5 - 0.5 = 1.\n5. Therefore, Mark has to buy 1 more bag of flour than bottles of milk.\n\nAnswer: 1",
+        "finish_reason": "eos",
+        "tokens": 130,
+        "metrics": {
+          "parsed_prediction": "1",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

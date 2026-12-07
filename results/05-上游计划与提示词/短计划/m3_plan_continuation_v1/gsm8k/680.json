@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 680,
+  "record_id": "gsm8k:test:00680",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "80 kg * 8 = 640 kg\n640 kg - 700 kg = 640 - 700 = -60 kg\nThe elevator will have exceeded the maximum load of the elevator by 60 kg.",
+        "finish_reason": "eos",
+        "tokens": 56,
+        "metrics": {
+          "parsed_prediction": "60",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The maximum load of the elevator is 700 kg. An adult weighs 80 kg, and there are 8 other adults. The total weight is $8 \\times 80 + 80 = 720$ kg. The elevator has a maximum load of 700 kg, so the total weight exceeds the maximum load by $720 - 700 = 20$ kg. \n\nThe answer is 20.",
+        "finish_reason": "eos",
+        "tokens": 98,
+        "metrics": {
+          "parsed_prediction": "20",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

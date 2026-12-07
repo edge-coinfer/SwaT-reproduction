@@ -1,0 +1,11 @@
+{
+  "prediction": "The least positive integer divisible by each of the first eight positive integers is the least common multiple (LCM) of the numbers 1 through 8. \n\nThe LCM of 1 through 8 is 840.\n\n#### 840",
+  "finish_reason": "eos",
+  "tokens": 52,
+  "extracted": 840,
+  "correct": true,
+  "gold": 840,
+  "index": 84,
+  "id": "MATH/train/prealgebra/172",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

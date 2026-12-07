@@ -1,0 +1,12 @@
+{
+  "prediction": "1. The cost to copy 3 pages is 5 cents.\n2. To find out how many pages can be copied for $20, divide the total amount by the cost per page: $20 / 5 cents = 4 pages.\n3. Therefore, you can copy 4 pages for $20.",
+  "tokens": 67,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 1200,
+  "index": 106,
+  "id": "MATH/train/prealgebra/1161",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

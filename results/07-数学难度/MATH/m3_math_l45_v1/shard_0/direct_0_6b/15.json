@@ -1,0 +1,11 @@
+{
+  "prediction": "To find the sum of all values of $ k $ such that the quadratic equation $ 2x^2 - kx + 8 = 0 $ has two distinct integer solutions, we use the **discriminant**:\n\n$$\n\\Delta = k^2 - 4 \\cdot 2 \\cdot 8 = k^2 - 64\n$$\n\nFor the equation to have **two distinct integer solutions**, the discriminant must be **positive** and a perfect square. Let’s denote the roots of the equation as $ r_1 $ and $ r_2 $, which are integers. Then:\n\n$$\nr_1 + r_2 = \\frac{k}{2}, \\quad r_1 \\cdot r_2 = \\frac{8}{2} = 4\n$$\n\nWe need to find all integer pairs $ (r_1, r_2) $ such that their product is 4 and their sum is $ \\frac{k}{2} $. The integer pairs $ (r_1, r_2) $ are:\n\n- $ (1, 4) $\n- $ (2, 2) $\n- $ (4, 1) $\n- $ (-1, -4) $\n- $ (-2, -2) $\n\nNow, compute $ k $ for each pair:\n\n- $ (1, 4) \\Rightarrow k = 2 \\cdot 1 + 4 = 6 $\n- $ (2, 2) \\Rightarrow k = 2 \\cdot 2 + 4 = 8 $\n- $ (4, 1) \\Rightarrow k = 2 \\cdot 4 + 4 = 12 $\n- $ (-1, -4) \\Rightarrow k = 2 \\cdot (-1) + 4 = 2 $\n- $ (-2, -2) \\Rightarrow k = 2 \\cdot (-2) + 4 = 0 $\n\nThe values of $ k $ are: $ 6, 8, 12, 2, 0 $. The sum of these values is:\n\n$$\n6 + 8 + 12 + 2 + 0 = 28\n$$\n\n#### 28",
+  "finish_reason": "eos",
+  "tokens": 463,
+  "extracted": 28,
+  "correct": false,
+  "gold": 0,
+  "index": 15,
+  "id": "MATH/train/algebra/1444",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

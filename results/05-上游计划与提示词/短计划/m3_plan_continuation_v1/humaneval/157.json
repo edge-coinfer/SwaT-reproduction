@@ -1,0 +1,204 @@
+{
+  "dataset": "humaneval",
+  "index": 157,
+  "record_id": "humaneval:test:HumanEval/157",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "empty": {
+      "empty": {
+        "prediction": "    if a ** 2 + b ** 2 == c ** 2:\n        return True\n    else:\n        return False\n",
+        "answer_ids": [
+          262,
+          421,
+          264,
+          3070,
+          220,
+          17,
+          488,
+          293,
+          3070,
+          220,
+          17,
+          621,
+          272,
+          3070,
+          220,
+          17,
+          510,
+          286,
+          470,
+          3007,
+          198,
+          262,
+          770,
+          510,
+          286,
+          470,
+          3557,
+          198
+        ],
+        "tokens": 28,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "plan": {
+        "prediction": "    if a ** 2 + b ** 2 == c ** 2:\n        return True\n    else:\n        return False\n",
+        "answer_ids": [
+          262,
+          421,
+          264,
+          3070,
+          220,
+          17,
+          488,
+          293,
+          3070,
+          220,
+          17,
+          621,
+          272,
+          3070,
+          220,
+          17,
+          510,
+          286,
+          470,
+          3007,
+          198,
+          262,
+          770,
+          510,
+          286,
+          470,
+          3557,
+          198
+        ],
+        "tokens": 28,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    "plan": {
+      "empty": {
+        "prediction": "    return (a ** 2 + b ** 2) == (c ** 2)\n",
+        "answer_ids": [
+          262,
+          470,
+          320,
+          64,
+          3070,
+          220,
+          17,
+          488,
+          293,
+          3070,
+          220,
+          17,
+          8,
+          621,
+          320,
+          66,
+          3070,
+          220,
+          17,
+          340
+        ],
+        "tokens": 20,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "plan": {
+        "prediction": "    if a ** 2 + b ** 2 == c ** 2:\n        return True\n    else:\n        return False\n",
+        "answer_ids": [
+          262,
+          421,
+          264,
+          3070,
+          220,
+          17,
+          488,
+          293,
+          3070,
+          220,
+          17,
+          621,
+          272,
+          3070,
+          220,
+          17,
+          510,
+          286,
+          470,
+          3007,
+          198,
+          262,
+          770,
+          510,
+          286,
+          470,
+          3557,
+          198
+        ],
+        "tokens": 28,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    "original": {
+      "empty": {
+        "prediction": "if a ** 2 + b ** 2 == c ** 2:\n        return True\n    else:\n        return False",
+        "finish_reason": "eos",
+        "tokens": 27,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "IndentationError"
+        }
+      },
+      "plan": {
+        "prediction": "if a ** 2 + b ** 2 == c ** 2:\n        return True\n    else:\n        return False",
+        "finish_reason": "eos",
+        "tokens": 27,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "IndentationError"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 642,
+  "record_id": "gsm8k:test:00642",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Calculate the cost of the suits:  \n   $750 each × 10 = $7500\n\n2. Calculate the cost of the dress pants:  \n   $750 × 1/5 = $150 each  \n   $150 × 10 = $1500\n\n3. Calculate the cost of the dress shirts:  \n   $60 each × 3 = $180\n\n4. Add all the costs together:  \n   $7500 + $1500 + $180 = $9180\n\nAnswer: 9180",
+        "finish_reason": "eos",
+        "tokens": 136,
+        "metrics": {
+          "parsed_prediction": "9180",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "James buys 10 suits, 10 dress pants, and 3 dress shirts per suit.  \nEach suit costs $750, so 10 suits = 10 × $750 = $7500.  \nEach dress pant costs 1/5 of $750, which is $150.  \n10 dress pants = 10 × $150 = $1500.  \nEach dress shirt costs $60, so 3 dress shirts per suit = 3 × $60 = $180.  \nTotal cost = $7500 + $1500 + $180 = $9180.  \n\nAnswer: 9180",
+        "finish_reason": "eos",
+        "tokens": 158,
+        "metrics": {
+          "parsed_prediction": "9180",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

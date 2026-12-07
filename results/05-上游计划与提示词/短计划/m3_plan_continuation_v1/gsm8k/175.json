@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 175,
+  "record_id": "gsm8k:test:00175",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Let's solve the problem step by step:\n\n1. **Determine the cost per glass:**\n   - Each glass costs $0.50.\n   - For each gallon, they sell 20 glasses.\n   - So, the cost per gallon is $0.50 / 20 = $0.025.\n\n2. **Calculate the total cost for lemonade:**\n   - They made $25 in profit.\n   - Profit = Total Revenue - Total Cost.\n   - Total Revenue = $0.50 * 20 = $10.\n   - Total Cost = Total Revenue - Profit = $10 - $25 = $-15.\n\n3. **Find the total cost on lemons:**\n   - Since the cost per gallon is $0.025, and they made $25 in profit, the total cost on lemons is $25.\n\nAnswer: 25",
+        "finish_reason": "eos",
+        "tokens": 196,
+        "metrics": {
+          "parsed_prediction": "25",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Calculate the total number of glasses sold:  \n   $ 20 \\text{ glasses/gallon} \\times 25 \\text{ gallons} = 500 \\text{ glasses} $\n\n2. Calculate the total cost of lemonade:  \n   $ 500 \\text{ glasses} \\times 0.50 \\text{ dollars/glass} = 250 \\text{ dollars} $\n\n3. Subtract the total revenue from the total cost to find the profit:  \n   $ 250 \\text{ dollars} - 25 \\text{ dollars} = 225 \\text{ dollars} $\n\n4. Calculate the cost of lemons:  \n   $ 225 \\text{ dollars} \\times 2 \\text{ dollars/gallon} = 450 \\text{ dollars} $\n\nAnswer: 450",
+        "finish_reason": "eos",
+        "tokens": 187,
+        "metrics": {
+          "parsed_prediction": "450",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 83,
+  "record_id": "gsm8k:test:00083",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Dan plants 3 rose bushes.\n2. Each rose bush has 25 roses.\n3. Each rose has 8 thorns.\n4. Total number of roses = 3 * 25 = 75.\n5. Total number of thorns = 75 * 8 = 600.\n\nAnswer: 600",
+        "finish_reason": "eos",
+        "tokens": 74,
+        "metrics": {
+          "parsed_prediction": "600",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Dan plants 3 rose bushes.\n2. Each rose bush has 25 roses.\n3. Each rose has 8 thorns.\n4. Total number of roses = 3 rose bushes × 25 roses = 75 roses.\n5. Total number of thorns = 75 roses × 8 thorns = 600 thorns.\n\nAnswer: 600",
+        "finish_reason": "eos",
+        "tokens": 83,
+        "metrics": {
+          "parsed_prediction": "600",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

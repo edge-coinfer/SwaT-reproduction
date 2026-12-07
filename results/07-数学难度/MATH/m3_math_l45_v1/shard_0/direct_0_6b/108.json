@@ -1,0 +1,11 @@
+{
+  "prediction": "To find how many integers satisfy the inequality $-4 \\le 2x + 1 \\le 6$, we first solve the inequality step by step.\n\n1. Subtract 1 from all parts of the inequality:\n   $$\n   -4 - 1 \\le 2x \\le 6 - 1\n   $$\n   $$\n   -5 \\le 2x \\le 5\n   $$\n\n2. Divide all parts of the inequality by 2:\n   $$\n   -\\frac{5}{2} \\le x \\le \\frac{5}{2}\n   $$\n\n3. Convert the inequality to a range of integers:\n   $$\n   -2.5 \\le x \\le 2.5\n   $$\n\n4. The integers in this range are $-2, -1, 0, 1, 2$.\n\n5. Count the integers: $-2, -1, 0, 1, 2$ → 5 integers.\n\nThe final answer is:\n#### 5",
+  "finish_reason": "eos",
+  "tokens": 220,
+  "extracted": 5,
+  "correct": true,
+  "gold": 5,
+  "index": 108,
+  "id": "MATH/train/prealgebra/157",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

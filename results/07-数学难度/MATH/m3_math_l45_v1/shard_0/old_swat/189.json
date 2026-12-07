@@ -1,0 +1,12 @@
+{
+  "prediction": "The lines $y=5x+3$, $y=-2x-25$ and $y=3x+k$ intersect at the same point. To find the value of $k$, we can solve the system of equations:\n\n1. $5x + 3 = y$\n2. $-2x - 25 = y$\n3. $3x + k = y$\n\nSince all three lines intersect at the same point, the $y$-values must be equal. Therefore, we can set the equations equal to each other:\n\n1. $5x + 3 = -2x - 25$\n2. $3x + k = 5x + 3$\n\nSolving the first equation:\n\n1. $5x + 3 = -2x - 25$\n2. $5x + 2x = -25 - 3$\n3. $7x = -28$\n4. $x = -4$\n\nNow substitute $x = -4$ into the third equation:\n\n1. $3x + k = 5x + 3$\n2. $3(-4) + k = 5(-4) + 3$\n3. $-12 + k = -20 + 3$\n4. $-12 + k = -17$\n5. $k = -17 + 12$\n6. $k = -5$\n\nThe value of $k$ is $\\boxed{-5}$.",
+  "tokens": 315,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": -5,
+  "correct": true,
+  "gold": -5,
+  "index": 189,
+  "id": "MATH/train/algebra/1115",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

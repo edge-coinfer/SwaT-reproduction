@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 137,
+  "record_id": "gsm8k:test:00137",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The delivery order cost is $7.50 + $1.50 + $1.00 + $20% delivery fee + $5.00 tip = $16.00.",
+        "finish_reason": "eos",
+        "tokens": 44,
+        "metrics": {
+          "parsed_prediction": "16.00",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The delivery order cost is calculated as follows:\n\n- 2 subs at $7.50 each: $7.50 × 2 = $15.00\n- 2 bags of chips at $1.50 each: $1.50 × 2 = $3.00\n- 2 cookies at $1.00 each: $1.00 × 2 = $2.00\n- Delivery fee: $20% of total cost = $20% × $20 = $4.00\n- Tip: $5.00\n\nTotal cost: $15.00 + $3.00 + $2.00 + $4.00 + $5.00 = $30.00\n\nAnswer: 30",
+        "finish_reason": "eos",
+        "tokens": 175,
+        "metrics": {
+          "parsed_prediction": "30",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

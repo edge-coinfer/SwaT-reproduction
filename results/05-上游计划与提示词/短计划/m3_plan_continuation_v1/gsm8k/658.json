@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 658,
+  "record_id": "gsm8k:test:00658",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Let's solve the problem step by step:\n\n1. **Given**:  \n   - Time to cook rice = 30 minutes.  \n   - Time to cook pork = 30 + 20 = 50 minutes.  \n   - Time to cook beans = half the combined cooking time of pork and rice.  \n   - Total time = 30 + 50 + (half of 50) = 30 + 50 + 25 = 105 minutes.\n\n2. **Answer**:  \n   The total time it took to cook all the food is **105 minutes**.\n\nFinal answer: 105",
+        "finish_reason": "eos",
+        "tokens": 138,
+        "metrics": {
+          "parsed_prediction": "105",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Let's solve the problem step by step:\n\n1. **Given**:  \n   - It took her 30 minutes to cook rice.  \n   - Pork took 20 more minutes than rice.  \n   - Beans took half the combined cooking time of pork and rice.  \n\n2. **Cooking time for rice**: 30 minutes.  \n3. **Cooking time for pork**:  \n   - Pork = Rice + 20 = 30 + 20 = **50 minutes**.  \n\n4. **Combined cooking time for pork and rice**:  \n   - Pork + Rice = 50 + 30 = **80 minutes**.  \n5. **Cooking time for beans**:  \n   - Beans = Half of 80 = **40 minutes**.  \n\n6. **Total time to cook all food**:  \n   - Rice + Pork + Beans = 30 + 50 + 40 = **120 minutes**.  \n\nAnswer: 120",
+        "finish_reason": "eos",
+        "tokens": 212,
+        "metrics": {
+          "parsed_prediction": "120",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

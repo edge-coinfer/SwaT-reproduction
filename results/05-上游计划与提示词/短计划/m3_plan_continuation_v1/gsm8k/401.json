@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 401,
+  "record_id": "gsm8k:test:00401",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Calculate the number of days in a year: 365 days.\n2. Calculate the number of days per month: 4 weeks = 28 days, so 28/4 = 7 days per month.\n3. Calculate the number of days per week: 6 days.\n4. Calculate the total earnings: 7 days/month * 365 days/year * $50/day = 7 * 365 * 50 = 129, 500.\n5. The final answer is 129,500.",
+        "finish_reason": "eos",
+        "tokens": 124,
+        "metrics": {
+          "parsed_prediction": "129500",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The builder works 4 weeks per month and 6 days per week. In a year, there are 52 weeks. The total days he works is $52 \\times 6 = 312$ days. Since he earns $50 per day, his total earnings are $312 \\times 50 = 15,600$. \n\nAnswer: 15600",
+        "finish_reason": "eos",
+        "tokens": 87,
+        "metrics": {
+          "parsed_prediction": "15600",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

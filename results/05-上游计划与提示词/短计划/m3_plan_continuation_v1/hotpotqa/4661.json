@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 4661,
+  "record_id": "hotpotqa_bridge:validation:5ae665795542991bbc9760c9",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Bombay Talkie Hai Hai",
+        "finish_reason": "eos",
+        "tokens": 6,
+        "metrics": {
+          "parsed_prediction": "bombay talkie hai hai",
+          "exact_match": 0.0,
+          "f1": 0.6666666666666666
+        }
+      },
+      "plan": {
+        "prediction": "Sultanat",
+        "finish_reason": "eos",
+        "tokens": 3,
+        "metrics": {
+          "parsed_prediction": "sultanat",
+          "exact_match": 0.0,
+          "f1": 0.0
+        }
+      }
+    }
+  }
+}

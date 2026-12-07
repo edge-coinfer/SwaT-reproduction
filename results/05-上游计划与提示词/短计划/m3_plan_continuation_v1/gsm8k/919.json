@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 919,
+  "record_id": "gsm8k:test:00919",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The class sold 30 students, each selling 10 lollipops, for a total of 30 * 10 = 300 lollipops. Each lollypop costs $0.8, so the total cost is 300 * 0.8 = $240. The students bought the lollipops for $0.5 each, so the total cost is 300 * 0.5 = $150. The profit is $240 - $150 = $90. \n\nThe class was able to raise $90 from the profit of selling lollipops.",
+        "finish_reason": "eos",
+        "tokens": 141,
+        "metrics": {
+          "parsed_prediction": "90",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The class sold 30 students, each selling 10 lollipops, for a total of 30 × 10 = 300 lollipops. Each lollypop costs $0.80, so the total cost to buy the lollipops is 300 × $0.80 = $240. The students sold the lollipops for $0.50 each, so the total revenue is 300 × $0.50 = $150. The profit is $240 - $150 = $90. \n\nThe class was able to raise $90 from the profit of selling lollipops. \n\nAnswer: 90",
+        "finish_reason": "eos",
+        "tokens": 158,
+        "metrics": {
+          "parsed_prediction": "90",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

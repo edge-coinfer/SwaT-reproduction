@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 77,
+  "record_id": "gsm8k:test:00077",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Sarah does 400 pounds of laundry.  \nRaymond does half as much as Sarah: 400 / 2 = 200 pounds.  \nDavid does 4 times as much as Sarah: 4 * 400 = 1600 pounds.  \nDifference in laundry: 1600 - 200 = 1400.  \n\nAnswer: 1400",
+        "finish_reason": "eos",
+        "tokens": 90,
+        "metrics": {
+          "parsed_prediction": "1400",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Raymond does half as much laundry as Sarah, and Sarah does 400 pounds of laundry. Therefore, Raymond does 400 / 2 = 200 pounds of laundry. David does 4 times as much as Raymond, so David does 200 * 4 = 800 pounds of laundry. The difference in the amount of laundry Raymond and David do is 800 - 200 = 600 pounds. \n\nAnswer: 600",
+        "finish_reason": "eos",
+        "tokens": 105,
+        "metrics": {
+          "parsed_prediction": "600",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

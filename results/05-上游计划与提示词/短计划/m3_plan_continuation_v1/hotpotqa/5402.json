@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 5402,
+  "record_id": "hotpotqa_bridge:validation:5a826d2f5542995ce29dcd05",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Lester Bowles \"Mike\" Pearson",
+        "finish_reason": "eos",
+        "tokens": 8,
+        "metrics": {
+          "parsed_prediction": "lester bowles mike pearson",
+          "exact_match": 0.0,
+          "f1": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "organizing the United Nations Emergency Force to resolve the Suez Canal Crisis",
+        "finish_reason": "eos",
+        "tokens": 14,
+        "metrics": {
+          "parsed_prediction": "organizing united nations emergency force to resolve suez canal crisis",
+          "exact_match": 0.0,
+          "f1": 0.5714285714285715
+        }
+      }
+    }
+  }
+}

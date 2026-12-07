@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 1119,
+  "record_id": "hotpotqa_bridge:validation:5a80e4b255429938b6142239",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "List of songs recorded by Guns N' Roses",
+        "finish_reason": "eos",
+        "tokens": 9,
+        "metrics": {
+          "parsed_prediction": "list of songs recorded by guns n roses",
+          "exact_match": 0.0,
+          "f1": 0.14285714285714288
+        }
+      },
+      "plan": {
+        "prediction": "100 Greatest Artists of All Time",
+        "finish_reason": "eos",
+        "tokens": 8,
+        "metrics": {
+          "parsed_prediction": "100 greatest artists of all time",
+          "exact_match": 0.0,
+          "f1": 0.6666666666666666
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "2022-I-12",
+  "gold": 245,
+  "year": 2022,
+  "signature": "9879bf4d445f9ff4f3497c79254652bf66bf50981bfe97ffdd3df2b1226856fc",
+  "t2t": {
+    "prediction": "#### 4000",
+    "tokens": 6,
+    "finish_reason": "eos",
+    "sender": {
+      "prediction": "<TASK>\nFor any finite set $ X $, let $ | X | $ denote the number of elements in $ X $. Define\n$$S_n = \\sum | A \\cap B | ,$$\nwhere the sum is taken over all ordered pairs $(A, B)$ such that $ A $ and $ B $ are subsets of $ \\{ 1 , 2 , 3,  \\cdots , n \\} $ with $ |A| = |B| $.\nFor example, $ S_2 = 4 $ because the sum is taken over the pairs of subsets\n$$\n(A, B) \\in \\left\\{ (\\emptyset, \\emptyset) , ( \\{1\\} , \\{1\\} ), ( \\{1\\} , \\{2\\} ) , ( \\{2\\} , \\{1\\} ) , ( \\{2\\} , \\{2\\} ) , ( \\{1 , 2\\} , \\{1 , 2\\} ) \\right\\} ,\n$$\ngiving $ S_2 = 0 + 1 + 0 + 0 + 1 + 2 = 4 $.\nLet $ \\frac{S_{2022}}{S_{2021}} = \\frac{p}{q} $, where $ p $ and $ q $ are relatively prime positive integers. Find the remainder when $ p + q $ is divided by\n1000.\n</TASK>\n\n<ANALYSIS>\nTo solve this problem, we need to understand the structure of the sum $ S_n $, which involves counting the intersection sizes of pairs of subsets $ (A, B) $ with equal cardinality.\n\nKey observations:\n1. For each $ k $ from 0 to $ n $, we consider all pairs of subsets $ (A, B) $ such that $ |A| = |B| = k $.\n2. For each such pair, the term $ |A \\cap B| $ is added to the sum.\n3. The total number of such pairs for a fixed $ k $ is $ \\binom{n}{k}^2 $, since there are $ \\binom{n}{k} $ ways to choose $ A $ and $ \\binom{n}{k} $ ways to choose $ B $.\n4. The average value of $ |A \\cap B| $ for such pairs can be computed using combinatorial arguments or linearity of expectation.\n\nA useful consistency check is to compute $ S_2 $ as given in the example and verify that it equals 4. This confirms the definition and the method of counting.\n\nTo find $ S_n $, we can use the following approach:\n- For each $ k $, compute the sum of $ |A \\cap B| $ over all pairs $ (A, B) $ with $ |A| = |B| = k $.\n- Use the identity that for two subsets $ A $ and $ B $ of size $ k $, the expected value of $ |A \\cap B| $ is $ k^2 / n $, which can be derived using linearity of expectation or combinatorial counting.\n- Multiply this expected value by the number of such pairs $ \\binom{n}{k}^2 $ to get the contribution to $ S_n $ from subsets of size $ k $.\n\nThis leads to the formula:\n$$\nS_n = \\sum_{k=0}^{n} \\binom{n}{k}^2 \\cdot \\frac{k^2}{n}\n$$\n\nThis formula can be simplified further using known combinatorial identities, and then used to compute $ S_{2022} $ and $ S_{2021} $, and finally the ratio $ \\frac{S_{2022}}{S_{2021}} $ in reduced form.",
+      "tokens": 821,
+      "finish_reason": "eos"
+    },
+    "score": {
+      "extracted": null,
+      "correct": false,
+      "strict_format": false
+    }
+  },
+  "old_swat": {
+    "prediction": "p = 12, q = 12",
+    "tokens": 11,
+    "finish_reason": "eos",
+    "sender_generated_tokens": 0,
+    "score": {
+      "extracted": null,
+      "correct": false,
+      "strict_format": false
+    }
+  },
+  "checkpoint_stat": [
+    3033320675,
+    1795264359211874167
+  ]
+}

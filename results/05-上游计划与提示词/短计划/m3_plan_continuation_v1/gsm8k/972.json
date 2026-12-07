@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 972,
+  "record_id": "gsm8k:test:00972",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Mrs. Harrington bought 12 boxes of oranges. She gave her mom and her sister 2 boxes each, so she gave away 2 * 2 = 4 boxes. She kept 1/4 of the oranges, which is 1/4 * 12 = 3 boxes. She sold the remaining 12 - 4 - 3 = 5 boxes. Each box contains 20 oranges, so she sold 5 * 20 = 100 oranges. \n\nAnswer: 100",
+        "finish_reason": "eos",
+        "tokens": 112,
+        "metrics": {
+          "parsed_prediction": "100",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Mrs. Harrington gave her mom and her sister 2 boxes each, so she gave away 2 + 2 = 4 boxes. She kept 1/4 of the oranges, which is 1/4 of 20 = 5 oranges. She sold the remaining 20 - 5 = 15 oranges. \n\nAnswer: 15",
+        "finish_reason": "eos",
+        "tokens": 76,
+        "metrics": {
+          "parsed_prediction": "15",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

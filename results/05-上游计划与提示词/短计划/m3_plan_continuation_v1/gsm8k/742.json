@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 742,
+  "record_id": "gsm8k:test:00742",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The total number of students in the school is 80. Since each class has the same number of students, and there are two classes, the number of students in each class is 80 / 2 = 40. In each class, 40% of the students are girls, so the number of girls in each class is 40 * 0.4 = 16. Therefore, the number of boys in each class is 40 - 16 = 24. Since there are two classes, the total number of boys is 24 * 2 = 48. However, the problem states that the total number of students is 80, and each class has 40 students. Therefore, the number of boys in each class is 40 - 16 = 24. The answer is 24.",
+        "finish_reason": "eos",
+        "tokens": 183,
+        "metrics": {
+          "parsed_prediction": "24",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The total number of students in the school is 80. Since there are two classes and each class has the same number of students, the number of students in each class is $ \\frac{80}{2} = 40 $.\n\nIn each class, 40% of the students are girls. Therefore, the number of girls in each class is $ 40 \\times 0.4 = 16 $.\n\nThe number of boys in each class is the total number of students minus the number of girls: $ 40 - 16 = 24 $.\n\nThus, the number of boys in each class is 24.",
+        "finish_reason": "eos",
+        "tokens": 138,
+        "metrics": {
+          "parsed_prediction": "24",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

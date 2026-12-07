@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 274,
+  "record_id": "gsm8k:test:00274",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The total cost is calculated by multiplying the number of tomato seeds by the cost per seed and the number of celery seeds by the cost per seed. \n\nTomato seeds: 20 packets × $40 = $800  \nCelery seeds: 80 packets × $30 = $2400  \nTotal cost: $800 + $2400 = $3200  \n\nAnswer: 3200",
+        "finish_reason": "eos",
+        "tokens": 94,
+        "metrics": {
+          "parsed_prediction": "3200",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The total cost is calculated by multiplying the number of tomato seeds by the cost per seed and the number of celery seeds by the cost per seed. \n\n- Tomato seeds: 20 packets × $40 = $800\n- Celery seeds: 80 packets × $30 = $2400\n\nTotal cost: $800 + $2400 = $3200\n\nAnswer: 3200",
+        "finish_reason": "eos",
+        "tokens": 95,
+        "metrics": {
+          "parsed_prediction": "3200",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

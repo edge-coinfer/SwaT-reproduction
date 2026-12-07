@@ -1,0 +1,11 @@
+{
+  "prediction": "To solve the equation $\\sqrt{Q^3} = 16\\sqrt[8]{16}$, we first simplify both sides.\n\n1. Simplify the left-hand side: $\\sqrt{Q^3} = Q^{3/2}$.\n2. Simplify the right-hand side: $\\sqrt[8]{16} = 16^{1/8} = (2^4)^{1/8} = 2^{4/8} = 2^{1/2} = \\sqrt{2}$.\n3. So the equation becomes: $Q^{3/2} = 16 \\cdot \\sqrt{2}$.\n\nNow, square both sides to eliminate the square root:\n\n$$\n(Q^{3/2})^2 = (16 \\cdot \\sqrt{2})^2\n$$\n$$\nQ^3 = 16^2 \\cdot (\\sqrt{2})^2\n$$\n$$\nQ^3 = 256 \\cdot 2 = 512\n$$\n\nNow solve for $Q$:\n\n$$\nQ = \\sqrt[3]{512}\n$$\n\nSince $512 = 8^3$, we have:\n\n$$\nQ = 8\n$$\n\n#### 8",
+  "finish_reason": "eos",
+  "tokens": 270,
+  "extracted": 8,
+  "correct": true,
+  "gold": 8,
+  "index": 81,
+  "id": "MATH/train/algebra/515",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

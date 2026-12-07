@@ -1,0 +1,11 @@
+{
+  "prediction": "To solve this problem, we need to determine how many five-letter words can be formed from a bowl of Acme Vowel Soup, where each vowel (A, E, I, O, U) appears exactly five times.\n\n### Step 1: Total number of vowels\nThere are 5 vowels: A, E, I, O, U.\n\nEach appears **exactly 5 times**.\n\n### Step 2: Total number of five-letter words\nWe are forming **five-letter words** from the vowels. The letters can be repeated, and each vowel can be used **5 times**.\n\nThis is a classic **multinomial coefficient** problem. The number of ways to choose 5 letters from 5 vowels, with each vowel used exactly 5 times, is:\n\n$$\n\\binom{5 + 5 - 1}{5} = \\binom{9}{5}\n$$\n\n$$\n\\binom{9}{5} = 126\n$$\n\n### Final Answer:\n#### 126\n\n$$\n\\boxed{126}\n$$",
+  "finish_reason": "eos",
+  "tokens": 225,
+  "extracted": 126,
+  "correct": false,
+  "gold": 3125,
+  "index": 202,
+  "id": "MATH/train/prealgebra/361",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

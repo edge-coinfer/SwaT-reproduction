@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 538,
+  "record_id": "gsm8k:test:00538",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "18 + 21 + 15 = 54\n72 - 54 = 18\n\nAnswer: 18",
+        "finish_reason": "eos",
+        "tokens": 31,
+        "metrics": {
+          "parsed_prediction": "18",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "To find out how many vlogs Emma should do to complete the 72 vlogs per month, we start by calculating the total number of vlogs she has already made and then add the remaining vlogs.\n\n1. **First week**: 18 vlogs  \n2. **Second week**: 21 vlogs  \n3. **Third week**: 15 vlogs  \n\nTotal vlogs made in the first three weeks:  \n18 + 21 + 15 = 54 vlogs  \n\nEmma has already made 54 vlogs.  \n\nTo complete 72 vlogs per month, she needs:  \n72 - 54 = 18 vlogs  \n\nAnswer: 18",
+        "finish_reason": "eos",
+        "tokens": 150,
+        "metrics": {
+          "parsed_prediction": "18",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

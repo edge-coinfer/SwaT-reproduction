@@ -1,0 +1,12 @@
+{
+  "prediction": "We are given two equations:\n\n1. $2010a + 2014b = 2018$\n2. $2012a + 2016b = 2020$\n\nWe can solve these equations to find the value of $a - b$.\n\nFirst, let's simplify the equations:\n\n1. $2010a + 2014b = 2018$\n2. $2012a + 2016b = 2020$\n\nWe can subtract the first equation from the second equation:\n\n$$\n(2012a + 2016b) - (2010a + 2014b) = 2020 - 2018\n$$\n\n$$\n(2a + 2b) = 2\n$$\n\n$$\n2a + 2b = 2\n$$\n\n$$\na + b = 1\n$$\n\nNow, we can find $a - b$ by subtracting the two equations:\n\n$$\n(a + b) - (a - b) = 1 - (a - b)\n$$\n\n$$\n2b = 1 - (a - b)\n$$\n\n$$\n2b = 1 - a + b\n$$\n\n$$\nb = 1 - a\n$$\n\nNow, substitute $b = 1 - a$ into $a + b = 1$:\n\n$$\na + (1 - a) = 1\n$$\n\n$$\n1 = 1\n$$\n\nThis confirms the solution.\n\nNow, we can find $a - b$:\n\n$$\na - b = a - (1 - a) = a - 1 + a = 2a - 1\n$$\n\nSince $a + b = 1$ and $b = 1 - a$, we can find $a$ and $b$:\n\nLet's assume $a = 1$, then $b = 0$. Then:\n\n$$\na - b = 1 - 0 = 1\n$$\n\nTherefore, the value of $a - b$ is 1.",
+  "tokens": 465,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 1,
+  "correct": false,
+  "gold": -3,
+  "index": 105,
+  "id": "MATH/train/algebra/381",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

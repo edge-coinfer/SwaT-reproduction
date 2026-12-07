@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 336,
+  "record_id": "gsm8k:test:00336",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Maria buys 8 shares of a stock for $8 each. The stock price increases 50% the first year, then decreases 25% in the second year. \n\nFirst year: $8 * 1.5 = $12  \nSecond year: $12 * 0.75 = $9  \n\nFinal value of all Maria's shares: $9  \n\nAnswer: 9",
+        "finish_reason": "eos",
+        "tokens": 83,
+        "metrics": {
+          "parsed_prediction": "9",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Maria buys 8 shares of a stock for $8 each, so the total cost is $8 × 8 = $64. \n\nThe stock price increases by 50% the first year, so the value becomes $8 × 1.5 = $12. \n\nThe stock price decreases by 25% in the second year, so the value becomes $12 × 0.75 = $9. \n\nThe final value of all Maria's shares is $9. \n\nAnswer: 9",
+        "finish_reason": "eos",
+        "tokens": 108,
+        "metrics": {
+          "parsed_prediction": "9",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

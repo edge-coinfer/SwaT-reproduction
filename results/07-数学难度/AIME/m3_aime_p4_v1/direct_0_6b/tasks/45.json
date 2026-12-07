@@ -1,0 +1,16 @@
+{
+  "id": "2023-II-1",
+  "index": 45,
+  "year": 2023,
+  "gold": 220,
+  "signature": "86193d06af4da7b85fb71f5c077580cf4ca88bc1448b3c2b4abc4fadc289d4e3",
+  "prompt_tokens": 148,
+  "prediction": "Let the least number of apples on the six trees be $ a $, and the greatest number be $ 2a $. Since the numbers form an arithmetic sequence, the sequence is $ a, a + d, a + 2d, a + 3d, a + 4d, a + 5d $, where $ d $ is the common difference.\n\nThe total number of apples is given as 990. The sum of the arithmetic sequence is:\n\n$$\n\\frac{6}{2} \\times (a + 2a) = 3 \\times 3a = 9a\n$$\n\nSo, $ 9a = 990 $, which gives $ a = 110 $.\n\nThe greatest number of apples is $ 2a = 220 $.\n\n#### 220",
+  "tokens": 177,
+  "finish_reason": "eos",
+  "score": {
+    "extracted": 220,
+    "correct": true,
+    "strict_format": true
+  }
+}

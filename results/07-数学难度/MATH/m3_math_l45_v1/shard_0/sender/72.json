@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nIt costs 2.5 cents to copy a page. How many pages can you copy for $20?\n</TASK>\n\n<ANALYSIS>\nTo solve this problem, we need to convert the total amount of money available into cents and then divide by the cost per page. This will give the number of pages that can be copied. A useful consistency check is to ensure that the result is a whole number, as you cannot copy a fraction of a page. If the result is not a whole number, you would need to round down to the nearest whole number, as partial pages cannot be copied.",
+  "finish_reason": "eos",
+  "tokens": 125,
+  "index": 72,
+  "id": "MATH/train/prealgebra/240",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

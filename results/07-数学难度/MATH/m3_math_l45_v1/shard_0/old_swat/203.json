@@ -1,0 +1,12 @@
+{
+  "prediction": "The equation $x^2+10x+y^2+6y-k=0$ represents a circle of radius 6.",
+  "tokens": 28,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 2,
+  "index": 203,
+  "id": "MATH/train/algebra/682",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

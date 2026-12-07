@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 513,
+  "record_id": "gsm8k:test:00513",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Julie had $500. She spent 20% on clothes, which is 0.20 * 500 = $100. Then she spent 25% of the remaining money on CDs, which is 0.25 * 400 = $100. The remaining money is 500 - 100 - 100 = $300. \n\nJulie had $300 left.",
+        "finish_reason": "eos",
+        "tokens": 101,
+        "metrics": {
+          "parsed_prediction": "300",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Julie had $500. She spent 20% of it on clothes, which is $100. Then she spent 25% of the remaining money on CDs, which is $125. The remaining amount is $500 - $100 - $125 = $275. \n\nAnswer: 275",
+        "finish_reason": "eos",
+        "tokens": 78,
+        "metrics": {
+          "parsed_prediction": "275",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

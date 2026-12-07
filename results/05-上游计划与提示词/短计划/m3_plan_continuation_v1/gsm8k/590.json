@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 590,
+  "record_id": "gsm8k:test:00590",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "100 + 10 + 8 = 118\n118 * 2 = 236\n236 - 100 = 136\n136 - 8 = 128\n128 + 100 = 248\n248 - 100 = 148\n148 - 8 = 140\n140 - 100 = 40\n40 - 10 = 30\n30 - 8 = 22\n22 + 100 = 122\n122 - 100 = 22\n22 - 8 = 14\n14 + 100 = 114\n114 - 100 = 14\n14 - 8 = 6\n6 + 100 = 106\n106 - 100 = 6\n6 - 8 = -2\n-2 + 100 = 98\n98 - 100 = -2\n-2 + 100 = 98\n98 - 100 = -2\n-2 + 100 = 98\n98 - 100 = -2\n-2 + 100 = 98\n98 - 100 = -2\n-2 + 100 = 98\n98 - 100 = -2\n-2 + 100 = 98\n98 - 100 = -2\n-2 + 100 = 98\n98 - 100 = -2\n-2 + 100 = 98\n98 - 100 = -2\n-2 + 100 = 98\n98 - 100 = -2\n-2 + 100 = 98\n98 - 100 = -2\n-2 + 100 = 98\n98 - 100 = -2\n-2 + 100 = 98\n98 - 100 = -2\n-2 + 1",
+        "finish_reason": "cutoff",
+        "tokens": 512,
+        "metrics": {
+          "parsed_prediction": "1",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Alex invites 100 people via email.\n2. Each invited person invites 2 of their friends, so 100 * 2 = 200 people.\n3. She calls 10 of her friends to invite them, and 8 of them invite their spouses, so 10 + 8 = 18 people.\n4. Total number of people invited: 100 + 200 + 18 = 318.\n5. Alex needs enough seats for everyone, so she needs 318 seats.\n\nAnswer: 318",
+        "finish_reason": "eos",
+        "tokens": 126,
+        "metrics": {
+          "parsed_prediction": "318",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

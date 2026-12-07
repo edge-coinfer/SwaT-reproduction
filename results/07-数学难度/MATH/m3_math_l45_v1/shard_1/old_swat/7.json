@@ -1,0 +1,12 @@
+{
+  "prediction": "We are given the equations:\n- $ x + 2y = 4 $\n- $ xy = -8 $\n\nWe can solve for $ x $ and $ y $:\n\n1. From the first equation: $ x = 4 - 2y $\n2. Substitute into the second equation: $ (4 - 2y)y = -8 $\n3. Simplify: $ 4y - 2y^2 = -8 $\n4. Rearrange: $ 2y^2 - 4y - 8 = 0 $\n5. Divide by 2: $ y^2 - 2y - 4 = 0 $\n\nSolve the quadratic equation:\n- $ y = \\frac{2 \\pm \\sqrt{4 + 16}}{2} = \\frac{2 \\pm \\sqrt{20}}{2} = \\frac{2 \\pm 2\\sqrt{5}}{2} = 1 \\pm \\sqrt{5} $\n\nNow calculate $ x^2 + 4y^2 $:\n\n1. $ x = 4 - 2y $\n2. $ x^2 = (4 - 2y)^2 = 16 - 16y + 4y^2 $\n3. $ 4y^2 = 4y^2 $\n4. Add: $ x^2 + 4y^2 = 16 - 16y + 4y^2 + 4y^2 = 16 - 16y + 8y^2 $\n\nSubstitute $ y = 1 + \\sqrt{5} $:\n\n- $ x^2 + 4y^2 = 16 - 16(1 + \\sqrt{5}) + 8(1 + \\sqrt{5})^2 $\n- $ = 16 - 16 - 16\\sqrt{5} + 8(1 + 2\\sqrt{5} + 5) $\n- $ = -16\\sqrt{5} + 8(6 + 2\\sqrt{5}) $\n- $ = -16\\sqrt{5} + 48 + 16\\sqrt{5} $\n- $ = 48 $\n\nFinal answer: 48",
+  "tokens": 487,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 48,
+  "correct": true,
+  "gold": 48,
+  "index": 7,
+  "id": "MATH/train/algebra/1060",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

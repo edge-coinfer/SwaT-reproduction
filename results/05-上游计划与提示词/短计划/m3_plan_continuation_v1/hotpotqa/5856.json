@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 5856,
+  "record_id": "hotpotqa_bridge:validation:5a752fb75542993748c897df",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Erreway",
+        "finish_reason": "eos",
+        "tokens": 3,
+        "metrics": {
+          "parsed_prediction": "erreway",
+          "exact_match": 1.0,
+          "f1": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Erreway",
+        "finish_reason": "eos",
+        "tokens": 3,
+        "metrics": {
+          "parsed_prediction": "erreway",
+          "exact_match": 1.0,
+          "f1": 1.0
+        }
+      }
+    }
+  }
+}

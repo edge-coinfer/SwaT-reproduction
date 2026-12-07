@@ -1,0 +1,16 @@
+{
+  "prediction": "#### 12",
+  "tokens": 4,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nAn ordinary $6$-sided die has a number on each face from $1$ to $6$ (each number appears on one face). How many ways can I paint two faces of a die red, so that the numbers on the red faces don't add up to $7$?\n</TASK>\n\n<ANALYSIS>\nTo solve this problem, we first consider the total number of ways to choose 2 faces out of 6 to paint red. This is a combination problem, and the total number of ways is $\\binom{6}{2} = 15$.\n\nNext, we need to subtract the number of pairs of faces that add up to 7. The pairs of numbers on a die that add up to 7 are (1,6), (2,5), and (3,4). There are 3 such pairs.\n\nHowever, we must ensure that we are not overcounting or miscounting. Each of these pairs corresponds to exactly one way to choose two faces that add up to 7. Therefore, there are 3 such invalid pairs.\n\nA useful consistency check is to verify that the total number of valid pairs (those that do not add up to 7) is $15 - 3 = 12$. This means there are 12 valid ways to paint two faces red such that their numbers do not add up to 7.",
+    "tokens": 291,
+    "finish_reason": "eos"
+  },
+  "extracted": 12,
+  "correct": true,
+  "gold": 12,
+  "index": 70,
+  "id": "MATH/train/prealgebra/125",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

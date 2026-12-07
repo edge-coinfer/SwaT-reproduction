@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 739,
+  "record_id": "gsm8k:test:00739",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "# Calculate the cost of 10-gallon jars and 16 half-gallon jars\ncost_per_gallon = 5\ncost_per_half_gallon = cost_per_gallon / 2\n\n# Calculate total cost\ntotal_cost = 10 * cost_per_gallon + 16 * cost_per_half_gallon\n\n# Output the result\nprint(total_cost)",
+        "finish_reason": "eos",
+        "tokens": 78,
+        "metrics": {
+          "parsed_prediction": "16",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. A gallon jar costs $5.\n2. A half-gallon jar costs $2 more than a gallon jar, so it costs $5 + $2 = $7.\n3. The total cost for 10-gallon jars is 10 * $5 = $50.\n4. The total cost for 16 half-gallon jars is 16 * $7 = $112.\n5. The total amount of money she spent is $50 + $112 = $162.\n\nAnswer: 162",
+        "finish_reason": "eos",
+        "tokens": 117,
+        "metrics": {
+          "parsed_prediction": "162",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

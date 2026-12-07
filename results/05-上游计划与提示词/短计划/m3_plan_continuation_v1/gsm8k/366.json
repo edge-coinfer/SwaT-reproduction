@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 366,
+  "record_id": "gsm8k:test:00366",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "15 + 18 + x = 42\nx = 42 - 15 - 18\nx = 10\n\nAnswer: 10",
+        "finish_reason": "eos",
+        "tokens": 38,
+        "metrics": {
+          "parsed_prediction": "10",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The minimum number of points Jane must score on the third test to pass is 12.",
+        "finish_reason": "eos",
+        "tokens": 19,
+        "metrics": {
+          "parsed_prediction": "12",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

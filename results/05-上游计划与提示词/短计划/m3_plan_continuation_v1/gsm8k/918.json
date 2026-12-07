@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 918,
+  "record_id": "gsm8k:test:00918",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "# Calculate the total number of students\ntotal_students = 6 + 2 * 6 + 16 + 22\nprint(total_students)",
+        "finish_reason": "eos",
+        "tokens": 32,
+        "metrics": {
+          "parsed_prediction": "22",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "There are 6 students playing tennis and twice that number playing volleyball, so 12 students. There are 16 boys and 22 girls playing soccer. The total number of students is 12 (tennis and volleyball) + 16 (boys) + 22 (girls) + 16 (boys) + 22 (girls) = 76. \n\nAnswer: 76",
+        "finish_reason": "eos",
+        "tokens": 88,
+        "metrics": {
+          "parsed_prediction": "76",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

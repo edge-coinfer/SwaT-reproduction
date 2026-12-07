@@ -1,0 +1,103 @@
+{
+  "task_id": "HumanEval/99",
+  "manifest": "ed5f43e8ce76b307c19eab9e205781dcc4e6222d5f5ed835114cd4d4305e1760",
+  "source_ids_digest": "46d873b8b25aecc9e62ff8f07c3ab69a9743a4996ce3d456bc0fe4c609a870c7",
+  "groups": {
+    "prefill_prefill_trained": {
+      "answer_ids": [
+        262,
+        421,
+        897,
+        621,
+        220,
+        15,
+        510,
+        286,
+        470,
+        220,
+        15,
+        198,
+        262,
+        4409,
+        897,
+        621,
+        220,
+        16,
+        510,
+        286,
+        470,
+        220,
+        16,
+        198,
+        262,
+        770,
+        510,
+        286,
+        470,
+        4778,
+        3679,
+        488,
+        220,
+        15,
+        13,
+        20,
+        340
+      ],
+      "prediction": "    if value == 0:\n        return 0\n    elif value == 1:\n        return 1\n    else:\n        return round(value + 0.5)\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 40370176,
+      "transferred_tokens": 352,
+      "execution": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "TypeError"
+      }
+    },
+    "decode_prefill_trained": {
+      "answer_ids": [
+        262,
+        470,
+        4778,
+        3679,
+        11,
+        220,
+        17,
+        340
+      ],
+      "prediction": "    return round(value, 2)\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 93585408,
+      "transferred_tokens": 816,
+      "execution": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "TypeError"
+      }
+    },
+    "decode_decode_trained": {
+      "answer_ids": [
+        262,
+        470,
+        4778,
+        3679,
+        608,
+        220,
+        16,
+        15,
+        15,
+        13,
+        15,
+        340
+      ],
+      "prediction": "    return round(value / 100.0)\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 93585408,
+      "transferred_tokens": 816,
+      "execution": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "TypeError"
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 751,
+  "record_id": "gsm8k:test:00751",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Gunther found 100 bananas in the pile.",
+        "finish_reason": "eos",
+        "tokens": 12,
+        "metrics": {
+          "parsed_prediction": "100",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Gunther had 48 bananas.\n2. Arnold stole half of the bananas, so he took 24 bananas.\n3. Gunther added 25 bananas, so he had 73 bananas.\n4. Arnold stole 12 bananas, so he had 61 bananas.\n5. On the third day, Gunther added 6 bananas, so he had 67 bananas.\n6. The final answer is 67 bananas.\n\nAnswer: 67",
+        "finish_reason": "eos",
+        "tokens": 100,
+        "metrics": {
+          "parsed_prediction": "67",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

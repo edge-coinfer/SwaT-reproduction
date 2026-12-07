@@ -1,0 +1,12 @@
+{
+  "prediction": "The greatest possible perimeter of a single piece is 40 feet, and the least possible perimeter is 16 feet. The difference is 24 feet.",
+  "tokens": 33,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 6,
+  "index": 142,
+  "id": "MATH/train/prealgebra/447",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

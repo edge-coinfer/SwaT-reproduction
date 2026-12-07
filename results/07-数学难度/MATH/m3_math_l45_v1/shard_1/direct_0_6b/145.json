@@ -1,0 +1,11 @@
+{
+  "prediction": "Solve the problem.  \nThe slopes of the lines are $ -\\frac{1}{2} $ and $ -\\frac{a}{3} $. For the lines to be perpendicular, the product of their slopes must be $ -1 $.  \n$$\n\\left(-\\frac{1}{2}\\right) \\left(-\\frac{a}{3}\\right) = -1\n$$  \n$$\n\\frac{a}{6} = -1\n$$  \n$$\na = -6\n$$  \n#### -6",
+  "finish_reason": "eos",
+  "tokens": 111,
+  "extracted": -6,
+  "correct": true,
+  "gold": -6,
+  "index": 145,
+  "id": "MATH/train/algebra/1042",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

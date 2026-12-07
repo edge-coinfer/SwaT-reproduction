@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 933,
+  "record_id": "gsm8k:test:00933",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "10 people donate 5 boxes each = 10 * 5 = 50 boxes\nThey already have 10 boxes = 50 + 10 = 60 boxes\nThey can fit 2 boxes per table = 60 / 2 = 30 boxes per table\nThey already own 15 tables = 15 * 30 = 450 boxes\nThey need 450 - 60 = 390 boxes\nThey need 390 / 2 = 195 tables\nAnswer: 195",
+        "finish_reason": "eos",
+        "tokens": 126,
+        "metrics": {
+          "parsed_prediction": "195",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. The charity group has 10 people donating 5 boxes each, so they have 10 * 5 = 50 boxes donated.\n2. They also have 10 boxes already, so total boxes are 50 + 10 = 60 boxes.\n3. They can fit 2 boxes worth of stuff per table, so they need 60 / 2 = 30 tables.\n4. They already own 15 tables, so they need 30 - 15 = 15 new tables.\n\nAnswer: 15",
+        "finish_reason": "eos",
+        "tokens": 121,
+        "metrics": {
+          "parsed_prediction": "15",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

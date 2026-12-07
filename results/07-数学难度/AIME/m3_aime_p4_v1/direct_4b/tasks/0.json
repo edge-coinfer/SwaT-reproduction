@@ -1,0 +1,16 @@
+{
+  "id": "2022-I-1",
+  "index": 0,
+  "year": 2022,
+  "gold": 116,
+  "signature": "3fb232d76af2d499162e361ab8f14750e6ba11f246189d5a0b2e8cb08fdd1eb7",
+  "prompt_tokens": 140,
+  "prediction": "We are given two quadratic polynomials $ P(x) $ and $ Q(x) $ with leading coefficients 2 and -2, respectively. Both polynomials pass through the points $ (16, 54) $ and $ (20, 53) $.\n\nLet:\n$$\nP(x) = 2x^2 + ax + b\n$$\n$$\nQ(x) = -2x^2 + cx + d\n$$\n\nSince both polynomials pass through $ (16, 54) $, we substitute into both equations:\n\nFor $ P(x) $:\n$$\n2(16)^2 + a(16) + b = 54\n$$\n$$\n2(256) + 16a + b = 54\n$$\n$$\n512 + 16a + b = 54\n$$\n$$\n16a + b = 54 - 512 = -458 \\quad \\text{(1)}\n$$\n\nFor $ Q(x) $:\n$$\n-2(16)^2 + c(16) + d = 54\n$$\n$$\n-2(256) + 16c + d = 54\n$$\n$$\n-512 + 16c + d = 54\n$$\n$$\n16c + d = 54 + 512 = 566 \\quad \\text{(2)}\n$$\n\nNow, substitute into $ (20, 53) $:\n\nFor $ P(x) $:\n$$\n2(20)^2 + a(20) + b = 53\n$$\n$$\n2(400) + 20a + b = 53\n$$\n$$\n800 + 20a + b = 53\n$$\n$$\n20a + b = 53 - 800 = -747 \\quad \\text{(3)}\n$$\n\nFor $ Q(x) $:\n$$\n-2(20)^2 + c(20) + d = 53\n$$\n$$\n-2(400) + 20c + d = 53\n$$\n$$\n-800 + 20c + d = 53\n$$\n$$\n20c + d = 53 + 800 = 853 \\quad \\text{(4)}\n$$\n\nNow solve equations (1) and (3) for $ a $ and $ b $:\n\nFrom (1): $ 16a + b = -458 $  \nFrom (3): $ 20a + b = -747 $\n\nSubtract (1) from (3):\n$$\n(20a + b) - (16a + b) = -747 - (-458)\n$$\n$$\n4a = -289 \\Rightarrow a = -\\frac{289}{4}\n$$\n\nSubstitute $ a $ into (1):\n$$\n16\\left(-\\frac{289}{4}\\right) + b = -458\n$$\n$$\n-1156 + b = -458 \\Rightarrow b = 698\n$$\n\nNow solve equations (2) and (4) for $ c $ and $ d $:\n\nFrom (2): $ 16c + d = 566 $  \nFrom (4): $ 20c + d = 853 $\n\nSubtract (2) from (4):\n$$\n(20c + d) - (16c + d) = 853 - 566\n$$\n$$\n4c = 287 \\Rightarrow c = \\frac{287}{4}\n$$\n\nSubstitute $ c $ into (2):\n$$\n16\\left(\\frac{287}{4}\\right) + d = 566\n$$\n$$\n1148 + d = 566 \\Rightarrow d = -582\n$$\n\nNow compute $ P(0) + Q(0) $:\n$$\nP(0) = b = 698\n$$\n$$\nQ(0) = d = -582\n$$\n$$\nP(0) + Q(0) = 698 + (-582) = 116\n$$\n\n#### 116",
+  "tokens": 982,
+  "finish_reason": "eos",
+  "score": {
+    "extracted": 116,
+    "correct": true,
+    "strict_format": true
+  }
+}

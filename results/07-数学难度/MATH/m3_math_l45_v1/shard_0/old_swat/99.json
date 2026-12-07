@@ -1,0 +1,12 @@
+{
+  "prediction": "1. Start with 15 people in the organization.\n2. Each year, the current leaders are kicked out. So, 5 leaders are removed each year.\n3. Each regular member must find two new people to join as regular members. So, 2 people are added each year.\n4. Finally, 5 new people are elected as leaders.\n5. After 5 years, the total number of people in the organization is 15 - 5*5 + 2*5 + 5 = 15 - 25 + 10 + 5 = 10.\n\nAnswer: 10",
+  "tokens": 130,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 10,
+  "correct": false,
+  "gold": 2435,
+  "index": 99,
+  "id": "MATH/train/algebra/977",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 193,
+  "record_id": "gsm8k:test:00193",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "18",
+        "finish_reason": "eos",
+        "tokens": 3,
+        "metrics": {
+          "parsed_prediction": "18",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. On Friday morning, the neighbors placed 18 pink plastic flamingos out on Sue's front yard.\n2. On Saturday morning, they took back one third of the flamingos, which is 6, and painted them white. So, they put 6 white flamingos back out.\n3. On Sunday morning, they added another 18 pink flamingos to the collection.\n4. At noon on Sunday, they counted the total number of pink flamingos: 18 (Friday) + 6 (Saturday) + 18 (Sunday) = 42.\n5. The number of white flamingos is 6 (Saturday).\n6. The difference between the number of pink and white flamingos is 42 - 6 = 36.\n\nAnswer: 36",
+        "finish_reason": "eos",
+        "tokens": 165,
+        "metrics": {
+          "parsed_prediction": "36",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

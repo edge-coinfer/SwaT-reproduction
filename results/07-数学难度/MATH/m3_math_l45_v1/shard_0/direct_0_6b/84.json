@@ -1,0 +1,11 @@
+{
+  "prediction": "To solve the problem, we first convert the dimensions of the rectangular region from feet to inches to match the dimensions of the tiles.\n\n- The region is 2 feet by 5 feet.\n- 1 foot = 12 inches, so:\n  - 2 feet = 24 inches\n  - 5 feet = 60 inches\n\nThe tile measures 3 inches by 4 inches. We need to find the fewest number of tiles to cover the region.\n\nWe can calculate the area of the region and the area of one tile to determine how many tiles are needed.\n\n- Area of the region: $24 \\, \\text{inches} \\times 60 \\, \\text{inches} = 1440 \\, \\text{square inches}$\n- Area of one tile: $3 \\, \\text{inches} \\times 4 \\, \\text{inches} = 12 \\, \\text{square inches}$\n\nNow, divide the area of the region by the area of one tile:\n\n$$\n\\frac{1440}{12} = 120\n$$\n\nThus, the fewest number of tiles needed is:\n\n#### 120",
+  "finish_reason": "eos",
+  "tokens": 258,
+  "extracted": 120,
+  "correct": true,
+  "gold": 120,
+  "index": 84,
+  "id": "MATH/train/prealgebra/524",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

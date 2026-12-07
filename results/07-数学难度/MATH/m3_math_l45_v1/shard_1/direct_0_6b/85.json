@@ -1,0 +1,11 @@
+{
+  "prediction": "We are given the equations:\n\n1. $(x + y)^2 = 45$\n2. $xy = 10$\n\nWe are to find $(x - y)^2$.\n\nWe know that:\n\n$$\n(x + y)^2 = x^2 + 2xy + y^2 = 45\n$$\n\n$$\nxy = 10\n$$\n\nLet’s denote $S = x + y$ and $P = xy = 10$. Then:\n\n$$\n(x - y)^2 = (x + y)^2 - 4xy = 45 - 4(10) = 45 - 40 = 5\n$$\n\nThus, the final answer is:\n\n#### 5",
+  "finish_reason": "eos",
+  "tokens": 155,
+  "extracted": 5,
+  "correct": true,
+  "gold": 5,
+  "index": 85,
+  "id": "MATH/train/algebra/550",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

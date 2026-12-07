@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nTwo identical CDs regularly cost a total of $28. What is the cost in dollars of five of these CDs?\n</TASK>\n\n<ANALYSIS>\nTo solve this problem, first determine the cost of one CD by dividing the total cost of two CDs by 2. Then, multiply the cost of one CD by 5 to find the total cost of five CDs. A useful consistency check is to ensure that the cost per CD is a whole number, which would make the total cost for five CDs a multiple of that number. This helps verify that the calculations are correct and logical.",
+  "finish_reason": "eos",
+  "tokens": 122,
+  "index": 32,
+  "id": "MATH/train/prealgebra/679",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

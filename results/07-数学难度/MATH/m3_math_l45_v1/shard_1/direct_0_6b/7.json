@@ -1,0 +1,11 @@
+{
+  "prediction": "We are given the equations:\n\n1. $ x + 2y = 4 $\n2. $ xy = -8 $\n\nWe are asked to find the value of $ x^2 + 4y^2 $.\n\n### Step 1: Use the first equation to express $ x $ in terms of $ y $:\n$$\nx = 4 - 2y\n$$\n\n### Step 2: Substitute $ x = 4 - 2y $ into the second equation:\n$$\n(4 - 2y)y = -8\n$$\n$$\n4y - 2y^2 = -8\n$$\n$$\n2y^2 - 4y - 8 = 0\n$$\n\n### Step 3: Simplify the quadratic equation:\n$$\ny^2 - 2y - 4 = 0\n$$\n\n### Step 4: Solve for $ y $ using the quadratic formula:\n$$\ny = \\frac{2 \\pm \\sqrt{(-2)^2 - 4(1)(-4)}}{2(1)} = \\frac{2 \\pm \\sqrt{4 + 16}}{2} = \\frac{2 \\pm \\sqrt{20}}{2}\n$$\n$$\ny = \\frac{2 \\pm 2\\sqrt{5}}{2} = 1 \\pm \\sqrt{5}\n$$\n\n### Step 5: Find $ x $ using $ x = 4 - 2y $:\n- For $ y = 1 + \\sqrt{5} $:  \n  $$\n  x = 4 - 2(1 + \\sqrt{5}) = 4 - 2 - 2\\sqrt{5} = 2 - 2\\sqrt{5}\n  $$\n- For $ y = 1 - \\sqrt{5} $:  \n  $$\n  x = 4 - 2(1 - \\sqrt{5}) = 4 - 2 + 2\\sqrt{5} = 2 + 2\\sqrt{5}\n  $$\n\n### Step 6: Compute $ x^2 + 4y^2 $ for both cases.\n\n#### Case 1: $ x = 2 - 2\\sqrt{5}, y = 1 + \\sqrt{5} $\n$$\nx^2 + 4y^2 = (2 - 2\\sqrt{5})^2 + 4(1 + \\sqrt{5})^2\n$$\n$$\n= 4 - 8\\sqrt{5} + 20 + 4(1 + 2\\sqrt{5} + 5)\n$$\n$$\n= 24 - 8\\sqrt{5} + 4(6 + 2\\sqrt{5})\n$$\n$$\n= 24 - 8\\sqrt{5} + 24 + 8\\sqrt{5} = 48\n$$\n\n#### Case 2: $ x = 2 + 2\\sqrt{5}, y = 1 - \\sqrt{5} $\n$$\nx^2 + 4y^2 = (2 + 2\\sqrt{5})^2 + 4(1 - \\sqrt{5})^2\n$$\n$$\n= 4 + 8\\sqrt{5} + 20 + 4(1 - 2\\sqrt{5} + 5)\n$$\n$$\n= 24 + 8\\sqrt{5} + 4(6 - 2\\sqrt{5})\n$$\n$$\n= 24 + 8\\sqrt{5} + 24 - 8\\sqrt{5} = 48\n$$\n\n### Final Answer:\n$$\n\\boxed{48}\n$$",
+  "finish_reason": "eos",
+  "tokens": 810,
+  "extracted": 48,
+  "correct": true,
+  "gold": 48,
+  "index": 7,
+  "id": "MATH/train/algebra/1060",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

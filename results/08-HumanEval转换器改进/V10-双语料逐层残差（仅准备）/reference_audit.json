@@ -1,0 +1,19 @@
+{
+  "contracts": "b5993c197e2f09dad17e34d13f7143cab17ed92c34a30069b1c0b789acc919dc",
+  "splits": {
+    "train": {
+      "tasks": 295,
+      "with_hidden_authored": 48,
+      "hidden_authored": 88,
+      "reference_derived": 1758
+    },
+    "valid": {
+      "tasks": 47,
+      "with_hidden_authored": 47,
+      "hidden_authored": 88,
+      "reference_derived": 309
+    }
+  },
+  "independent_replays": 2,
+  "failed": {}
+}

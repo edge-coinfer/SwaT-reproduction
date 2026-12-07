@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 424,
+  "record_id": "gsm8k:test:00424",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The total number of employees that can join the day trip is 4 buses × 60 employees per bus + 6 minibusses × 30 employees per minibus + 10 minivans × 15 employees per minivan = 240 + 180 + 150 = 570 employees.",
+        "finish_reason": "eos",
+        "tokens": 72,
+        "metrics": {
+          "parsed_prediction": "570",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The total number of employees that can join the day trip is 4 buses × 60 employees per bus + 6 minibusses × 30 employees per minibuss + 10 minivans × 15 employees per minivan = 240 + 180 + 150 = 570 employees.",
+        "finish_reason": "eos",
+        "tokens": 72,
+        "metrics": {
+          "parsed_prediction": "570",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1313,
+  "record_id": "gsm8k:test:01313",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The problem states that the fruit vendor bought 50 watermelons for $80 and sold all of them at a profit of 25%. To find out how much each watermelon was sold, we can follow these steps:\n\n1. Calculate the total cost price of the watermelons: $80.\n2. Calculate the total selling price: $80 + (25% of $80) = $80 + $20 = $100.\n3. Divide the total selling price by the number of watermelons to find the selling price per watermelon: $100 / 50 = $2.\n\nThe answer is $2.",
+        "finish_reason": "eos",
+        "tokens": 141,
+        "metrics": {
+          "parsed_prediction": "2",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The fruit vendor bought 50 watermelons for $80 and sold all of them at a profit of 25%. To find the price of each watermelon, we first calculate the total revenue from the sale:\n\nTotal revenue = Total cost + Profit = $80 + (25% of $80) = $80 + $20 = $100.\n\nSince there are 50 watermelons, the price per watermelon is:\n\nPrice per watermelon = Total revenue / Number of watermelons = $100 / 50 = $2.\n\nAnswer: 2",
+        "finish_reason": "eos",
+        "tokens": 128,
+        "metrics": {
+          "parsed_prediction": "2",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

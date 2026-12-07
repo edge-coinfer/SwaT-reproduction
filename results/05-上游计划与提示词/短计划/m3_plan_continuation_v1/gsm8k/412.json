@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 412,
+  "record_id": "gsm8k:test:00412",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "12 * 30 = 360",
+        "finish_reason": "eos",
+        "tokens": 11,
+        "metrics": {
+          "parsed_prediction": "360",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Shannon wants to make 1 dozen madeleine cookies.\n2. She eats 2 a night as a treat.\n3. She wants to last for 30 days.\n4. Each dozen makes 12 cookies.\n5. Total number of cookies needed = 12 * 30 = 360.\n6. Total number of dozens needed = 360 / 12 = 30.\n\nAnswer: 30",
+        "finish_reason": "eos",
+        "tokens": 94,
+        "metrics": {
+          "parsed_prediction": "30",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

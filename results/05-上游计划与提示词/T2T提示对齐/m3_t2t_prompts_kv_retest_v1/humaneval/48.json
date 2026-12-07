@@ -1,0 +1,110 @@
+{
+  "task_id": "HumanEval/48",
+  "manifest": "ed5f43e8ce76b307c19eab9e205781dcc4e6222d5f5ed835114cd4d4305e1760",
+  "source_ids_digest": "041c5d4707c33c403cff8dc3c2bdf833c629d21212d053ef18b1c222f2b09243",
+  "groups": {
+    "prefill_prefill_trained": {
+      "answer_ids": [
+        262,
+        470,
+        1467,
+        621,
+        1467,
+        62154,
+        16,
+        921
+      ],
+      "prediction": "    return text == text[::-1]\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 29704192,
+      "transferred_tokens": 259,
+      "execution": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "decode_prefill_trained": {
+      "answer_ids": [
+        262,
+        1191,
+        284,
+        220,
+        15,
+        198,
+        262,
+        835,
+        284,
+        2422,
+        7235,
+        8,
+        481,
+        220,
+        16,
+        198,
+        262,
+        1393,
+        1191,
+        366,
+        835,
+        510,
+        286,
+        421,
+        1467,
+        28463,
+        60,
+        961,
+        1467,
+        57208,
+        10343,
+        310,
+        470,
+        3557,
+        198,
+        286,
+        1191,
+        1421,
+        220,
+        16,
+        198,
+        286,
+        835,
+        5982,
+        220,
+        16,
+        198,
+        262,
+        470,
+        3007,
+        198
+      ],
+      "prediction": "    start = 0\n    end = len(text) - 1\n    while start < end:\n        if text[start] != text[end]:\n            return False\n        start += 1\n        end -= 1\n    return True\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 75923456,
+      "transferred_tokens": 662,
+      "execution": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "decode_decode_trained": {
+      "answer_ids": [
+        262,
+        470,
+        1467,
+        621,
+        1467,
+        62154,
+        16,
+        921
+      ],
+      "prediction": "    return text == text[::-1]\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 75923456,
+      "transferred_tokens": 662,
+      "execution": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    }
+  }
+}

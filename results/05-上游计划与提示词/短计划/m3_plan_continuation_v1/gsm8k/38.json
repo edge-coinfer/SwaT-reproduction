@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 38,
+  "record_id": "gsm8k:test:00038",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "John runs 3 days a week, 3 hours on the first day, and half as much on the other two days. So, he runs 3 * 3 = 9 hours on the first day, and half of that is 4.5 hours on the other two days. Adding those together, 9 + 4.5 + 4.5 = 18 hours a week. Since he runs 60 miles a week, his speed is 60 / 18 = 3.333... miles per hour. Therefore, the answer is 3.33.",
+        "finish_reason": "eos",
+        "tokens": 127,
+        "metrics": {
+          "parsed_prediction": "3.33",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. John runs 60 miles a week.\n2. He runs 3 days a week.\n3. He runs 3 hours the first day and half as much the other two days.\n4. Calculate the total distance he runs: 3 hours * 60 miles = 180 miles.\n5. Calculate the total distance for the other two days: 180 / 2 = 90 miles.\n6. Add the distances: 180 + 90 = 270 miles.\n7. Divide by the number of days: 270 / 3 = 90.\n\nAnswer: 90",
+        "finish_reason": "eos",
+        "tokens": 136,
+        "metrics": {
+          "parsed_prediction": "90",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

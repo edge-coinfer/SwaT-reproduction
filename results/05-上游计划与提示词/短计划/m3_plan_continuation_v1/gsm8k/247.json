@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 247,
+  "record_id": "gsm8k:test:00247",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "12 + 43 + 15 + 4 + 22 = 96\n96 / 3 = 32\n\nAnswer: 32",
+        "finish_reason": "eos",
+        "tokens": 37,
+        "metrics": {
+          "parsed_prediction": "32",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Add up all the costs: $12 + $43 + $15 + $4 + $22 = $96.\n2. Divide the total cost by 3: $96 / 3 = $32.\n3. Each person paid $32.\n\nAnswer: 32",
+        "finish_reason": "eos",
+        "tokens": 66,
+        "metrics": {
+          "parsed_prediction": "32",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

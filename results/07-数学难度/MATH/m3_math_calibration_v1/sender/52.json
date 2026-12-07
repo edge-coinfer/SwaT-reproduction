@@ -1,0 +1,8 @@
+{
+  "prediction": "< TASK >\nOne and one-half of what number is 30?\n</ TASK >\n\n< ANALYSIS >\nThe task asks for a number such that one and one-half times that number equals 30. One and one-half can be expressed as the fraction 3/2. Therefore, the problem can be translated into the equation (3/2) * x = 30, where x is the unknown number. To find x, we can isolate it by multiplying both sides of the equation by the reciprocal of 3/2, which is 2/3. A useful consistency check is to verify that when you multiply the found number by 3/2, you get 30. This ensures that the solution is correct.",
+  "finish_reason": "eos",
+  "tokens": 151,
+  "index": 52,
+  "id": "MATH/train/prealgebra/441",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

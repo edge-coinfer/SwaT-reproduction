@@ -1,0 +1,12 @@
+{
+  "prediction": "The sum of the squares of nonnegative real numbers $a$, $b$, and $c$ is $39$, and the sum of their pairwise products is $21$. Let $a + b + c = x$. Then, we have:\n\n$$\na^2 + b^2 + c^2 = 39 \\\\\nab + bc + ca = 21\n$$\n\nWe can use the identity:\n\n$$\n(a + b + c)^2 = a^2 + b^2 + c^2 + 2(ab + bc + ca)\n$$\n\nSubstituting the known values:\n\n$$\nx^2 = 39 + 2 \\times 21 = 39 + 42 = 81\n$$\n\n$$\nx = \\sqrt{81} = 9\n$$\n\nThus, the sum of $a$, $b$, and $c$ is $9$.",
+  "tokens": 194,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 9,
+  "correct": true,
+  "gold": 9,
+  "index": 105,
+  "id": "MATH/train/algebra/1470",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

@@ -1,0 +1,161 @@
+{
+  "dataset": "humaneval",
+  "index": 57,
+  "record_id": "humaneval:test:HumanEval/57",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "empty": {
+      "empty": {
+        "prediction": "    return sorted(l) == l\n",
+        "answer_ids": [
+          262,
+          470,
+          10615,
+          2333,
+          8,
+          621,
+          326,
+          198
+        ],
+        "tokens": 8,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "plan": {
+        "prediction": "    return all(l[i] <= l[i + 1] for i in range(len(l) - 1))\n",
+        "answer_ids": [
+          262,
+          470,
+          678,
+          2333,
+          989,
+          60,
+          2651,
+          326,
+          989,
+          488,
+          220,
+          16,
+          60,
+          369,
+          600,
+          304,
+          2088,
+          6901,
+          2333,
+          8,
+          481,
+          220,
+          16,
+          1171
+        ],
+        "tokens": 24,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    "plan": {
+      "empty": {
+        "prediction": "    return sorted(l) == l\n",
+        "answer_ids": [
+          262,
+          470,
+          10615,
+          2333,
+          8,
+          621,
+          326,
+          198
+        ],
+        "tokens": 8,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "plan": {
+        "prediction": "    return all(l[i+1] >= l[i] for i in range(len(l)-1))\n",
+        "answer_ids": [
+          262,
+          470,
+          678,
+          2333,
+          989,
+          10,
+          16,
+          60,
+          2604,
+          326,
+          989,
+          60,
+          369,
+          600,
+          304,
+          2088,
+          6901,
+          2333,
+          7287,
+          16,
+          1171
+        ],
+        "tokens": 21,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    "original": {
+      "empty": {
+        "prediction": "return sorted(l) == l",
+        "finish_reason": "eos",
+        "tokens": 8,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "SyntaxError"
+        }
+      },
+      "plan": {
+        "prediction": "def monotonic(l: list):\n    for i in range(1, len(l)):\n        if l[i] < l[i - 1]:\n            return False\n    return True",
+        "finish_reason": "eos",
+        "tokens": 37,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    }
+  }
+}

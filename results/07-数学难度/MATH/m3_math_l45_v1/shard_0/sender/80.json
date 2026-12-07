@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nPaint is to be mixed so that the ratio of red paint to white paint is 3 to 2. If Ben wants to make 30 cans of the mixture and all cans hold the same volume of paint, how many cans of red paint will he need?\n</TASK>\n\n<ANALYSIS>\nThe problem involves mixing paint in a specific ratio. The ratio of red to white paint is 3:2, meaning for every 3 parts of red paint, there are 2 parts of white paint. The total parts in the mixture are 3 + 2 = 5 parts. To find out how many cans of red paint are needed, we can determine the fraction of the total mixture that is red paint and apply it to the total number of cans.\n\nA useful consistency check is to ensure that the total number of cans (red + white) matches the total mixture cans. For example, if the ratio is 3:2, then for every 5 cans of mixture, 3 are red and 2 are white. This check helps verify that the proportions are correctly applied.",
+  "finish_reason": "eos",
+  "tokens": 225,
+  "index": 80,
+  "id": "MATH/train/prealgebra/224",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

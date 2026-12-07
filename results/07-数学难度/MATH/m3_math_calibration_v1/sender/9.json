@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nMr. Sanchez's students were asked to add two positive integers. Juan subtracted by mistake and got 2. Maria mistakenly multiplied and got 120. What was the correct answer?\n</TASK>\n\n<ANALYSIS>\nWe know that Juan subtracted the two numbers and got 2, so if the two numbers are $ x $ and $ y $, then $ x - y = 2 $ or $ y - x = 2 $. Maria multiplied the two numbers and got 120, so $ x \\times y = 120 $.\n\nA useful consistency check is to consider the possible pairs of positive integers that multiply to 120 and check which pair satisfies the subtraction condition. For example, if $ x = 10 $ and $ y = 12 $, then $ x \\times y = 120 $, and $ x - y = -2 $, which doesn't match Juan's result. However, if $ x = 12 $ and $ y = 10 $, then $ x - y = 2 $, which matches Juan's result. This suggests that the correct answer is $ x + y $, which would be $ 12 + 10 = 22 $.\n\nThe method involves solving the system of equations:\n1. $ x - y = 2 $\n2. $ x \\times y = 120 $\n\nBy solving these equations, we can find the values of $ x $ and $ y $, and then compute their sum for the correct answer.\n</ANALYSIS>",
+  "finish_reason": "eos",
+  "tokens": 332,
+  "index": 9,
+  "id": "MATH/train/algebra/1118",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

@@ -1,0 +1,12 @@
+{
+  "prediction": "The mean of the quiz grades is calculated as follows:\n\n1. The total number of students is 107.\n2. The mean is calculated by dividing the total by the number of students: $ \\frac{107}{107} = 1 $.\n3. The number of students who can be awarded extra credit is 107.\n\nAnswer: 107",
+  "tokens": 81,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 107,
+  "correct": false,
+  "gold": 106,
+  "index": 62,
+  "id": "MATH/train/prealgebra/3",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

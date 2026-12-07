@@ -1,0 +1,11 @@
+{
+  "prediction": "$(2x + 5)^2$ when $x = 3$ is calculated as follows:\n\n$$\n(2 \\cdot 3 + 5)^2 = (6 + 5)^2 = 11^2 = 121\n$$\n\n#### 121",
+  "finish_reason": "eos",
+  "tokens": 61,
+  "extracted": 121,
+  "correct": true,
+  "gold": 121,
+  "index": 139,
+  "id": "MATH/train/algebra/69",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

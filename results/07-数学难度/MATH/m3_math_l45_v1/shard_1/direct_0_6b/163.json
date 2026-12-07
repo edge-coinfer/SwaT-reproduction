@@ -1,0 +1,11 @@
+{
+  "prediction": "Let $ N $ be a four-digit number. Removing the leftmost digit gives a three-digit number $ M $. The problem states that $ M = \\frac{1}{9}N $.\n\nLet $ N = 1000a + 100b + 10c + d $, where $ a, b, c, d $ are digits (with $ a \\neq 0 $).\n\nThen $ M = 100b + 10c + d $.\n\nWe are given that $ M = \\frac{1}{9}N $, so:\n\n$$\n100b + 10c + d = \\frac{1}{9}(1000a + 100b + 10c + d)\n$$\n\nMultiply both sides by 9:\n\n$$\n900b + 90c + 9d = 1000a + 100b + 10c + d\n$$\n\nSubtract $ 100b + 10c + d $ from both sides:\n\n$$\n800b + 80c + 8d = 1000a\n$$\n\nDivide both sides by 8:\n\n$$\n100b + 10c + d = 125a\n$$\n\nNow, since $ N = 1000a + 100b + 10c + d $, and $ M = 100b + 10c + d $, we can write:\n\n$$\nN = 1000a + 125a = 1125a\n$$\n\nSo, $ N = 1125a $, where $ a $ is an integer between 1 and 9 (since $ N $ is a four-digit number).\n\nLet’s test each value of $ a $:\n\n- $ a = 1 $: $ N = 1125 $\n- $ a = 2 $: $ N = 2250 $\n- $ a = 3 $: $ N = 3375 $\n- $ a = 4 $: $ N = 4500 $\n- $ a = 5 $: $ N = 5625 $\n- $ a = 6 $: $ N = 6750 $\n- $ a = 7 $: $ N = 7875 $\n- $ a = 8 $: $ N = 8900 $\n- $ a = 9 $: $ N = 9000 $\n\nEach of these values of $ N $ satisfies the condition that removing the leftmost digit gives a number that is one-ninth of $ N $. Therefore, the number of such four-digit numbers is:\n\n#### 9 NUMBER",
+  "finish_reason": "eos",
+  "tokens": 606,
+  "extracted": null,
+  "correct": false,
+  "gold": 7,
+  "index": 163,
+  "id": "MATH/train/algebra/914",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

@@ -1,0 +1,11 @@
+{
+  "prediction": "The coefficient of $ x^2 $ when the polynomial $ -5x^3 - 5x^2 - 7x + 1 $ is multiplied by $ -x^2 - 6x + 1 $ is:\n\n#### -15",
+  "finish_reason": "eos",
+  "tokens": 53,
+  "extracted": -15,
+  "correct": false,
+  "gold": 36,
+  "index": 97,
+  "id": "MATH/train/algebra/1728",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

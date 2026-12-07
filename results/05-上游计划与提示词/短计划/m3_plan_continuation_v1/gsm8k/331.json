@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 331,
+  "record_id": "gsm8k:test:00331",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The job with a higher net pay rate is Job B. The net pay for Job B is $42,000 a year, and the net pay for Job A is $15 an hour for 2000 hours a year, which is $30,000. The difference is $42,000 - $30,000 = $12,000.",
+        "finish_reason": "eos",
+        "tokens": 89,
+        "metrics": {
+          "parsed_prediction": "12000",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The job with a higher net pay rate is Job B. Job B pays $42,000 a year, and Job A pays $15 an hour for 2000 hours a year. The total tax rate for Job A is 20%, and the property tax for Job B is $6,000. The net pay for Job B is $42,000 - $6,000 = $36,000. The net pay for Job A is $15 * 2000 - $20% * $15 * 2000 = $30,000 - $6,000 = $24,000. The difference is $36,000 - $24,000 = $12,000. Therefore, the answer is 12,000.",
+        "finish_reason": "eos",
+        "tokens": 196,
+        "metrics": {
+          "parsed_prediction": "12000",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

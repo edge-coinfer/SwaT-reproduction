@@ -1,0 +1,11 @@
+{
+  "prediction": "$$\n\\left(5^2 - 4^2\\right)^3 = \\left(25 - 16\\right)^3 = 9^3 = 729\n$$\n\n#### 729",
+  "finish_reason": "eos",
+  "tokens": 49,
+  "extracted": 729,
+  "correct": true,
+  "gold": 729,
+  "index": 78,
+  "id": "MATH/train/prealgebra/55",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

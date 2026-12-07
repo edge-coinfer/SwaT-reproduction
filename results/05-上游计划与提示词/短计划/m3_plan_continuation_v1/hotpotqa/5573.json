@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 5573,
+  "record_id": "hotpotqa_bridge:validation:5ab6e6c7554299710c8d1fa4",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Notre Dame Fighting Irish football team",
+        "finish_reason": "eos",
+        "tokens": 7,
+        "metrics": {
+          "parsed_prediction": "notre dame fighting irish football team",
+          "exact_match": 0.0,
+          "f1": 0.9090909090909091
+        }
+      },
+      "plan": {
+        "prediction": "Notre Dame Fighting Irish",
+        "finish_reason": "eos",
+        "tokens": 5,
+        "metrics": {
+          "parsed_prediction": "notre dame fighting irish",
+          "exact_match": 0.0,
+          "f1": 0.888888888888889
+        }
+      }
+    }
+  }
+}

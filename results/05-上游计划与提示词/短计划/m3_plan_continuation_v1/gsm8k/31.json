@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 31,
+  "record_id": "gsm8k:test:00031",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Let the number of jelly beans in the jar be $ x $. \n\n- One says 80.\n- Another says $ x + 20 $.\n- A third says $ x + 25\\% \\times x = 1.25x $.\n\nThe average guess is:\n$$\n\\frac{80 + (x + 20) + 1.25x}{3} = \\frac{80 + 20 + 2.25x}{3} = \\frac{100 + 2.25x}{3}\n$$\n\nWe are told that the average guess is 10.5. So:\n$$\n\\frac{100 + 2.25x}{3} = 10.5\n$$\n\nSolving for $ x $:\n$$\n100 + 2.25x = 31.5\n$$\n$$\n2.25x = 20.5\n$$\n$$\nx = \\frac{20.5}{2.25} = 9.111...\n$$\n\nThe average guess is 10.5, which is the final answer.",
+        "finish_reason": "eos",
+        "tokens": 255,
+        "metrics": {
+          "parsed_prediction": "10.5",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Let the number of jelly beans in the jar be $ x $.  \n- One says 80.  \n- Another says $ 80 + 20 = 100 $.  \n- A third says $ 100 + 25\\% \\times 100 = 125 $.  \n\nThe average guess is $ \\frac{80 + 100 + 125}{3} = 100 $.  \n\nAnswer: 100",
+        "finish_reason": "eos",
+        "tokens": 104,
+        "metrics": {
+          "parsed_prediction": "100",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

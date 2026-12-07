@@ -1,0 +1,16 @@
+{
+  "prediction": "#### 1800\n\n#### 180(n + 2)",
+  "tokens": 17,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nThe degree measure of the sum of the interior angles of a convex polygon with $n$ sides is 1800. What is the degree measure of the sum of the interior angles of a convex polygon with $n + 2$ sides?\n</TASK>\n\n<ANALYSIS>\nThe sum of the interior angles of a convex polygon with $n$ sides is given by the formula $180(n - 2)$. Since this sum is 1800, we can set up the equation $180(n - 2) = 1800$ to find $n$. Once $n$ is determined, we can use the same formula to find the sum of the interior angles for a polygon with $n + 2$ sides.\n\nA useful consistency check is to verify that the formula $180(n - 2)$ gives the correct sum for a known polygon, such as a triangle ($n = 3$), quadrilateral ($n = 4$), etc. This ensures the formula is applied correctly.",
+    "tokens": 220,
+    "finish_reason": "eos"
+  },
+  "extracted": null,
+  "correct": false,
+  "gold": 2160,
+  "index": 102,
+  "id": "MATH/train/prealgebra/27",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

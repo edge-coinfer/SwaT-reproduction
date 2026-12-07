@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 5143,
+  "record_id": "hotpotqa_bridge:validation:5abdf8c45542993f32c2a072",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Kona coast of the island of Hawaiʻi",
+        "finish_reason": "eos",
+        "tokens": 10,
+        "metrics": {
+          "parsed_prediction": "kona coast of island of hawaiʻi",
+          "exact_match": 0.0,
+          "f1": 0.5
+        }
+      },
+      "plan": {
+        "prediction": "Kona coast",
+        "finish_reason": "eos",
+        "tokens": 3,
+        "metrics": {
+          "parsed_prediction": "kona coast",
+          "exact_match": 1.0,
+          "f1": 1.0
+        }
+      }
+    }
+  }
+}

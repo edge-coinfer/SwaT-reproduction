@@ -1,0 +1,33 @@
+{
+  "task_id": "HumanEval/23",
+  "protocol": "a7b33ba43306c41093c7fd749a270e77be5c813467eeed5a70e3fc7ab3c2fa65",
+  "selected_sha": "281fd80071d74e7e5747a1263b1b28b04e0eb762ab4611291dfb3693c9c45455",
+  "student": {
+    "answer_ids": [
+      750,
+      12420,
+      3609,
+      25,
+      607,
+      8,
+      1464,
+      526,
+      510,
+      262,
+      470,
+      2422,
+      3609,
+      8
+    ],
+    "prediction": "def strlen(string: str) -> int:\n    return len(string)",
+    "finish_reason": "eos",
+    "execution": {
+      "pass@1": 1.0,
+      "status": "passed"
+    }
+  },
+  "original_pass": 1.0,
+  "native_pass": 0.0,
+  "round1_pass": 1.0,
+  "parent_replay": null
+}

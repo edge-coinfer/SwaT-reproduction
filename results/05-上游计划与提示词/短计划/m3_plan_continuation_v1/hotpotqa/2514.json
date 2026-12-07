@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 2514,
+  "record_id": "hotpotqa_bridge:validation:5a7cd28c554299452d57ba80",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Andrea Locatelli",
+        "finish_reason": "eos",
+        "tokens": 5,
+        "metrics": {
+          "parsed_prediction": "andrea locatelli",
+          "exact_match": 1.0,
+          "f1": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "FC Chiasso",
+        "finish_reason": "eos",
+        "tokens": 3,
+        "metrics": {
+          "parsed_prediction": "fc chiasso",
+          "exact_match": 0.0,
+          "f1": 0.0
+        }
+      }
+    }
+  }
+}

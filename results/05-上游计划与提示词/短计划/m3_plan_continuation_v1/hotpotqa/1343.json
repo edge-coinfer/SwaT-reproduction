@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 1343,
+  "record_id": "hotpotqa_bridge:validation:5ab804305542995dae37ea14",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Gay sexual practices involving men who have sex with men, regardless of their sexual orientation or identity, are considered controversial at the time of the song's release.",
+        "finish_reason": "eos",
+        "tokens": 31,
+        "metrics": {
+          "parsed_prediction": "gay sexual practices involving men who have sex with men regardless of their sexual orientation or identity are considered controversial at time of songs release",
+          "exact_match": 0.0,
+          "f1": 0.3870967741935484
+        }
+      },
+      "plan": {
+        "prediction": "due to the explicit nature of many of their songs",
+        "finish_reason": "eos",
+        "tokens": 10,
+        "metrics": {
+          "parsed_prediction": "due to explicit nature of many of their songs",
+          "exact_match": 0.0,
+          "f1": 0.0
+        }
+      }
+    }
+  }
+}

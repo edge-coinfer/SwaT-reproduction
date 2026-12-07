@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 78,
+  "record_id": "gsm8k:test:00078",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "18 flowers at 2.50 per package = 18 * 2.50 = 45\n18 flowers at 1.00 per package = 18 * 1.00 = 18\n45 - 18 = 27\n\nAnswer: 27",
+        "finish_reason": "eos",
+        "tokens": 68,
+        "metrics": {
+          "parsed_prediction": "27",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Vincent can save $1.50 per package of 3 flowers and $1.00 per package of 2 flowers. To find the better price, he should buy 18 flowers in the package of 2. This gives him $1.00 per 2 flowers, so 18 flowers cost $1.00. Therefore, he saves $1.00. \n\nAnswer: 1",
+        "finish_reason": "eos",
+        "tokens": 88,
+        "metrics": {
+          "parsed_prediction": "1",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "protocol": "d3e4432f2ce7139dedeeca04dd50fc26764884e01330a4c9d53a6e89d66ed0a3",
+  "step": 720,
+  "task_id": "HumanEval/42",
+  "student": {
+    "answer_ids": [
+      73594,
+      12669,
+      198,
+      750,
+      66826,
+      2019,
+      2333,
+      25,
+      1140,
+      982,
+      262,
+      470,
+      508,
+      87,
+      488,
+      220,
+      16,
+      369,
+      856,
+      304,
+      326,
+      921,
+      73594
+    ],
+    "prediction": "```python\ndef incr_list(l: list):\n    return [x + 1 for x in l]\n```",
+    "finish_reason": "eos",
+    "execution": {
+      "pass@1": 1.0,
+      "status": "passed"
+    }
+  },
+  "replay_control": null,
+  "native_pass": 1.0,
+  "original_pass": 1.0
+}

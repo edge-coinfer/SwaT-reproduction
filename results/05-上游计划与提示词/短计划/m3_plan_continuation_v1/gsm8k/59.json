@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 59,
+  "record_id": "gsm8k:test:00059",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The raspberry bush has 6 clusters of 20 fruit each, which is 6 * 20 = 120 fruit. Additionally, there are 67 individual fruits scattered across the bush. So, the total number of raspberries is 120 + 67 = 187.",
+        "finish_reason": "eos",
+        "tokens": 66,
+        "metrics": {
+          "parsed_prediction": "187",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The raspberry bush has 6 clusters of 20 fruit each, which equals 6 × 20 = 120 fruit clusters. Each cluster has 67 individual fruits, so the total number of raspberries is 120 × 67 = 8040. \n\nAnswer: 8040",
+        "finish_reason": "eos",
+        "tokens": 70,
+        "metrics": {
+          "parsed_prediction": "8040",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

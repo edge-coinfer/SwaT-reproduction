@@ -1,0 +1,16 @@
+{
+  "prediction": "#### 110\n\nThe total sum of the original nine numbers is $9 \\times 54 = 486$. The total sum after adding $u$ and $v$ is $11 \\times 66 = 726$. The difference between these sums is $726 - 486 = 240$. The mean of $u$ and $v$ is $240 / 2 = 120$. \n\n#### 120",
+  "tokens": 106,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nThe arithmetic mean of nine numbers is 54. If two numbers $u$ and $v$ are added to the list, the mean of the eleven-member list becomes 66. What is the mean of $u$ and $v$?\n</TASK>\n\n<ANALYSIS>\nThe total sum of the original nine numbers can be calculated as $9 \\times 54$. When the two numbers $u$ and $v$ are added, the new total sum becomes $11 \\times 66$. The difference between these two sums will give the sum of $u$ and $v$. The mean of $u$ and $v$ is then this sum divided by 2. A useful consistency check is to ensure that the sum of $u$ and $v$ is positive and reasonable given the increase in the overall mean.",
+    "tokens": 178,
+    "finish_reason": "eos"
+  },
+  "extracted": 120,
+  "correct": true,
+  "gold": 120,
+  "index": 40,
+  "id": "MATH/train/prealgebra/342",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

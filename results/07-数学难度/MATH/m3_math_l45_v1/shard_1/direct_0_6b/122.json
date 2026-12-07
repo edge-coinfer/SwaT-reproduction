@@ -1,0 +1,11 @@
+{
+  "prediction": "To find the number of positive integers smaller than $1,000,000$ that are powers of $2$ but **not** powers of $8$, we follow these steps:\n\n1. **Find all powers of 2 less than $1,000,000$:**\n\n   $$\n   2^1 = 2,\\quad 2^2 = 4,\\quad 2^3 = 8,\\quad 2^4 = 16,\\quad \\ldots,\\quad 2^{10} = 1024,\\quad 2^{11} = 2048,\\quad \\ldots\n   $$\n\n   The powers of 2 less than $1,000,000$ are:\n   $$\n   2^1, 2^2, \\ldots, 2^{10}, 2^{11}, \\ldots, 2^{19}\n   $$\n\n2. **Count the number of such powers:**\n\n   $$\n   2^{10} = 1024,\\quad 2^{11} = 2048,\\quad \\ldots,\\quad 2^{19} = 524,288\n   $$\n\n   The number of terms is:\n   $$\n   19 - 1 + 1 = 19\n   $$\n\n3. **Subtract the number of powers of 8 from the total powers of 2:**\n\n   $$\n   \\text{Total powers of 2} = 19,\\quad \\text{Powers of 8} = 10,\\quad \\text{Powers of 2 not powers of 8} = 19 - 10 = 9\n   $$\n\n4. **Final Answer:**\n\n$$\n\\boxed{9}\n$$",
+  "finish_reason": "eos",
+  "tokens": 403,
+  "extracted": 9,
+  "correct": false,
+  "gold": 13,
+  "index": 122,
+  "id": "MATH/train/prealgebra/1158",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

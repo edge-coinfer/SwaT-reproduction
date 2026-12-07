@@ -1,0 +1,16 @@
+{
+  "prediction": "#### 32",
+  "tokens": 4,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nIf $h(x)$ is a function whose domain is $[-8,8]$, and $g(x)=h\\left(\\frac x2\\right)$, then the domain of $g(x)$ is an interval of what width?\n</TASK>\n\n<ANALYSIS>\nTo find the domain of $g(x) = h\\left(\\frac{x}{2}\\right)$, we need to determine the values of $x$ for which $\\frac{x}{2}$ lies within the domain of $h(x)$, which is $[-8, 8]$. This means we need to solve the inequality $-8 \\leq \\frac{x}{2} \\leq 8$. Multiplying all parts of the inequality by 2 gives the domain of $g(x)$ as $[-16, 16]$. The width of this interval is the difference between the upper and lower bounds.\n\nA useful consistency check is to note that since the argument of $h$ is scaled by a factor of $\\frac{1}{2}$, the domain of $g(x)$ should be twice as wide as the domain of $h(x)$. Since the domain of $h(x)$ is $[-8, 8]$, which has a width of 16, the domain of $g(x)$ should have a width of 32. This confirms that the interval $[-16, 16]$ is correct.",
+    "tokens": 299,
+    "finish_reason": "eos"
+  },
+  "extracted": 32,
+  "correct": true,
+  "gold": 32,
+  "index": 71,
+  "id": "MATH/train/algebra/1643",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

@@ -1,0 +1,11 @@
+{
+  "prediction": "The least four-digit positive integer with all different digits that is divisible by each of its digits is **1024**.\n\n#### 1024",
+  "finish_reason": "eos",
+  "tokens": 32,
+  "extracted": 1024,
+  "correct": false,
+  "gold": 1236,
+  "index": 44,
+  "id": "MATH/train/prealgebra/163",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

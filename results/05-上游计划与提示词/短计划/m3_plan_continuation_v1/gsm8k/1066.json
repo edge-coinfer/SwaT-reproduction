@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1066,
+  "record_id": "gsm8k:test:01066",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The glee club ordered 20 pizzas and ate 70% of them, so 20 * 0.7 = 14 pizzas were eaten. The football team ordered twice as many pizzas (40) and ate 80% of them, so 40 * 0.8 = 32 pizzas were eaten. The total number of pizzas eaten is 14 + 32 = 46. The number of pizzas left is 20 - 14 = 6 and 40 - 32 = 8, so 6 + 8 = 14. The answer is 14.",
+        "finish_reason": "eos",
+        "tokens": 138,
+        "metrics": {
+          "parsed_prediction": "14",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The glee club ordered 20 pizzas and ate 70% of them, so 20 * 0.7 = 14 pizzas were eaten. The football team ordered twice as many pizzas (40) and ate 80% of them, so 40 * 0.8 = 32 pizzas were eaten. The total number of pizzas eaten is 14 + 32 = 46. The number of pizzas left is 20 - 14 = 6 and 40 - 32 = 8, so 6 + 8 = 14. The answer is 14.",
+        "finish_reason": "eos",
+        "tokens": 138,
+        "metrics": {
+          "parsed_prediction": "14",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

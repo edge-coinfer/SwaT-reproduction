@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 425,
+  "record_id": "gsm8k:test:00425",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Lillian's garden can expect to see 100 birds each day.",
+        "finish_reason": "eos",
+        "tokens": 16,
+        "metrics": {
+          "parsed_prediction": "100",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Lillian's garden has 3 bird feeders. She buys 3 others, making a total of 6 feeders. Each feeder attracts 20 birds, but the store-bought ones attract 10 more. The same amount keeps coming to her feeders. \n\nThe total number of birds is 6 feeders × 20 birds = 120 birds. The store-bought feeders attract 10 more, so 120 - 10 = 110 birds. \n\nThe answer is 110.",
+        "finish_reason": "eos",
+        "tokens": 116,
+        "metrics": {
+          "parsed_prediction": "110",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

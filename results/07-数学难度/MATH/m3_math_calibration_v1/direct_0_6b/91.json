@@ -1,0 +1,11 @@
+{
+  "prediction": "To find out how many cookies Lee can make with three cups of flour, we first determine how many cookies are made with two cups of flour. Since he can make 18 cookies with two cups, he can make 18 cookies per 2 cups. \n\nTo find out how many cookies he can make with 3 cups, we calculate:\n\n$$\n\\frac{3}{2} \\times 18 = 27\n$$\n\n#### 27",
+  "finish_reason": "eos",
+  "tokens": 96,
+  "extracted": 27,
+  "correct": true,
+  "gold": 27,
+  "index": 91,
+  "id": "MATH/train/algebra/290",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

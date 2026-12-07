@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1105,
+  "record_id": "gsm8k:test:01105",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Lauren's current salary is $100,000. She saves 20% of her paycheck, so her monthly savings is $100,000 * 0.20 = $20,000. She plans to save for a retirement period of 20 years, live with 40% of her current salary, and her current salary is $100,000.\n\nTo find out how many years she needs to work, we can calculate the total amount she needs to save and divide it by her monthly savings. \n\nTotal amount needed: $100,000 * 20 = $2,000,000\n\nNumber of years needed: $2,000,000 / $20,000 = 100 years\n\nAnswer: 100",
+        "finish_reason": "eos",
+        "tokens": 186,
+        "metrics": {
+          "parsed_prediction": "100",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Lauren saves 20% of her paycheck. Her current salary is $100,000. \n\n1. Calculate the amount she saves per paycheck:  \n   $100,000 × 20% = $20,000.\n\n2. Calculate the amount she saves over 20 years:  \n   $20,000 × 20 = $400,000.\n\n3. Calculate the amount she needs to save for a retirement period of 20 years:  \n   $400,000.\n\n4. Calculate the number of years she needs to work:  \n   $400,000 / $100,000 = 4 years.\n\nAnswer: 4",
+        "finish_reason": "eos",
+        "tokens": 165,
+        "metrics": {
+          "parsed_prediction": "4",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 76,
+  "record_id": "gsm8k:test:00076",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "110",
+        "finish_reason": "eos",
+        "tokens": 4,
+        "metrics": {
+          "parsed_prediction": "110",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. The puppy needs to be fed 1 cup of food every day for the first 180 days.\n2. Then, it needs to be fed 2 cups of food every day for the remaining days.\n3. The total number of days is 180 + 360 = 540 days.\n4. Each bag contains 110 cups of food.\n5. The total number of bags needed is 540 / 110 = 4.909.\n6. Since we can't use a fraction of a bag, we round up to 5 bags.\n\nAnswer: 5",
+        "finish_reason": "eos",
+        "tokens": 133,
+        "metrics": {
+          "parsed_prediction": "5",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

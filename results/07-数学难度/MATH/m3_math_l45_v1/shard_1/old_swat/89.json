@@ -1,0 +1,12 @@
+{
+  "prediction": "Mary's average speed for the round trip is 10 km/h uphill and 10 km/h downhill, so her average speed is 10 km/h.",
+  "tokens": 34,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 3,
+  "index": 89,
+  "id": "MATH/train/algebra/275",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

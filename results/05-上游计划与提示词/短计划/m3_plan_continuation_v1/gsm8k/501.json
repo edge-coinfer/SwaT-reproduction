@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 501,
+  "record_id": "gsm8k:test:00501",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1/4 + 1/2 = 3/4\n3/4 * 364 = 273\n\nAnswer: 273",
+        "finish_reason": "eos",
+        "tokens": 34,
+        "metrics": {
+          "parsed_prediction": "273",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Mariah used 1/4 of a skein of yarn.  \n2. Her grandma used 1/2 of a skein of yarn.  \n3. There are 364 yards in a skein of yarn.  \n4. Calculate the total yards used:  \n   $$\n   \\frac{1}{4} + \\frac{1}{2} = \\frac{3}{4} \\text{ of a skein}\n   $$\n   $$\n   \\frac{3}{4} \\times 364 = 273\n   $$\n5. The total yards of yarn used is 273.  \n\nAnswer: 273",
+        "finish_reason": "eos",
+        "tokens": 145,
+        "metrics": {
+          "parsed_prediction": "273",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

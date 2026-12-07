@@ -1,0 +1,183 @@
+{
+  "dataset": "humaneval",
+  "index": 16,
+  "record_id": "humaneval:test:HumanEval/16",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "empty": {
+      "empty": {
+        "prediction": "    distinct_characters = set()\n    for char in string:\n        distinct_characters.add(char)\n    return len(distinct_characters)\n",
+        "answer_ids": [
+          262,
+          12460,
+          79060,
+          284,
+          738,
+          741,
+          262,
+          369,
+          1161,
+          304,
+          914,
+          510,
+          286,
+          12460,
+          79060,
+          1364,
+          6933,
+          340,
+          262,
+          470,
+          2422,
+          36168,
+          7800,
+          79060,
+          340
+        ],
+        "tokens": 25,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "plan": {
+        "prediction": "    distinct_characters = set()\n    for char in string:\n        distinct_characters.add(char)\n    return len(distinct_characters)\n",
+        "answer_ids": [
+          262,
+          12460,
+          79060,
+          284,
+          738,
+          741,
+          262,
+          369,
+          1161,
+          304,
+          914,
+          510,
+          286,
+          12460,
+          79060,
+          1364,
+          6933,
+          340,
+          262,
+          470,
+          2422,
+          36168,
+          7800,
+          79060,
+          340
+        ],
+        "tokens": 25,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    "plan": {
+      "empty": {
+        "prediction": "    return len(set(string.lower().split()))\n",
+        "answer_ids": [
+          262,
+          470,
+          2422,
+          14171,
+          3609,
+          18073,
+          1005,
+          6960,
+          12145
+        ],
+        "tokens": 9,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "plan": {
+        "prediction": "    set_characters = set()\n    for char in string:\n        set_characters.add(char.lower())\n    return len(set_characters)\n",
+        "answer_ids": [
+          262,
+          738,
+          79060,
+          284,
+          738,
+          741,
+          262,
+          369,
+          1161,
+          304,
+          914,
+          510,
+          286,
+          738,
+          79060,
+          1364,
+          6933,
+          18073,
+          2398,
+          262,
+          470,
+          2422,
+          14171,
+          79060,
+          340
+        ],
+        "tokens": 25,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 1.0
+        },
+        "execution": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    "original": {
+      "empty": {
+        "prediction": "return len(set(string))",
+        "finish_reason": "eos",
+        "tokens": 6,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "SyntaxError"
+        }
+      },
+      "plan": {
+        "prediction": "distinct_characters = set()\n    for char in string:\n        distinct_characters.add(char)\n    return len(distinct_characters)",
+        "finish_reason": "eos",
+        "tokens": 25,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "IndentationError"
+        }
+      }
+    }
+  }
+}

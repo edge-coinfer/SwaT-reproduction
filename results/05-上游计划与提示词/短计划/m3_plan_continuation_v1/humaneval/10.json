@@ -1,0 +1,174 @@
+{
+  "dataset": "humaneval",
+  "index": 10,
+  "record_id": "humaneval:test:HumanEval/10",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "empty": {
+      "empty": {
+        "prediction": "    return string == string[::-1]\n",
+        "answer_ids": [
+          262,
+          470,
+          914,
+          621,
+          914,
+          62154,
+          16,
+          921
+        ],
+        "tokens": 8,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "plan": {
+        "prediction": "    return string == string[::-1]\n",
+        "answer_ids": [
+          262,
+          470,
+          914,
+          621,
+          914,
+          62154,
+          16,
+          921
+        ],
+        "tokens": 8,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    "plan": {
+      "empty": {
+        "prediction": "    longest_suffix = string[0]\n    for i in range(1, len(string)):\n        if string[i] == string[i - 1]:\n            longest_suffix = string[i]\n            break\n    return string + longest_suffix[::-1]\n",
+        "answer_ids": [
+          262,
+          22032,
+          37151,
+          284,
+          914,
+          58,
+          15,
+          921,
+          262,
+          369,
+          600,
+          304,
+          2088,
+          7,
+          16,
+          11,
+          2422,
+          3609,
+          9957,
+          286,
+          421,
+          914,
+          989,
+          60,
+          621,
+          914,
+          989,
+          481,
+          220,
+          16,
+          10343,
+          310,
+          22032,
+          37151,
+          284,
+          914,
+          989,
+          921,
+          310,
+          1438,
+          198,
+          262,
+          470,
+          914,
+          488,
+          22032,
+          37151,
+          62154,
+          16,
+          921
+        ],
+        "tokens": 50,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "IndexError"
+        }
+      },
+      "plan": {
+        "prediction": "    return string == string[::-1]\n",
+        "answer_ids": [
+          262,
+          470,
+          914,
+          621,
+          914,
+          62154,
+          16,
+          921
+        ],
+        "tokens": 8,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    "original": {
+      "empty": {
+        "prediction": "return string == string[::-1]\n    \n    return string[:i] + string[i+1::-1]",
+        "finish_reason": "eos",
+        "tokens": 23,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "IndentationError"
+        }
+      },
+      "plan": {
+        "prediction": "def is_palindrome(string: str) -> bool:\n        return string == string[::-1]\n    \n    def make_palindrome(string: str) -> str:\n        (start, end) = (0, len(string) - 1)\n        while start < end:\n            if string[start] != string[end]:\n                return string[:start] + string[end + 1:] + string[start + 1:end]\n            start += 1\n            end -= 1\n        return string",
+        "finish_reason": "eos",
+        "tokens": 101,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "IndentationError"
+        }
+      }
+    }
+  }
+}

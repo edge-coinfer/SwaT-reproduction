@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 318,
+  "record_id": "gsm8k:test:00318",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The classroom has 30 boys, and 1/10 as many nongendered children as boys. So, the number of nongendered children is 30 * 1/10 = 3. The total number of children is 30 boys + 3 nongendered children = 33.",
+        "finish_reason": "eos",
+        "tokens": 71,
+        "metrics": {
+          "parsed_prediction": "33",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The classroom has 30 boys.  \n- Girls: 3 times as many as boys = 3 × 30 = 90  \n- Nonggendered children: 1/10 as many as boys = 1/10 × 30 = 3  \n\nTotal children = 90 + 3 + 30 = 123  \n\nAnswer: 123",
+        "finish_reason": "eos",
+        "tokens": 86,
+        "metrics": {
+          "parsed_prediction": "123",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

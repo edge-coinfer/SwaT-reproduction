@@ -1,0 +1,12 @@
+{
+  "prediction": "Mr. Fat eats at a rate of 20 minutes per pound, and Mr. Thin eats at a rate of 30 minutes per pound. Together, their combined rate is 20 + 30 = 50 minutes per pound. To finish three pounds of cereal, the total time required is 3 * 50 = 150 minutes. \n\nAnswer: 150",
+  "tokens": 84,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 150,
+  "correct": false,
+  "gold": 36,
+  "index": 1,
+  "id": "MATH/train/algebra/773",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 105,
+  "record_id": "gsm8k:test:00105",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Amir eats 5 cookies. Cody eats three times as many as Amir, so Cody eats 3 * 5 = 15 cookies. Together, they eat 5 + 15 = 20 cookies.",
+        "finish_reason": "eos",
+        "tokens": 46,
+        "metrics": {
+          "parsed_prediction": "20",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Cody eats 3 times as many cookies as Amir eats. If Amir eats 5 cookies, then Cody eats 3 × 5 = 15 cookies. Together, they eat 5 + 15 = 20 cookies. \n\nAnswer: 20",
+        "finish_reason": "eos",
+        "tokens": 56,
+        "metrics": {
+          "parsed_prediction": "20",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

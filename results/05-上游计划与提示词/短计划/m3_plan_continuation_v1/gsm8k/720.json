@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 720,
+  "record_id": "gsm8k:test:00720",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "# Calculate the number of boxes of cereal bought this week\nthis_week_cereal_boxes = 3 + 5 = 8\n\n# Calculate the number of boxes of cereal bought last week\nlast_week_cereal_boxes = 4\n\n# Find the difference\ndifference = this_week_cereal_boxes - last_week_cereal_boxes\n\n# Output the result\nprint(difference)",
+        "finish_reason": "eos",
+        "tokens": 76,
+        "metrics": {
+          "parsed_prediction": "4",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Castle bought 3 boxes of Coco Crunch and 5 boxes of Fruit Loops this week, totaling 8 boxes. Last week she bought 4 boxes of cereal. The difference is 8 - 4 = 4. \n\nAnswer: 4",
+        "finish_reason": "eos",
+        "tokens": 51,
+        "metrics": {
+          "parsed_prediction": "4",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

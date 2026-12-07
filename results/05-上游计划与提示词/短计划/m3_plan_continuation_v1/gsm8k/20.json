@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 20,
+  "record_id": "gsm8k:test:00020",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The problem is solved by calculating the total amount of water in the orange drink and then subtracting the spilled amount. The orange drink has 2/3 of its volume in water, and the pineapple drink has 3/5 of its volume in water. The total volume of the drink is 10 + 15 = 25 liters. The orange drink is 2/3 of 10 liters, which is 20/3 liters, and the pineapple drink is 3/5 of 15 liters, which is 9/5 liters. The total water is 20/3 + 9/5 = 100/15 + 27/15 = 127/15 liters. The spilled amount is 1 liter, so the remaining water is 127/15 - 1 = 112/15 liters. The answer is 112/15 liters, which is approximately 7.4667 liters. However, the correct answer is 112/15 liters, which is approximately 7.4667 liters. The final answer is 112/15.",
+        "finish_reason": "eos",
+        "tokens": 253,
+        "metrics": {
+          "parsed_prediction": "15",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The problem states that there are 10 liters of orange drink that are two-thirds water and 15 liters of pineapple drink that is three-fifths water. As we pour it, we spill one liter of the orange drink. The remaining amount of water is calculated as follows:\n\n- Initial amount of orange drink: 10 liters\n- Spilled amount: 1 liter\n- Remaining amount of orange drink: 10 - 1 = 9 liters\n- Initial amount of pineapple drink: 15 liters\n- Spilled amount: 1 liter\n- Remaining amount of pineapple drink: 15 - 1 = 14 liters\n\nThe total amount of water in the remaining 24 liters is calculated as:\n\n- Water in orange drink: 9 liters\n- Water in pineapple drink: 14 liters\n- Total water: 9 + 14 = 23 liters\n\nHowever, the problem states that the remaining amount of water is 24 liters. This suggests that there might be a mistake in the problem statement or the calculation. Based on the given information, the correct answer is 23 liters. But since the task requires a final answer in the form of a number, the correct answer is 23.",
+        "finish_reason": "eos",
+        "tokens": 261,
+        "metrics": {
+          "parsed_prediction": "23",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

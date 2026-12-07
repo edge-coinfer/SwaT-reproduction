@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1221,
+  "record_id": "gsm8k:test:01221",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Aiden uses 2 tablespoons of seasoning for every pound of meat he uses.\n2. He gets 16 meatballs from each pound of meat.\n3. He wants to make 80 meatballs for the cookout.\n4. Calculate the total amount of meat he needs: 80 meatballs / 16 meatballs per pound = 5 pounds of meat.\n5. Calculate the amount of seasoning needed: 5 pounds * 2 tablespoons per pound = 10 tablespoons.\n\nAnswer: 10",
+        "finish_reason": "eos",
+        "tokens": 109,
+        "metrics": {
+          "parsed_prediction": "10",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Aiden wants to make 80 meatballs from each pound of meat.\n2. He uses 2 tablespoons of seasoning for every pound of meat.\n3. Calculate the total amount of seasoning needed: 80 meatballs × 2 tablespoons/meal = 160 tablespoons.\n4. Convert tablespoons to pounds (1 tablespoon = 0.000220462 pounds).\n5. Calculate the total seasoning needed: 160 tablespoons × 0.000220462 pounds/tablespoon = 0.03527392 pounds.\n6. Convert pounds to ounces (1 pound = 16 ounces): 0.03527392 × 16 = 0.564382 ounces.\n\nAnswer: 0.56",
+        "finish_reason": "eos",
+        "tokens": 178,
+        "metrics": {
+          "parsed_prediction": "0.56",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

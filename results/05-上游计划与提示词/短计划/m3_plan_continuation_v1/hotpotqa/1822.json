@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 1822,
+  "record_id": "hotpotqa_bridge:validation:5a87c7dc5542996e4f30891b",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "125 lb (57 kg)",
+        "finish_reason": "eos",
+        "tokens": 9,
+        "metrics": {
+          "parsed_prediction": "125 lb 57 kg",
+          "exact_match": 1.0,
+          "f1": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "70 kg to 78 kg",
+        "finish_reason": "eos",
+        "tokens": 8,
+        "metrics": {
+          "parsed_prediction": "70 kg to 78 kg",
+          "exact_match": 0.0,
+          "f1": 0.22222222222222224
+        }
+      }
+    }
+  }
+}

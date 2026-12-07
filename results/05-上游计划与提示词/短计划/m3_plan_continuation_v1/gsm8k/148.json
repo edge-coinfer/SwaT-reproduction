@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 148,
+  "record_id": "gsm8k:test:00148",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Brittany's mom gave the cashier $8 in change. The total cost of the tickets is $12 for an adult and $10 for a child, totaling $22. The change she received is $8, so the total amount she paid is $22 + $8 = $30. Therefore, the answer is 30.",
+        "finish_reason": "eos",
+        "tokens": 74,
+        "metrics": {
+          "parsed_prediction": "30",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Brittany's mom gave the cashier $8 in change. The cost of admission is $12 for adults and $10 for children. Brittany's mom gave $1 child ticket and $1 adult ticket, so the total cost is $10 + $12 = $22. The change received is $8, so the total amount given to the cashier is $22 + $8 = $30. Therefore, the answer is 30.",
+        "finish_reason": "eos",
+        "tokens": 97,
+        "metrics": {
+          "parsed_prediction": "30",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

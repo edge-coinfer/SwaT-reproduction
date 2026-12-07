@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 5587,
+  "record_id": "hotpotqa_bridge:validation:5a72a6d855429901807daf27",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Frederick \"Fred\" Vinson",
+        "finish_reason": "eos",
+        "tokens": 8,
+        "metrics": {
+          "parsed_prediction": "frederick fred vinson",
+          "exact_match": 0.0,
+          "f1": 0.6666666666666666
+        }
+      },
+      "plan": {
+        "prediction": "Frederick \"Fred\" Vinson",
+        "finish_reason": "eos",
+        "tokens": 8,
+        "metrics": {
+          "parsed_prediction": "frederick fred vinson",
+          "exact_match": 0.0,
+          "f1": 0.6666666666666666
+        }
+      }
+    }
+  }
+}

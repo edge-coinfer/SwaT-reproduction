@@ -1,0 +1,122 @@
+{
+  "task_id": "HumanEval/32",
+  "manifest": "ed5f43e8ce76b307c19eab9e205781dcc4e6222d5f5ed835114cd4d4305e1760",
+  "source_ids_digest": "4a8e91f802bfe79ebc9d868d0bd706a9c81cde3fa46213a60058e80a172b0525",
+  "groups": {
+    "prefill_prefill_trained": {
+      "answer_ids": [
+        262,
+        2629,
+        284,
+        220,
+        15,
+        198,
+        262,
+        369,
+        600,
+        11,
+        17593,
+        304,
+        13252,
+        53322,
+        982,
+        286,
+        2629,
+        1421,
+        17593,
+        353,
+        6888,
+        25290,
+        2075,
+        11,
+        600,
+        340,
+        262,
+        470,
+        2629,
+        198
+      ],
+      "prediction": "    sum = 0\n    for i, coeff in enumerate(xs):\n        sum += coeff * math.pow(x, i)\n    return sum\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 51494912,
+      "transferred_tokens": 449,
+      "execution": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "NameError"
+      }
+    },
+    "decode_prefill_trained": {
+      "answer_ids": [
+        262,
+        470,
+        2629,
+        2561,
+        48638,
+        353,
+        6888,
+        25290,
+        2075,
+        11,
+        600,
+        8,
+        369,
+        600,
+        11,
+        17593,
+        304,
+        13252,
+        53322,
+        7252,
+        369,
+        600,
+        11,
+        17593,
+        304,
+        13252,
+        53322,
+        1171
+      ],
+      "prediction": "    return sum([coeff * math.pow(x, i) for i, coeff in enumerate(xs)] for i, coeff in enumerate(xs))\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 127762432,
+      "transferred_tokens": 1114,
+      "execution": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "NameError"
+      }
+    },
+    "decode_decode_trained": {
+      "answer_ids": [
+        262,
+        470,
+        2629,
+        2561,
+        10374,
+        25290,
+        2075,
+        11,
+        600,
+        8,
+        369,
+        600,
+        11,
+        17593,
+        304,
+        13252,
+        53322,
+        27144
+      ],
+      "prediction": "    return sum([math.pow(x, i) for i, coeff in enumerate(xs)])\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 127762432,
+      "transferred_tokens": 1114,
+      "execution": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "NameError"
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1130,
+  "record_id": "gsm8k:test:01130",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Calculate the total weight of crayons:  \n   200 crayons × 1 ounce = 200 ounces.\n\n2. Convert ounces to pounds:  \n   200 ounces ÷ 16 = 12.5 pounds.\n\n3. Calculate the total weight of boxes:  \n   16 ounces ÷ 16 = 1 pound.\n\n4. Add the weights:  \n   12.5 pounds + 1 pound = 13.5 pounds.\n\n5. Convert pounds to pounds (no change):  \n   13.5 pounds.\n\nAnswer: 13.5",
+        "finish_reason": "eos",
+        "tokens": 133,
+        "metrics": {
+          "parsed_prediction": "13.5",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. **Calculate the total weight of crayons**:\n   - Each crayon weighs 1 ounce.\n   - There are 200 crayons.\n   - Total weight = 200 crayons × 1 ounce = 200 ounces.\n\n2. **Convert ounces to pounds**:\n   - 1 pound = 16 ounces.\n   - Total weight in pounds = 200 ounces ÷ 16 ounces/lb = 12.5 pounds.\n\n3. **Calculate the total weight of boxes**:\n   - Each box weighs 8 ounces.\n   - There are 16 ounces to a pound.\n   - Total weight in pounds = 12.5 pounds × 16 ounces/lb = 200 ounces.\n\n4. **Convert pounds to pounds**:\n   - 1 pound = 16 ounces.\n   - Total weight in pounds = 200 ounces ÷ 16 ounces/lb = 12.5 pounds.\n\n5. **Add the weight of crayons and boxes**:\n   - Crayons: 200 ounces.\n   - Boxes: 200 ounces.\n   - Total weight = 200 + 200 = 400 ounces.\n\n6. **Convert ounces to pounds**:\n   - 400 ounces ÷ 16 ounces/lb = 25 pounds.\n\n7. **Answer**:\n   - The total weight is 25 pounds.",
+        "finish_reason": "eos",
+        "tokens": 313,
+        "metrics": {
+          "parsed_prediction": "25",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

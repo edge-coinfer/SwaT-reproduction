@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 166,
+  "record_id": "gsm8k:test:00166",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "15 / 3 = 5",
+        "finish_reason": "eos",
+        "tokens": 8,
+        "metrics": {
+          "parsed_prediction": "5",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "To determine how many times Sandra has to babysit her neighbor, we start by noting that she needs 3 eggs for each Spanish flan. She is tasked to make 15 Spanish flans, so the total number of eggs required is:\n\n$$\n15 \\text{ flans} \\times 3 \\text{ eggs/flan} = 45 \\text{ eggs}\n$$\n\nSince she gets 9 eggs every time she babysits her neighbor, the number of times she needs to babysit is:\n\n$$\n\\frac{45 \\text{ eggs}}{9 \\text{ eggs/basket}} = 5 \\text{ baskets}\n$$\n\nTherefore, Sandra has to babysit her neighbor **5 times**. \n\nAnswer: 5",
+        "finish_reason": "eos",
+        "tokens": 157,
+        "metrics": {
+          "parsed_prediction": "5",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

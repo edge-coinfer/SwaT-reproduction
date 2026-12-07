@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1052,
+  "record_id": "gsm8k:test:01052",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Start with 120 people on the train.\n2. At the first stop, 20 more people board: 120 + 20 = 140.\n3. At the second stop, 50 people descend and 50 board: 140 - 50 = 90, then +50 = 140.\n4. At the third stop, 80 people descend: 140 - 80 = 60.\n5. The final stop has 60 people on the train.\n\nAnswer: 60",
+        "finish_reason": "eos",
+        "tokens": 127,
+        "metrics": {
+          "parsed_prediction": "60",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Start with 120 people on the train.\n2. At the first stop, 20 more people board: 120 + 20 = 140.\n3. At the second stop, 50 people descend and 50 board: 140 - 50 = 90, then +50 = 140.\n4. At the third stop, 80 people descend: 140 - 80 = 60.\n5. The total number of people on the train at the final stop is 60.\n\nAnswer: 60",
+        "finish_reason": "eos",
+        "tokens": 132,
+        "metrics": {
+          "parsed_prediction": "60",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

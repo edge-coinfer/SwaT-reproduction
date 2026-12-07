@@ -1,0 +1,16 @@
+{
+  "id": "2022-II-9",
+  "index": 29,
+  "year": 2022,
+  "gold": 244,
+  "signature": "86193d06af4da7b85fb71f5c077580cf4ca88bc1448b3c2b4abc4fadc289d4e3",
+  "prompt_tokens": 293,
+  "prediction": "The number of bounded regions into which the figure divides the plane when $ m = 7 $ and $ n = 5 $ is:\n\n#### 8\n\nThe figure shows that there are 8 regions when $ m = 3 $ and $ n = 2 $.",
+  "tokens": 55,
+  "finish_reason": "eos",
+  "score": {
+    "extracted": null,
+    "correct": false,
+    "strict_format": false
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 1339,
+  "record_id": "hotpotqa_bridge:validation:5abda4dd55429965af743d95",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "2012 Summer Olympics",
+        "finish_reason": "eos",
+        "tokens": 6,
+        "metrics": {
+          "parsed_prediction": "2012 summer olympics",
+          "exact_match": 1.0,
+          "f1": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "London 2012",
+        "finish_reason": "eos",
+        "tokens": 6,
+        "metrics": {
+          "parsed_prediction": "london 2012",
+          "exact_match": 0.0,
+          "f1": 0.4
+        }
+      }
+    }
+  }
+}

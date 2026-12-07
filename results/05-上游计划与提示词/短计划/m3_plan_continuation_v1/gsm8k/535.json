@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 535,
+  "record_id": "gsm8k:test:00535",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Nick has 10 candies.",
+        "finish_reason": "eos",
+        "tokens": 7,
+        "metrics": {
+          "parsed_prediction": "10",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Nick had twice as many candies as George. George ate 5 candies, leaving him with 3. So, George had 3 + 5 = 8 candies. Since Nick had twice as many as George, Nick had 2 * 8 = 16 candies. \n\nAnswer: 16",
+        "finish_reason": "eos",
+        "tokens": 63,
+        "metrics": {
+          "parsed_prediction": "16",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 80,
+  "record_id": "gsm8k:test:00080",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The total amount of water is 24 liters. Each girl got 1/6 of the water, so 24 divided by 6 is 4 liters per girl. Then, a boy got 6 liters. The total amount of water is 4 + 6 = 10 liters. The amount of water left is 24 - 10 = 14 liters.",
+        "finish_reason": "eos",
+        "tokens": 82,
+        "metrics": {
+          "parsed_prediction": "14",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The total amount of water is 24 liters. Each girl got 1/6 of the water, so the total water each girl got is 24 / 6 = 4 liters. Then, a boy got 6 liters. The total water used is 4 + 6 = 10 liters. The remaining water is 24 - 10 = 14 liters. \n\nAnswer: 14",
+        "finish_reason": "eos",
+        "tokens": 89,
+        "metrics": {
+          "parsed_prediction": "14",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

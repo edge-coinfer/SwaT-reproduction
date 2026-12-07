@@ -1,0 +1,119 @@
+{
+  "task_id": "HumanEval/159",
+  "manifest": "ed5f43e8ce76b307c19eab9e205781dcc4e6222d5f5ed835114cd4d4305e1760",
+  "source_ids_digest": "8cb14223249bfe880d3ed25b5d9f06c103106f8cb0a9f5729ddecda645666510",
+  "groups": {
+    "prefill_prefill_trained": {
+      "answer_ids": [
+        262,
+        421,
+        1184,
+        861,
+        220,
+        15,
+        510,
+        286,
+        470,
+        320,
+        4082,
+        488,
+        1184,
+        11,
+        9664,
+        481,
+        1184,
+        340,
+        262,
+        770,
+        510,
+        286,
+        470,
+        320,
+        4082,
+        11,
+        9664,
+        340
+      ],
+      "prediction": "    if need > 0:\n        return (number + need, remaining - need)\n    else:\n        return (number, remaining)\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 54820864,
+      "transferred_tokens": 478,
+      "execution": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "decode_prefill_trained": {
+      "answer_ids": [
+        262,
+        2790,
+        284,
+        1372,
+        488,
+        1184,
+        198,
+        262,
+        421,
+        9664,
+        2604,
+        1184,
+        510,
+        286,
+        2790,
+        284,
+        1372,
+        488,
+        1184,
+        198,
+        286,
+        470,
+        2790,
+        11,
+        9664,
+        481,
+        1184,
+        198,
+        262,
+        770,
+        510,
+        286,
+        470,
+        2790,
+        11,
+        9664,
+        198
+      ],
+      "prediction": "    total = number + need\n    if remaining >= need:\n        total = number + need\n        return total, remaining - need\n    else:\n        return total, remaining\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 124551168,
+      "transferred_tokens": 1086,
+      "execution": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "decode_decode_trained": {
+      "answer_ids": [
+        262,
+        470,
+        1372,
+        488,
+        1184,
+        481,
+        9664,
+        198
+      ],
+      "prediction": "    return number + need - remaining\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 124551168,
+      "transferred_tokens": 1086,
+      "execution": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    }
+  }
+}

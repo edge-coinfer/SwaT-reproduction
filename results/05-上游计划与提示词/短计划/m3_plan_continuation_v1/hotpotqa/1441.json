@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 1441,
+  "record_id": "hotpotqa_bridge:validation:5a79257b55429974737f79a7",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Third Army",
+        "finish_reason": "eos",
+        "tokens": 2,
+        "metrics": {
+          "parsed_prediction": "third army",
+          "exact_match": 1.0,
+          "f1": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Third Army",
+        "finish_reason": "eos",
+        "tokens": 2,
+        "metrics": {
+          "parsed_prediction": "third army",
+          "exact_match": 1.0,
+          "f1": 1.0
+        }
+      }
+    }
+  }
+}

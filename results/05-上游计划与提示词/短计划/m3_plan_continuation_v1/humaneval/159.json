@@ -1,0 +1,166 @@
+{
+  "dataset": "humaneval",
+  "index": 159,
+  "record_id": "humaneval:test:HumanEval/159",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "empty": {
+      "empty": {
+        "prediction": "    return [number + need, remaining - need]\n",
+        "answer_ids": [
+          262,
+          470,
+          508,
+          4082,
+          488,
+          1184,
+          11,
+          9664,
+          481,
+          1184,
+          921
+        ],
+        "tokens": 11,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "plan": {
+        "prediction": "    total = number + need\n    return [total, remaining]\n",
+        "answer_ids": [
+          262,
+          2790,
+          284,
+          1372,
+          488,
+          1184,
+          198,
+          262,
+          470,
+          508,
+          5035,
+          11,
+          9664,
+          921
+        ],
+        "tokens": 14,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    "plan": {
+      "empty": {
+        "prediction": "    return (number + need, remaining - need)\n",
+        "answer_ids": [
+          262,
+          470,
+          320,
+          4082,
+          488,
+          1184,
+          11,
+          9664,
+          481,
+          1184,
+          340
+        ],
+        "tokens": 11,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "plan": {
+        "prediction": "    total = number + need\n    if total > remaining:\n        return (total, remaining)\n    else:\n        return (total, remaining)\n",
+        "answer_ids": [
+          262,
+          2790,
+          284,
+          1372,
+          488,
+          1184,
+          198,
+          262,
+          421,
+          2790,
+          861,
+          9664,
+          510,
+          286,
+          470,
+          320,
+          5035,
+          11,
+          9664,
+          340,
+          262,
+          770,
+          510,
+          286,
+          470,
+          320,
+          5035,
+          11,
+          9664,
+          340
+        ],
+        "tokens": 30,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    "original": {
+      "empty": {
+        "prediction": "if need <= 1000:\n        return [number + need, remaining]\n    else:\n        return [number + need, remaining]",
+        "finish_reason": "eos",
+        "tokens": 31,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "IndentationError"
+        }
+      },
+      "plan": {
+        "prediction": "def eat(number, need, remaining):\n    if number >= need:\n        return (number - need, remaining - need)\n    else:\n        return (number, remaining - need)\n    return (number, remaining - need)",
+        "finish_reason": "eos",
+        "tokens": 46,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    }
+  }
+}

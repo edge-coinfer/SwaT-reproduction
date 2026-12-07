@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1187,
+  "record_id": "gsm8k:test:01187",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Jay can build 20 snowballs in an hour, but 2 melt every 15 minutes. Let's calculate the time it will take for him to have 60 snowballs.\n\n1. Jay can build 20 snowballs in 1 hour (60 minutes).\n2. He can build 20 snowballs in 60 minutes.\n3. He can build 2 snowballs every 15 minutes.\n4. To build 60 snowballs, he needs 60 / 2 = 30 sets of 2 snowballs.\n5. Each set takes 15 minutes, so 30 sets take 30 * 15 = 450 minutes.\n6. Convert 450 minutes to hours: 450 / 60 = 7.5 hours.\n\nJay will take 7.5 hours to have 60 snowballs.",
+        "finish_reason": "eos",
+        "tokens": 191,
+        "metrics": {
+          "parsed_prediction": "60",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Jay can build 20 snowballs in an hour, but 2 melt every 15 minutes. Let's calculate the time it takes for him to have 60 snowballs.\n\n1. Jay can build 20 snowballs in 1 hour.\n2. He can build 20 snowballs in 1 hour, but 2 melt every 15 minutes.\n3. So, in 1 hour, he can build 20 snowballs, but 2 melt every 15 minutes.\n4. Therefore, in 1 hour, he can build 20 snowballs, but 2 melt every 15 minutes.\n5. So, in 1 hour, he can build 20 snowballs, but 2 melt every 15 minutes.\n6. Therefore, in 1 hour, he can build 20 snowballs, but 2 melt every 15 minutes.\n7. So, in 1 hour, he can build 20 snowballs, but 2 melt every 15 minutes.\n8. Therefore, in 1 hour, he can build 20 snowballs, but 2 melt every 15 minutes.\n9. So, in 1 hour, he can build 20 snowballs, but 2 melt every 15 minutes.\n10. Therefore, in 1 hour, he can build 20 snowballs, but 2 melt every 15 minutes.\n11. So, in 1 hour, he can build 20 snowballs, but 2 melt every 15 minutes.\n12. Therefore, in 1 hour, he can build 20 snowballs, but 2 melt every 15 minutes.\n13. So, in 1 hour, he can build 20 snowballs, but 2 melt every 15 minutes.\n14. Therefore, in 1 hour, he can build 20 snowballs, but 2 melt every 15 minutes.\n15. So, in 1 hour, he can build 20 snowballs, but 2 melt every 15 minutes.\n16. Therefore, in 1 hour, he can build 20 snowballs, but 2 melt every 15 minutes.\n17. So, in 1 hour, he can build 20 snowballs, but 2 melt every 15 minutes.\n18. Therefore,",
+        "finish_reason": "cutoff",
+        "tokens": 512,
+        "metrics": {
+          "parsed_prediction": "18",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "prediction": "The zookeeper wishes to feed the animals in a specific pattern: each time he feeds a single animal, the next one must be a different gender. If he starts by feeding the male giraffe, the pattern is:\n\n1. Male giraffe  \n2. Female giraffe  \n3. Male giraffe  \n4. Female giraffe  \n\nThere are 2 ways to feed the animals.",
+  "tokens": 78,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 144,
+  "index": 154,
+  "id": "MATH/train/prealgebra/837",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

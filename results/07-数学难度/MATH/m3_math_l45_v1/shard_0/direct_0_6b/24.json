@@ -1,0 +1,11 @@
+{
+  "prediction": "Let the number be $ x $. According to the problem, when $ x $ is divided by 3, the result is 50 more than when the number had been divided by 4. This gives us the equation:\n\n$$\n\\frac{x}{3} = \\frac{x}{4} + 50\n$$\n\nMultiply both sides by 12 to eliminate denominators:\n\n$$\n4x = 3x + 600\n$$\n\nSubtract $ 3x $ from both sides:\n\n$$\nx = 600\n$$\n\nThe number is:\n\n#### 600",
+  "finish_reason": "eos",
+  "tokens": 127,
+  "extracted": 600,
+  "correct": true,
+  "gold": 600,
+  "index": 24,
+  "id": "MATH/train/prealgebra/826",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 617,
+  "record_id": "gsm8k:test:00617",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Prince sells 15kg of meat every hour he works, and he works 10 hours a day. So, in one day, he sells 15kg/hour * 10 hours = 150kg of meat. Bill's bull weighs 750kg, so it will take 750kg / 150kg/hour = 5 days.",
+        "finish_reason": "eos",
+        "tokens": 83,
+        "metrics": {
+          "parsed_prediction": "5",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Prince sells 15kg of meat every hour he works, and he works 10 hours a day. His friend Bill gives him a bull that weighs 750kg. \n\n1. Calculate the daily meat sales:  \n   $ 15 \\, \\text{kg/hour} \\times 10 \\, \\text{hours/day} = 150 \\, \\text{kg/day} $\n\n2. Calculate the total meat sales over 7 days:  \n   $ 150 \\, \\text{kg/day} \\times 7 \\, \\text{days} = 1050 \\, \\text{kg} $\n\n3. Divide the total meat by the weight of the bull to find the number of days:  \n   $ 1050 \\, \\text{kg} \\div 750 \\, \\text{kg/bull} = 1.4 \\, \\text{days} $\n\n4. Since the answer must be an integer, round up to the nearest whole number:  \n   $ 2 \\, \\text{days} $\n\nAnswer: 2",
+        "finish_reason": "eos",
+        "tokens": 238,
+        "metrics": {
+          "parsed_prediction": "2",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

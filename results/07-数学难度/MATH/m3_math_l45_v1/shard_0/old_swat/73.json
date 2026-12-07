@@ -1,0 +1,12 @@
+{
+  "prediction": "The equation $x^2 + ax = -14$ has only integer solutions for $x$. If $a$ is a positive integer, the greatest possible value of $a$ is 14.",
+  "tokens": 43,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 15,
+  "index": 73,
+  "id": "MATH/train/algebra/1649",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

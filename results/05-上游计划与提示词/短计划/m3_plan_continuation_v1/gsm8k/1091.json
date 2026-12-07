@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1091,
+  "record_id": "gsm8k:test:01091",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The orchard sold 2000 apples at $5 per bag. Each bag contains 10 apples, so the number of bags sold is 2000 / 10 = 200. The total earnings are 200 * $5 = $1000.",
+        "finish_reason": "eos",
+        "tokens": 64,
+        "metrics": {
+          "parsed_prediction": "1000",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The orchard sold 2000 apples in total. Each apple is sold in a bag of 10, so the number of bags sold is $ \\frac{2000}{10} = 200 $ bags. The orchard earned $5 per bag, so the total earnings are $ 200 \\times 5 = 1000 $.\n\nThe answer is 1000.",
+        "finish_reason": "eos",
+        "tokens": 92,
+        "metrics": {
+          "parsed_prediction": "1000",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

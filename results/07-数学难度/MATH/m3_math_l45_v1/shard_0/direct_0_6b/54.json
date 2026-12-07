@@ -1,0 +1,11 @@
+{
+  "prediction": "First, calculate the volume of the basement:\n\n$$\n\\text{Volume} = \\text{length} \\times \\text{width} \\times \\text{depth} = 24 \\, \\text{ft} \\times 32 \\, \\text{ft} \\times 18 \\, \\text{in}\n$$\n\nConvert the depth from inches to feet:\n\n$$\n18 \\, \\text{in} = \\frac{18}{12} = 1.5 \\, \\text{ft}\n$$\n\nNow calculate the volume:\n\n$$\n\\text{Volume} = 24 \\times 32 \\times 1.5 = 1152 \\, \\text{ft}^3\n$$\n\nNext, convert the volume from cubic feet to gallons:\n\n$$\n1 \\, \\text{ft}^3 = 7.5 \\, \\text{gallons}\n$$\n\n$$\n\\text{Volume in gallons} = 1152 \\times 7.5 = 8640 \\, \\text{gallons}\n$$\n\nEach pump pumps 8 gallons per minute:\n\n$$\n\\text{Time to pump all water} = \\frac{8640 \\, \\text{gallons}}{3 \\times 8 \\, \\text{gallons/min}} = \\frac{8640}{24} = 360 \\, \\text{minutes}\n$$\n\n#### 360",
+  "finish_reason": "eos",
+  "tokens": 322,
+  "extracted": 360,
+  "correct": true,
+  "gold": 360,
+  "index": 54,
+  "id": "MATH/train/prealgebra/470",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

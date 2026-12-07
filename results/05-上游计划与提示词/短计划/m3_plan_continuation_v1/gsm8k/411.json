@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 411,
+  "record_id": "gsm8k:test:00411",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "# Calculate total cost\npackage1 = 400\npackage2 = package1 * 2\npackage3 = package2 * 0.2\npackage4 = package3 + 150\n\n# Add all packages\ntotal = package1 + package2 + package3 + package4\n\n# Output the result\nprint(total)",
+        "finish_reason": "eos",
+        "tokens": 71,
+        "metrics": {
+          "parsed_prediction": "4",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Calculate the cost of the first package: $400\n2. Calculate the cost of the second package: $400 * 2 = $800\n3. Add the cost of the first and second packages: $400 + $800 = $1200\n4. Add the cost of the finale firework: $1200 + $150 = $1350\n5. Apply the 20% discount: $1350 * 0.2 = $270\n6. Subtract the discount from the total: $1350 - $270 = $1080\n\nAnswer: 1080",
+        "finish_reason": "eos",
+        "tokens": 153,
+        "metrics": {
+          "parsed_prediction": "1080",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

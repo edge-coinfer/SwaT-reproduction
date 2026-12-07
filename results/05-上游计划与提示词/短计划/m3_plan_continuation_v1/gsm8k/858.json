@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 858,
+  "record_id": "gsm8k:test:00858",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "# Calculate the number of people infected after 3 days\n# Each day, each infected person infects 6 others\n# Start with 10 infected people\n# After 1 day: 10 * 6 = 60 infected\n# After 2 days: 60 * 6 = 360 infected\n# After 3 days: 360 * 6 = 2160 infected\n\n# Final answer\nfinal_answer = 2160\n# Output the answer\nprint(final_answer)",
+        "finish_reason": "eos",
+        "tokens": 114,
+        "metrics": {
+          "parsed_prediction": "2160",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "After three days, the total number of people infected is 10 + 6*3 = 23.",
+        "finish_reason": "eos",
+        "tokens": 24,
+        "metrics": {
+          "parsed_prediction": "23",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

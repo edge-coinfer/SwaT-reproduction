@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 491,
+  "record_id": "gsm8k:test:00491",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "24 * 64 = 1536\n1536 - 2 * 24 = 1536 - 48 = 1488\n1488 - 2 = 1486\n\nAnswer: 1486",
+        "finish_reason": "eos",
+        "tokens": 62,
+        "metrics": {
+          "parsed_prediction": "1486",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The number of eggs Jaime won't be able to place on the tray is 24.",
+        "finish_reason": "eos",
+        "tokens": 19,
+        "metrics": {
+          "parsed_prediction": "24",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

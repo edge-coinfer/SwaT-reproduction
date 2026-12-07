@@ -1,0 +1,11 @@
+{
+  "prediction": "Let the three numbers be $ a $, $ b $, and $ c $. We are given that:\n\n- $ a + b = 29 $\n- $ a + c = 46 $\n- $ b + c = 53 $\n\nWe can solve this system of equations to find the values of $ a $, $ b $, and $ c $, and then sum them up.\n\nAdding all three equations:\n\n$$\n(a + b) + (a + c) + (b + c) = 29 + 46 + 53\n$$\n\n$$\n2a + 2b + 2c = 128\n$$\n\n$$\n2(a + b + c) = 128\n$$\n\n$$\na + b + c = 64\n$$\n\nThus, the sum of all three numbers is:\n\n#### 64",
+  "finish_reason": "eos",
+  "tokens": 186,
+  "extracted": 64,
+  "correct": true,
+  "gold": 64,
+  "index": 55,
+  "id": "MATH/train/algebra/1275",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

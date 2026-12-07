@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 128,
+  "record_id": "gsm8k:test:00128",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "# Given:\n# Each pepper costs 15$\n# A watermelon costs 3 times what each pepper costs: 3 * 15 = 45$\n# An orange costs 5 less than a watermelon: 45 - 5 = 40$\n# Dillon buys 4 watermelons, 20 peppers, and 10 oranges\n\n# Calculate total cost:\n# Watermelons: 4 * 45 = 180\n# Peppers: 20 * 15 = 300\n# Oranges: 10 * 40 = 400\n# Total: 180 + 300 + 400 = 980\n\n# Final answer:\n980",
+        "finish_reason": "eos",
+        "tokens": 164,
+        "metrics": {
+          "parsed_prediction": "980",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Let the cost of each pepper be $15.\n2. The cost of a watermelon is 3 times the cost of a pepper: $3 × $15 = $45.\n3. The cost of an orange is 5 less than a watermelon: $45 - $5 = $40.\n4. The total cost for 4 watermelons, 20 peppers, and 10 oranges is:\n   - 4 × $45 = $180\n   - 20 × $15 = $300\n   - 10 × $40 = $400\n   - Total = $180 + $300 + $400 = $980\n\nAnswer: 980",
+        "finish_reason": "eos",
+        "tokens": 167,
+        "metrics": {
+          "parsed_prediction": "980",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

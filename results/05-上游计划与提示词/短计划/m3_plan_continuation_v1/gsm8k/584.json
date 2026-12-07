@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 584,
+  "record_id": "gsm8k:test:00584",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "# Calculate the cost of 2 boxes of contacts\ncost_per_box = 100.00\ndiscount = 0.10\ntotal_cost = cost_per_box * 2 * discount\n\n# Calculate the cost per pair of contacts\ncost_per_pair = total_cost / 2\n\n# Output the result\nprint(cost_per_pair)  # Output: 25.0",
+        "finish_reason": "eos",
+        "tokens": 81,
+        "metrics": {
+          "parsed_prediction": "25.0",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Each box contains 90 single use contacts and lasts Pete 45 days.\n2. Each box is $100.00 and currently 10% off.\n3. If he buys 2 boxes, the total cost is $100.00 * 2 = $200.00.\n4. The cost per pair of contacts is $200.00 / 2 = $100.00.\n5. However, the 10% off applies to the total cost, so the actual cost per pair is $100.00 - (10% of $100.00) = $90.00.\n6. Therefore, each pair of contacts will cost $90.00.\n\nAnswer: 90",
+        "finish_reason": "eos",
+        "tokens": 173,
+        "metrics": {
+          "parsed_prediction": "90",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "prediction": "95 squared is 9025.  \n#### 9025",
+  "finish_reason": "eos",
+  "tokens": 17,
+  "extracted": 9025,
+  "correct": true,
+  "gold": 9025,
+  "index": 115,
+  "id": "MATH/train/algebra/593",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

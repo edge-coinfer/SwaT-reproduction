@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 632,
+  "record_id": "gsm8k:test:00632",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Max bought 16 snowflake stamps. He bought 3 more truck stamps than snowflake stamps, so he bought 16 + 3 = 19 truck stamps. He bought 9 fewer rose stamps than truck stamps, so he bought 19 - 9 = 10 rose stamps. Total stamps = 16 + 19 + 10 = 45.",
+        "finish_reason": "eos",
+        "tokens": 83,
+        "metrics": {
+          "parsed_prediction": "45",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Max bought 16 snowflake stamps.  \nHe bought 3 more truck stamps than snowflake stamps, so he bought 16 + 3 = 19 truck stamps.  \nHe bought 9 fewer rose stamps than truck stamps, so he bought 19 - 9 = 10 rose stamps.  \n\nTotal stamps = 16 + 19 + 10 = 45.  \n\nAnswer: 45",
+        "finish_reason": "eos",
+        "tokens": 92,
+        "metrics": {
+          "parsed_prediction": "45",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

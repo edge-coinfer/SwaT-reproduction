@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1118,
+  "record_id": "gsm8k:test:01118",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The total number of female fishes is 7 + 3 + 5 = 15. The total number of male fishes is 4 + 3 + 2 = 9. The difference is 15 - 9 = 6. \n\nAnswer: 6",
+        "finish_reason": "eos",
+        "tokens": 57,
+        "metrics": {
+          "parsed_prediction": "6",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Start with the initial number of fish in the pond:  \n   - Male guppies: 4  \n   - Female guppies: 7  \n   - Male goldfishes: 3  \n   - Female goldfishes: 5  \n\n2. Add the fish Tate bought:  \n   - Male guppies: 2  \n   - Female guppies: 1  \n   - Male goldfishes: 2  \n   - Female goldfishes: 3  \n\n3. Calculate the total number of fish:  \n   - Male guppies: 4 + 2 = 6  \n   - Female guppies: 7 + 1 = 8  \n   - Male goldfishes: 3 + 2 = 5  \n   - Female goldfishes: 5 + 3 = 8  \n\n4. Calculate the difference between female and male fishes:  \n   - Female: 8  \n   - Male: 6  \n   - Difference: 8 - 6 = 2  \n\nAnswer: 2",
+        "finish_reason": "eos",
+        "tokens": 214,
+        "metrics": {
+          "parsed_prediction": "2",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

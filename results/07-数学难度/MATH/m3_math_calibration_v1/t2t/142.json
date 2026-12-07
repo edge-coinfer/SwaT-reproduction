@@ -1,0 +1,16 @@
+{
+  "prediction": "#### 12\n\n#### 12",
+  "tokens": 9,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nIf $3x-5=10x+9$, what is $4(x+7)$?\n</TASK>\n\n<ANALYSIS>\nTo solve this problem, first solve the equation $3x - 5 = 10x + 9$ for $x$. Once you have the value of $x$, substitute it into the expression $4(x + 7)$ to find the result. A useful consistency check is to verify that the value of $x$ satisfies the original equation after substitution. This ensures that the solution is correct before proceeding to evaluate the expression.",
+    "tokens": 122,
+    "finish_reason": "eos"
+  },
+  "extracted": 12,
+  "correct": false,
+  "gold": 20,
+  "index": 142,
+  "id": "MATH/train/prealgebra/278",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

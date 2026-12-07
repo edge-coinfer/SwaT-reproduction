@@ -1,0 +1,11 @@
+{
+  "prediction": "We are given the equations:\n\n1. $ ab + bc + cd + da = 30 $\n2. $ b + d = 5 $\n\nWe are to find $ a + c $.\n\nLet's simplify the first equation:\n\n$$\nab + bc + cd + da = 30\n$$\n\nFactor terms:\n\n$$\nb(a + c) + d(a + c) = 30\n$$\n\n$$\n(a + c)(b + d) = 30\n$$\n\nWe are given that $ b + d = 5 $, so:\n\n$$\n(a + c)(5) = 30\n$$\n\n$$\na + c = \\frac{30}{5} = 6\n$$\n\n#### 6",
+  "finish_reason": "eos",
+  "tokens": 157,
+  "extracted": 6,
+  "correct": true,
+  "gold": 6,
+  "index": 21,
+  "id": "MATH/train/algebra/1067",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

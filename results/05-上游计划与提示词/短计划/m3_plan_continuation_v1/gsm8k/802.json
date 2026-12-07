@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 802,
+  "record_id": "gsm8k:test:00802",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Let's calculate the total number of stuffed animals Bubbles has:\n\n- Puppies: 3\n- Koalas: 5\n- Zebras: 2\n- Frogs: 4\n\nTotal = 3 + 5 + 2 + 4 = 14\n\nShe wants to buy enough stuffed goats such that the percentage of stuffed goats is 30% of all of her stuffed animals.\n\nLet x be the number of stuffed goats she should buy.\n\nThe equation is:\n\n(30/100) * 14 = x\n\nx = 4.2\n\nSince she can't buy a fraction of a stuffed goat, she should buy 5 stuffed goats.\n\nAnswer: 5",
+        "finish_reason": "eos",
+        "tokens": 148,
+        "metrics": {
+          "parsed_prediction": "5",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Calculate the total number of stuffed animals:\n   - Puppies: 3\n   - Koalas: 5\n   - Zebras: 2\n   - Frogs: 4\n   - Total: 3 + 5 + 2 + 4 = 14\n\n2. Calculate the percentage of stuffed goats:\n   - Percentage = (Number of stuffed goats / Total number of stuffed animals) * 100\n   - Number of stuffed goats: 3\n   - Percentage = (3 / 14) * 100 ≈ 21.43%\n\n3. To find the number of stuffed goats needed to reach 30%:\n   - 30% of 14 = 4.2\n   - Since the number of stuffed goats must be an integer, round up to 5.\n\nAnswer: 5",
+        "finish_reason": "eos",
+        "tokens": 185,
+        "metrics": {
+          "parsed_prediction": "5",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

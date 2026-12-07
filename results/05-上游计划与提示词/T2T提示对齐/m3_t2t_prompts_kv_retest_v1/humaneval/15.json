@@ -1,0 +1,97 @@
+{
+  "task_id": "HumanEval/15",
+  "manifest": "ed5f43e8ce76b307c19eab9e205781dcc4e6222d5f5ed835114cd4d4305e1760",
+  "source_ids_digest": "0edab3f5f54abe7aa9128b9a6b70a7a226c60e5a0e0aa5140a027c54be956c21",
+  "groups": {
+    "prefill_prefill_trained": {
+      "answer_ids": [
+        262,
+        470,
+        42863,
+        5987,
+        4199,
+        1956,
+        8,
+        369,
+        600,
+        304,
+        2088,
+        1445,
+        488,
+        220,
+        16,
+        1171
+      ],
+      "prediction": "    return ''.join(str(i) for i in range(n + 1))\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 29360128,
+      "transferred_tokens": 256,
+      "execution": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "decode_prefill_trained": {
+      "answer_ids": [
+        262,
+        470,
+        42863,
+        5987,
+        4199,
+        1956,
+        8,
+        369,
+        600,
+        304,
+        2088,
+        7,
+        15,
+        11,
+        308,
+        488,
+        220,
+        16,
+        1171
+      ],
+      "prediction": "    return ''.join(str(i) for i in range(0, n + 1))\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 61243392,
+      "transferred_tokens": 534,
+      "execution": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "decode_decode_trained": {
+      "answer_ids": [
+        262,
+        470,
+        42863,
+        5987,
+        4199,
+        1956,
+        8,
+        369,
+        600,
+        304,
+        2088,
+        1445,
+        488,
+        220,
+        16,
+        1171
+      ],
+      "prediction": "    return ''.join(str(i) for i in range(n + 1))\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 61243392,
+      "transferred_tokens": 534,
+      "execution": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    }
+  }
+}

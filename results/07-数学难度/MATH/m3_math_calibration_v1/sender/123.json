@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nEvaluate $\\left\\lceil\\sqrt{140}\\right\\rceil$.\n</TASK>\n\n<ANALYSIS>\nTo evaluate $\\left\\lceil\\sqrt{140}\\right\\rceil$, first find the square root of 140. Since 12^2 = 144 and 11^2 = 121, the square root of 140 lies between 11 and 12. The ceiling function rounds up to the nearest integer, so the result is 12. A useful consistency check is to verify that 11^2 = 121 and 12^2 = 144, confirming that $\\sqrt{140}$ is between 11 and 12.",
+  "finish_reason": "eos",
+  "tokens": 166,
+  "index": 123,
+  "id": "MATH/train/algebra/114",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

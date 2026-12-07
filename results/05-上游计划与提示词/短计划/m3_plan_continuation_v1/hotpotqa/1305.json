@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 1305,
+  "record_id": "hotpotqa_bridge:validation:5a7a36e65542990198eaf0ea",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "3 May 1958",
+        "finish_reason": "eos",
+        "tokens": 7,
+        "metrics": {
+          "parsed_prediction": "3 may 1958",
+          "exact_match": 1.0,
+          "f1": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "3 May 1958",
+        "finish_reason": "eos",
+        "tokens": 7,
+        "metrics": {
+          "parsed_prediction": "3 may 1958",
+          "exact_match": 1.0,
+          "f1": 1.0
+        }
+      }
+    }
+  }
+}

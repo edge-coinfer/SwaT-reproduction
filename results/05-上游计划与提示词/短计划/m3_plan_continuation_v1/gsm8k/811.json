@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 811,
+  "record_id": "gsm8k:test:00811",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "105 / 7 = 15",
+        "finish_reason": "eos",
+        "tokens": 10,
+        "metrics": {
+          "parsed_prediction": "15",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Felix charges based on how high he has to climb. Every branch costs $0.25.\n2. He made $105 during the week.\n3. To find the number of branches, divide the total amount he made by the cost per branch: $105 / $0.25 = 420.\n4. On average, he climbed 420 branches per day.\n\nAnswer: 42",
+        "finish_reason": "eos",
+        "tokens": 91,
+        "metrics": {
+          "parsed_prediction": "42",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

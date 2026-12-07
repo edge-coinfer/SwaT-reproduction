@@ -1,0 +1,11 @@
+{
+  "prediction": "The quadratic equation is $x^2 + 5x + c$. The roots are given as $x = \\frac{-5 \\pm \\sqrt{c}}{2}$. For a quadratic equation $x^2 + bx + c = 0$, the sum of the roots is $-b$ and the product is $c$. \n\nGiven that the sum of the roots is $-5$, we have:\n\n$$\n\\frac{-5 + \\sqrt{c}}{2} + \\frac{-5 - \\sqrt{c}}{2} = -5\n$$\n\nSimplifying:\n\n$$\n\\frac{-5 + \\sqrt{c} - 5 - \\sqrt{c}}{2} = -5\n$$\n\n$$\n\\frac{-10}{2} = -5\n$$\n\nThis confirms the given form of the roots. Since the roots are in the form $x = \\frac{-5 \\pm \\sqrt{c}}{2}$, the value of $c$ is:\n\n$$\n\\boxed{c = 25}\n$$",
+  "finish_reason": "eos",
+  "tokens": 226,
+  "extracted": null,
+  "correct": false,
+  "gold": 5,
+  "index": 65,
+  "id": "MATH/train/algebra/885",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

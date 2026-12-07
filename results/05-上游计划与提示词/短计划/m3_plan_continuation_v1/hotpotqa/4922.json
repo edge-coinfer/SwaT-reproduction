@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 4922,
+  "record_id": "hotpotqa_bridge:validation:5ab3952e5542992ade7c6de8",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Sunday",
+        "finish_reason": "eos",
+        "tokens": 1,
+        "metrics": {
+          "parsed_prediction": "sunday",
+          "exact_match": 1.0,
+          "f1": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Sunday",
+        "finish_reason": "eos",
+        "tokens": 1,
+        "metrics": {
+          "parsed_prediction": "sunday",
+          "exact_match": 1.0,
+          "f1": 1.0
+        }
+      }
+    }
+  }
+}

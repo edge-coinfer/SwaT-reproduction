@@ -1,0 +1,16 @@
+{
+  "prediction": "#### 10\n\nThe minimum number of shirts for which Acme is cheaper than Beta is 10.",
+  "tokens": 23,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nAcme T-Shirt Company charges a $\\$50$ set-up fee plus $\\$9$ for  each shirt printed. Beta T-shirt Company has no set up fee, but charges $\\$14$ per shirt. What is the minimum number of shirts for which a customer saves money by using Acme?\n</TASK>\n\n<ANALYSIS>\nTo determine the minimum number of shirts for which Acme is cheaper than Beta, we need to set up an inequality comparing the total cost from both companies. Let $ x $ be the number of shirts. The total cost for Acme is $ 50 + 9x $, and the total cost for Beta is $ 14x $. We want to find the smallest $ x $ such that $ 50 + 9x < 14x $. Simplifying this inequality will help us find the solution.\n\nA useful consistency check is to test small values of $ x $ to ensure the inequality holds and that the cost for Acme is indeed less than Beta's. For example, check $ x = 10 $ and $ x = 11 $ to see where the inequality flips. This will help confirm the minimum number of shirts where Acme becomes the better choice.",
+    "tokens": 257,
+    "finish_reason": "eos"
+  },
+  "extracted": null,
+  "correct": false,
+  "gold": 11,
+  "index": 52,
+  "id": "MATH/train/prealgebra/296",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

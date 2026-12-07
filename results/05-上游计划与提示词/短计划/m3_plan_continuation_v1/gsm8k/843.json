@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 843,
+  "record_id": "gsm8k:test:00843",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Craig has 2 twenty-dollar bills, which is $40.\n2. He buys 6 squirt guns for $2 each, which is $12.\n3. He buys 3 packs of water balloons for $3 each, which is $9.\n4. Total cost is $40 + $12 + $9 = $61.\n5. He has $61, so he has $61 - $61 = $0 left.\n\nAnswer: 0",
+        "finish_reason": "eos",
+        "tokens": 102,
+        "metrics": {
+          "parsed_prediction": "0",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Craig has 2 twenty-dollar bills, so he has $40 in total.\n2. He buys 6 squirt guns for $2 each, so he spends $12.\n3. He also buys 3 packs of water balloons for $3 each, so he spends $9.\n4. Total spent: $12 + $9 = $21.\n5. Total money left: $40 - $21 = $19.\n\nAnswer: 19",
+        "finish_reason": "eos",
+        "tokens": 100,
+        "metrics": {
+          "parsed_prediction": "19",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1037,
+  "record_id": "gsm8k:test:01037",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Amor buys 2 pounds of Parmesan and 3 pounds of mozzarella cheese. The total weight is 5 pounds. The price per pound for Parmesan is $11 and for mozzarella is $6. The total cost is 2*11 + 3*6 = 22 + 18 = $40. She starts with $50, so she has $50 - $40 = $10 left. The answer is 10.",
+        "finish_reason": "eos",
+        "tokens": 102,
+        "metrics": {
+          "parsed_prediction": "10",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Calculate the total cost of Parmesan and mozzarella cheese:\n   - Parmesan: $11 per pound × 2 pounds = $22\n   - Mozzarella: $6 per pound × 3 pounds = $18\n   - Total cost: $22 + $18 = $40\n\n2. Subtract the total cost from the initial amount of $50:\n   - $50 - $40 = $10\n\n3. The amount of money left to buy meat is $10.",
+        "finish_reason": "eos",
+        "tokens": 112,
+        "metrics": {
+          "parsed_prediction": "10",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

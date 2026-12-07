@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 340,
+  "record_id": "gsm8k:test:00340",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Josh starts practicing juggling with 3 balls. After the end of the fourth week, he juggle with 3 + 1 + 1 + 1 = 6 balls. 2 of them are caught by people as they roll off the stage, and one is lost. 6 - 2 = 4. 4 + 1 = 5. 5 balls. 5 is the answer.",
+        "finish_reason": "eos",
+        "tokens": 86,
+        "metrics": {
+          "parsed_prediction": "5",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Josh starts practicing juggling with 3 balls. After each week, he adds 1 ball, so after 4 weeks, he has 3 + 4 = 7 balls. However, he slips and drops 3 balls, leaving 4 balls. With a sigh, he juggle with how many balls? 7",
+        "finish_reason": "eos",
+        "tokens": 67,
+        "metrics": {
+          "parsed_prediction": "7",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

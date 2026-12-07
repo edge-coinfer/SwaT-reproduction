@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 125,
+  "record_id": "gsm8k:test:00125",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Julia bought a package of 5 spoons, and later her husband also bought a package of 5 spoons.  So, the total number of spoons in the package that Julia bought is 5.  However, when she used three spoons to sample her stew, she had a total of 12 spoons left.  So, the total number of spoons in the package that Julia bought is 12 - 3 = 9.  Therefore, the answer is 9.",
+        "finish_reason": "eos",
+        "tokens": 105,
+        "metrics": {
+          "parsed_prediction": "9",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Julia bought a package of 5 spoons and gave them to her husband. Later, she had a total of 12 spoons. The difference between the total spoons and the spoons she used is 12 - 3 = 9. Therefore, the number of spoons in the package that Julia bought is 9.",
+        "finish_reason": "eos",
+        "tokens": 71,
+        "metrics": {
+          "parsed_prediction": "9",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

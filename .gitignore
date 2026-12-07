@@ -54,3 +54,7 @@ multiagent/data/extend_context/*.jsonl
 
 # Optimizer-free inference checkpoints are intentionally versioned through Git LFS.
 !weights/**/*.pt
+
+# Restored replay inputs and fresh outputs
+/reproduction/local-assets/
+/runs/

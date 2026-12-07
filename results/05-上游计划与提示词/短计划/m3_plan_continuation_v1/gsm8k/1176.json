@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1176,
+  "record_id": "gsm8k:test:01176",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The teacher uses a 5-inch piece of chalk to write math equations on a chalkboard for his students. The teacher likes to conserve chalk, so he tries to only use 20% of the chalk each day. Since the teacher cannot write with a very small piece of chalk, he recycles the chalk when it is smaller than 2 inches. On Monday the teacher used a new piece of chalk. His students need extra help that day, so he ended up using up 45% of the chalk by the end of the day. He used up 20% of the chalk each day. How many days does he have before he has to recycle this piece of chalk?\n\nThe teacher uses a 5-inch piece of chalk to write math equations on a chalkboard for his students. The teacher likes to conserve chalk, so he tries to only use 20% of the chalk each day. Since the teacher cannot write with a very small piece of chalk, he recycles the chalk when it is smaller than 2 inches. On Monday the teacher used a new piece of chalk. His students need extra help that day, so he ended up using up 45% of the chalk by the end of the day. He used up 20% of the chalk each day. How many days does he have before he has to recycle this piece of chalk?\n\nThe teacher uses a 5-inch piece of chalk to write math equations on a chalkboard for his students. The teacher likes to conserve chalk, so he tries to only use 20% of the chalk each day. Since the teacher cannot write with a very small piece of chalk, he recycles the chalk when it is smaller than 2 inches. On Monday the teacher used a new piece of chalk. His students need extra help that day, so he ended up using up 45% of the chalk by the end of the day. He used up 20% of the chalk each day. How many days does he have before he has to recycle this piece of chalk?\n\nThe teacher uses a 5-inch piece of chalk to write math equations on a chalkboard for his students. The teacher likes to conserve chalk, so he tries to only use 20% of the chalk each day. Since the teacher cannot write with a very small piece of chalk, he recycles the chalk when it is smaller than 2 inches. On Monday the teacher used a new piece of chalk. His students need extra help that day, so",
+        "finish_reason": "cutoff",
+        "tokens": 512,
+        "metrics": {
+          "parsed_prediction": "2",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The teacher uses a 5-inch piece of chalk to write math equations on a chalkboard for his students. He likes to conserve chalk, so he tries to only use 20% of the chalk each day. Since the teacher cannot write with a very small piece of chalk, he recycles the chalk when it is smaller than 2 inches. On Monday the teacher used a new piece of chalk. His students need extra help that day, so he ended up using up 45% of the chalk by the end of the day. He used up 20% of the chalk each day. If the teacher goes back to using only 20% of the chalk each day, how many days does he have before he has to recycle this piece of chalk?\n\nThe teacher uses a 5-inch piece of chalk to write math equations on a chalkboard for his students. He likes to conserve chalk, so he tries to only use 20% of the chalk each day. Since the teacher cannot write with a very small piece of chalk, he recycles the chalk when it is smaller than 2 inches. On Monday the teacher used a new piece of chalk. His students need extra help that day, so he ended up using up 45% of the chalk by the end of the day. He used up 20% of the chalk each day. If the teacher goes back to using only 20% of the chalk each day, how many days does he have before he has to recycle this piece of chalk?\n\nThe teacher uses a 5-inch piece of chalk to write math equations on a chalkboard for his students. He likes to conserve chalk, so he tries to only use 20% of the chalk each day. Since the teacher cannot write with a very small piece of chalk, he recycles the chalk when it is smaller than 2 inches. On Monday the teacher used a new piece of chalk. His students need extra help that day, so he ended up using up 45% of the chalk by the end of the day. He used up 20% of the chalk each day. If the teacher goes back to using only 20% of the chalk each day, how many days does he have before he has to recycle this piece of chalk?\n\nThe teacher uses a 5-inch piece of chalk to write math equations on a chalkboard for his students. He likes to conserve chalk, so he tries to only use 20% of the chalk",
+        "finish_reason": "cutoff",
+        "tokens": 512,
+        "metrics": {
+          "parsed_prediction": "20",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

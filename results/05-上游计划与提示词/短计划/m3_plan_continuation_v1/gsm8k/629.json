@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 629,
+  "record_id": "gsm8k:test:00629",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "James sold 10 cars that cost $25,000 each. The company paid 30% of that price to acquire the cars, which is $7,500. He got a 10% commission on the profits, which is 10% of $7,500, which is $750. He made $750 + $750 = $1,500.",
+        "finish_reason": "eos",
+        "tokens": 93,
+        "metrics": {
+          "parsed_prediction": "1500",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "James sold 10 cars that cost $25,000 each, totaling $250,000. The company paid 30% of that price to acquire the cars, so he received $250,000 * 30% = $75,000. He got a 10% commission on the profits, so his commission is $75,000 * 10% = $7,500. Therefore, he made $75,000 + $7,500 = $82,500. \n\nAnswer: 82500",
+        "finish_reason": "eos",
+        "tokens": 139,
+        "metrics": {
+          "parsed_prediction": "82500",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

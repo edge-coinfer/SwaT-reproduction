@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 785,
+  "record_id": "gsm8k:test:00785",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "# Calculate the total amount of money Carrie paid for the lunch\nquarters = 140\ntwenties = 10\nspent_quarters = 3/5 * quarters\nspent_twenties = 3/5 * twenties\ntotal = spent_quarters + spent_twenties\n\n# Output the result\nprint(total)",
+        "finish_reason": "eos",
+        "tokens": 67,
+        "metrics": {
+          "parsed_prediction": "5",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Carrie spent all the quarters and 3/5 of the twenties.  \n- 140 quarters = 140  \n- 3/5 of 100 = 60  \n- Total spent = 140 + 60 = 200  \n\nAnswer: 200",
+        "finish_reason": "eos",
+        "tokens": 67,
+        "metrics": {
+          "parsed_prediction": "200",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

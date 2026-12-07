@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1149,
+  "record_id": "gsm8k:test:01149",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "15",
+        "finish_reason": "eos",
+        "tokens": 2,
+        "metrics": {
+          "parsed_prediction": "15",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Jen has 3 fish.\n2. Each fish needs $1 worth of food a day.\n3. There are 30 days in a month.\n4. Each fish requires $1 worth of food per day.\n5. Total food cost = 3 fish × $1/day × 30 days = $90.\n\nAnswer: 90",
+        "finish_reason": "eos",
+        "tokens": 74,
+        "metrics": {
+          "parsed_prediction": "90",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

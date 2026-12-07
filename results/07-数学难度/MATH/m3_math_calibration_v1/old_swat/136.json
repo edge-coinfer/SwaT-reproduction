@@ -1,0 +1,12 @@
+{
+  "prediction": "The area of a circle is given by $ \\pi r^2 $. If the area is less than $ 60\\pi $, then $ \\pi r^2 < 60\\pi $, which simplifies to $ r^2 < 60 $. Taking the square root of both sides, $ r < \\sqrt{60} \\approx 7.746 $. The greatest integer value of the radius is 7.",
+  "tokens": 94,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 7,
+  "index": 136,
+  "id": "MATH/train/prealgebra/86",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 5895,
+  "record_id": "hotpotqa_bridge:validation:5ae0fe4e554299422ee995a9",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Joel Fuhrman",
+        "finish_reason": "eos",
+        "tokens": 5,
+        "metrics": {
+          "parsed_prediction": "joel fuhrman",
+          "exact_match": 0.0,
+          "f1": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "micronutrient-rich diet",
+        "finish_reason": "eos",
+        "tokens": 6,
+        "metrics": {
+          "parsed_prediction": "micronutrientrich diet",
+          "exact_match": 0.0,
+          "f1": 0.6666666666666666
+        }
+      }
+    }
+  }
+}

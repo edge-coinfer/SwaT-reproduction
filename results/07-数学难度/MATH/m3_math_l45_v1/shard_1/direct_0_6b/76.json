@@ -1,0 +1,11 @@
+{
+  "prediction": "$$\n\\left(\\sqrt{(\\sqrt{3})^3}\\right)^4\n$$\n\nFirst, simplify the inner expression:\n\n$$\n(\\sqrt{3})^3 = 3^{3/2} = 3 \\cdot \\sqrt{3}\n$$\n\nThen, take the square root of that result:\n\n$$\n\\sqrt{3 \\cdot \\sqrt{3}} = 3^{1/4}\n$$\n\nNow raise this result to the 4th power:\n\n$$\n(3^{1/4})^4 = 3\n$$\n\n#### 3",
+  "finish_reason": "eos",
+  "tokens": 121,
+  "extracted": 3,
+  "correct": false,
+  "gold": 27,
+  "index": 76,
+  "id": "MATH/train/prealgebra/688",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

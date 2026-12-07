@@ -1,0 +1,11 @@
+{
+  "prediction": "The function $ f(x) = (x+2)^2 - 5 $ is a quadratic function with a parabola shape. Since it is a quadratic function, it is not one-to-one over the entire real number line, meaning it does not have an inverse function. However, if we restrict the domain to an interval $[c, \\infty)$, the function will become one-to-one on that interval, allowing it to have an inverse function.\n\nTo find the smallest value of $ c $ such that $ f $ has an inverse function, we need to ensure that the function is strictly increasing or decreasing on the interval $[c, \\infty)$. The function $ f(x) = (x+2)^2 - 5 $ is a parabola that opens upwards, so it is decreasing on $(-\\infty, -2]$ and increasing on $[-2, \\infty)$. Therefore, the smallest value of $ c $ such that the function is increasing on $[c, \\infty)$ is $ c = -2 $.\n\nThe smallest value of $ c $ is:\n\n#### 2",
+  "finish_reason": "eos",
+  "tokens": 234,
+  "extracted": 2,
+  "correct": false,
+  "gold": -2,
+  "index": 67,
+  "id": "MATH/train/algebra/345",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

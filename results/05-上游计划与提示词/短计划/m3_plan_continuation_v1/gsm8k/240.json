@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 240,
+  "record_id": "gsm8k:test:00240",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Let Robert have $ x $ candies. James has $ x + 6 $ candies, and John has $ 2x + 54 $ candies. We are told that John has 54 candies, so:\n\n$$\n2x + 54 = 54\n$$\n\nSubtract 54 from both sides:\n\n$$\n2x = 0\n$$\n\nDivide by 2:\n\n$$\nx = 0\n$$\n\nNow, James has $ x + 6 = 0 + 6 = 6 $ candies. The difference between John and James is:\n\n$$\n54 - 6 = 48\n$$\n\nSo, the answer is 48.",
+        "finish_reason": "eos",
+        "tokens": 146,
+        "metrics": {
+          "parsed_prediction": "48",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Let Robert have $ R $ candies. James has 6 more than Robert, so James has $ R + 6 $ candies. John has twice as many candies as Robert, so John has $ 2R $ candies. We are told that John has 54 candies, so:\n\n$$\n2R = 54\n$$\n\nSolving for $ R $:\n\n$$\nR = \\frac{54}{2} = 27\n$$\n\nNow, James has $ R + 6 = 27 + 6 = 33 $ candies. The difference between John and James is:\n\n$$\n54 - 33 = 21\n$$\n\nSo, the answer is $ \\boxed{21} $.",
+        "finish_reason": "eos",
+        "tokens": 155,
+        "metrics": {
+          "parsed_prediction": "21",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1053,
+  "record_id": "gsm8k:test:01053",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "10 + (10 + 5) + 48 / 2 + 2 = 10 + 15 + 24 + 2 = 51",
+        "finish_reason": "eos",
+        "tokens": 39,
+        "metrics": {
+          "parsed_prediction": "51",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Start with the cost of the tank top: $10.\n2. Add the cost of the running shorts: $10 + $5 = $15.\n3. Add the cost of the tennis shoes: $15 + $48 = $63.\n4. Add the cost of the athletic socks: $63 + $2 = $65.\n5. Add the coupon for $2 off the package: $65 - $2 = $63.\n\nAnswer: 63",
+        "finish_reason": "eos",
+        "tokens": 107,
+        "metrics": {
+          "parsed_prediction": "63",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

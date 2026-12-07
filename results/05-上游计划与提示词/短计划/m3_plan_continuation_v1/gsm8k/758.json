@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 758,
+  "record_id": "gsm8k:test:00758",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "After applying the 5% discount to the marked price of $140, the calculation is as follows:\n\n1. Calculate 5% of $140:  \n   $140 × 0.05 = $7\n\n2. Subtract the discount from the original price:  \n   $140 - $7 = $133\n\nAfter the discount, you will pay $133.",
+        "finish_reason": "eos",
+        "tokens": 88,
+        "metrics": {
+          "parsed_prediction": "133",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "After applying the 5% discount to the marked price of $140, the final amount to be paid is $140 * 0.95 = $133.",
+        "finish_reason": "eos",
+        "tokens": 40,
+        "metrics": {
+          "parsed_prediction": "133",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

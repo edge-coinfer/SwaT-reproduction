@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 286,
+  "record_id": "gsm8k:test:00286",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Kelly has 5 quarters (20 cents) and 2 dimes (10 cents). She buys a can of pop for 55 cents. \n\n- She has 5 quarters (20 cents) and 2 dimes (10 cents) = 30 cents.\n- She spends 55 cents, so she has 30 - 55 = -25 cents.\n\nBut since she can't have a negative number of cents, we need to adjust. \n\n- She has 5 quarters (20 cents) and 2 dimes (10 cents) = 30 cents.\n- She spends 55 cents, so she has 30 - 55 = -25 cents.\n\nBut since she can't have a negative number of cents, we need to adjust. \n\n- She has 5 quarters (20 cents) and 2 dimes (10 cents) = 30 cents.\n- She spends 55 cents, so she has 30 - 55 = -25 cents.\n\nBut since she can't have a negative number of cents, we need to adjust. \n\n- She has 5 quarters (20 cents) and 2 dimes (10 cents) = 30 cents.\n- She spends 55 cents, so she has 30 - 55 = -25 cents.\n\nBut since she can't have a negative number of cents, we need to adjust. \n\n- She has 5 quarters (20 cents) and 2 dimes (10 cents) = 30 cents.\n- She spends 55 cents, so she has 30 - 55 = -25 cents.\n\nBut since she can't have a negative number of cents, we need to adjust. \n\n- She has 5 quarters (20 cents) and 2 dimes (10 cents) = 30 cents.\n- She spends 55 cents, so she has 30 - 55 = -25 cents.\n\nBut since she can't have a negative number of cents, we need to adjust. \n\n- She has 5 quarters (20 cents) and 2 dimes (10 cents) = 30 cents.\n- She spends 55 cents, so she has 30 - 55 = -25 cents.\n\nBut since she can't have a negative number of cents, we need",
+        "finish_reason": "cutoff",
+        "tokens": 512,
+        "metrics": {
+          "parsed_prediction": "-25",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Kelly has 5 quarters (20 cents) and 2 dimes (10 cents). She buys a can of pop for 55 cents. \n\n- She starts with 5 quarters (20 cents) and 2 dimes (10 cents), totaling 30 cents.\n- She spends 55 cents, so she has 30 - 55 = -25 cents left.\n\nHowever, since the problem states she buys a can of pop for 55 cents, and the answer is 25 cents, we need to adjust the calculation:\n\n- She starts with 5 quarters (20 cents) and 2 dimes (10 cents), totaling 30 cents.\n- She spends 55 cents, so she has 30 - 55 = -25 cents, but since the answer is 25 cents, we need to add 25 cents to the total.\n\nFinal answer: 25",
+        "finish_reason": "eos",
+        "tokens": 200,
+        "metrics": {
+          "parsed_prediction": "25",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

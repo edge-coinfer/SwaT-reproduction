@@ -1,0 +1,101 @@
+{
+  "task_id": "HumanEval/116",
+  "manifest": "ed5f43e8ce76b307c19eab9e205781dcc4e6222d5f5ed835114cd4d4305e1760",
+  "source_ids_digest": "ce16d6c9870e80b281ec84a8a330eb5b0259ea562c4bc20474b976780b7bef56",
+  "groups": {
+    "prefill_prefill_trained": {
+      "answer_ids": [
+        262,
+        2890,
+        10614,
+        4857,
+        27504,
+        856,
+        25,
+        9544,
+        2075,
+        568,
+        1830,
+        492,
+        16,
+        6987,
+        262,
+        470,
+        2890,
+        198
+      ],
+      "prediction": "    arr.sort(key=lambda x: bin(x).count('1'))\n    return arr\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 41058304,
+      "transferred_tokens": 358,
+      "execution": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "decode_prefill_trained": {
+      "answer_ids": [
+        262,
+        470,
+        10615,
+        10939,
+        11,
+        1376,
+        27504,
+        856,
+        25,
+        320,
+        87,
+        30099,
+        3180,
+        1507,
+        856,
+        1171
+      ],
+      "prediction": "    return sorted(arr, key=lambda x: (x.bit_count(), x))\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 97484800,
+      "transferred_tokens": 850,
+      "execution": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "decode_decode_trained": {
+      "answer_ids": [
+        262,
+        2890,
+        284,
+        508,
+        396,
+        2075,
+        8,
+        369,
+        856,
+        304,
+        607,
+        1956,
+        8,
+        421,
+        856,
+        87763,
+        27766,
+        262,
+        470,
+        10615,
+        10939,
+        340
+      ],
+      "prediction": "    arr = [int(x) for x in str(i) if x.isdigit()]\n    return sorted(arr)\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 97484800,
+      "transferred_tokens": 850,
+      "execution": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "NameError"
+      }
+    }
+  }
+}

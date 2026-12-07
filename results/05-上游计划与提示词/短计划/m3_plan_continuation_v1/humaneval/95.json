@@ -1,0 +1,232 @@
+{
+  "dataset": "humaneval",
+  "index": 95,
+  "record_id": "humaneval:test:HumanEval/95",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "empty": {
+      "empty": {
+        "prediction": "    return all(k.islower() for k in dict.values()) and all(k.isupper() for k in dict.values())\n",
+        "answer_ids": [
+          262,
+          470,
+          678,
+          5969,
+          2079,
+          14772,
+          368,
+          369,
+          595,
+          304,
+          6451,
+          10656,
+          2140,
+          323,
+          678,
+          5969,
+          2079,
+          13574,
+          368,
+          369,
+          595,
+          304,
+          6451,
+          10656,
+          2398
+        ],
+        "tokens": 25,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "plan": {
+        "prediction": "    if all(k.islower() for k in dict.values()):\n        return True\n    elif all(k.isupper() for k in dict.values()):\n        return True\n    else:\n        return False\n",
+        "answer_ids": [
+          262,
+          421,
+          678,
+          5969,
+          2079,
+          14772,
+          368,
+          369,
+          595,
+          304,
+          6451,
+          10656,
+          33157,
+          286,
+          470,
+          3007,
+          198,
+          262,
+          4409,
+          678,
+          5969,
+          2079,
+          13574,
+          368,
+          369,
+          595,
+          304,
+          6451,
+          10656,
+          33157,
+          286,
+          470,
+          3007,
+          198,
+          262,
+          770,
+          510,
+          286,
+          470,
+          3557,
+          198
+        ],
+        "tokens": 41,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    "plan": {
+      "empty": {
+        "prediction": "    return all(k.islower() for k in dict.values()) or all(k.isupper() for k in dict.values())\n",
+        "answer_ids": [
+          262,
+          470,
+          678,
+          5969,
+          2079,
+          14772,
+          368,
+          369,
+          595,
+          304,
+          6451,
+          10656,
+          2140,
+          476,
+          678,
+          5969,
+          2079,
+          13574,
+          368,
+          369,
+          595,
+          304,
+          6451,
+          10656,
+          2398
+        ],
+        "tokens": 25,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "plan": {
+        "prediction": "    if all(k.islower() for k in dict.values()):\n        return True\n    elif all(k.isupper() for k in dict.values()):\n        return True\n    else:\n        return False\n",
+        "answer_ids": [
+          262,
+          421,
+          678,
+          5969,
+          2079,
+          14772,
+          368,
+          369,
+          595,
+          304,
+          6451,
+          10656,
+          33157,
+          286,
+          470,
+          3007,
+          198,
+          262,
+          4409,
+          678,
+          5969,
+          2079,
+          13574,
+          368,
+          369,
+          595,
+          304,
+          6451,
+          10656,
+          33157,
+          286,
+          470,
+          3007,
+          198,
+          262,
+          770,
+          510,
+          286,
+          470,
+          3557,
+          198
+        ],
+        "tokens": 41,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    "original": {
+      "empty": {
+        "prediction": "if len(dict) == 0:\n        return False\n    for key in dict:\n        if key.islower() != key.isupper():\n            return False\n    return True",
+        "finish_reason": "eos",
+        "tokens": 37,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "IndentationError"
+        }
+      },
+      "plan": {
+        "prediction": "if len(dict) == 0:\n        return False\n    for key in dict:\n        if key.islower() != dict[key].islower():\n            return False\n    return True",
+        "finish_reason": "eos",
+        "tokens": 39,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "IndentationError"
+        }
+      }
+    }
+  }
+}

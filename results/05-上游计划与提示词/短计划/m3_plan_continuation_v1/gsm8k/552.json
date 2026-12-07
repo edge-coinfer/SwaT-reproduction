@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 552,
+  "record_id": "gsm8k:test:00552",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Antonella earned $2500. She sold goods worth $2500. The commission is 30% for the first $1000, and 10% for the remaining $1500. \n\n1. Commission for $1000: $1000 * 30% = $300\n2. Commission for $1500: $1500 * 10% = $150\n\nTotal commission: $300 + $150 = $450\n\nAnswer: 450",
+        "finish_reason": "eos",
+        "tokens": 127,
+        "metrics": {
+          "parsed_prediction": "450",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Antonella earned $2500 in total. She earned 30% commission on the first $1000, and 10% commission on the remaining $1500. \n\n1. Commission on $1000: $1000 * 30% = $300\n2. Commission on $1500: $1500 * 10% = $150\n\nTotal commission: $300 + $150 = $450\n\nTotal earnings: $2500 - $1000 = $1500 + $450 = $2000\n\nAnswer: 2000",
+        "finish_reason": "eos",
+        "tokens": 153,
+        "metrics": {
+          "parsed_prediction": "2000",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

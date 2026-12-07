@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 5382,
+  "record_id": "hotpotqa_bridge:validation:5a8ba07d5542996e8ac88985",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Salzburg Festival",
+        "finish_reason": "eos",
+        "tokens": 3,
+        "metrics": {
+          "parsed_prediction": "salzburg festival",
+          "exact_match": 1.0,
+          "f1": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The Miracle was established by Irving Rapper and starring Carroll Baker and Roger Moore.",
+        "finish_reason": "eos",
+        "tokens": 16,
+        "metrics": {
+          "parsed_prediction": "miracle was established by irving rapper and starring carroll baker and roger moore",
+          "exact_match": 0.0,
+          "f1": 0.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 713,
+  "record_id": "gsm8k:test:00713",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Mr Boarden needs 24 mosaic tiles for every square foot. For a bathroom that is 36 sq ft, he needs 24 * 36 = 864 mosaic tiles. Since he needs to cover two thirds of the bathroom, he needs 864 / 3 = 288 mosaic tiles.",
+        "finish_reason": "eos",
+        "tokens": 70,
+        "metrics": {
+          "parsed_prediction": "288",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "To find the number of mosaic tiles needed to cover two-thirds of a bathroom that is 36 sq ft, we first calculate the area of two-thirds of the bathroom:\n\n$$\n\\frac{2}{3} \\times 36 = 24 \\text{ sq ft}\n$$\n\nSince each tile covers 24 sq ft, the number of tiles required is:\n\n$$\n24 \\div 24 = 1\n$$\n\nTherefore, Mr. Boarden would need 1 mosaic tile to cover two-thirds of his 36 sq ft bathroom.",
+        "finish_reason": "eos",
+        "tokens": 118,
+        "metrics": {
+          "parsed_prediction": "36",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

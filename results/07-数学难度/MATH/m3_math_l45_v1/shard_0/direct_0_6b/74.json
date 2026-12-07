@@ -1,0 +1,11 @@
+{
+  "prediction": "To determine the least number of workers the company needs to hire in order to make a profit in an 8-hour workday, we need to calculate the total revenue and total cost for the given scenario.\n\n### Step 1: Calculate the total revenue\n- Each worker makes 5 widgets per hour.\n- Each widget is sold at $3.10.\n- There are 8 hours in the workday.\n- Let $ n $ be the number of workers.\n\n$$\n\\text{Total revenue} = n \\times 5 \\times 3.10 = 15.5n\n$$\n\n### Step 2: Calculate the total cost\n- The company pays $500 in maintenance fees each day.\n- Each worker is paid $15 per hour.\n- There are 8 hours in the workday.\n\n$$\n\\text{Total cost} = 500 + n \\times 15 \\times 8 = 500 + 120n\n$$\n\n### Step 3: Set up the profit equation\n$$\n\\text{Profit} = \\text{Total revenue} - \\text{Total cost} = 15.5n - (500 + 120n)\n$$\n\n$$\n\\text{Profit} = 15.5n - 120n - 500 = -104.5n - 500\n$$\n\n### Step 4: Find the smallest number of workers $ n $ such that the profit is positive\n\n$$\n-104.5n - 500 > 0\n$$\n\n$$\n-104.5n > 500\n$$\n\n$$\nn < \\frac{500}{104.5} \\approx 4.82\n$$\n\nSince $ n $ must be an integer, the smallest number of workers that results in a positive profit is:\n\n$$\n\\boxed{5}\n$$\n\n#### Final Answer:\n500",
+  "finish_reason": "eos",
+  "tokens": 427,
+  "extracted": 500,
+  "correct": false,
+  "gold": 126,
+  "index": 74,
+  "id": "MATH/train/prealgebra/346",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

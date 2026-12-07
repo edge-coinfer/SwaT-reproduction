@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 5807,
+  "record_id": "hotpotqa_bridge:validation:5a77a3905542992a6e59df40",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Kentucky Wildcats",
+        "finish_reason": "eos",
+        "tokens": 3,
+        "metrics": {
+          "parsed_prediction": "kentucky wildcats",
+          "exact_match": 0.0,
+          "f1": 0.5
+        }
+      },
+      "plan": {
+        "prediction": "Kentucky Wildcats",
+        "finish_reason": "eos",
+        "tokens": 3,
+        "metrics": {
+          "parsed_prediction": "kentucky wildcats",
+          "exact_match": 0.0,
+          "f1": 0.5
+        }
+      }
+    }
+  }
+}

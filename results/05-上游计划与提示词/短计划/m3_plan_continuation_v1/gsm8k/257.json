@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 257,
+  "record_id": "gsm8k:test:00257",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The redwood tree is 200 feet tall. Each 10-foot section weighs 400 pounds. Termites ate 30% of the wood. \n\n1. Calculate the total weight of the redwood tree:\n   - 200 feet × 400 pounds/10-foot = 80,000 pounds\n\n2. Calculate the weight of the wood after termites ate 30%:\n   - 80,000 × 0.3 = 24,000 pounds\n\n3. Add the weight of the wood after termites ate:\n   - 24,000 + 400 = 24,400 pounds\n\nThe redwood tree weighs 24,400 pounds.",
+        "finish_reason": "eos",
+        "tokens": 168,
+        "metrics": {
+          "parsed_prediction": "24400",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The redwood tree is 200 feet tall. Each 10-foot section weighs 400 pounds. Termites ate 30% of the wood. \n\n1. Calculate the total weight of the wood:\n   $$\n   200 \\text{ feet} \\times 400 \\text{ pounds/10-foot section} = 80,000 \\text{ pounds}\n   $$\n\n2. Calculate the weight of the wood after termites ate 30%:\n   $$\n   80,000 \\text{ pounds} \\times 0.30 = 24,000 \\text{ pounds}\n   $$\n\n3. Calculate the final weight of the redwood tree:\n   $$\n   24,000 \\text{ pounds} \\times 2 = 48,000 \\text{ pounds}\n   $$\n\nThe final answer is 48,000 pounds.",
+        "finish_reason": "eos",
+        "tokens": 209,
+        "metrics": {
+          "parsed_prediction": "48000",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

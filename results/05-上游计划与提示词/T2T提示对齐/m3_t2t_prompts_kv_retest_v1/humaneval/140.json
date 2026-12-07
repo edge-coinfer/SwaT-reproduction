@@ -1,0 +1,112 @@
+{
+  "task_id": "HumanEval/140",
+  "manifest": "ed5f43e8ce76b307c19eab9e205781dcc4e6222d5f5ed835114cd4d4305e1760",
+  "source_ids_digest": "04cd7a3a5c6fe95859e4312c21d8f1703dd0d653a734959913562c941ba7bbb9",
+  "groups": {
+    "prefill_prefill_trained": {
+      "answer_ids": [
+        262,
+        470,
+        1467,
+        6980,
+        492,
+        6614,
+        9235,
+        1823,
+        8156,
+        492,
+        6614,
+        90096
+      ],
+      "prediction": "    return text.replace(' ', '_').replace(' ', '-')\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 33718272,
+      "transferred_tokens": 294,
+      "execution": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "decode_prefill_trained": {
+      "answer_ids": [
+        262,
+        1102,
+        284,
+        4167,
+        262,
+        369,
+        1161,
+        304,
+        1467,
+        510,
+        286,
+        421,
+        1161,
+        621,
+        364,
+        364,
+        510,
+        310,
+        1102,
+        2057,
+        14654,
+        1305,
+        286,
+        770,
+        510,
+        310,
+        1102,
+        2057,
+        6933,
+        340,
+        262,
+        470,
+        42863,
+        5987,
+        4456,
+        340
+      ],
+      "prediction": "    result = []\n    for char in text:\n        if char == ' ':\n            result.append('-')\n        else:\n            result.append(char)\n    return ''.join(result)\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 79478784,
+      "transferred_tokens": 693,
+      "execution": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "decode_decode_trained": {
+      "answer_ids": [
+        262,
+        470,
+        42863,
+        5987,
+        2561,
+        66,
+        421,
+        272,
+        961,
+        364,
+        364,
+        770,
+        35302,
+        369,
+        272,
+        304,
+        1467,
+        2546
+      ],
+      "prediction": "    return ''.join([c if c != ' ' else '_' for c in text])\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 79478784,
+      "transferred_tokens": 693,
+      "execution": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    }
+  }
+}

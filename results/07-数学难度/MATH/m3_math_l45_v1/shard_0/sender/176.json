@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nIn the next three days, 2000 people will move to Florida. How many people, on average, will move to Florida each hour? Express your answer to the nearest whole number.\n</TASK>\n\n<ANALYSIS>\nTo solve this problem, you need to determine the average number of people moving to Florida per hour over the next three days. First, convert the total time period (three days) into hours. There are 24 hours in a day, so three days equal 3 × 24 = 72 hours. Then, divide the total number of people (2000) by the total number of hours (72) to find the average number of people moving per hour. A useful consistency check is to ensure that the result is a reasonable number—since 2000 people over 72 hours is roughly 27.78 people per hour, the answer should be close to 28 when rounded to the nearest whole number.\n</ANALYSIS>",
+  "finish_reason": "eos",
+  "tokens": 212,
+  "index": 176,
+  "id": "MATH/train/prealgebra/248",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

@@ -1,0 +1,16 @@
+{
+  "prediction": "#### 12\n\n#### 12",
+  "tokens": 9,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nIf $f(x) = 3x+2$ and $g(x) = (x-1)^2$, what is $f(g(-2))$?\n</TASK>\n\n<ANALYSIS>\nTo solve $f(g(-2))$, first evaluate $g(-2)$ by substituting $x = -2$ into $g(x) = (x-1)^2$. Then, take the result of $g(-2)$ and substitute it into $f(x) = 3x+2$ to find $f(g(-2))$.\n\nA useful consistency check is to ensure that the output of $g(-2)$ is a valid input for $f(x)$, which it will be since $g(-2)$ will produce a real number. This confirms that the composition is well-defined.",
+    "tokens": 171,
+    "finish_reason": "eos"
+  },
+  "extracted": 12,
+  "correct": false,
+  "gold": 29,
+  "index": 69,
+  "id": "MATH/train/algebra/1589",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

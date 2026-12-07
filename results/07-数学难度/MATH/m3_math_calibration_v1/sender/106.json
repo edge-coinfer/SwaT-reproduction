@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nIt costs 5 cents to copy 3 pages. How many pages can you copy for $\\$20$?\n</TASK>\n\n<ANALYSIS>\nTo solve this problem, first determine how many pages can be copied for one cent, then multiply that by 2000 cents (since $20 is 2000 cents). Alternatively, find out how many sets of 3 pages can be copied for $20, then multiply by 3. A useful consistency check is to ensure that the number of pages is a multiple of 3, as the cost is given per 3 pages. This helps verify that the calculation is aligned with the given rate.",
+  "finish_reason": "eos",
+  "tokens": 142,
+  "index": 106,
+  "id": "MATH/train/prealgebra/1161",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

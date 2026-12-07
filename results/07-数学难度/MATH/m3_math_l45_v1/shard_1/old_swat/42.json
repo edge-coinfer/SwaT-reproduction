@@ -1,0 +1,12 @@
+{
+  "prediction": "The greatest integer less than 100 for which the greatest common divisor of that integer and 12 is 4 is 12.",
+  "tokens": 30,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 92,
+  "index": 42,
+  "id": "MATH/train/prealgebra/13",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

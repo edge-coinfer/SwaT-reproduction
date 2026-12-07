@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1265,
+  "record_id": "gsm8k:test:01265",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Tim's recipe requires 1 cup of fresh lemon juice for a gallon of lemonade.\n2. He found that 6 lemons yield 1 cup of juice.\n3. He figured he needs to make 4 gallons of lemonade.\n4. Therefore, he needs 4 gallons × 1 cup/gallon = 4 cups of juice.\n5. Since 6 lemons yield 1 cup of juice, he needs 4 cups × 6 lemons/cup = 24 lemons.\n6. His best friend asked for an extra gallon, which is 2 cups of juice, so he needs 24 lemons + 24 lemons = 48 lemons.\n7. Therefore, Tim will need 48 lemons.\n\nAnswer: 48",
+        "finish_reason": "eos",
+        "tokens": 164,
+        "metrics": {
+          "parsed_prediction": "48",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. For a gallon of lemonade, Tim needs 1 cup of fresh lemon juice.\n2. He found that 6 lemons yield 1 cup of juice.\n3. He needs to make 4 gallons of lemonade.\n4. Therefore, he needs 4 gallons × 6 lemons per gallon = 24 lemons.\n5. His best friend asked for an extra gallon, which is twice as tart as the other gallons.\n6. So, he needs 24 lemons + 24 lemons = 48 lemons.\n\nAnswer: 48",
+        "finish_reason": "eos",
+        "tokens": 121,
+        "metrics": {
+          "parsed_prediction": "48",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

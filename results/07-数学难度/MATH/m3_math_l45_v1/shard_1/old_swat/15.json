@@ -1,0 +1,12 @@
+{
+  "prediction": "The new midpoint between $A$ and $B$ is $M'$. The distance between $M$ and $M'$ is $10 + 8 = 18$ units. \n\nAnswer: 18",
+  "tokens": 46,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 18,
+  "correct": false,
+  "gold": 5,
+  "index": 15,
+  "id": "MATH/train/algebra/1688",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

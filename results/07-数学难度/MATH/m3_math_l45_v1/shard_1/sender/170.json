@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nHow many positive $3$-digit numbers are multiples of $20$, but not of $55$?\n</TASK>\n\n<ANALYSIS>\nTo solve this problem, we need to find the number of 3-digit numbers that are multiples of 20 but not multiples of 55.\n\nFirst, determine the number of 3-digit numbers that are multiples of 20. The smallest 3-digit number is 100, and the largest is 999. The smallest multiple of 20 that is a 3-digit number is 100, and the largest is 980. The number of multiples of 20 in this range can be found by dividing 980 by 20 and subtracting the number of multiples of 20 less than 100.\n\nNext, determine the number of 3-digit numbers that are multiples of both 20 and 55. These are the numbers that are multiples of the least common multiple (LCM) of 20 and 55. The LCM of 20 and 55 is 220. So, we need to find the number of 3-digit multiples of 220.\n\nFinally, subtract the number of 3-digit multiples of 220 from the number of 3-digit multiples of 20 to get the count of 3-digit numbers that are multiples of 20 but not of 55.\n\nA useful consistency check is to ensure that the number of multiples of 220 is less than the number of multiples of 20, which should be true since 220 is a multiple of 20. This ensures that the subtraction is valid and the result is non-negative.\n</ANALYSIS>",
+  "finish_reason": "eos",
+  "tokens": 375,
+  "index": 170,
+  "id": "MATH/train/prealgebra/143",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

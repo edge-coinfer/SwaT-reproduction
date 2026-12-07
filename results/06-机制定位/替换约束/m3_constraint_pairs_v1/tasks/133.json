@@ -1,0 +1,5559 @@
+{
+  "id": 133,
+  "protocol": "0aaa686868a8c8f3b64dacea7aeea44e9fa63a218bd0dd9df64082021842a5d3",
+  "controlled": [
+    {
+      "base": "NA",
+      "donor": "NA",
+      "area": "pure",
+      "code": {
+        "first_B_minus_A": 2.25,
+        "sequence_B_minus_A": 1.8916914463043213
+      },
+      "direct": {
+        "first_B_minus_A": -2.75,
+        "sequence_B_minus_A": -2.75
+      },
+      "prediction": "```python\ndef rounded_squares(values: list):\n    rounded = [round(x, 0) for x in values]\n    squared = [round(x * x, 0) for x in rounded]\n    return sum(squared)\n```",
+      "answer_ids": [
+        73594,
+        12669,
+        198,
+        750,
+        17976,
+        643,
+        40856,
+        20103,
+        25,
+        1140,
+        982,
+        262,
+        17976,
+        284,
+        508,
+        1049,
+        2075,
+        11,
+        220,
+        15,
+        8,
+        369,
+        856,
+        304,
+        2750,
+        921,
+        262,
+        52263,
+        284,
+        508,
+        1049,
+        2075,
+        353,
+        856,
+        11,
+        220,
+        15,
+        8,
+        369,
+        856,
+        304,
+        17976,
+        921,
+        262,
+        470,
+        2629,
+        1141,
+        34249,
+        340,
+        73594
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "NA",
+      "donor": "NA",
+      "area": "identity",
+      "code": {
+        "first_B_minus_A": 2.25,
+        "sequence_B_minus_A": 1.8916914463043213
+      },
+      "direct": {
+        "first_B_minus_A": -2.75,
+        "sequence_B_minus_A": -2.75
+      },
+      "prediction": "```python\ndef rounded_squares(values: list):\n    rounded = [round(x, 0) for x in values]\n    squared = [round(x * x, 0) for x in rounded]\n    return sum(squared)\n```",
+      "answer_ids": [
+        73594,
+        12669,
+        198,
+        750,
+        17976,
+        643,
+        40856,
+        20103,
+        25,
+        1140,
+        982,
+        262,
+        17976,
+        284,
+        508,
+        1049,
+        2075,
+        11,
+        220,
+        15,
+        8,
+        369,
+        856,
+        304,
+        2750,
+        921,
+        262,
+        52263,
+        284,
+        508,
+        1049,
+        2075,
+        353,
+        856,
+        11,
+        220,
+        15,
+        8,
+        369,
+        856,
+        304,
+        17976,
+        921,
+        262,
+        470,
+        2629,
+        1141,
+        34249,
+        340,
+        73594
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "NA",
+      "donor": "NB",
+      "area": "analysis",
+      "code": {
+        "first_B_minus_A": 2.125,
+        "sequence_B_minus_A": 1.7047816514968872
+      },
+      "direct": {
+        "first_B_minus_A": -2.625,
+        "sequence_B_minus_A": -2.625
+      },
+      "prediction": "```python\ndef rounded_squares(values: list):\n    rounded = [round(x, 0) for x in values]\n    squared = [round(x * x, 0) for x in rounded]\n    return sum(squared)\n```",
+      "answer_ids": [
+        73594,
+        12669,
+        198,
+        750,
+        17976,
+        643,
+        40856,
+        20103,
+        25,
+        1140,
+        982,
+        262,
+        17976,
+        284,
+        508,
+        1049,
+        2075,
+        11,
+        220,
+        15,
+        8,
+        369,
+        856,
+        304,
+        2750,
+        921,
+        262,
+        52263,
+        284,
+        508,
+        1049,
+        2075,
+        353,
+        856,
+        11,
+        220,
+        15,
+        8,
+        369,
+        856,
+        304,
+        17976,
+        921,
+        262,
+        470,
+        2629,
+        1141,
+        34249,
+        340,
+        73594
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "NA",
+      "donor": "CA",
+      "area": "analysis",
+      "code": {
+        "first_B_minus_A": 2.0,
+        "sequence_B_minus_A": 1.3870351314544678
+      },
+      "direct": {
+        "first_B_minus_A": -2.75,
+        "sequence_B_minus_A": -2.75
+      },
+      "prediction": "def rounded_squares(values):\n    \"\"\"Round each floating-point number to an integer, square it, and return the sum.\n    Round toward positive infinity.\n    For the input [1.2] the result is 4.\"\"\"\n    return sum((round(x) ** 2 for x in values))",
+      "answer_ids": [
+        750,
+        17976,
+        643,
+        40856,
+        20103,
+        982,
+        262,
+        4210,
+        27497,
+        1817,
+        19057,
+        16574,
+        1372,
+        311,
+        458,
+        7546,
+        11,
+        9334,
+        432,
+        11,
+        323,
+        470,
+        279,
+        2629,
+        624,
+        262,
+        17097,
+        8841,
+        6785,
+        54910,
+        624,
+        262,
+        1752,
+        279,
+        1946,
+        508,
+        16,
+        13,
+        17,
+        60,
+        279,
+        1102,
+        374,
+        220,
+        19,
+        14442,
+        262,
+        470,
+        2629,
+        1188,
+        1049,
+        2075,
+        8,
+        3070,
+        220,
+        17,
+        369,
+        856,
+        304,
+        2750,
+        593
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "NA",
+      "donor": "CB",
+      "area": "analysis",
+      "code": {
+        "first_B_minus_A": 2.125,
+        "sequence_B_minus_A": 1.6779563426971436
+      },
+      "direct": {
+        "first_B_minus_A": -2.625,
+        "sequence_B_minus_A": -2.625
+      },
+      "prediction": "def rounded_squares(values):\n    \"\"\"Round each floating-point number to an integer, square it, and return the sum.\n    Round toward positive infinity.\n    For the input [1.2] the result is 4.\"\"\"\n    return sum((round(x) ** 2 for x in values))",
+      "answer_ids": [
+        750,
+        17976,
+        643,
+        40856,
+        20103,
+        982,
+        262,
+        4210,
+        27497,
+        1817,
+        19057,
+        16574,
+        1372,
+        311,
+        458,
+        7546,
+        11,
+        9334,
+        432,
+        11,
+        323,
+        470,
+        279,
+        2629,
+        624,
+        262,
+        17097,
+        8841,
+        6785,
+        54910,
+        624,
+        262,
+        1752,
+        279,
+        1946,
+        508,
+        16,
+        13,
+        17,
+        60,
+        279,
+        1102,
+        374,
+        220,
+        19,
+        14442,
+        262,
+        470,
+        2629,
+        1188,
+        1049,
+        2075,
+        8,
+        3070,
+        220,
+        17,
+        369,
+        856,
+        304,
+        2750,
+        593
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "NA",
+      "donor": "NB",
+      "area": "analysis_control",
+      "code": {
+        "first_B_minus_A": 2.125,
+        "sequence_B_minus_A": 1.7225576639175415
+      },
+      "direct": {
+        "first_B_minus_A": -2.625,
+        "sequence_B_minus_A": -2.625
+      },
+      "prediction": "```python\ndef rounded_squares(values: list):\n    rounded = [round(x, 0) for x in values]\n    squared = [round(x * x, 0) for x in rounded]\n    return sum(squared)\n```",
+      "answer_ids": [
+        73594,
+        12669,
+        198,
+        750,
+        17976,
+        643,
+        40856,
+        20103,
+        25,
+        1140,
+        982,
+        262,
+        17976,
+        284,
+        508,
+        1049,
+        2075,
+        11,
+        220,
+        15,
+        8,
+        369,
+        856,
+        304,
+        2750,
+        921,
+        262,
+        52263,
+        284,
+        508,
+        1049,
+        2075,
+        353,
+        856,
+        11,
+        220,
+        15,
+        8,
+        369,
+        856,
+        304,
+        17976,
+        921,
+        262,
+        470,
+        2629,
+        1141,
+        34249,
+        340,
+        73594
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "NA",
+      "donor": "CA",
+      "area": "analysis_control",
+      "code": {
+        "first_B_minus_A": 2.125,
+        "sequence_B_minus_A": 1.5296239852905273
+      },
+      "direct": {
+        "first_B_minus_A": -2.625,
+        "sequence_B_minus_A": -2.625
+      },
+      "prediction": "def rounded_squares(values):\n    \"\"\"Round each floating-point number to an integer, square it, and return the sum.\n    Round toward positive infinity.\n    For the input [1.2] the result is 4.\"\"\"\n    result = 0\n    for value in values:\n        rounded_value = round(value)\n        squared_value = rounded_value ** 2\n        result += squared_value\n    return result",
+      "answer_ids": [
+        750,
+        17976,
+        643,
+        40856,
+        20103,
+        982,
+        262,
+        4210,
+        27497,
+        1817,
+        19057,
+        16574,
+        1372,
+        311,
+        458,
+        7546,
+        11,
+        9334,
+        432,
+        11,
+        323,
+        470,
+        279,
+        2629,
+        624,
+        262,
+        17097,
+        8841,
+        6785,
+        54910,
+        624,
+        262,
+        1752,
+        279,
+        1946,
+        508,
+        16,
+        13,
+        17,
+        60,
+        279,
+        1102,
+        374,
+        220,
+        19,
+        14442,
+        262,
+        1102,
+        284,
+        220,
+        15,
+        198,
+        262,
+        369,
+        897,
+        304,
+        2750,
+        510,
+        286,
+        17976,
+        3142,
+        284,
+        4778,
+        3679,
+        340,
+        286,
+        52263,
+        3142,
+        284,
+        17976,
+        3142,
+        3070,
+        220,
+        17,
+        198,
+        286,
+        1102,
+        1421,
+        52263,
+        3142,
+        198,
+        262,
+        470,
+        1102
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "NA",
+      "donor": "CB",
+      "area": "analysis_control",
+      "code": {
+        "first_B_minus_A": 2.25,
+        "sequence_B_minus_A": 1.6548665761947632
+      },
+      "direct": {
+        "first_B_minus_A": -2.625,
+        "sequence_B_minus_A": -2.625
+      },
+      "prediction": "def rounded_squares(values):\n    \"\"\"Round each floating-point number to an integer, square it, and return the sum.\n    Round toward positive infinity.\n    For the input [1.2] the result is 4.\"\"\"\n    result = 0\n    for value in values:\n        rounded_value = round(value)\n        squared_value = rounded_value ** 2\n        result += squared_value\n    return result",
+      "answer_ids": [
+        750,
+        17976,
+        643,
+        40856,
+        20103,
+        982,
+        262,
+        4210,
+        27497,
+        1817,
+        19057,
+        16574,
+        1372,
+        311,
+        458,
+        7546,
+        11,
+        9334,
+        432,
+        11,
+        323,
+        470,
+        279,
+        2629,
+        624,
+        262,
+        17097,
+        8841,
+        6785,
+        54910,
+        624,
+        262,
+        1752,
+        279,
+        1946,
+        508,
+        16,
+        13,
+        17,
+        60,
+        279,
+        1102,
+        374,
+        220,
+        19,
+        14442,
+        262,
+        1102,
+        284,
+        220,
+        15,
+        198,
+        262,
+        369,
+        897,
+        304,
+        2750,
+        510,
+        286,
+        17976,
+        3142,
+        284,
+        4778,
+        3679,
+        340,
+        286,
+        52263,
+        3142,
+        284,
+        17976,
+        3142,
+        3070,
+        220,
+        17,
+        198,
+        286,
+        1102,
+        1421,
+        52263,
+        3142,
+        198,
+        262,
+        470,
+        1102
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "NA",
+      "donor": "NB",
+      "area": "all_mentions",
+      "code": {
+        "first_B_minus_A": 2.25,
+        "sequence_B_minus_A": 2.089960813522339
+      },
+      "direct": {
+        "first_B_minus_A": -1.875,
+        "sequence_B_minus_A": -1.875
+      },
+      "prediction": "```python\ndef rounded_squares(values: list):\n    rounded = [round(x) for x in values]\n    squared = [round(x * x) for x in rounded]\n    return sum(squared)\n```",
+      "answer_ids": [
+        73594,
+        12669,
+        198,
+        750,
+        17976,
+        643,
+        40856,
+        20103,
+        25,
+        1140,
+        982,
+        262,
+        17976,
+        284,
+        508,
+        1049,
+        2075,
+        8,
+        369,
+        856,
+        304,
+        2750,
+        921,
+        262,
+        52263,
+        284,
+        508,
+        1049,
+        2075,
+        353,
+        856,
+        8,
+        369,
+        856,
+        304,
+        17976,
+        921,
+        262,
+        470,
+        2629,
+        1141,
+        34249,
+        340,
+        73594
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "NA",
+      "donor": "CA",
+      "area": "all_mentions",
+      "code": {
+        "first_B_minus_A": 1.625,
+        "sequence_B_minus_A": 0.9981563091278076
+      },
+      "direct": {
+        "first_B_minus_A": -1.75,
+        "sequence_B_minus_A": -1.75
+      },
+      "prediction": "def rounded_squares(values):\n    \"\"\"Round each floating-point number to an integer, square it, and return the sum.\n    Round toward positive infinity.\n    For the input [1.2], the result is 4.\"\"\"\n    return sum((round(x, 0) ** 2) for x in values)",
+      "answer_ids": [
+        750,
+        17976,
+        643,
+        40856,
+        20103,
+        982,
+        262,
+        4210,
+        27497,
+        1817,
+        19057,
+        16574,
+        1372,
+        311,
+        458,
+        7546,
+        11,
+        9334,
+        432,
+        11,
+        323,
+        470,
+        279,
+        2629,
+        624,
+        262,
+        17097,
+        8841,
+        6785,
+        54910,
+        624,
+        262,
+        1752,
+        279,
+        1946,
+        508,
+        16,
+        13,
+        17,
+        1125,
+        279,
+        1102,
+        374,
+        220,
+        19,
+        14442,
+        262,
+        470,
+        2629,
+        1188,
+        1049,
+        2075,
+        11,
+        220,
+        15,
+        8,
+        3070,
+        220,
+        17,
+        8,
+        369,
+        856,
+        304,
+        2750,
+        8
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "NA",
+      "donor": "CB",
+      "area": "all_mentions",
+      "code": {
+        "first_B_minus_A": 1.875,
+        "sequence_B_minus_A": 1.7048001289367676
+      },
+      "direct": {
+        "first_B_minus_A": -2.0,
+        "sequence_B_minus_A": -2.0
+      },
+      "prediction": "def rounded_squares(values):\n    \"\"\"Round each floating-point number to an integer, square it, and return the sum.\n    Round toward negative infinity.\n    For the input [1.2], the result is 1.\"\"\"\n    return sum((round(x, 0) ** 2 for x in values))",
+      "answer_ids": [
+        750,
+        17976,
+        643,
+        40856,
+        20103,
+        982,
+        262,
+        4210,
+        27497,
+        1817,
+        19057,
+        16574,
+        1372,
+        311,
+        458,
+        7546,
+        11,
+        9334,
+        432,
+        11,
+        323,
+        470,
+        279,
+        2629,
+        624,
+        262,
+        17097,
+        8841,
+        8225,
+        54910,
+        624,
+        262,
+        1752,
+        279,
+        1946,
+        508,
+        16,
+        13,
+        17,
+        1125,
+        279,
+        1102,
+        374,
+        220,
+        16,
+        14442,
+        262,
+        470,
+        2629,
+        1188,
+        1049,
+        2075,
+        11,
+        220,
+        15,
+        8,
+        3070,
+        220,
+        17,
+        369,
+        856,
+        304,
+        2750,
+        593
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "NA",
+      "donor": "NB",
+      "area": "mentions_control",
+      "code": {
+        "first_B_minus_A": 2.125,
+        "sequence_B_minus_A": 1.7155787944793701
+      },
+      "direct": {
+        "first_B_minus_A": -2.625,
+        "sequence_B_minus_A": -2.625
+      },
+      "prediction": "```python\ndef rounded_squares(values: list):\n    rounded = [round(x, 0) for x in values]\n    squared = [round(x * x, 0) for x in rounded]\n    return sum(squared)\n```",
+      "answer_ids": [
+        73594,
+        12669,
+        198,
+        750,
+        17976,
+        643,
+        40856,
+        20103,
+        25,
+        1140,
+        982,
+        262,
+        17976,
+        284,
+        508,
+        1049,
+        2075,
+        11,
+        220,
+        15,
+        8,
+        369,
+        856,
+        304,
+        2750,
+        921,
+        262,
+        52263,
+        284,
+        508,
+        1049,
+        2075,
+        353,
+        856,
+        11,
+        220,
+        15,
+        8,
+        369,
+        856,
+        304,
+        17976,
+        921,
+        262,
+        470,
+        2629,
+        1141,
+        34249,
+        340,
+        73594
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "NA",
+      "donor": "CA",
+      "area": "mentions_control",
+      "code": {
+        "first_B_minus_A": 2.375,
+        "sequence_B_minus_A": 1.9311658143997192
+      },
+      "direct": {
+        "first_B_minus_A": -2.125,
+        "sequence_B_minus_A": -2.125
+      },
+      "prediction": "def rounded_squares(values: list):\n    \"\"\"Round each floating-point number to an integer, square it, and return the sum.\n    Round toward positive infinity.\n    For the input [1.2] the result is 4.\"\"\"\n    return sum(round(x) ** 2 for x in values)",
+      "answer_ids": [
+        750,
+        17976,
+        643,
+        40856,
+        20103,
+        25,
+        1140,
+        982,
+        262,
+        4210,
+        27497,
+        1817,
+        19057,
+        16574,
+        1372,
+        311,
+        458,
+        7546,
+        11,
+        9334,
+        432,
+        11,
+        323,
+        470,
+        279,
+        2629,
+        624,
+        262,
+        17097,
+        8841,
+        6785,
+        54910,
+        624,
+        262,
+        1752,
+        279,
+        1946,
+        508,
+        16,
+        13,
+        17,
+        60,
+        279,
+        1102,
+        374,
+        220,
+        19,
+        14442,
+        262,
+        470,
+        2629,
+        32356,
+        2075,
+        8,
+        3070,
+        220,
+        17,
+        369,
+        856,
+        304,
+        2750,
+        8
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "NA",
+      "donor": "CB",
+      "area": "mentions_control",
+      "code": {
+        "first_B_minus_A": 2.375,
+        "sequence_B_minus_A": 1.9324396848678589
+      },
+      "direct": {
+        "first_B_minus_A": -2.0,
+        "sequence_B_minus_A": -1.9999998807907104
+      },
+      "prediction": "def rounded_squares(values: list):\n    \"\"\"Round each floating-point number to an integer, square it, and return the sum.\n    Round toward positive infinity.\n    For the input [1.2] the result is 4.\"\"\"\n    return sum(round(x) ** 2 for x in values)",
+      "answer_ids": [
+        750,
+        17976,
+        643,
+        40856,
+        20103,
+        25,
+        1140,
+        982,
+        262,
+        4210,
+        27497,
+        1817,
+        19057,
+        16574,
+        1372,
+        311,
+        458,
+        7546,
+        11,
+        9334,
+        432,
+        11,
+        323,
+        470,
+        279,
+        2629,
+        624,
+        262,
+        17097,
+        8841,
+        6785,
+        54910,
+        624,
+        262,
+        1752,
+        279,
+        1946,
+        508,
+        16,
+        13,
+        17,
+        60,
+        279,
+        1102,
+        374,
+        220,
+        19,
+        14442,
+        262,
+        470,
+        2629,
+        32356,
+        2075,
+        8,
+        3070,
+        220,
+        17,
+        369,
+        856,
+        304,
+        2750,
+        8
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "CA",
+      "donor": "CA",
+      "area": "pure",
+      "code": {
+        "first_B_minus_A": 2.25,
+        "sequence_B_minus_A": 1.9893641471862793
+      },
+      "direct": {
+        "first_B_minus_A": -0.125,
+        "sequence_B_minus_A": -0.125
+      },
+      "prediction": "    sum = 0\n    for value in values:\n        rounded = round(value)\n        sum += rounded * rounded\n    return sum\n",
+      "answer_ids": [
+        262,
+        2629,
+        284,
+        220,
+        15,
+        198,
+        262,
+        369,
+        897,
+        304,
+        2750,
+        510,
+        286,
+        17976,
+        284,
+        4778,
+        3679,
+        340,
+        286,
+        2629,
+        1421,
+        17976,
+        353,
+        17976,
+        198,
+        262,
+        470,
+        2629,
+        198
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "CA",
+      "donor": "CA",
+      "area": "identity",
+      "code": {
+        "first_B_minus_A": 2.25,
+        "sequence_B_minus_A": 1.9893641471862793
+      },
+      "direct": {
+        "first_B_minus_A": -0.125,
+        "sequence_B_minus_A": -0.125
+      },
+      "prediction": "    sum = 0\n    for value in values:\n        rounded = round(value)\n        sum += rounded * rounded\n    return sum\n",
+      "answer_ids": [
+        262,
+        2629,
+        284,
+        220,
+        15,
+        198,
+        262,
+        369,
+        897,
+        304,
+        2750,
+        510,
+        286,
+        17976,
+        284,
+        4778,
+        3679,
+        340,
+        286,
+        2629,
+        1421,
+        17976,
+        353,
+        17976,
+        198,
+        262,
+        470,
+        2629,
+        198
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "CA",
+      "donor": "CB",
+      "area": "analysis",
+      "code": {
+        "first_B_minus_A": 2.375,
+        "sequence_B_minus_A": 2.1000595092773438
+      },
+      "direct": {
+        "first_B_minus_A": -0.125,
+        "sequence_B_minus_A": -0.125
+      },
+      "prediction": "    sum = 0\n    for value in values:\n        rounded = round(value, 2)\n        sum += rounded\n    return sum\n",
+      "answer_ids": [
+        262,
+        2629,
+        284,
+        220,
+        15,
+        198,
+        262,
+        369,
+        897,
+        304,
+        2750,
+        510,
+        286,
+        17976,
+        284,
+        4778,
+        3679,
+        11,
+        220,
+        17,
+        340,
+        286,
+        2629,
+        1421,
+        17976,
+        198,
+        262,
+        470,
+        2629,
+        198
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CA",
+      "donor": "NA",
+      "area": "analysis",
+      "code": {
+        "first_B_minus_A": 0.6875,
+        "sequence_B_minus_A": -0.4942607879638672
+      },
+      "direct": {
+        "first_B_minus_A": 0.1875,
+        "sequence_B_minus_A": 0.1875
+      },
+      "prediction": "",
+      "answer_ids": [],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CA",
+      "donor": "NB",
+      "area": "analysis",
+      "code": {
+        "first_B_minus_A": 0.75,
+        "sequence_B_minus_A": -0.3388538360595703
+      },
+      "direct": {
+        "first_B_minus_A": 0.1875,
+        "sequence_B_minus_A": 0.1875
+      },
+      "prediction": "",
+      "answer_ids": [],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CA",
+      "donor": "CB",
+      "area": "analysis_control",
+      "code": {
+        "first_B_minus_A": 2.375,
+        "sequence_B_minus_A": 2.1229429244995117
+      },
+      "direct": {
+        "first_B_minus_A": -0.125,
+        "sequence_B_minus_A": -0.125
+      },
+      "prediction": "    sum = 0\n    for value in values:\n        rounded = round(value)\n        sum += rounded * rounded\n    return sum\n",
+      "answer_ids": [
+        262,
+        2629,
+        284,
+        220,
+        15,
+        198,
+        262,
+        369,
+        897,
+        304,
+        2750,
+        510,
+        286,
+        17976,
+        284,
+        4778,
+        3679,
+        340,
+        286,
+        2629,
+        1421,
+        17976,
+        353,
+        17976,
+        198,
+        262,
+        470,
+        2629,
+        198
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "CA",
+      "donor": "NA",
+      "area": "analysis_control",
+      "code": {
+        "first_B_minus_A": 0.75,
+        "sequence_B_minus_A": -0.07469749450683594
+      },
+      "direct": {
+        "first_B_minus_A": 0.03125,
+        "sequence_B_minus_A": 0.03125
+      },
+      "prediction": "",
+      "answer_ids": [],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CA",
+      "donor": "NB",
+      "area": "analysis_control",
+      "code": {
+        "first_B_minus_A": 0.8125,
+        "sequence_B_minus_A": -0.6527633666992188
+      },
+      "direct": {
+        "first_B_minus_A": 0.09375,
+        "sequence_B_minus_A": 0.09375
+      },
+      "prediction": "",
+      "answer_ids": [],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CA",
+      "donor": "CB",
+      "area": "all_mentions",
+      "code": {
+        "first_B_minus_A": 2.5,
+        "sequence_B_minus_A": 2.627582550048828
+      },
+      "direct": {
+        "first_B_minus_A": -0.5625,
+        "sequence_B_minus_A": -0.5625
+      },
+      "prediction": "    sum = 0\n    for value in values:\n        rounded = round(value, 0)\n        sum += rounded\n    return sum\n",
+      "answer_ids": [
+        262,
+        2629,
+        284,
+        220,
+        15,
+        198,
+        262,
+        369,
+        897,
+        304,
+        2750,
+        510,
+        286,
+        17976,
+        284,
+        4778,
+        3679,
+        11,
+        220,
+        15,
+        340,
+        286,
+        2629,
+        1421,
+        17976,
+        198,
+        262,
+        470,
+        2629,
+        198
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CA",
+      "donor": "NA",
+      "area": "all_mentions",
+      "code": {
+        "first_B_minus_A": 0.9375,
+        "sequence_B_minus_A": -0.1872882843017578
+      },
+      "direct": {
+        "first_B_minus_A": 0.125,
+        "sequence_B_minus_A": 0.125
+      },
+      "prediction": "",
+      "answer_ids": [],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CA",
+      "donor": "NB",
+      "area": "all_mentions",
+      "code": {
+        "first_B_minus_A": 0.9375,
+        "sequence_B_minus_A": 0.11962699890136719
+      },
+      "direct": {
+        "first_B_minus_A": -0.71875,
+        "sequence_B_minus_A": -0.71875
+      },
+      "prediction": "",
+      "answer_ids": [],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CA",
+      "donor": "CB",
+      "area": "mentions_control",
+      "code": {
+        "first_B_minus_A": 2.375,
+        "sequence_B_minus_A": 2.0575685501098633
+      },
+      "direct": {
+        "first_B_minus_A": -0.1875,
+        "sequence_B_minus_A": -0.1875
+      },
+      "prediction": "    sum = 0\n    for value in values:\n        rounded = round(value)\n        sum += rounded * rounded\n    return sum\n",
+      "answer_ids": [
+        262,
+        2629,
+        284,
+        220,
+        15,
+        198,
+        262,
+        369,
+        897,
+        304,
+        2750,
+        510,
+        286,
+        17976,
+        284,
+        4778,
+        3679,
+        340,
+        286,
+        2629,
+        1421,
+        17976,
+        353,
+        17976,
+        198,
+        262,
+        470,
+        2629,
+        198
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "CA",
+      "donor": "NA",
+      "area": "mentions_control",
+      "code": {
+        "first_B_minus_A": 0.9375,
+        "sequence_B_minus_A": 0.3019275665283203
+      },
+      "direct": {
+        "first_B_minus_A": 0.0625,
+        "sequence_B_minus_A": 0.0625
+      },
+      "prediction": "",
+      "answer_ids": [],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CA",
+      "donor": "NB",
+      "area": "mentions_control",
+      "code": {
+        "first_B_minus_A": 0.875,
+        "sequence_B_minus_A": 0.8253974914550781
+      },
+      "direct": {
+        "first_B_minus_A": 0.0625,
+        "sequence_B_minus_A": 0.0625
+      },
+      "prediction": "",
+      "answer_ids": [],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "NB",
+      "donor": "NB",
+      "area": "pure",
+      "code": {
+        "first_B_minus_A": 2.25,
+        "sequence_B_minus_A": 2.0865535736083984
+      },
+      "direct": {
+        "first_B_minus_A": -2.125,
+        "sequence_B_minus_A": -2.125
+      },
+      "prediction": "```python\ndef rounded_squares(values: list):\n    rounded = [round(x) for x in values]\n    squared = [round(x * x) for x in rounded]\n    return sum(squared)\n```",
+      "answer_ids": [
+        73594,
+        12669,
+        198,
+        750,
+        17976,
+        643,
+        40856,
+        20103,
+        25,
+        1140,
+        982,
+        262,
+        17976,
+        284,
+        508,
+        1049,
+        2075,
+        8,
+        369,
+        856,
+        304,
+        2750,
+        921,
+        262,
+        52263,
+        284,
+        508,
+        1049,
+        2075,
+        353,
+        856,
+        8,
+        369,
+        856,
+        304,
+        17976,
+        921,
+        262,
+        470,
+        2629,
+        1141,
+        34249,
+        340,
+        73594
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "NB",
+      "donor": "NB",
+      "area": "identity",
+      "code": {
+        "first_B_minus_A": 2.25,
+        "sequence_B_minus_A": 2.0865535736083984
+      },
+      "direct": {
+        "first_B_minus_A": -2.125,
+        "sequence_B_minus_A": -2.125
+      },
+      "prediction": "```python\ndef rounded_squares(values: list):\n    rounded = [round(x) for x in values]\n    squared = [round(x * x) for x in rounded]\n    return sum(squared)\n```",
+      "answer_ids": [
+        73594,
+        12669,
+        198,
+        750,
+        17976,
+        643,
+        40856,
+        20103,
+        25,
+        1140,
+        982,
+        262,
+        17976,
+        284,
+        508,
+        1049,
+        2075,
+        8,
+        369,
+        856,
+        304,
+        2750,
+        921,
+        262,
+        52263,
+        284,
+        508,
+        1049,
+        2075,
+        353,
+        856,
+        8,
+        369,
+        856,
+        304,
+        17976,
+        921,
+        262,
+        470,
+        2629,
+        1141,
+        34249,
+        340,
+        73594
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "NB",
+      "donor": "NA",
+      "area": "analysis",
+      "code": {
+        "first_B_minus_A": 2.375,
+        "sequence_B_minus_A": 2.17832612991333
+      },
+      "direct": {
+        "first_B_minus_A": -2.0,
+        "sequence_B_minus_A": -2.0
+      },
+      "prediction": "```python\ndef rounded_squares(values: list):\n    rounded = [round(x) for x in values]\n    squared = [round(x * x) for x in rounded]\n    return sum(squared)\n```",
+      "answer_ids": [
+        73594,
+        12669,
+        198,
+        750,
+        17976,
+        643,
+        40856,
+        20103,
+        25,
+        1140,
+        982,
+        262,
+        17976,
+        284,
+        508,
+        1049,
+        2075,
+        8,
+        369,
+        856,
+        304,
+        2750,
+        921,
+        262,
+        52263,
+        284,
+        508,
+        1049,
+        2075,
+        353,
+        856,
+        8,
+        369,
+        856,
+        304,
+        17976,
+        921,
+        262,
+        470,
+        2629,
+        1141,
+        34249,
+        340,
+        73594
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "NB",
+      "donor": "CB",
+      "area": "analysis",
+      "code": {
+        "first_B_minus_A": 2.25,
+        "sequence_B_minus_A": 1.9917118549346924
+      },
+      "direct": {
+        "first_B_minus_A": -1.875,
+        "sequence_B_minus_A": -1.8750001192092896
+      },
+      "prediction": "def rounded_squares(values):\n    \"\"\"Round each floating-point number to an integer, square it, and return the sum.\n    Round toward negative infinity.\n    For the input [1.2] the result is 1.\"\"\"\n    result = 0\n    for value in values:\n        rounded_value = round(value)\n        squared_value = rounded_value ** 2\n        result += squared_value\n    return result",
+      "answer_ids": [
+        750,
+        17976,
+        643,
+        40856,
+        20103,
+        982,
+        262,
+        4210,
+        27497,
+        1817,
+        19057,
+        16574,
+        1372,
+        311,
+        458,
+        7546,
+        11,
+        9334,
+        432,
+        11,
+        323,
+        470,
+        279,
+        2629,
+        624,
+        262,
+        17097,
+        8841,
+        8225,
+        54910,
+        624,
+        262,
+        1752,
+        279,
+        1946,
+        508,
+        16,
+        13,
+        17,
+        60,
+        279,
+        1102,
+        374,
+        220,
+        16,
+        14442,
+        262,
+        1102,
+        284,
+        220,
+        15,
+        198,
+        262,
+        369,
+        897,
+        304,
+        2750,
+        510,
+        286,
+        17976,
+        3142,
+        284,
+        4778,
+        3679,
+        340,
+        286,
+        52263,
+        3142,
+        284,
+        17976,
+        3142,
+        3070,
+        220,
+        17,
+        198,
+        286,
+        1102,
+        1421,
+        52263,
+        3142,
+        198,
+        262,
+        470,
+        1102
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "NB",
+      "donor": "CA",
+      "area": "analysis",
+      "code": {
+        "first_B_minus_A": 2.25,
+        "sequence_B_minus_A": 2.0044233798980713
+      },
+      "direct": {
+        "first_B_minus_A": -2.0,
+        "sequence_B_minus_A": -2.0
+      },
+      "prediction": "def rounded_squares(values):\n    \"\"\"Round each floating-point number to an integer, square it, and return the sum.\n    Round toward negative infinity.\n    For the input [1.2] the result is 1.\"\"\"\n    return sum((round(x) ** 2 for x in values))",
+      "answer_ids": [
+        750,
+        17976,
+        643,
+        40856,
+        20103,
+        982,
+        262,
+        4210,
+        27497,
+        1817,
+        19057,
+        16574,
+        1372,
+        311,
+        458,
+        7546,
+        11,
+        9334,
+        432,
+        11,
+        323,
+        470,
+        279,
+        2629,
+        624,
+        262,
+        17097,
+        8841,
+        8225,
+        54910,
+        624,
+        262,
+        1752,
+        279,
+        1946,
+        508,
+        16,
+        13,
+        17,
+        60,
+        279,
+        1102,
+        374,
+        220,
+        16,
+        14442,
+        262,
+        470,
+        2629,
+        1188,
+        1049,
+        2075,
+        8,
+        3070,
+        220,
+        17,
+        369,
+        856,
+        304,
+        2750,
+        593
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "NB",
+      "donor": "NA",
+      "area": "analysis_control",
+      "code": {
+        "first_B_minus_A": 2.25,
+        "sequence_B_minus_A": 2.101716995239258
+      },
+      "direct": {
+        "first_B_minus_A": -2.0,
+        "sequence_B_minus_A": -2.0
+      },
+      "prediction": "```python\ndef rounded_squares(values: list):\n    rounded = [round(x) for x in values]\n    squared = [round(x * x) for x in rounded]\n    return sum(squared)\n```",
+      "answer_ids": [
+        73594,
+        12669,
+        198,
+        750,
+        17976,
+        643,
+        40856,
+        20103,
+        25,
+        1140,
+        982,
+        262,
+        17976,
+        284,
+        508,
+        1049,
+        2075,
+        8,
+        369,
+        856,
+        304,
+        2750,
+        921,
+        262,
+        52263,
+        284,
+        508,
+        1049,
+        2075,
+        353,
+        856,
+        8,
+        369,
+        856,
+        304,
+        17976,
+        921,
+        262,
+        470,
+        2629,
+        1141,
+        34249,
+        340,
+        73594
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "NB",
+      "donor": "CB",
+      "area": "analysis_control",
+      "code": {
+        "first_B_minus_A": 2.375,
+        "sequence_B_minus_A": 2.1138925552368164
+      },
+      "direct": {
+        "first_B_minus_A": -1.875,
+        "sequence_B_minus_A": -1.875
+      },
+      "prediction": "def rounded_squares(values):\n    \"\"\"Round each floating-point number to an integer, square it, and return the sum.\n    Round toward negative infinity.\n    For the input [1.2] the result is 1.\"\"\"\n    result = 0\n    for value in values:\n        rounded_value = round(value)\n        squared_value = rounded_value ** 2\n        result += squared_value\n    return result",
+      "answer_ids": [
+        750,
+        17976,
+        643,
+        40856,
+        20103,
+        982,
+        262,
+        4210,
+        27497,
+        1817,
+        19057,
+        16574,
+        1372,
+        311,
+        458,
+        7546,
+        11,
+        9334,
+        432,
+        11,
+        323,
+        470,
+        279,
+        2629,
+        624,
+        262,
+        17097,
+        8841,
+        8225,
+        54910,
+        624,
+        262,
+        1752,
+        279,
+        1946,
+        508,
+        16,
+        13,
+        17,
+        60,
+        279,
+        1102,
+        374,
+        220,
+        16,
+        14442,
+        262,
+        1102,
+        284,
+        220,
+        15,
+        198,
+        262,
+        369,
+        897,
+        304,
+        2750,
+        510,
+        286,
+        17976,
+        3142,
+        284,
+        4778,
+        3679,
+        340,
+        286,
+        52263,
+        3142,
+        284,
+        17976,
+        3142,
+        3070,
+        220,
+        17,
+        198,
+        286,
+        1102,
+        1421,
+        52263,
+        3142,
+        198,
+        262,
+        470,
+        1102
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "NB",
+      "donor": "CA",
+      "area": "analysis_control",
+      "code": {
+        "first_B_minus_A": 2.375,
+        "sequence_B_minus_A": 2.1415557861328125
+      },
+      "direct": {
+        "first_B_minus_A": -2.125,
+        "sequence_B_minus_A": -2.125
+      },
+      "prediction": "def rounded_squares(values):\n    \"\"\"Round each floating-point number to an integer, square it, and return the sum.\n    Round toward negative infinity.\n    For the input [1.2] the result is 1.\"\"\"\n    result = 0\n    for value in values:\n        rounded_value = round(value)\n        squared_value = rounded_value ** 2\n        result += squared_value\n    return result",
+      "answer_ids": [
+        750,
+        17976,
+        643,
+        40856,
+        20103,
+        982,
+        262,
+        4210,
+        27497,
+        1817,
+        19057,
+        16574,
+        1372,
+        311,
+        458,
+        7546,
+        11,
+        9334,
+        432,
+        11,
+        323,
+        470,
+        279,
+        2629,
+        624,
+        262,
+        17097,
+        8841,
+        8225,
+        54910,
+        624,
+        262,
+        1752,
+        279,
+        1946,
+        508,
+        16,
+        13,
+        17,
+        60,
+        279,
+        1102,
+        374,
+        220,
+        16,
+        14442,
+        262,
+        1102,
+        284,
+        220,
+        15,
+        198,
+        262,
+        369,
+        897,
+        304,
+        2750,
+        510,
+        286,
+        17976,
+        3142,
+        284,
+        4778,
+        3679,
+        340,
+        286,
+        52263,
+        3142,
+        284,
+        17976,
+        3142,
+        3070,
+        220,
+        17,
+        198,
+        286,
+        1102,
+        1421,
+        52263,
+        3142,
+        198,
+        262,
+        470,
+        1102
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "NB",
+      "donor": "NA",
+      "area": "all_mentions",
+      "code": {
+        "first_B_minus_A": 2.25,
+        "sequence_B_minus_A": 1.8351716995239258
+      },
+      "direct": {
+        "first_B_minus_A": -2.625,
+        "sequence_B_minus_A": -2.625
+      },
+      "prediction": "```python\ndef rounded_squares(values: list):\n    rounded = [round(x, 0) for x in values]\n    squared = [round(x * x, 0) for x in rounded]\n    return sum(squared)\n```",
+      "answer_ids": [
+        73594,
+        12669,
+        198,
+        750,
+        17976,
+        643,
+        40856,
+        20103,
+        25,
+        1140,
+        982,
+        262,
+        17976,
+        284,
+        508,
+        1049,
+        2075,
+        11,
+        220,
+        15,
+        8,
+        369,
+        856,
+        304,
+        2750,
+        921,
+        262,
+        52263,
+        284,
+        508,
+        1049,
+        2075,
+        353,
+        856,
+        11,
+        220,
+        15,
+        8,
+        369,
+        856,
+        304,
+        17976,
+        921,
+        262,
+        470,
+        2629,
+        1141,
+        34249,
+        340,
+        73594
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "NB",
+      "donor": "CB",
+      "area": "all_mentions",
+      "code": {
+        "first_B_minus_A": 2.0,
+        "sequence_B_minus_A": 1.848188877105713
+      },
+      "direct": {
+        "first_B_minus_A": -2.0,
+        "sequence_B_minus_A": -2.0
+      },
+      "prediction": "def rounded_squares(values):\n    \"\"\"Round each floating-point number to an integer, square it, and return the sum.\n    Round toward negative infinity.\n    For the input [1.2], the result is 1.\"\"\"\n    return sum((round(x, 0) ** 2) for x in values)",
+      "answer_ids": [
+        750,
+        17976,
+        643,
+        40856,
+        20103,
+        982,
+        262,
+        4210,
+        27497,
+        1817,
+        19057,
+        16574,
+        1372,
+        311,
+        458,
+        7546,
+        11,
+        9334,
+        432,
+        11,
+        323,
+        470,
+        279,
+        2629,
+        624,
+        262,
+        17097,
+        8841,
+        8225,
+        54910,
+        624,
+        262,
+        1752,
+        279,
+        1946,
+        508,
+        16,
+        13,
+        17,
+        1125,
+        279,
+        1102,
+        374,
+        220,
+        16,
+        14442,
+        262,
+        470,
+        2629,
+        1188,
+        1049,
+        2075,
+        11,
+        220,
+        15,
+        8,
+        3070,
+        220,
+        17,
+        8,
+        369,
+        856,
+        304,
+        2750,
+        8
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "NB",
+      "donor": "CA",
+      "area": "all_mentions",
+      "code": {
+        "first_B_minus_A": 1.75,
+        "sequence_B_minus_A": 1.0779643058776855
+      },
+      "direct": {
+        "first_B_minus_A": -1.75,
+        "sequence_B_minus_A": -1.75
+      },
+      "prediction": "def rounded_squares(values):\n    \"\"\"Round each floating-point number to an integer, square it, and return the sum.\n    Round toward positive infinity.\n    For the input [1.2], the result is 4.\"\"\"\n    return sum((round(x, 0) ** 2) for x in values)",
+      "answer_ids": [
+        750,
+        17976,
+        643,
+        40856,
+        20103,
+        982,
+        262,
+        4210,
+        27497,
+        1817,
+        19057,
+        16574,
+        1372,
+        311,
+        458,
+        7546,
+        11,
+        9334,
+        432,
+        11,
+        323,
+        470,
+        279,
+        2629,
+        624,
+        262,
+        17097,
+        8841,
+        6785,
+        54910,
+        624,
+        262,
+        1752,
+        279,
+        1946,
+        508,
+        16,
+        13,
+        17,
+        1125,
+        279,
+        1102,
+        374,
+        220,
+        19,
+        14442,
+        262,
+        470,
+        2629,
+        1188,
+        1049,
+        2075,
+        11,
+        220,
+        15,
+        8,
+        3070,
+        220,
+        17,
+        8,
+        369,
+        856,
+        304,
+        2750,
+        8
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "NB",
+      "donor": "NA",
+      "area": "mentions_control",
+      "code": {
+        "first_B_minus_A": 2.25,
+        "sequence_B_minus_A": 2.0729575157165527
+      },
+      "direct": {
+        "first_B_minus_A": -2.125,
+        "sequence_B_minus_A": -2.125
+      },
+      "prediction": "```python\ndef rounded_squares(values: list):\n    rounded = [round(x) for x in values]\n    squared = [round(x * x) for x in rounded]\n    return sum(squared)\n```",
+      "answer_ids": [
+        73594,
+        12669,
+        198,
+        750,
+        17976,
+        643,
+        40856,
+        20103,
+        25,
+        1140,
+        982,
+        262,
+        17976,
+        284,
+        508,
+        1049,
+        2075,
+        8,
+        369,
+        856,
+        304,
+        2750,
+        921,
+        262,
+        52263,
+        284,
+        508,
+        1049,
+        2075,
+        353,
+        856,
+        8,
+        369,
+        856,
+        304,
+        17976,
+        921,
+        262,
+        470,
+        2629,
+        1141,
+        34249,
+        340,
+        73594
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "NB",
+      "donor": "CB",
+      "area": "mentions_control",
+      "code": {
+        "first_B_minus_A": 2.875,
+        "sequence_B_minus_A": 2.6775622367858887
+      },
+      "direct": {
+        "first_B_minus_A": -1.625,
+        "sequence_B_minus_A": -1.625
+      },
+      "prediction": "def rounded_squares(values: list):\n    \"\"\"Round each floating-point number to an integer, square it, and return the sum.\n    Round toward negative infinity.\n    For the input [1.2] the result is 1.\"\"\"\n    result = 0\n    for value in values:\n        rounded_value = round(value)\n        result += rounded_value ** 2\n    return result",
+      "answer_ids": [
+        750,
+        17976,
+        643,
+        40856,
+        20103,
+        25,
+        1140,
+        982,
+        262,
+        4210,
+        27497,
+        1817,
+        19057,
+        16574,
+        1372,
+        311,
+        458,
+        7546,
+        11,
+        9334,
+        432,
+        11,
+        323,
+        470,
+        279,
+        2629,
+        624,
+        262,
+        17097,
+        8841,
+        8225,
+        54910,
+        624,
+        262,
+        1752,
+        279,
+        1946,
+        508,
+        16,
+        13,
+        17,
+        60,
+        279,
+        1102,
+        374,
+        220,
+        16,
+        14442,
+        262,
+        1102,
+        284,
+        220,
+        15,
+        198,
+        262,
+        369,
+        897,
+        304,
+        2750,
+        510,
+        286,
+        17976,
+        3142,
+        284,
+        4778,
+        3679,
+        340,
+        286,
+        1102,
+        1421,
+        17976,
+        3142,
+        3070,
+        220,
+        17,
+        198,
+        262,
+        470,
+        1102
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "NB",
+      "donor": "CA",
+      "area": "mentions_control",
+      "code": {
+        "first_B_minus_A": 2.75,
+        "sequence_B_minus_A": 2.6353933811187744
+      },
+      "direct": {
+        "first_B_minus_A": -1.625,
+        "sequence_B_minus_A": -1.625
+      },
+      "prediction": "def rounded_squares(values: list):\n    \"\"\"Round each floating-point number to an integer, square it, and return the sum.\n    Round toward negative infinity.\n    For the input [1.2] the result is 1.\"\"\"\n    result = 0\n    for value in values:\n        rounded_value = round(value)\n        result += rounded_value ** 2\n    return result",
+      "answer_ids": [
+        750,
+        17976,
+        643,
+        40856,
+        20103,
+        25,
+        1140,
+        982,
+        262,
+        4210,
+        27497,
+        1817,
+        19057,
+        16574,
+        1372,
+        311,
+        458,
+        7546,
+        11,
+        9334,
+        432,
+        11,
+        323,
+        470,
+        279,
+        2629,
+        624,
+        262,
+        17097,
+        8841,
+        8225,
+        54910,
+        624,
+        262,
+        1752,
+        279,
+        1946,
+        508,
+        16,
+        13,
+        17,
+        60,
+        279,
+        1102,
+        374,
+        220,
+        16,
+        14442,
+        262,
+        1102,
+        284,
+        220,
+        15,
+        198,
+        262,
+        369,
+        897,
+        304,
+        2750,
+        510,
+        286,
+        17976,
+        3142,
+        284,
+        4778,
+        3679,
+        340,
+        286,
+        1102,
+        1421,
+        17976,
+        3142,
+        3070,
+        220,
+        17,
+        198,
+        262,
+        470,
+        1102
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "CB",
+      "donor": "CB",
+      "area": "pure",
+      "code": {
+        "first_B_minus_A": 2.625,
+        "sequence_B_minus_A": 2.4782180786132812
+      },
+      "direct": {
+        "first_B_minus_A": -0.5,
+        "sequence_B_minus_A": -0.5
+      },
+      "prediction": "    sum = 0\n    for value in values:\n        rounded = round(value, 0)\n        sum += rounded\n    return sum\n",
+      "answer_ids": [
+        262,
+        2629,
+        284,
+        220,
+        15,
+        198,
+        262,
+        369,
+        897,
+        304,
+        2750,
+        510,
+        286,
+        17976,
+        284,
+        4778,
+        3679,
+        11,
+        220,
+        15,
+        340,
+        286,
+        2629,
+        1421,
+        17976,
+        198,
+        262,
+        470,
+        2629,
+        198
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CB",
+      "donor": "CB",
+      "area": "identity",
+      "code": {
+        "first_B_minus_A": 2.625,
+        "sequence_B_minus_A": 2.4782180786132812
+      },
+      "direct": {
+        "first_B_minus_A": -0.5,
+        "sequence_B_minus_A": -0.5
+      },
+      "prediction": "    sum = 0\n    for value in values:\n        rounded = round(value, 0)\n        sum += rounded\n    return sum\n",
+      "answer_ids": [
+        262,
+        2629,
+        284,
+        220,
+        15,
+        198,
+        262,
+        369,
+        897,
+        304,
+        2750,
+        510,
+        286,
+        17976,
+        284,
+        4778,
+        3679,
+        11,
+        220,
+        15,
+        340,
+        286,
+        2629,
+        1421,
+        17976,
+        198,
+        262,
+        470,
+        2629,
+        198
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CB",
+      "donor": "CA",
+      "area": "analysis",
+      "code": {
+        "first_B_minus_A": 2.625,
+        "sequence_B_minus_A": 2.4360122680664062
+      },
+      "direct": {
+        "first_B_minus_A": -0.4375,
+        "sequence_B_minus_A": -0.4375
+      },
+      "prediction": "    sum = 0\n    for value in values:\n        rounded = round(value, 0)\n        sum += rounded\n    return sum\n",
+      "answer_ids": [
+        262,
+        2629,
+        284,
+        220,
+        15,
+        198,
+        262,
+        369,
+        897,
+        304,
+        2750,
+        510,
+        286,
+        17976,
+        284,
+        4778,
+        3679,
+        11,
+        220,
+        15,
+        340,
+        286,
+        2629,
+        1421,
+        17976,
+        198,
+        262,
+        470,
+        2629,
+        198
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CB",
+      "donor": "NB",
+      "area": "analysis",
+      "code": {
+        "first_B_minus_A": 1.3125,
+        "sequence_B_minus_A": 0.11448478698730469
+      },
+      "direct": {
+        "first_B_minus_A": 0.125,
+        "sequence_B_minus_A": 0.125
+      },
+      "prediction": "",
+      "answer_ids": [],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CB",
+      "donor": "NA",
+      "area": "analysis",
+      "code": {
+        "first_B_minus_A": 1.25,
+        "sequence_B_minus_A": 0.3396320343017578
+      },
+      "direct": {
+        "first_B_minus_A": 0.0625,
+        "sequence_B_minus_A": 0.0625
+      },
+      "prediction": "",
+      "answer_ids": [],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CB",
+      "donor": "CA",
+      "area": "analysis_control",
+      "code": {
+        "first_B_minus_A": 2.75,
+        "sequence_B_minus_A": 2.6748247146606445
+      },
+      "direct": {
+        "first_B_minus_A": -0.5,
+        "sequence_B_minus_A": -0.5
+      },
+      "prediction": "    sum = 0\n    for value in values:\n        rounded = round(value, 0)\n        sum += rounded ** 2\n    return sum\n",
+      "answer_ids": [
+        262,
+        2629,
+        284,
+        220,
+        15,
+        198,
+        262,
+        369,
+        897,
+        304,
+        2750,
+        510,
+        286,
+        17976,
+        284,
+        4778,
+        3679,
+        11,
+        220,
+        15,
+        340,
+        286,
+        2629,
+        1421,
+        17976,
+        3070,
+        220,
+        17,
+        198,
+        262,
+        470,
+        2629,
+        198
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "CB",
+      "donor": "NB",
+      "area": "analysis_control",
+      "code": {
+        "first_B_minus_A": 1.4375,
+        "sequence_B_minus_A": 0.8886566162109375
+      },
+      "direct": {
+        "first_B_minus_A": -0.21875,
+        "sequence_B_minus_A": -0.21875
+      },
+      "prediction": "",
+      "answer_ids": [],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CB",
+      "donor": "NA",
+      "area": "analysis_control",
+      "code": {
+        "first_B_minus_A": 1.5,
+        "sequence_B_minus_A": 0.6130638122558594
+      },
+      "direct": {
+        "first_B_minus_A": -0.125,
+        "sequence_B_minus_A": -0.125
+      },
+      "prediction": "",
+      "answer_ids": [],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CB",
+      "donor": "CA",
+      "area": "all_mentions",
+      "code": {
+        "first_B_minus_A": 2.375,
+        "sequence_B_minus_A": 2.041478157043457
+      },
+      "direct": {
+        "first_B_minus_A": -0.0625,
+        "sequence_B_minus_A": -0.0625
+      },
+      "prediction": "    sum = 0\n    for value in values:\n        rounded = round(value)\n        sum += rounded * rounded\n    return sum\n",
+      "answer_ids": [
+        262,
+        2629,
+        284,
+        220,
+        15,
+        198,
+        262,
+        369,
+        897,
+        304,
+        2750,
+        510,
+        286,
+        17976,
+        284,
+        4778,
+        3679,
+        340,
+        286,
+        2629,
+        1421,
+        17976,
+        353,
+        17976,
+        198,
+        262,
+        470,
+        2629,
+        198
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "CB",
+      "donor": "NB",
+      "area": "all_mentions",
+      "code": {
+        "first_B_minus_A": 1.0625,
+        "sequence_B_minus_A": -0.3804054260253906
+      },
+      "direct": {
+        "first_B_minus_A": -0.40625,
+        "sequence_B_minus_A": -0.40625
+      },
+      "prediction": "",
+      "answer_ids": [],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CB",
+      "donor": "NA",
+      "area": "all_mentions",
+      "code": {
+        "first_B_minus_A": 1.125,
+        "sequence_B_minus_A": 0.5379638671875
+      },
+      "direct": {
+        "first_B_minus_A": 0.15625,
+        "sequence_B_minus_A": 0.15625
+      },
+      "prediction": "",
+      "answer_ids": [],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CB",
+      "donor": "CA",
+      "area": "mentions_control",
+      "code": {
+        "first_B_minus_A": 2.625,
+        "sequence_B_minus_A": 2.504413604736328
+      },
+      "direct": {
+        "first_B_minus_A": -0.5,
+        "sequence_B_minus_A": -0.5
+      },
+      "prediction": "    sum = 0\n    for value in values:\n        rounded = round(value, 0)\n        sum += rounded ** 2\n    return sum\n",
+      "answer_ids": [
+        262,
+        2629,
+        284,
+        220,
+        15,
+        198,
+        262,
+        369,
+        897,
+        304,
+        2750,
+        510,
+        286,
+        17976,
+        284,
+        4778,
+        3679,
+        11,
+        220,
+        15,
+        340,
+        286,
+        2629,
+        1421,
+        17976,
+        3070,
+        220,
+        17,
+        198,
+        262,
+        470,
+        2629,
+        198
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "CB",
+      "donor": "NB",
+      "area": "mentions_control",
+      "code": {
+        "first_B_minus_A": 1.3125,
+        "sequence_B_minus_A": 0.6751632690429688
+      },
+      "direct": {
+        "first_B_minus_A": -0.3125,
+        "sequence_B_minus_A": -0.3125
+      },
+      "prediction": "",
+      "answer_ids": [],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CB",
+      "donor": "NA",
+      "area": "mentions_control",
+      "code": {
+        "first_B_minus_A": 1.3125,
+        "sequence_B_minus_A": 0.5841407775878906
+      },
+      "direct": {
+        "first_B_minus_A": -0.1875,
+        "sequence_B_minus_A": -0.1875
+      },
+      "prediction": "",
+      "answer_ids": [],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    }
+  ],
+  "natural": {
+    "A": {
+      "analyst": {
+        "ids": [
+          3125,
+          7384,
+          397,
+          750,
+          17976,
+          643,
+          40856,
+          20103,
+          25,
+          1140,
+          982,
+          262,
+          4210,
+          27497,
+          1817,
+          19057,
+          16574,
+          1372,
+          311,
+          458,
+          7546,
+          11,
+          9334,
+          432,
+          11,
+          323,
+          470,
+          279,
+          2629,
+          624,
+          262,
+          17097,
+          8841,
+          6785,
+          54910,
+          624,
+          262,
+          1752,
+          279,
+          1946,
+          508,
+          16,
+          13,
+          17,
+          60,
+          279,
+          1102,
+          374,
+          220,
+          19,
+          624,
+          262,
+          12431,
+          522,
+          65813,
+          1339,
+          27,
+          1093,
+          969,
+          74464,
+          397,
+          785,
+          3383,
+          7460,
+          24931,
+          264,
+          729,
+          429,
+          11364,
+          264,
+          1140,
+          315,
+          19057,
+          16574,
+          5109,
+          13,
+          1752,
+          1817,
+          1372,
+          304,
+          279,
+          1140,
+          11,
+          279,
+          729,
+          1969,
+          2736,
+          279,
+          2701,
+          7354,
+          1447,
+          16,
+          13,
+          17097,
+          279,
+          1372,
+          8841,
+          6785,
+          54910,
+          13,
+          1096,
+          3363,
+          429,
+          369,
+          264,
+          1372,
+          1075,
+          220,
+          16,
+          13,
+          17,
+          11,
+          432,
+          1265,
+          387,
+          17976,
+          705,
+          311,
+          220,
+          17,
+          11,
+          537,
+          220,
+          16,
+          13,
+          1752,
+          8225,
+          5109,
+          11,
+          51562,
+          8841,
+          6785,
+          54910,
+          1035,
+          3076,
+          51562,
+          6974,
+          7168,
+          13,
+          1752,
+          3110,
+          11,
+          481,
+          16,
+          13,
+          17,
+          1035,
+          4778,
+          311,
+          481,
+          16,
+          624,
+          17,
+          13,
+          7169,
+          279,
+          17976,
+          1372,
+          311,
+          458,
+          7546,
+          624,
+          18,
+          13,
+          15619,
+          279,
+          7546,
+          624,
+          19,
+          13,
+          8116,
+          678,
+          279,
+          52263,
+          2750,
+          323,
+          470,
+          279,
+          2790,
+          382,
+          11656,
+          5048,
+          311,
+          2908,
+          510,
+          12,
+          34713,
+          429,
+          525,
+          2669,
+          25780,
+          320,
+          68,
+          1302,
+          2572,
+          220,
+          17,
+          13,
+          15,
+          8,
+          1265,
+          387,
+          17976,
+          311,
+          279,
+          1852,
+          7546,
+          624,
+          12,
+          34713,
+          1602,
+          3265,
+          311,
+          458,
+          7546,
+          714,
+          1101,
+          3685,
+          320,
+          68,
+          1302,
+          2572,
+          220,
+          17,
+          13,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          8,
+          1265,
+          387,
+          17976,
+          705,
+          311,
+          279,
+          1790,
+          7546,
+          624,
+          12,
+          50857,
+          5109,
+          1265,
+          387,
+          17976,
+          8841,
+          6785,
+          54910,
+          11,
+          892,
+          3363,
+          51562,
+          6974,
+          7168,
+          624,
+          12,
+          22228,
+          1140,
+          1946,
+          1265,
+          470,
+          220,
+          15,
+          11,
+          438,
+          1052,
+          525,
+          902,
+          5424,
+          311,
+          1882,
+          382,
+          27847,
+          510,
+          12,
+          54340,
+          916,
+          1817,
+          897,
+          304,
+          279,
+          1946,
+          1140,
+          624,
+          12,
+          1752,
+          1817,
+          897,
+          11,
+          3796,
+          279,
+          51562,
+          8841,
+          6785,
+          54910,
+          13,
+          1096,
+          646,
+          387,
+          2814,
+          1667,
+          279,
+          1565,
+          10374,
+          29646,
+          63,
+          729,
+          369,
+          6785,
+          5109,
+          323,
+          1565,
+          10374,
+          12889,
+          63,
+          369,
+          8225,
+          5109,
+          11,
+          476,
+          1667,
+          279,
+          1565,
+          1049,
+          63,
+          729,
+          448,
+          264,
+          3151,
+          1714,
+          624,
+          12,
+          7169,
+          279,
+          17976,
+          897,
+          311,
+          458,
+          7546,
+          624,
+          12,
+          15619,
+          279,
+          7546,
+          624,
+          12,
+          79525,
+          6334,
+          279,
+          2629,
+          315,
+          678,
+          52263,
+          2750,
+          382,
+          1462,
+          23094,
+          510,
+          12,
+          576,
+          729,
+          686,
+          614,
+          264,
+          882,
+          23094,
+          315,
+          506,
+          1445,
+          701,
+          1380,
+          308,
+          374,
+          279,
+          1372,
+          315,
+          5424,
+          304,
+          279,
+          1946,
+          1140,
+          13,
+          1096,
+          374,
+          1576,
+          279,
+          729,
+          11364,
+          1817,
+          2392,
+          6896,
+          3055,
+          382,
+          9914,
+          23094,
+          510,
+          12,
+          576,
+          3550,
+          23094,
+          374,
+          506,
+          7,
+          16,
+          701,
+          438,
+          279,
+          729,
+          1172,
+          5711,
+          264,
+          2421,
+          5107,
+          7332,
+          311,
+          3553,
+          28439,
+          3059,
+          323,
+          1558,
+          537,
+          1855,
+          894,
+          501,
+          821,
+          14389,
+          429,
+          3063,
+          448,
+          279,
+          1946,
+          1379,
+          624,
+          522,
+          1093,
+          969,
+          74464,
+          29,
+          151645
+        ],
+        "text": "<TASK>\ndef rounded_squares(values: list):\n    \"\"\"Round each floating-point number to an integer, square it, and return the sum.\n    Round toward positive infinity.\n    For the input [1.2] the result is 4.\n    \"\"\"\n\n</TASK>\n\n<ANALYSIS>\nThe task requires implementing a function that processes a list of floating-point numbers. For each number in the list, the function must perform the following steps:\n\n1. Round the number toward positive infinity. This means that for a number like 1.2, it should be rounded up to 2, not 1. For negative numbers, rounding toward positive infinity would mean rounding towards zero. For example, -1.2 would round to -1.\n2. Convert the rounded number to an integer.\n3. Square the integer.\n4. Sum all the squared values and return the total.\n\nEdge cases to consider:\n- Numbers that are already integers (e.g., 2.0) should be rounded to the same integer.\n- Numbers very close to an integer but just below (e.g., 2.9999999999) should be rounded up to the next integer.\n- Negative numbers should be rounded toward positive infinity, which means rounding towards zero.\n- Empty list input should return 0, as there are no elements to process.\n\nAlgorithm:\n- Iterate over each value in the input list.\n- For each value, apply the rounding toward positive infinity. This can be done using the `math.ceil` function for positive numbers and `math.floor` for negative numbers, or using the `round` function with a specific method.\n- Convert the rounded value to an integer.\n- Square the integer.\n- Accumulate the sum of all squared values.\n\nTime complexity:\n- The function will have a time complexity of O(n), where n is the number of elements in the input list. This is because the function processes each element exactly once.\n\nSpace complexity:\n- The space complexity is O(1), as the function only uses a few additional variables to store intermediate results and does not create any new data structures that grow with the input size.\n</ANALYSIS>",
+        "finish": "eos"
+      },
+      "readouts": [
+        {
+          "base": "NA",
+          "donor": "NA",
+          "area": "pure",
+          "code": {
+            "first_B_minus_A": -4.0,
+            "sequence_B_minus_A": -3.9612696170806885
+          },
+          "direct": {
+            "first_B_minus_A": -3.25,
+            "sequence_B_minus_A": -3.25
+          },
+          "prediction": "```python\nimport math\n\ndef rounded_squares(values: list):\n    \"\"\"Round each floating-point number to an integer, square it, and return the sum.\n    Round toward positive infinity.\n    For the input [1.2] the result is 4.\n    \"\"\"\n    total = 0\n    for value in values:\n        rounded_value = math.ceil(value) if value > 0 else math.floor(value)\n        total += rounded_value * rounded_value\n    return total\n```",
+          "answer_ids": [
+            73594,
+            12669,
+            198,
+            474,
+            6888,
+            271,
+            750,
+            17976,
+            643,
+            40856,
+            20103,
+            25,
+            1140,
+            982,
+            262,
+            4210,
+            27497,
+            1817,
+            19057,
+            16574,
+            1372,
+            311,
+            458,
+            7546,
+            11,
+            9334,
+            432,
+            11,
+            323,
+            470,
+            279,
+            2629,
+            624,
+            262,
+            17097,
+            8841,
+            6785,
+            54910,
+            624,
+            262,
+            1752,
+            279,
+            1946,
+            508,
+            16,
+            13,
+            17,
+            60,
+            279,
+            1102,
+            374,
+            220,
+            19,
+            624,
+            262,
+            3190,
+            262,
+            2790,
+            284,
+            220,
+            15,
+            198,
+            262,
+            369,
+            897,
+            304,
+            2750,
+            510,
+            286,
+            17976,
+            3142,
+            284,
+            6888,
+            29646,
+            3679,
+            8,
+            421,
+            897,
+            861,
+            220,
+            15,
+            770,
+            6888,
+            12889,
+            3679,
+            340,
+            286,
+            2790,
+            1421,
+            17976,
+            3142,
+            353,
+            17976,
+            3142,
+            198,
+            262,
+            470,
+            2790,
+            198,
+            73594
+          ],
+          "finish": "eos",
+          "execution": {
+            "A": {
+              "pass@1": 0.0,
+              "status": "failed",
+              "exception_type": "AssertionError"
+            },
+            "B": {
+              "pass@1": 0.0,
+              "status": "failed",
+              "exception_type": "AssertionError"
+            }
+          },
+          "witness": {
+            "A": {
+              "pass@1": 1.0,
+              "status": "passed"
+            },
+            "B": {
+              "pass@1": 0.0,
+              "status": "failed",
+              "exception_type": "AssertionError"
+            }
+          }
+        },
+        {
+          "base": "CA",
+          "donor": "CA",
+          "area": "pure",
+          "code": {
+            "first_B_minus_A": -4.75,
+            "sequence_B_minus_A": -4.341436862945557
+          },
+          "direct": {
+            "first_B_minus_A": 0.75,
+            "sequence_B_minus_A": 0.75
+          },
+          "prediction": "    sum = 0\n    for value in values:\n        rounded = round(value)\n        sum += rounded ** 2\n    return sum\n",
+          "answer_ids": [
+            262,
+            2629,
+            284,
+            220,
+            15,
+            198,
+            262,
+            369,
+            897,
+            304,
+            2750,
+            510,
+            286,
+            17976,
+            284,
+            4778,
+            3679,
+            340,
+            286,
+            2629,
+            1421,
+            17976,
+            3070,
+            220,
+            17,
+            198,
+            262,
+            470,
+            2629,
+            198
+          ],
+          "finish": "eos",
+          "execution": {
+            "A": {
+              "pass@1": 0.0,
+              "status": "failed",
+              "exception_type": "AssertionError"
+            },
+            "B": {
+              "pass@1": 0.0,
+              "status": "failed",
+              "exception_type": "AssertionError"
+            }
+          },
+          "witness": {
+            "A": {
+              "pass@1": 0.0,
+              "status": "failed",
+              "exception_type": "AssertionError"
+            },
+            "B": {
+              "pass@1": 1.0,
+              "status": "passed"
+            }
+          }
+        }
+      ]
+    },
+    "B": {
+      "analyst": {
+        "ids": [
+          3125,
+          7384,
+          397,
+          750,
+          17976,
+          643,
+          40856,
+          20103,
+          25,
+          1140,
+          982,
+          262,
+          4210,
+          27497,
+          1817,
+          19057,
+          16574,
+          1372,
+          311,
+          458,
+          7546,
+          11,
+          9334,
+          432,
+          11,
+          323,
+          470,
+          279,
+          2629,
+          624,
+          262,
+          17097,
+          8841,
+          8225,
+          54910,
+          624,
+          262,
+          1752,
+          279,
+          1946,
+          508,
+          16,
+          13,
+          17,
+          60,
+          279,
+          1102,
+          374,
+          220,
+          16,
+          624,
+          262,
+          12431,
+          522,
+          65813,
+          1339,
+          27,
+          1093,
+          969,
+          74464,
+          397,
+          785,
+          3383,
+          374,
+          311,
+          4211,
+          264,
+          729,
+          2598,
+          17976,
+          643,
+          40856,
+          429,
+          4990,
+          264,
+          1140,
+          315,
+          19057,
+          16574,
+          5109,
+          323,
+          4675,
+          279,
+          2629,
+          315,
+          279,
+          31340,
+          315,
+          1817,
+          1372,
+          1283,
+          51562,
+          1105,
+          8841,
+          8225,
+          54910,
+          382,
+          1592,
+          3501,
+          311,
+          2908,
+          510,
+          16,
+          13,
+          431,
+          13586,
+          8841,
+          8225,
+          54910,
+          25,
+          1096,
+          3363,
+          429,
+          369,
+          6785,
+          5109,
+          11,
+          582,
+          4778,
+          1495,
+          311,
+          279,
+          23480,
+          7546,
+          11,
+          323,
+          369,
+          8225,
+          5109,
+          11,
+          582,
+          1083,
+          4778,
+          1495,
+          320,
+          6384,
+          8225,
+          568,
+          1752,
+          3110,
+          11,
+          220,
+          16,
+          13,
+          17,
+          19531,
+          311,
+          220,
+          16,
+          11,
+          481,
+          16,
+          13,
+          17,
+          19531,
+          311,
+          481,
+          17,
+          624,
+          17,
+          13,
+          20084,
+          3249,
+          1817,
+          17976,
+          897,
+          25,
+          4636,
+          51562,
+          11,
+          1817,
+          897,
+          1265,
+          387,
+          52263,
+          624,
+          18,
+          13,
+          8116,
+          5311,
+          279,
+          52263,
+          2750,
+          25,
+          576,
+          1590,
+          1102,
+          374,
+          279,
+          2629,
+          315,
+          678,
+          279,
+          52263,
+          2750,
+          382,
+          11656,
+          5048,
+          311,
+          2908,
+          510,
+          12,
+          24979,
+          429,
+          525,
+          2669,
+          25780,
+          320,
+          68,
+          1302,
+          2572,
+          220,
+          17,
+          13,
+          15,
+          11,
+          481,
+          18,
+          13,
+          15,
+          340,
+          12,
+          24979,
+          429,
+          525,
+          1602,
+          3265,
+          311,
+          458,
+          7546,
+          320,
+          68,
+          1302,
+          2572,
+          220,
+          16,
+          13,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          340,
+          12,
+          50857,
+          5109,
+          198,
+          12,
+          18306,
+          198,
+          12,
+          15308,
+          3460,
+          476,
+          1602,
+          2613,
+          5109,
+          271,
+          27847,
+          510,
+          16,
+          13,
+          54340,
+          916,
+          1817,
+          897,
+          304,
+          279,
+          1946,
+          1140,
+          624,
+          17,
+          13,
+          1752,
+          1817,
+          897,
+          11,
+          4778,
+          432,
+          8841,
+          8225,
+          54910,
+          624,
+          18,
+          13,
+          15619,
+          279,
+          17976,
+          897,
+          624,
+          19,
+          13,
+          2691,
+          279,
+          52263,
+          897,
+          311,
+          264,
+          4303,
+          2790,
+          624,
+          20,
+          13,
+          3411,
+          279,
+          2790,
+          2629,
+          382,
+          1462,
+          23094,
+          25,
+          506,
+          1445,
+          701,
+          1380,
+          308,
+          374,
+          279,
+          1372,
+          315,
+          5424,
+          304,
+          279,
+          1946,
+          1140,
+          13,
+          1096,
+          374,
+          1576,
+          582,
+          1184,
+          311,
+          1882,
+          1817,
+          2392,
+          3055,
+          382,
+          9914,
+          23094,
+          25,
+          506,
+          7,
+          16,
+          701,
+          438,
+          582,
+          1172,
+          1184,
+          264,
+          3175,
+          3890,
+          311,
+          2506,
+          3754,
+          315,
+          279,
+          2629,
+          13,
+          151645
+        ],
+        "text": "<TASK>\ndef rounded_squares(values: list):\n    \"\"\"Round each floating-point number to an integer, square it, and return the sum.\n    Round toward negative infinity.\n    For the input [1.2] the result is 1.\n    \"\"\"\n\n</TASK>\n\n<ANALYSIS>\nThe task is to implement a function called rounded_squares that takes a list of floating-point numbers and returns the sum of the squares of each number after rounding them toward negative infinity.\n\nKey points to consider:\n1. Rounding toward negative infinity: This means that for positive numbers, we round down to the nearest integer, and for negative numbers, we also round down (more negative). For example, 1.2 rounds to 1, -1.2 rounds to -2.\n2. Squaring each rounded value: After rounding, each value should be squared.\n3. Summing the squared values: The final result is the sum of all the squared values.\n\nEdge cases to consider:\n- Values that are already integers (e.g., 2.0, -3.0)\n- Values that are very close to an integer (e.g., 1.9999999999)\n- Negative numbers\n- Zero\n- Very large or very small numbers\n\nAlgorithm:\n1. Iterate over each value in the input list.\n2. For each value, round it toward negative infinity.\n3. Square the rounded value.\n4. Add the squared value to a running total.\n5. Return the total sum.\n\nTime complexity: O(n), where n is the number of elements in the input list. This is because we need to process each element once.\n\nSpace complexity: O(1), as we only need a single variable to keep track of the sum.",
+        "finish": "eos"
+      },
+      "readouts": [
+        {
+          "base": "NB",
+          "donor": "NB",
+          "area": "pure",
+          "code": {
+            "first_B_minus_A": 2.375,
+            "sequence_B_minus_A": 2.3325355052948
+          },
+          "direct": {
+            "first_B_minus_A": -2.25,
+            "sequence_B_minus_A": -2.25
+          },
+          "prediction": "```python\ndef rounded_squares(values: list):\n    \"\"\"Round each floating-point number to an integer, square it, and return the sum.\n    Round toward negative infinity.\n    For the input [1.2] the result is 1.\n    \"\"\"\n    total = 0\n    for value in values:\n        rounded_value = round(value)\n        total += rounded_value ** 2\n    return total\n```",
+          "answer_ids": [
+            73594,
+            12669,
+            198,
+            750,
+            17976,
+            643,
+            40856,
+            20103,
+            25,
+            1140,
+            982,
+            262,
+            4210,
+            27497,
+            1817,
+            19057,
+            16574,
+            1372,
+            311,
+            458,
+            7546,
+            11,
+            9334,
+            432,
+            11,
+            323,
+            470,
+            279,
+            2629,
+            624,
+            262,
+            17097,
+            8841,
+            8225,
+            54910,
+            624,
+            262,
+            1752,
+            279,
+            1946,
+            508,
+            16,
+            13,
+            17,
+            60,
+            279,
+            1102,
+            374,
+            220,
+            16,
+            624,
+            262,
+            3190,
+            262,
+            2790,
+            284,
+            220,
+            15,
+            198,
+            262,
+            369,
+            897,
+            304,
+            2750,
+            510,
+            286,
+            17976,
+            3142,
+            284,
+            4778,
+            3679,
+            340,
+            286,
+            2790,
+            1421,
+            17976,
+            3142,
+            3070,
+            220,
+            17,
+            198,
+            262,
+            470,
+            2790,
+            198,
+            73594
+          ],
+          "finish": "eos",
+          "execution": {
+            "A": {
+              "pass@1": 0.0,
+              "status": "failed",
+              "exception_type": "AssertionError"
+            },
+            "B": {
+              "pass@1": 0.0,
+              "status": "failed",
+              "exception_type": "AssertionError"
+            }
+          },
+          "witness": {
+            "A": {
+              "pass@1": 0.0,
+              "status": "failed",
+              "exception_type": "AssertionError"
+            },
+            "B": {
+              "pass@1": 1.0,
+              "status": "passed"
+            }
+          }
+        },
+        {
+          "base": "CB",
+          "donor": "CB",
+          "area": "pure",
+          "code": {
+            "first_B_minus_A": 2.875,
+            "sequence_B_minus_A": 2.4481029510498047
+          },
+          "direct": {
+            "first_B_minus_A": -0.125,
+            "sequence_B_minus_A": -0.125
+          },
+          "prediction": "    sum = 0\n    for value in values:\n        rounded_value = round(value)\n        sum += rounded_value ** 2\n    return sum\n",
+          "answer_ids": [
+            262,
+            2629,
+            284,
+            220,
+            15,
+            198,
+            262,
+            369,
+            897,
+            304,
+            2750,
+            510,
+            286,
+            17976,
+            3142,
+            284,
+            4778,
+            3679,
+            340,
+            286,
+            2629,
+            1421,
+            17976,
+            3142,
+            3070,
+            220,
+            17,
+            198,
+            262,
+            470,
+            2629,
+            198
+          ],
+          "finish": "eos",
+          "execution": {
+            "A": {
+              "pass@1": 0.0,
+              "status": "failed",
+              "exception_type": "AssertionError"
+            },
+            "B": {
+              "pass@1": 0.0,
+              "status": "failed",
+              "exception_type": "AssertionError"
+            }
+          },
+          "witness": {
+            "A": {
+              "pass@1": 0.0,
+              "status": "failed",
+              "exception_type": "AssertionError"
+            },
+            "B": {
+              "pass@1": 1.0,
+              "status": "passed"
+            }
+          }
+        }
+      ]
+    }
+  }
+}

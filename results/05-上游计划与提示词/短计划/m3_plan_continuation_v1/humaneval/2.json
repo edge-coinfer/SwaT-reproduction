@@ -1,0 +1,127 @@
+{
+  "dataset": "humaneval",
+  "index": 2,
+  "record_id": "humaneval:test:HumanEval/2",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "empty": {
+      "empty": {
+        "prediction": "    return number - int(number)\n",
+        "answer_ids": [
+          262,
+          470,
+          1372,
+          481,
+          526,
+          17918,
+          340
+        ],
+        "tokens": 7,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 1.0
+        },
+        "execution": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      },
+      "plan": {
+        "prediction": "    return number / 100\n",
+        "answer_ids": [
+          262,
+          470,
+          1372,
+          608,
+          220,
+          16,
+          15,
+          15,
+          198
+        ],
+        "tokens": 9,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    "plan": {
+      "empty": {
+        "prediction": "    return number - int(number)\n",
+        "answer_ids": [
+          262,
+          470,
+          1372,
+          481,
+          526,
+          17918,
+          340
+        ],
+        "tokens": 7,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 1.0
+        },
+        "execution": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      },
+      "plan": {
+        "prediction": "    return number - int(number)\n",
+        "answer_ids": [
+          262,
+          470,
+          1372,
+          481,
+          526,
+          17918,
+          340
+        ],
+        "tokens": 7,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 1.0
+        },
+        "execution": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    "original": {
+      "empty": {
+        "prediction": "return number - number // 1",
+        "finish_reason": "eos",
+        "tokens": 9,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "SyntaxError"
+        }
+      },
+      "plan": {
+        "prediction": "return number - (number - 0.5)",
+        "finish_reason": "eos",
+        "tokens": 12,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "SyntaxError"
+        }
+      }
+    }
+  }
+}

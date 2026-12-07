@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 565,
+  "record_id": "gsm8k:test:00565",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "12 - 3 - 4 = 5",
+        "finish_reason": "eos",
+        "tokens": 11,
+        "metrics": {
+          "parsed_prediction": "5",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The total number of sandwiches is 12. Cody ate a third, which is 12 / 3 = 4 sandwiches. Trevor ate a quarter, which is 12 / 4 = 3 sandwiches. The total number of sandwiches eaten is 4 + 3 = 7. The number of sandwiches left is 12 - 7 = 5. \n\nAnswer: 5",
+        "finish_reason": "eos",
+        "tokens": 83,
+        "metrics": {
+          "parsed_prediction": "5",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

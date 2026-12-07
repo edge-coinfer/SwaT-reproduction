@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nThere are 200 students enrolled at Memorial Middle School. Seventy of the students are in band and 95 are in chorus. If only 150 students are in band and/or chorus, how many students are in both band and chorus?\n</TASK>\n\n<ANALYSIS>\nWe are given the total number of students, the number in band, the number in chorus, and the number in either band or chorus. To find the number of students in both band and chorus, we can use the principle of inclusion and exclusion. The formula is: Total in band or chorus = (Number in band + Number in chorus - Number in both). We can rearrange this formula to solve for the number in both. A useful consistency check is to ensure that the number of students in both band and chorus does not exceed the number in either band or chorus, and that the total number of students in band or chorus does not exceed the total number of students at the school.\n</ANALYSIS>",
+  "finish_reason": "eos",
+  "tokens": 207,
+  "index": 122,
+  "id": "MATH/train/prealgebra/738",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

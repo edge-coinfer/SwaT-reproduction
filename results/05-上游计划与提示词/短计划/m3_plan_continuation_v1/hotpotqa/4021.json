@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 4021,
+  "record_id": "hotpotqa_bridge:validation:5ae12d5355429920d52342eb",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "November 27, 2002",
+        "finish_reason": "eos",
+        "tokens": 10,
+        "metrics": {
+          "parsed_prediction": "november 27 2002",
+          "exact_match": 1.0,
+          "f1": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "November 27, 2002",
+        "finish_reason": "eos",
+        "tokens": 10,
+        "metrics": {
+          "parsed_prediction": "november 27 2002",
+          "exact_match": 1.0,
+          "f1": 1.0
+        }
+      }
+    }
+  }
+}

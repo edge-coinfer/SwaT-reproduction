@@ -1,0 +1,11 @@
+{
+  "prediction": "To find the number of girls, we start by determining the ratio of girls to boys. The ratio is 2 girls to 3 boys, which simplifies to 2:3.\n\nWe know there are 20 students in the class. To find the number of girls, we can divide the total number of students by 3 (since 3 students make up the ratio of boys) and then multiply by 2 (since 2 students make up the ratio of girls).\n\n$$\n\\text{Number of girls} = \\frac{20}{3} \\times 2 = \\frac{40}{3} \\approx 13.33\n$$\n\nSince the number of students must be a whole number, we round down to the nearest whole number. However, the problem does not specify rounding, so we use the exact fraction.\n\nFinal answer: 13.33\n\n#### 13.33",
+  "finish_reason": "eos",
+  "tokens": 193,
+  "extracted": null,
+  "correct": false,
+  "gold": 8,
+  "index": 110,
+  "id": "MATH/train/prealgebra/303",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

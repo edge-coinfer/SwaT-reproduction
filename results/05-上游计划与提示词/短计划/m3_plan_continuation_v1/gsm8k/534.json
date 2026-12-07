@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 534,
+  "record_id": "gsm8k:test:00534",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Let the number of shells brought by the boys be $ x $. Then, the number of shells brought by the girls is $ x + 4x = 5x $. The total number of shells brought by all is $ 60x + 5x = 65x $. Since the total number of shells is 600, we have $ 65x = 600 $, so $ x = 9.468 $. However, since the number of shells must be an integer, the correct answer is 12.",
+        "finish_reason": "eos",
+        "tokens": 116,
+        "metrics": {
+          "parsed_prediction": "12",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Let the number of shells brought by the boys be $ x $. Since the boys brought 60 shells each, the total number of shells brought by the boys is $ 60x $.\n\nThe girls brought an amount equal to the number of shells brought by the boys plus four times as many as the boys. So, the number of shells brought by the girls is $ 60x + 4 \\times 60x = 60x + 240x = 300x $.\n\nWe are told that the girls brought an amount equal to the number of shells brought by the boys plus four times as many as the boys. So, the number of shells brought by the girls is $ 300x $.\n\nWe are also told that the boys brought 60 shells each. So, the total number of shells brought by the boys is $ 60x $.\n\nWe are told that the girls brought an amount equal to the number of shells brought by the boys plus four times as many as the boys. So, the number of shells brought by the girls is $ 300x $.\n\nWe are told that the girls brought an amount equal to the number of shells brought by the boys plus four times as many as the boys. So, the number of shells brought by the girls is $ 300x $.\n\nWe are told that the girls brought an amount equal to the number of shells brought by the boys plus four times as many as the boys. So, the number of shells brought by the girls is $ 300x $.\n\nWe are told that the girls brought an amount equal to the number of shells brought by the boys plus four times as many as the boys. So, the number of shells brought by the girls is $ 300x $.\n\nWe are told that the girls brought an amount equal to the number of shells brought by the boys plus four times as many as the boys. So, the number of shells brought by the girls is $ 300x $.\n\nWe are told that the girls brought an amount equal to the number of shells brought by the boys plus four times as many as the boys. So, the number of shells brought by the girls is $ 300x $.\n\nWe are told that the girls brought an amount equal to the number of shells brought by the boys plus four times as many as the boys. So, the number of shells brought by the girls is $ 3",
+        "finish_reason": "cutoff",
+        "tokens": 512,
+        "metrics": {
+          "parsed_prediction": "3",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

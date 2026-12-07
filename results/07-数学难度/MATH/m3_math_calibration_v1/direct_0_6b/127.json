@@ -1,0 +1,11 @@
+{
+  "prediction": "To find the fare for 70 miles, we first determine the rate per mile using the given data:\n\n$$\n\\text{Rate} = \\frac{\\text{Fare}}{\\text{Distance}} = \\frac{120}{50} = 2.4 \\text{ dollars per mile}\n$$\n\nNow, calculate the fare for 70 miles:\n\n$$\n\\text{Fare} = 2.4 \\times 70 = 168\n$$\n\nThus, Ann would be charged **\\$168**. \n\nFinal answer: **168**.",
+  "finish_reason": "eos",
+  "tokens": 128,
+  "extracted": 168,
+  "correct": true,
+  "gold": 168,
+  "index": 127,
+  "id": "MATH/train/algebra/131",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

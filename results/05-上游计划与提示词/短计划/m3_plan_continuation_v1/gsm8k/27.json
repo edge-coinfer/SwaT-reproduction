@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 27,
+  "record_id": "gsm8k:test:00027",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Calculate the number of cartons Cynthia needs to buy for 60 days:  \n   $60 \\text{ days} \\times 15 \\text{ servings per carton} = 900 \\text{ servings}$\n\n2. Calculate the number of cartons needed:  \n   $900 \\text{ servings} \\div 15 \\text{ servings per carton} = 60 \\text{ cartons}$\n\n3. Calculate the total cost:  \n   $60 \\text{ cartons} \\times \\$4.00 \\text{ per carton} = \\$240$\n\nAnswer: 240",
+        "finish_reason": "eos",
+        "tokens": 141,
+        "metrics": {
+          "parsed_prediction": "240",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Cynthia eats one serving of ice cream per night.\n2. Each carton contains 15 servings of ice cream.\n3. She buys cartons at a cost of $4.00 per carton.\n4. After 60 days, she will have eaten 60 * 15 = 900 servings of ice cream.\n5. She will spend $4.00 per carton, so 900 / 15 = 60 cartons.\n6. She will spend 60 * $4.00 = $240.\n\nAnswer: 240",
+        "finish_reason": "eos",
+        "tokens": 130,
+        "metrics": {
+          "parsed_prediction": "240",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

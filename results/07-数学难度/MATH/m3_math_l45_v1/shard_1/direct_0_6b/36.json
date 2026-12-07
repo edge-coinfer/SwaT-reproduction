@@ -1,0 +1,11 @@
+{
+  "prediction": "Let the total capacity of the tank be $ x $ gallons. When the tank is one-sixth full, it contains $ \\frac{x}{6} $ gallons. After adding 130 gallons, it becomes $ \\frac{x}{6} + 130 $, which is three-fifths full, so:\n\n$$\n\\frac{x}{6} + 130 = \\frac{3x}{5}\n$$\n\nSubtract $ \\frac{x}{6} $ from both sides:\n\n$$\n130 = \\frac{3x}{5} - \\frac{x}{6}\n$$\n\nFind a common denominator for the right-hand side, which is 30:\n\n$$\n130 = \\frac{18x - 5x}{30} = \\frac{13x}{30}\n$$\n\nMultiply both sides by 30:\n\n$$\n130 \\times 30 = 13x\n$$\n\n$$\n3900 = 13x\n$$\n\n$$\nx = \\frac{3900}{13} = 300\n$$\n\nThe total capacity of the tank is 300 gallons.\n\n#### 300 gallons.",
+  "finish_reason": "eos",
+  "tokens": 261,
+  "extracted": null,
+  "correct": false,
+  "gold": 300,
+  "index": 36,
+  "id": "MATH/train/prealgebra/77",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

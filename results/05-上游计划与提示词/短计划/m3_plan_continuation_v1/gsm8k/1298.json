@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1298,
+  "record_id": "gsm8k:test:01298",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The total dollar amount in the jar is 1,000.",
+        "finish_reason": "eos",
+        "tokens": 15,
+        "metrics": {
+          "parsed_prediction": "1000",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The jar has 32 quarters, 95 dimes, 120 nickels, and 750 pennies. \n\n- 32 quarters = 32 * 25 = 800 cents\n- 95 dimes = 95 * 10 = 950 cents\n- 120 nickels = 120 * 5 = 600 cents\n- 750 pennies = 750 cents\n\nTotal = 800 + 950 + 600 + 750 = 3100 cents\n\nConvert cents to dollars: 3100 cents = 31 dollars\n\nAnswer: 31",
+        "finish_reason": "eos",
+        "tokens": 158,
+        "metrics": {
+          "parsed_prediction": "31",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 9,
+  "record_id": "gsm8k:test:00009",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "10 * 45 = 450\n450 + 1.2 * 45 = 450 + 54 = 504",
+        "finish_reason": "eos",
+        "tokens": 38,
+        "metrics": {
+          "parsed_prediction": "504",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Calculate the regular hourly rate: $10.\n2. Calculate the overtime pay: $10 * 1.2 = $12.\n3. Calculate the total earnings: 45 hours * $10 = $450 for the first 40 hours, and 5 hours * $12 = $60 for the overtime.\n4. Add the earnings: $450 + $60 = $510.\n\nAnswer: 510",
+        "finish_reason": "eos",
+        "tokens": 102,
+        "metrics": {
+          "parsed_prediction": "510",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

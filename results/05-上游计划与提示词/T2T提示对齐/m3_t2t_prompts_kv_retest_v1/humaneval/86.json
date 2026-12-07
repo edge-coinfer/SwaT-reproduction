@@ -1,0 +1,88 @@
+{
+  "task_id": "HumanEval/86",
+  "manifest": "ed5f43e8ce76b307c19eab9e205781dcc4e6222d5f5ed835114cd4d4305e1760",
+  "source_ids_digest": "020f28676c59c5c60eae4263ba3de2b4cddb862ddfe86cbb24d2ee6933c0fb5c",
+  "groups": {
+    "prefill_prefill_trained": {
+      "answer_ids": [
+        262,
+        470,
+        42863,
+        5987,
+        44386,
+        1141,
+        5289,
+        12145
+      ],
+      "prediction": "    return ''.join(sorted(s.split()))\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 36470784,
+      "transferred_tokens": 318,
+      "execution": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "decode_prefill_trained": {
+      "answer_ids": [
+        262,
+        4244,
+        284,
+        274,
+        5289,
+        741,
+        262,
+        369,
+        3409,
+        304,
+        4244,
+        510,
+        286,
+        3409,
+        284,
+        42863,
+        5987,
+        44386,
+        17008,
+        1171,
+        262,
+        470,
+        364,
+        6256,
+        5987,
+        36289,
+        340
+      ],
+      "prediction": "    words = s.split()\n    for word in words:\n        word = ''.join(sorted(word))\n    return ' '.join(words)\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 88195072,
+      "transferred_tokens": 769,
+      "execution": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "decode_decode_trained": {
+      "answer_ids": [
+        262,
+        470,
+        42863,
+        5987,
+        44386,
+        1141,
+        1171
+      ],
+      "prediction": "    return ''.join(sorted(s))\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 88195072,
+      "transferred_tokens": 769,
+      "execution": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    }
+  }
+}

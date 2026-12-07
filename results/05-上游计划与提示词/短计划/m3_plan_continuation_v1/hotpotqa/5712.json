@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 5712,
+  "record_id": "hotpotqa_bridge:validation:5a7b1c745542992d025e6777",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The Circle-Vision attraction The Timekeeper was replaced by the Laughing Baby.",
+        "finish_reason": "eos",
+        "tokens": 16,
+        "metrics": {
+          "parsed_prediction": "circlevision attraction timekeeper was replaced by laughing baby",
+          "exact_match": 0.0,
+          "f1": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "It replaced the Circle-Vision attraction The Timekeeper.",
+        "finish_reason": "eos",
+        "tokens": 11,
+        "metrics": {
+          "parsed_prediction": "it replaced circlevision attraction timekeeper",
+          "exact_match": 0.0,
+          "f1": 0.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "2023-II-7",
+  "index": 57,
+  "year": 2023,
+  "gold": 928,
+  "signature": "86193d06af4da7b85fb71f5c077580cf4ca88bc1448b3c2b4abc4fadc289d4e3",
+  "prompt_tokens": 140,
+  "prediction": "To solve the problem, we need to count the number of colorings of the vertices of a regular dodecagon (12-gon) such that no four vertices of the same color form a rectangle.\n\n### Step 1: Total number of colorings\nEach of the 12 vertices can be colored either red or blue, so there are $2^{12} = 4096$ total colorings.\n\n### Step 2: Count the number of rectangles in a regular dodecagon\nA rectangle in a regular dodecagon is defined by its four vertices. In a regular dodecagon, rectangles can be formed by selecting two distinct pairs of opposite vertices. Since a dodecagon has 12 vertices, each rectangle is determined by choosing two pairs of opposite vertices.\n\n- There are 6 pairs of opposite vertices in a dodecagon.\n- Each rectangle is determined by one of these 6 pairs.\n- Therefore, there are 6 rectangles in the dodecagon.\n\n### Step 3: Subtract the invalid colorings\nWe need to subtract the colorings where at least one rectangle is formed. However, since rectangles are formed by pairs of opposite vertices, and each rectangle is determined by one of the 6 pairs, we can use the principle of inclusion-exclusion to count the number of colorings that include at least one rectangle.\n\nLet’s denote:\n- $ R $: number of rectangles = 6\n- $ C $: number of colorings where at least one rectangle is formed = ?\n\nWe can use the inclusion-exclusion principle:\n\n$$\nC = \\sum_{i=1}^{6} R_i - \\sum_{1 \\le i < j \\le 6} R_{ij} + \\sum_{1 \\le i < j < k \\le 6} R_{ijk} - \\dots\n$$\n\nHowever, this becomes complex. Instead, we can use the fact that each rectangle is determined by one of the 6 pairs of opposite vertices, and each such rectangle can be colored in $2^4 = 16$ ways (since each of the 4 vertices in the rectangle must be colored red or blue).\n\nSo, the total number of colorings that include at least one rectangle is:\n\n$$\n6 \\times 16 = 96\n$$\n\n### Step 4: Subtract from total\nNow subtract the invalid colorings from the total:\n\n$$\n4096 - 96 = 4000\n$$\n\n### Final Answer:\n#### 4000",
+  "tokens": 535,
+  "finish_reason": "eos",
+  "score": {
+    "extracted": null,
+    "correct": false,
+    "strict_format": false
+  }
+}

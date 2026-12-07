@@ -1,0 +1,11 @@
+{
+  "prediction": "To maximize the area enclosed by the fence, we need to use the given constraints and solve the optimization problem.\n\nLet the length of the fencing be $ L $ and the width be $ W $. The total length of the fencing is 300 feet, so:\n\n$$\n2L + 2W = 300\n$$\n\nSimplify:\n\n$$\nL + W = 150\n$$\n\nWe want to maximize the area $ A = L \\times W $.\n\nFrom the equation $ L + W = 150 $, we can express $ W $ in terms of $ L $:\n\n$$\nW = 150 - L\n$$\n\nSubstitute into the area formula:\n\n$$\nA = L(150 - L) = 150L - L^2\n$$\n\nThis is a quadratic equation in the form $ A = -L^2 + 150L $, which opens downward, meaning it has a maximum at the vertex. The vertex occurs at:\n\n$$\nL = \\frac{-b}{2a} = \\frac{-150}{2(-1)} = 75\n$$\n\nSo, the optimal length is 75 feet, and the optimal width is:\n\n$$\nW = 150 - 75 = 75\n$$\n\nThe maximum area is:\n\n$$\nA = 75 \\times 75 = 5625 \\text{ square feet}\n$$\n\nThe optimal area is:\n\n#### 5625",
+  "finish_reason": "eos",
+  "tokens": 323,
+  "extracted": 5625,
+  "correct": false,
+  "gold": 5600,
+  "index": 167,
+  "id": "MATH/train/algebra/367",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

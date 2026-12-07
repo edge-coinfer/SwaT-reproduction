@@ -1,0 +1,242 @@
+{
+  "dataset": "humaneval",
+  "index": 18,
+  "record_id": "humaneval:test:HumanEval/18",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "empty": {
+      "empty": {
+        "prediction": "    count = 0\n    for i in range(len(string)):\n        if string[i:i + len(substring)] == substring:\n            count += 1\n    return count\n",
+        "answer_ids": [
+          262,
+          1760,
+          284,
+          220,
+          15,
+          198,
+          262,
+          369,
+          600,
+          304,
+          2088,
+          6901,
+          3609,
+          9957,
+          286,
+          421,
+          914,
+          989,
+          14665,
+          488,
+          2422,
+          10624,
+          917,
+          7252,
+          621,
+          38449,
+          510,
+          310,
+          1760,
+          1421,
+          220,
+          16,
+          198,
+          262,
+          470,
+          1760,
+          198
+        ],
+        "tokens": 37,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 1.0
+        },
+        "execution": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      },
+      "plan": {
+        "prediction": "    count = 0\n    for i in range(len(string)):\n        if string[i:i + len(substring)] == substring:\n            count += 1\n    return count\n",
+        "answer_ids": [
+          262,
+          1760,
+          284,
+          220,
+          15,
+          198,
+          262,
+          369,
+          600,
+          304,
+          2088,
+          6901,
+          3609,
+          9957,
+          286,
+          421,
+          914,
+          989,
+          14665,
+          488,
+          2422,
+          10624,
+          917,
+          7252,
+          621,
+          38449,
+          510,
+          310,
+          1760,
+          1421,
+          220,
+          16,
+          198,
+          262,
+          470,
+          1760,
+          198
+        ],
+        "tokens": 37,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 1.0
+        },
+        "execution": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    "plan": {
+      "empty": {
+        "prediction": "    count = 0\n    for i in range(len(string)):\n        if string[i:i+substring] == substring:\n            count += 1\n    return count\n",
+        "answer_ids": [
+          262,
+          1760,
+          284,
+          220,
+          15,
+          198,
+          262,
+          369,
+          600,
+          304,
+          2088,
+          6901,
+          3609,
+          9957,
+          286,
+          421,
+          914,
+          989,
+          14665,
+          10,
+          33874,
+          60,
+          621,
+          38449,
+          510,
+          310,
+          1760,
+          1421,
+          220,
+          16,
+          198,
+          262,
+          470,
+          1760,
+          198
+        ],
+        "tokens": 35,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "TypeError"
+        }
+      },
+      "plan": {
+        "prediction": "    count = 0\n    for i in range(len(string)):\n        if string[i:i + len(substring)] == substring:\n            count += 1\n    return count\n",
+        "answer_ids": [
+          262,
+          1760,
+          284,
+          220,
+          15,
+          198,
+          262,
+          369,
+          600,
+          304,
+          2088,
+          6901,
+          3609,
+          9957,
+          286,
+          421,
+          914,
+          989,
+          14665,
+          488,
+          2422,
+          10624,
+          917,
+          7252,
+          621,
+          38449,
+          510,
+          310,
+          1760,
+          1421,
+          220,
+          16,
+          198,
+          262,
+          470,
+          1760,
+          198
+        ],
+        "tokens": 37,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 1.0
+        },
+        "execution": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    "original": {
+      "empty": {
+        "prediction": "count = 0\n    for i in range(len(string)):\n        if string[i:i + len(substring)] == substring:\n            count += 1\n    return count",
+        "finish_reason": "eos",
+        "tokens": 37,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "IndentationError"
+        }
+      },
+      "plan": {
+        "prediction": "def how_many_times(string: str, substring: str) -> int:\n    count = 0\n    for i in range(len(string) - len(substring) + 1):\n        if string[i:i + len(substring)] == substring:\n            count += 1\n    return count",
+        "finish_reason": "eos",
+        "tokens": 60,
+        "metrics": {
+          "pass_at_1": 1.0
+        },
+        "execution": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    }
+  }
+}

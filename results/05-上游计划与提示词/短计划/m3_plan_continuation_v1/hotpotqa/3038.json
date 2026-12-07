@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 3038,
+  "record_id": "hotpotqa_bridge:validation:5a8756f25542994775f607dc",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "7.63×25mm Mauser C96",
+        "finish_reason": "eos",
+        "tokens": 13,
+        "metrics": {
+          "parsed_prediction": "763×25mm mauser c96",
+          "exact_match": 0.0,
+          "f1": 0.8
+        }
+      },
+      "plan": {
+        "prediction": "7.63×25mm Mauser",
+        "finish_reason": "eos",
+        "tokens": 10,
+        "metrics": {
+          "parsed_prediction": "763×25mm mauser",
+          "exact_match": 1.0,
+          "f1": 1.0
+        }
+      }
+    }
+  }
+}

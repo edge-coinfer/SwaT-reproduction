@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 863,
+  "record_id": "gsm8k:test:00863",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Gretchen has 30 more gold coins than silver coins. If she had 70 gold coins, then the number of silver coins is 70 - 30 = 40. The total number of coins is 70 + 40 = 110. \n\nAnswer: 110",
+        "finish_reason": "eos",
+        "tokens": 68,
+        "metrics": {
+          "parsed_prediction": "110",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Gretchen has 30 more gold coins than silver coins. If she had 70 gold coins, then the number of silver coins is 70 - 30 = 40. The total number of coins is 70 + 40 = 110. \n\nAnswer: 110",
+        "finish_reason": "eos",
+        "tokens": 68,
+        "metrics": {
+          "parsed_prediction": "110",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

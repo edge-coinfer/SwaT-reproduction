@@ -1,0 +1,176 @@
+{
+  "dataset": "humaneval",
+  "index": 116,
+  "record_id": "humaneval:test:HumanEval/116",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "empty": {
+      "empty": {
+        "prediction": "    arr = [int(x) for x in str(arr)]\n    arr.sort()\n    return arr\n",
+        "answer_ids": [
+          262,
+          2890,
+          284,
+          508,
+          396,
+          2075,
+          8,
+          369,
+          856,
+          304,
+          607,
+          10939,
+          5563,
+          262,
+          2890,
+          10614,
+          741,
+          262,
+          470,
+          2890,
+          198
+        ],
+        "tokens": 21,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "ValueError"
+        }
+      },
+      "plan": {
+        "prediction": "    arr = sorted(arr, key=lambda x: (x.bit_count(), x))\n    return arr\n",
+        "answer_ids": [
+          262,
+          2890,
+          284,
+          10615,
+          10939,
+          11,
+          1376,
+          27504,
+          856,
+          25,
+          320,
+          87,
+          30099,
+          3180,
+          1507,
+          856,
+          1171,
+          262,
+          470,
+          2890,
+          198
+        ],
+        "tokens": 21,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 1.0
+        },
+        "execution": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    "plan": {
+      "empty": {
+        "prediction": "    return sorted(arr, key=lambda x: (x.bit_count(), x))\n",
+        "answer_ids": [
+          262,
+          470,
+          10615,
+          10939,
+          11,
+          1376,
+          27504,
+          856,
+          25,
+          320,
+          87,
+          30099,
+          3180,
+          1507,
+          856,
+          1171
+        ],
+        "tokens": 16,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 1.0
+        },
+        "execution": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      },
+      "plan": {
+        "prediction": "    arr = sorted(arr, key=lambda x: (x.bit_count(), x))\n    return arr\n",
+        "answer_ids": [
+          262,
+          2890,
+          284,
+          10615,
+          10939,
+          11,
+          1376,
+          27504,
+          856,
+          25,
+          320,
+          87,
+          30099,
+          3180,
+          1507,
+          856,
+          1171,
+          262,
+          470,
+          2890,
+          198
+        ],
+        "tokens": 21,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 1.0
+        },
+        "execution": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    "original": {
+      "empty": {
+        "prediction": "arr = [int(x) for x in str(arr)]\n    arr.sort()\n    return arr",
+        "finish_reason": "eos",
+        "tokens": 20,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "IndentationError"
+        }
+      },
+      "plan": {
+        "prediction": "arr = sorted(arr, key=lambda x: x.bit_count())\n    return arr",
+        "finish_reason": "eos",
+        "tokens": 17,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "IndentationError"
+        }
+      }
+    }
+  }
+}

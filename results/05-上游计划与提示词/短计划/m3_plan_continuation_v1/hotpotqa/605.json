@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 605,
+  "record_id": "hotpotqa_bridge:validation:5a7ce0bc55429909bec76863",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Friends",
+        "finish_reason": "eos",
+        "tokens": 1,
+        "metrics": {
+          "parsed_prediction": "friends",
+          "exact_match": 1.0,
+          "f1": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Friends",
+        "finish_reason": "eos",
+        "tokens": 1,
+        "metrics": {
+          "parsed_prediction": "friends",
+          "exact_match": 1.0,
+          "f1": 1.0
+        }
+      }
+    }
+  }
+}

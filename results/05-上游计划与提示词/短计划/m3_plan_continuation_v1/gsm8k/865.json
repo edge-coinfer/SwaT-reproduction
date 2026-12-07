@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 865,
+  "record_id": "gsm8k:test:00865",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The rink has 12 red cars. They have 2 fewer green cars than they have red cars, so they have 10 green cars. They have 3 times the number of blue cars as they have green cars, so they have 30 blue cars. The rink also has yellow cars. The total number of cars is 75. To find the number of yellow cars, we subtract the number of red, green, and blue cars from the total. \n\n12 (red) + 10 (green) + 30 (blue) = 52 cars. \n\n75 (total) - 52 (total) = 23 yellow cars. \n\nAnswer: 23",
+        "finish_reason": "eos",
+        "tokens": 151,
+        "metrics": {
+          "parsed_prediction": "23",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The rink has 12 red cars.  \nThey have 2 fewer green cars than red cars:  \n12 - 2 = 10 green cars.  \n\nThey have 3 times the number of blue cars as green cars:  \n10 × 3 = 30 blue cars.  \n\nThe rink has yellow cars.  \nThe total number of cars is 75.  \nYellow cars = 75 - (12 + 10 + 30) = 35.  \n\nAnswer: 35",
+        "finish_reason": "eos",
+        "tokens": 113,
+        "metrics": {
+          "parsed_prediction": "35",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

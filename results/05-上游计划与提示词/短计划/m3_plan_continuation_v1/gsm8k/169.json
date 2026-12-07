@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 169,
+  "record_id": "gsm8k:test:00169",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "10 * 2 = 20\n20 * 5 = 100\n100 - 10 = 90",
+        "finish_reason": "eos",
+        "tokens": 32,
+        "metrics": {
+          "parsed_prediction": "90",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Pancho walks 20 miles a day, except on weekends when he walks 10 miles.\n2. A week has 5 working days and 2 weekend days.\n3. On working days, he walks 20 miles, and on weekend days, he walks 10 miles.\n4. Total miles walked in a week = (5 working days * 20 miles) + (2 weekend days * 10 miles).\n5. Total miles = (100) + (20) = 120.\n\nAnswer: 120",
+        "finish_reason": "eos",
+        "tokens": 120,
+        "metrics": {
+          "parsed_prediction": "120",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

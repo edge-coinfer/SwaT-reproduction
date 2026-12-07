@@ -1,0 +1,12 @@
+{
+  "prediction": "Let $h(4x-1) = 2x + 7$.  \nWe are given that $h(x) = x$.  \nWe need to find the value of $x$ such that $h(x) = x$.  \nLet $x = 2$.  \nThen, $h(2) = 2$.  \nTherefore, the answer is $x = 2$.",
+  "tokens": 81,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 2,
+  "correct": false,
+  "gold": 15,
+  "index": 23,
+  "id": "MATH/train/algebra/133",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

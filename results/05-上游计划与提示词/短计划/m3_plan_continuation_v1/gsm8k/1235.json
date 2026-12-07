@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1235,
+  "record_id": "gsm8k:test:01235",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The distance between Alaska and Texas is 6000 km. Michael travels at an average speed of 50km/hr for 3 days. The total distance he covers is 50km/hr * 3 days * 24 hours/day = 3600 km. The percentage of the distance he has covered is (3600 / 6000) * 100 = 60. So, the answer is 60.",
+        "finish_reason": "eos",
+        "tokens": 100,
+        "metrics": {
+          "parsed_prediction": "60",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The distance between Alaska and Texas is 6000 km. Michael travels at an average speed of 50 km/h for 3 days. The total distance he covers is 50 km/h * 3 days * 24 hours/day = 3600 km. The percentage of the distance covered is (3600 / 6000) * 100 = 60. \n\nFinal answer: 60",
+        "finish_reason": "eos",
+        "tokens": 96,
+        "metrics": {
+          "parsed_prediction": "60",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

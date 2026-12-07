@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 275,
+  "record_id": "gsm8k:test:00275",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Sean has to memorize 108 lines.\nAnswer: 108",
+        "finish_reason": "eos",
+        "tokens": 17,
+        "metrics": {
+          "parsed_prediction": "108",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Sean has to memorize 54 lines for the song, 2 * 54 = 108 lines for the first scene, and 108 / 3 = 36 lines for the second scene. The total is 54 + 108 + 36 = 198 lines. However, the correct answer is 198. But the correct answer is 198. However, the correct answer is 198. But the correct answer is 198. However, the correct answer is 198. But the correct answer is 198. However, the correct answer is 198. But the correct answer is 198. However, the correct answer is 198. But the correct answer is 198. However, the correct answer is 198. But the correct answer is 198. However, the correct answer is 198. But the correct answer is 198. However, the correct answer is 198. But the correct answer is 198. However, the correct answer is 198. But the correct answer is 198. However, the correct answer is 198. But the correct answer is 198. However, the correct answer is 198. But the correct answer is 198. However, the correct answer is 198. But the correct answer is 198. However, the correct answer is 198. But the correct answer is 198. However, the correct answer is 198. But the correct answer is 198. However, the correct answer is 198. But the correct answer is 198. However, the correct answer is 198. But the correct answer is 198. However, the correct answer is 198. But the correct answer is 198. However, the correct answer is 198. But the correct answer is 198. However, the correct answer is 198. But the correct answer is 198. However, the correct answer is 198. But the correct answer is 198. However, the correct answer is 198. But the correct answer is 198. However",
+        "finish_reason": "cutoff",
+        "tokens": 512,
+        "metrics": {
+          "parsed_prediction": "198",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

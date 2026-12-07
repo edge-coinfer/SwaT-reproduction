@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 804,
+  "record_id": "gsm8k:test:00804",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The first car is traveling at 60 mph and the second at 70 mph. After 2 hours, the first car has traveled 60 * 2 = 120 miles, and the second has traveled 70 * 2 = 140 miles. The distance between them is 140 - 120 = 20 miles. \n\nAnswer: 20",
+        "finish_reason": "eos",
+        "tokens": 86,
+        "metrics": {
+          "parsed_prediction": "20",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The first car is traveling at 60 mph and the second at 70 mph. After 2 hours, the first car has traveled 60 * 2 = 120 miles, and the second has traveled 70 * 2 = 140 miles. The distance between them is 140 - 120 = 20 miles. \n\nAnswer: 20",
+        "finish_reason": "eos",
+        "tokens": 86,
+        "metrics": {
+          "parsed_prediction": "20",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

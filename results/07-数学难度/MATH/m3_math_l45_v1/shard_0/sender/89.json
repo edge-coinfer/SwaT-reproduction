@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nJack rewrites the quadratic $9x^2 - 30x - 42$ in the form of $(ax + b)^2 + c,$ where $a,$ $b,$ and $c$ are all integers. What is $ab$?\n</TASK>\n\n<ANALYSIS>\nTo rewrite the quadratic in the form $(ax + b)^2 + c$, we need to complete the square. Start by factoring out the coefficient of $x^2$ from the first two terms. Then, complete the square inside the parentheses. Ensure that the resulting expression is a perfect square trinomial plus a constant. Check that all coefficients $a$, $b$, and $c$ are integers. Once the expression is in the desired form, identify $a$ and $b$ and compute their product $ab$.\n\nA useful consistency check is to expand $(ax + b)^2 + c$ and verify that it matches the original quadratic $9x^2 - 30x - 42$. This ensures that the values of $a$, $b$, and $c$ are correct.",
+  "finish_reason": "eos",
+  "tokens": 232,
+  "index": 89,
+  "id": "MATH/train/algebra/1562",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

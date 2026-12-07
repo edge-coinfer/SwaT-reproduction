@@ -1,0 +1,16 @@
+{
+  "id": "2022-I-14",
+  "index": 5,
+  "year": 2022,
+  "gold": 459,
+  "signature": "86193d06af4da7b85fb71f5c077580cf4ca88bc1448b3c2b4abc4fadc289d4e3",
+  "prompt_tokens": 231,
+  "prediction": "Let $ \\triangle ABC $ have side lengths $ AB = c $, $ AC = b $, and $ BC = a = 219 $. Let $ M $ and $ N $ be the midpoints of $ \\overline{AB} $ and $ \\overline{AC} $, respectively. The midline $ MN $ divides $ \\triangle ABC $ into two smaller triangles, each with half the perimeter of $ \\triangle ABC $.\n\nLet $ P $ be a point on $ \\overline{AB} $, and let $ \\ell $ be the splitting line through $ P $, which divides $ \\triangle ABC $ into two polygons of equal perimeter. The key property is that the perimeter of each smaller polygon is half of the original triangle's perimeter.\n\nLet $ P $ be the midpoint of $ \\overline{AB} $. Then $ \\ell $ must pass through $ P $ and divide the triangle into two smaller triangles with equal perimeters. Similarly, if $ P $ is the midpoint of $ \\overline{AC} $, then $ \\ell $ must also pass through $ P $ and divide the triangle into two smaller triangles with equal perimeters.\n\nLet $ \\angle APN = 30^\\circ $. Since $ M $ and $ N $ are midpoints, the line $ MN $ is parallel to $ BC $, and the angle $ \\angle APN = 30^\\circ $ implies that the triangle $ \\triangle APN $ is a 30-60-90 triangle.\n\nLet $ AP = x $, $ PN = x $, and $ AN = 2x $. Then $ \\angle APN = 30^\\circ $, and the triangle $ \\triangle APN $ is a 30-60-90 triangle. Therefore, the sides are in the ratio $ 1 : \\sqrt{3} : 2 $.\n\nLet $ AP = x $, $ PN = x $, and $ AN = 2x $. Then $ AB = 2x $, $ AC = 2x $, and $ BC = 219 $.\n\nThe perimeter of $ \\triangle ABC $ is $ AB + AC + BC = 2x + 2x + 219 = 4x + 219 $.\n\nSince $ \\triangle ABC $ is divided into two smaller triangles by the midline $ MN $, each smaller triangle has half the perimeter of $ \\triangle ABC $. Therefore, the perimeter of each smaller triangle is $ \\frac{4x + 219}{2} $.\n\nSince $ \\triangle APN $ is a 30-60-90 triangle, the perimeter is $ x + x + 2x = 4x $. Therefore, $ 4x = \\frac{4x + 219}{2} $.\n\nSolving for $ x $:\n\n$$\n4x = \\frac{4x + 219}{2} \\\\\n8x = 4x + 219 \\\\\n4x = 219 \\\\\nx = \\frac{219}{4}\n$$\n\nThe perimeter of $ \\triangle ABC $ is:\n\n$$\n4x + 219 = 4 \\cdot \\frac{219}{4} + 219 = 219 + 219 = 438\n$$\n\n#### 438",
+  "tokens": 721,
+  "finish_reason": "eos",
+  "score": {
+    "extracted": 438,
+    "correct": false,
+    "strict_format": true
+  }
+}

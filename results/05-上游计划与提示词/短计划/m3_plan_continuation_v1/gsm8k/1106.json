@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1106,
+  "record_id": "gsm8k:test:01106",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Each cut part must be divided into 5 equal parts. Since there are 100 centimeters of ribbon, the length of each cut part is 100 / 4 = 25 centimeters. Each cut part is then divided into 5 equal parts, so each part is 25 / 5 = 5 centimeters. Therefore, the final cut is 5 centimeters.",
+        "finish_reason": "eos",
+        "tokens": 84,
+        "metrics": {
+          "parsed_prediction": "5",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Start with 100 centimeters of ribbon.\n2. Divide the ribbon into 4 equal parts: $ \\frac{100}{4} = 25 $ centimeters per part.\n3. Each part must be divided into 5 equal parts: $ \\frac{25}{5} = 5 $ centimeters per part.\n4. Multiply the length of each part by the number of parts: $ 5 \\times 5 = 25 $ centimeters.\n\nThe final cut will be 25 centimeters.",
+        "finish_reason": "eos",
+        "tokens": 115,
+        "metrics": {
+          "parsed_prediction": "25",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

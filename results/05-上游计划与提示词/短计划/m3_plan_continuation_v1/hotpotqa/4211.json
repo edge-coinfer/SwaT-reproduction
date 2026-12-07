@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 4211,
+  "record_id": "hotpotqa_bridge:validation:5a8c2d23554299240d9c20b7",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Eran Kolirin",
+        "finish_reason": "eos",
+        "tokens": 5,
+        "metrics": {
+          "parsed_prediction": "eran kolirin",
+          "exact_match": 1.0,
+          "f1": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Eran Kolirin",
+        "finish_reason": "eos",
+        "tokens": 5,
+        "metrics": {
+          "parsed_prediction": "eran kolirin",
+          "exact_match": 1.0,
+          "f1": 1.0
+        }
+      }
+    }
+  }
+}

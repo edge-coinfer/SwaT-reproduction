@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 599,
+  "record_id": "gsm8k:test:00599",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The total number of legs in the store is 5 dogs (4 legs) + 2 cats (2 legs) + 10 birds (2 legs) = 4 + 2 + 2 = 8 legs.",
+        "finish_reason": "eos",
+        "tokens": 47,
+        "metrics": {
+          "parsed_prediction": "8",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The total number of legs in the pets in the store is 5 dogs × 4 legs + 2 cats × 2 legs + 10 birds × 2 legs = 20 + 4 + 20 = 44.",
+        "finish_reason": "eos",
+        "tokens": 52,
+        "metrics": {
+          "parsed_prediction": "44",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

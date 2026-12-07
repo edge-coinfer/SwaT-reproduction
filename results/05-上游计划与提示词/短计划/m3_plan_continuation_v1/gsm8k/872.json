@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 872,
+  "record_id": "gsm8k:test:00872",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The total cost of soda is $21.00 and the total cost of water is $8.00. David wants to buy 3 bottles of soda and 2 bottles of water. The total cost is $21.00 + $8.00 = $29.00. The cost of 3 bottles of soda is $21.00, and the cost of 2 bottles of water is $8.00. The total cost is $21.00 + $8.00 = $29.00. The answer is $29.00.",
+        "finish_reason": "eos",
+        "tokens": 131,
+        "metrics": {
+          "parsed_prediction": "29.00",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The cost of 3 bottles of soda is $21.00 * 3 = $63.00. The cost of 2 bottles of water is $8.00 * 2 = $16.00. Adding these together: $63.00 + $16.00 = $79.00. \n\nAnswer: 79",
+        "finish_reason": "eos",
+        "tokens": 82,
+        "metrics": {
+          "parsed_prediction": "79",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

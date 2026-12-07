@@ -1,0 +1,16 @@
+{
+  "id": "2023-II-1",
+  "index": 45,
+  "year": 2023,
+  "gold": 220,
+  "signature": "3fb232d76af2d499162e361ab8f14750e6ba11f246189d5a0b2e8cb08fdd1eb7",
+  "prompt_tokens": 148,
+  "prediction": "Let the six apple trees form an arithmetic sequence. Let the first term (least number of apples) be $ a $, and the common difference be $ d $. Since there are six terms, the sequence is:\n\n$$\na, a + d, a + 2d, a + 3d, a + 4d, a + 5d\n$$\n\nThe greatest number of apples is $ a + 5d $, and it is given that this is double the least number of apples:\n\n$$\na + 5d = 2a \\implies 5d = a \\tag{1}\n$$\n\nThe total number of apples is the sum of the arithmetic sequence:\n\n$$\n\\text{Sum} = \\frac{n}{2} \\times (\\text{first term} + \\text{last term}) = \\frac{6}{2} \\times (a + (a + 5d)) = 3(2a + 5d)\n$$\n\nWe are told the total is 990:\n\n$$\n3(2a + 5d) = 990 \\implies 2a + 5d = 330 \\tag{2}\n$$\n\nFrom equation (1), $ a = 5d $. Substitute into equation (2):\n\n$$\n2(5d) + 5d = 330 \\implies 10d + 5d = 330 \\implies 15d = 330 \\implies d = 22\n$$\n\nNow find $ a $:\n\n$$\na = 5d = 5 \\times 22 = 110\n$$\n\nThe greatest number of apples is:\n\n$$\na + 5d = 110 + 5 \\times 22 = 110 + 110 = 220\n$$\n\n#### 220",
+  "tokens": 407,
+  "finish_reason": "eos",
+  "score": {
+    "extracted": 220,
+    "correct": true,
+    "strict_format": true
+  }
+}

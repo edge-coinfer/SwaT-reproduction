@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 320,
+  "record_id": "gsm8k:test:00320",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "After the party, there were 25 men and 15 women. After an hour, 1/4 of the total number of people left. The total number of people was 25 + 15 = 40. 1/4 of 40 is 10. So, 40 - 10 = 30 people left. 22 men stayed at the party, so 30 - 22 = 8 women stayed. Therefore, the answer is 8.",
+        "finish_reason": "eos",
+        "tokens": 110,
+        "metrics": {
+          "parsed_prediction": "8",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "After the party, there were 25 men and 15 women. After an hour, 1/4 of the total number of people left. The total number of people was 25 + 15 = 40. 1/4 of 40 is 10. So, 40 - 10 = 30 people left. 22 men stayed, so 30 - 22 = 8 women stayed. Therefore, the answer is 8.",
+        "finish_reason": "eos",
+        "tokens": 107,
+        "metrics": {
+          "parsed_prediction": "8",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

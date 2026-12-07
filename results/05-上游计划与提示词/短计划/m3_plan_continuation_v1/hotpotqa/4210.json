@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 4210,
+  "record_id": "hotpotqa_bridge:validation:5a738093554299623ed4abbb",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Roots",
+        "finish_reason": "eos",
+        "tokens": 2,
+        "metrics": {
+          "parsed_prediction": "roots",
+          "exact_match": 0.0,
+          "f1": 0.33333333333333337
+        }
+      },
+      "plan": {
+        "prediction": "Roots: The Saga of an American Family",
+        "finish_reason": "eos",
+        "tokens": 9,
+        "metrics": {
+          "parsed_prediction": "roots saga of american family",
+          "exact_match": 1.0,
+          "f1": 1.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1092,
+  "record_id": "gsm8k:test:01092",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The triceratops had 1000 kg of meat. The T-Rex ate half of it, leaving 500 kg. Then, a pack of velociraptors scavenged half of what was left, leaving 250 kg. A group of lazy Allosaurus gulped down the last 270 kg of meat. The total meat on the triceratops before the T-Rex ate is 1000 kg.",
+        "finish_reason": "eos",
+        "tokens": 98,
+        "metrics": {
+          "parsed_prediction": "1000",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The triceratops had 1000 kg of meat. The T-Rex ate half of it, leaving 500 kg. Then, the velociraptors scavenged half of that, leaving 250 kg. Finally, the Allosaurus gulped down the last 270 kg. So, the total meat on the triceratops before the T-Rex ate was 1000 kg.",
+        "finish_reason": "eos",
+        "tokens": 93,
+        "metrics": {
+          "parsed_prediction": "1000",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

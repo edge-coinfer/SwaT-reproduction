@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 317,
+  "record_id": "gsm8k:test:00317",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The pool is 6 feet by 4 feet, so the volume is 6 * 4 * 5 = 120 cubic feet. To fill the pool, it costs $0.1 per cubic foot, so the total cost is 120 * 0.1 = $12.",
+        "finish_reason": "eos",
+        "tokens": 65,
+        "metrics": {
+          "parsed_prediction": "12",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The pool is 6 feet by 4 feet, so the volume is $6 \\times 4 \\times 5 = 120$ cubic feet. To fill the pool, it costs $0.1 per cubic foot, so the total cost is $120 \\times 0.1 = 12$. \n\nAnswer: 12",
+        "finish_reason": "eos",
+        "tokens": 75,
+        "metrics": {
+          "parsed_prediction": "12",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

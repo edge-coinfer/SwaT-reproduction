@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 4247,
+  "record_id": "hotpotqa_bridge:validation:5ac299b155429967731025ad",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Atomic bombings of Hiroshima and Nagasaki",
+        "finish_reason": "eos",
+        "tokens": 8,
+        "metrics": {
+          "parsed_prediction": "atomic bombings of hiroshima and nagasaki",
+          "exact_match": 0.0,
+          "f1": 0.6666666666666666
+        }
+      },
+      "plan": {
+        "prediction": "Atomic bombings of Hiroshima and Nagasaki",
+        "finish_reason": "eos",
+        "tokens": 8,
+        "metrics": {
+          "parsed_prediction": "atomic bombings of hiroshima and nagasaki",
+          "exact_match": 0.0,
+          "f1": 0.6666666666666666
+        }
+      }
+    }
+  }
+}

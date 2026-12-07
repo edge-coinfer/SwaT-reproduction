@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 221,
+  "record_id": "gsm8k:test:00221",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. The tank is initially filled with 120 liters of water.\n2. Celine used 90 liters to water her garden, leaving 30 liters.\n3. She collected rainwater that is twice as much as what was left, so 30 liters * 2 = 60 liters.\n4. The total water in the tank now is 120 - 90 + 60 = 90 liters.\n\nAnswer: 90",
+        "finish_reason": "eos",
+        "tokens": 99,
+        "metrics": {
+          "parsed_prediction": "90",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "1. The tank is initially filled with 120 liters of water.\n2. Celine used 90 liters to water her garden, leaving 30 liters.\n3. She collected rainwater that is twice as much as what was left, so 30 liters * 2 = 60 liters.\n4. The total amount of water in the tank now is 120 - 90 + 60 = 90 liters.\n\nAnswer: 90",
+        "finish_reason": "eos",
+        "tokens": 101,
+        "metrics": {
+          "parsed_prediction": "90",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

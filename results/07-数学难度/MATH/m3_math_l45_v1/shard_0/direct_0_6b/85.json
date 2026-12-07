@@ -1,0 +1,11 @@
+{
+  "prediction": "To find the least integer value of $ x $ such that $ \\lvert2x + 7\\rvert \\le 16 $, we solve the inequality:\n\n$$\n\\lvert2x + 7\\rvert \\le 16\n$$\n\nThis inequality means that $ 2x + 7 $ lies between $ -16 $ and $ 16 $, inclusive. So we solve:\n\n$$\n-16 \\le 2x + 7 \\le 16\n$$\n\nSubtract 7 from all parts:\n\n$$\n-23 \\le 2x \\le 9\n$$\n\nDivide by 2:\n\n$$\n-11.5 \\le x \\le 4.5\n$$\n\nThe least integer value of $ x $ is:\n\n#### -11",
+  "finish_reason": "eos",
+  "tokens": 172,
+  "extracted": -11,
+  "correct": true,
+  "gold": -11,
+  "index": 85,
+  "id": "MATH/train/algebra/1419",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

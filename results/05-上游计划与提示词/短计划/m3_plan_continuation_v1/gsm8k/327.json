@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 327,
+  "record_id": "gsm8k:test:00327",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Oscar has 24 lollipops and eats 2 on his way to school. He passes 14 out to his friends, so he has 24 - 2 - 14 = 8 lollipops left. He buys twice as many lollipops as he gave to his friends, so he buys 2 * 14 = 28 lollipops. He eats 3 more that night and 2 more in the morning, so he has 8 + 28 - 3 - 2 = 23 lollipops. \n\nAnswer: 23",
+        "finish_reason": "eos",
+        "tokens": 131,
+        "metrics": {
+          "parsed_prediction": "23",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Oscar starts with 24 lollipops. He eats 2 on his way to school, so he has 22 left. He passes 14 out to his friends, so he has 22 - 14 = 8 left. He buys twice as many as he gave to his friends, so he buys 2 * 14 = 28 lollipops. He eats 3 more that night and 2 more in the morning, so he has 8 + 28 - 3 - 2 = 25 lollipops. \n\nAnswer: 25",
+        "finish_reason": "eos",
+        "tokens": 130,
+        "metrics": {
+          "parsed_prediction": "25",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

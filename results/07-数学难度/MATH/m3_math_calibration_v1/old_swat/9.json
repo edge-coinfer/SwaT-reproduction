@@ -1,0 +1,12 @@
+{
+  "prediction": "The correct answer is 12.",
+  "tokens": 8,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 12,
+  "correct": false,
+  "gold": 22,
+  "index": 9,
+  "id": "MATH/train/algebra/1118",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

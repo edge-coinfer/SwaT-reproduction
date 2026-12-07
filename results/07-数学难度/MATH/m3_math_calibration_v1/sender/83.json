@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nPhoenix hiked the Rocky Path Trail last week. It took four days to complete the trip. The first two days she hiked a total of 22 miles. The second and third days she averaged 13 miles per day. The last two days she hiked a total of 30 miles. The total hike for the first and third days was 26 miles. How many miles long was the trail?\n</TASK>\n\n<ANALYSIS>\nWe are given information about the total miles hiked over four days. Let's denote the miles hiked on each day as follows:  \n- Day 1: $ x $  \n- Day 2: $ y $  \n- Day 3: $ z $  \n- Day 4: $ w $  \n\nFrom the problem, we can set up the following equations:  \n1. $ x + y = 22 $ (first two days total 22 miles)  \n2. $ \\frac{y + z}{2} = 13 $ (second and third days averaged 13 miles per day)  \n3. $ z + w = 30 $ (last two days total 30 miles)  \n4. $ x + z = 26 $ (total hike for first and third days was 26 miles)  \n\nWe can use these equations to solve for $ x, y, z, $ and $ w $, and then sum them to find the total length of the trail.  \n\nA useful consistency check is to ensure that all equations are satisfied with the same values for $ x, y, z, $ and $ w $. For example, if we solve for $ y $ from equation 1, and substitute into equation 2, we can check if the values are consistent with the other equations.  \n</ANALYSIS>",
+  "finish_reason": "eos",
+  "tokens": 380,
+  "index": 83,
+  "id": "MATH/train/algebra/190",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

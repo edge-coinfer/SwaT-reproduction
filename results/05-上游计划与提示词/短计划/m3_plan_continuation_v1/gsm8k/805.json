@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 805,
+  "record_id": "gsm8k:test:00805",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "James paid $600 + $300 = $900, and then paid a 30% premium, which is 30% of $900, so 0.3 * 900 = $270. Adding that to $900 gives $1,170.",
+        "finish_reason": "eos",
+        "tokens": 70,
+        "metrics": {
+          "parsed_prediction": "1170",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "James paid $600 + $300 = $900, and then paid a 30% premium, which is 30% of $900, so 0.3 * 900 = $270. Adding that to $900 gives $1,170. However, the correct answer is $1,170. But the task says to pay a 30% premium for it to be made. So the correct answer is $1,170.",
+        "finish_reason": "eos",
+        "tokens": 113,
+        "metrics": {
+          "parsed_prediction": "1170",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

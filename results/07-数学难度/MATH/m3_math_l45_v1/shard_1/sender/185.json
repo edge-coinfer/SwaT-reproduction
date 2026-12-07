@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nIf a regular polygon has a total of nine diagonals, how many sides does it have?\n</TASK>\n\n<ANALYSIS>\nThe number of diagonals in a regular polygon with $ n $ sides is given by the formula $ \\frac{n(n-3)}{2} $. We are told that the number of diagonals is 9, so we set up the equation $ \\frac{n(n-3)}{2} = 9 $. Solving this equation will give the number of sides $ n $.\n\nA useful consistency check is to test small values of $ n $ to ensure the formula is applied correctly. For example, a triangle (3 sides) has 0 diagonals, a quadrilateral (4 sides) has 2 diagonals, and a pentagon (5 sides) has 5 diagonals. These values can help verify the formula.",
+  "finish_reason": "eos",
+  "tokens": 180,
+  "index": 185,
+  "id": "MATH/train/algebra/1437",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

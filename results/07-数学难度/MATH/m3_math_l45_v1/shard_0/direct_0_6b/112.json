@@ -1,0 +1,11 @@
+{
+  "prediction": "A hexagon has 6 sides, and the number of diagonals in a polygon with $ n $ sides is given by the formula $ \\frac{n(n - 3)}{2} $. For a hexagon ($ n = 6 $):\n\n$$\n\\frac{6(6 - 3)}{2} = \\frac{6 \\times 3}{2} = 9\n$$\n\n#### 9",
+  "finish_reason": "eos",
+  "tokens": 87,
+  "extracted": 9,
+  "correct": true,
+  "gold": 9,
+  "index": 112,
+  "id": "MATH/train/prealgebra/562",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

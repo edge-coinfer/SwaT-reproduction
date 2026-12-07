@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 104,
+  "record_id": "hotpotqa_bridge:validation:5ae0006755429925eb1afbd3",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "San Luis Obis, California",
+        "finish_reason": "eos",
+        "tokens": 6,
+        "metrics": {
+          "parsed_prediction": "san luis obis california",
+          "exact_match": 0.0,
+          "f1": 0.75
+        }
+      },
+      "plan": {
+        "prediction": "San Luis Obispo, California",
+        "finish_reason": "eos",
+        "tokens": 7,
+        "metrics": {
+          "parsed_prediction": "san luis obispo california",
+          "exact_match": 1.0,
+          "f1": 1.0
+        }
+      }
+    }
+  }
+}

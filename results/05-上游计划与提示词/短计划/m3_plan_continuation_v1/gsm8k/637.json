@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 637,
+  "record_id": "gsm8k:test:00637",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Paisley ran 4 miles. Reggie ran 5 times what Paisley ran and 3 miles farther than Lynn. So, Reggie ran 5 * 4 + 3 = 23 miles. Since Reggie ran 23 miles, and Paisley ran 4 miles, the total distance is 23 + 4 = 27 miles. Therefore, Lynn ran 27 - 3 = 24 miles. The answer is 24.",
+        "finish_reason": "eos",
+        "tokens": 98,
+        "metrics": {
+          "parsed_prediction": "24",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Start with the given information:\n   - Paisley ran 4 miles.\n   - Reggie ran 5 times what Paisley ran and 3 miles farther than Lynn.\n\n2. Calculate Reggie's distance:\n   - Reggie ran $5 \\times 4 = 20$ miles.\n\n3. Calculate Lynn's distance:\n   - Reggie ran 3 miles farther than Lynn, so:\n     $20 = 4 + 3$ → Lynn ran $20 - 3 = 17$ miles.\n\n4. Final answer: 17.",
+        "finish_reason": "eos",
+        "tokens": 116,
+        "metrics": {
+          "parsed_prediction": "17",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

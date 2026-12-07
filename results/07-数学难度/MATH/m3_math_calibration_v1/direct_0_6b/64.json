@@ -1,0 +1,11 @@
+{
+  "prediction": "The triangle with side lengths 8, 15, and 17 can be determined to be a right triangle. Using the Pythagorean theorem:\n\n$$\n8^2 + 15^2 = 64 + 225 = 289 = 17^2\n$$\n\nSo, the triangle is a right triangle with legs 8 and 15, and hypotenuse 17.\n\nThe area of a right triangle is given by:\n\n$$\n\\text{Area} = \\frac{1}{2} \\times \\text{base} \\times \\text{height} = \\frac{1}{2} \\times 8 \\times 15 = 60\n$$\n\nThe area of the triangle is $60$ square units.\n\n#### 60",
+  "finish_reason": "eos",
+  "tokens": 171,
+  "extracted": 60,
+  "correct": true,
+  "gold": 60,
+  "index": 64,
+  "id": "MATH/train/prealgebra/1126",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

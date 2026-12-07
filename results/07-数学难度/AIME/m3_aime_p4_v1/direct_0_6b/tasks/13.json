@@ -1,0 +1,16 @@
+{
+  "id": "2022-I-8",
+  "index": 13,
+  "year": 2022,
+  "gold": 378,
+  "signature": "86193d06af4da7b85fb71f5c077580cf4ca88bc1448b3c2b4abc4fadc289d4e3",
+  "prompt_tokens": 266,
+  "prediction": "The side length of the smaller equilateral triangle can be written as $\\sqrt{a} - \\sqrt{b}$, where $a$ and $b$ are positive integers. After solving the problem, the final answer is:\n\n$$\n\\boxed{25}\n$$",
+  "tokens": 56,
+  "finish_reason": "eos",
+  "score": {
+    "extracted": null,
+    "correct": false,
+    "strict_format": false
+  }
+}

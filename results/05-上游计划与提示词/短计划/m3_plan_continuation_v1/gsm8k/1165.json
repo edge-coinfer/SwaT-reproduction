@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1165,
+  "record_id": "gsm8k:test:01165",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "John collects garbage 3 times a week from each place.  The first two have 200 apartments each and the last one is 60% bigger than the other two combined.  He gets paid $0.40 per collection for each apartment.  The total number of apartments is 200 + 200 + 600 = 1000 apartments.  He collects garbage 3 times a week, so he makes 1000 * 3 * 0.40 = 1200.  The answer is 1200.",
+        "finish_reason": "eos",
+        "tokens": 127,
+        "metrics": {
+          "parsed_prediction": "1200",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Calculate the number of apartments in each complex:\n   - First two complexes: 200 apartments each → 200 + 200 = 400 apartments\n   - Last complex: 60% of 400 = 240 apartments\n\n2. Calculate the total number of apartments:\n   - 400 + 240 = 640 apartments\n\n3. Calculate the total number of collections per week:\n   - 640 apartments × 3 collections/week = 1920 collections/week\n\n4. Calculate the total money made:\n   - 1920 collections/week × $0.40 = $768\n\nAnswer: 768",
+        "finish_reason": "eos",
+        "tokens": 158,
+        "metrics": {
+          "parsed_prediction": "768",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

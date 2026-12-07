@@ -1,0 +1,11 @@
+{
+  "prediction": "The least common multiple (LCM) of a number and itself is the number itself. Therefore, the LCM of 12 and 12 is 12.\n\nAmong the given values, the largest value is:\n\n#### 12",
+  "finish_reason": "eos",
+  "tokens": 50,
+  "extracted": 12,
+  "correct": false,
+  "gold": 60,
+  "index": 34,
+  "id": "MATH/train/prealgebra/676",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

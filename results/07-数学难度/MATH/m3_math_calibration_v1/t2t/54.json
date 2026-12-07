@@ -1,0 +1,16 @@
+{
+  "prediction": "#### 1+2·3-4+5\n\n#### 1+6-4+5 = 8",
+  "tokens": 24,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nFind $1+2\\cdot3-4+5.$\n</TASK>\n\n<ANALYSIS>\nThe expression involves both addition and multiplication, so you must follow the order of operations (PEMDAS/BODMAS): Parentheses, Exponents, Multiplication and Division, Addition and Subtraction. In this case, the multiplication $2\\cdot3$ should be performed before the addition and subtraction. A useful consistency check is to evaluate the multiplication first and then proceed with the remaining operations from left to right. This ensures that the expression is simplified correctly according to mathematical rules.",
+    "tokens": 121,
+    "finish_reason": "eos"
+  },
+  "extracted": 8,
+  "correct": true,
+  "gold": 8,
+  "index": 54,
+  "id": "MATH/train/prealgebra/1021",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

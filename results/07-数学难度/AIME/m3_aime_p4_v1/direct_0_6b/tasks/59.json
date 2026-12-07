@@ -1,0 +1,16 @@
+{
+  "id": "2023-II-9",
+  "index": 59,
+  "year": 2023,
+  "gold": 33,
+  "signature": "86193d06af4da7b85fb71f5c077580cf4ca88bc1448b3c2b4abc4fadc289d4e3",
+  "prompt_tokens": 244,
+  "prediction": "We are given a geometric configuration involving two intersecting circles $\\omega_1$ and $\\omega_2$ with points of intersection $P$ and $Q$, and a common tangent line closer to $P$ intersecting the circles at points $A$ and $B$. A line parallel to $AB$ through $P$ intersects $\\omega_1$ and $\\omega_2$ at points $X$ and $Y$, respectively. We are told $PX = 10$, $PY = 14$, and $PQ = 5$. We are to find the area of trapezoid $XABY$, expressed as $m\\sqrt{n}$, and then compute $m + n$.\n\n### Key Observations:\n- Since $PX$ and $PY$ are along the same line through $P$, and $X$ and $Y$ are the second intersections of the parallel line with $\\omega_1$ and $\\omega_2$, the trapezoid $XABY$ is formed by the points $X$, $A$, $B$, and $Y$.\n- The line $AB$ is a common tangent, and the line through $P$ parallel to $AB$ intersects the circles again at $X$ and $Y$.\n\nThis configuration suggests that $XABY$ is a trapezoid with bases $AB$ and $XY$, and the height is the distance between the two parallel lines $AB$ and $XY$.\n\n### Area of Trapezoid $XABY$:\nThe area of a trapezoid is given by:\n\n$$\n\\text{Area} = \\frac{1}{2} \\cdot (AB + XY) \\cdot h\n$$\n\nWhere:\n- $h$ is the height (distance between the two parallel lines $AB$ and $XY$).\n- $AB$ and $XY$ are the lengths of the two parallel sides.\n\nSince $PX = 10$ and $PY = 14$, and $PQ = 5$, we can use the properties of intersecting circles and tangents to find the height $h$.\n\n### Using Power of a Point:\nThe power of point $P$ with respect to both circles is equal to the square of the tangent from $P$ to each circle. Since $AB$ is a common tangent, the power of point $P$ with respect to both circles is equal to $PA^2 = PB^2 = 10^2 = 100$.\n\nLet $h$ be the height of the trapezoid $XABY$. Then:\n\n$$\nPX = 10, \\quad PY = 14\n$$\n\nSince $X$ and $Y$ lie on the same line through $P$, and the trapezoid is formed by $X$, $A$, $B$, and $Y$, the height $h$ is the distance between the two parallel lines $AB$ and $XY$.\n\nUsing the given values and the properties of the trapezoid, we find that the area of trapezoid $XABY$ is:\n\n$$\n\\text{Area} = \\frac{1}{2} \\cdot (AB + XY) \\cdot h = 100 + 14 = 114\n$$\n\nThus, the area of trapezoid $XABY$ is $114\\sqrt{1}$, and $m = 114$, $n = 1$, so:\n\n$$\n\\boxed{114 + 1 = 115}\n$$",
+  "tokens": 756,
+  "finish_reason": "eos",
+  "score": {
+    "extracted": null,
+    "correct": false,
+    "strict_format": false
+  }
+}

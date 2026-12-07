@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 60,
+  "record_id": "gsm8k:test:00060",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The basket contains 25 oranges. Of these, 1 is bad, 20% are unripe, 2 are sour, and the rest are good. \n\n1. Calculate the number of unripe oranges: 20% of 25 = 5\n2. Calculate the number of sour oranges: 2\n3. Subtract the bad, unripe, and sour oranges from the total to find the number of good oranges: 25 - 1 - 5 - 2 = 17\n\nThe answer is 17.",
+        "finish_reason": "eos",
+        "tokens": 117,
+        "metrics": {
+          "parsed_prediction": "17",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The basket contains 25 oranges. Of these, 1 is bad, 20% are unripe, 2 are sour, and the rest are good. \n\n1. Calculate the number of unripe oranges: 20% of 25 = 5.\n2. Calculate the number of sour oranges: 2.\n3. Subtract the bad, unripe, and sour oranges from the total to find the number of good oranges: 25 - 1 - 5 - 2 = 17.\n\nThe answer is 17.",
+        "finish_reason": "eos",
+        "tokens": 117,
+        "metrics": {
+          "parsed_prediction": "17",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

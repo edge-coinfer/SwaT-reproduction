@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 1697,
+  "record_id": "hotpotqa_bridge:validation:5a84c4bb5542991dd0999dec",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "John R. Heller Jr.",
+        "finish_reason": "eos",
+        "tokens": 6,
+        "metrics": {
+          "parsed_prediction": "john r heller jr",
+          "exact_match": 0.0,
+          "f1": 0.28571428571428575
+        }
+      },
+      "plan": {
+        "prediction": "John Roderick 'Rod' Heller",
+        "finish_reason": "eos",
+        "tokens": 8,
+        "metrics": {
+          "parsed_prediction": "john roderick rod heller",
+          "exact_match": 0.0,
+          "f1": 0.28571428571428575
+        }
+      }
+    }
+  }
+}

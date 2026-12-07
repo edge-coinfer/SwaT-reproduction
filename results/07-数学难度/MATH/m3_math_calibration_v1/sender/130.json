@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nAt lunch, $60\\%$ of the students selected soda while $20\\%$ selected milk. If 72 students selected soda, how many students selected milk?\n</TASK>\n\n<ANALYSIS>\nWe are given that 60% of the students selected soda, and this corresponds to 72 students. To find the total number of students, we can use the percentage to calculate the whole. Once we have the total number of students, we can then determine how many selected milk, since 20% of the total students selected milk. A useful consistency check is to ensure that the percentages add up to less than 100% (in this case, 60% + 20% = 80%), which is reasonable as there may be other beverage choices. This check helps verify that the percentages are plausible and that the calculations are logically consistent.",
+  "finish_reason": "eos",
+  "tokens": 187,
+  "index": 130,
+  "id": "MATH/train/prealgebra/438",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

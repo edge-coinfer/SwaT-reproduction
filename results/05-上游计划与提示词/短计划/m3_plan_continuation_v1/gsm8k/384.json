@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 384,
+  "record_id": "gsm8k:test:00384",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "12.8 hectares = 100% of the land\n100% = 3/5 of the land\n100% = 3/5 * 12.8 = 7.68 hectares\n\nMr. Ruther had 7.68 hectares at first.",
+        "finish_reason": "eos",
+        "tokens": 65,
+        "metrics": {
+          "parsed_prediction": "7.68",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Let the total land he had be $ x $. He sold $ \\frac{3}{5}x $, and had 12.8 hectares left. So:\n\n$$\nx - \\frac{3}{5}x = 12.8\n$$\n\n$$\n\\frac{2}{5}x = 12.8\n$$\n\n$$\nx = 12.8 \\times \\frac{5}{2} = 32\n$$\n\nAnswer: 32",
+        "finish_reason": "eos",
+        "tokens": 105,
+        "metrics": {
+          "parsed_prediction": "32",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

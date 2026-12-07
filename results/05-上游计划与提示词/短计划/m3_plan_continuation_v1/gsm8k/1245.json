@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1245,
+  "record_id": "gsm8k:test:01245",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Let $ S $ be the number of strawberry cubes. Then, the number of blueberry cubes is $ 5S - 4 $. The total number of ice cubes is $ S + (5S - 4) = 116 $. Solving for $ S $:\n\n$$\nS + 5S - 4 = 116 \\\\\n6S = 120 \\\\\nS = 20\n$$\n\nThe number of blueberry cubes is $ 5S - 4 = 5(20) - 4 = 96 $.\n\nAnswer: 96",
+        "finish_reason": "eos",
+        "tokens": 125,
+        "metrics": {
+          "parsed_prediction": "96",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Let $ S $ be the number of strawberry cubes. Then, the number of blueberry cubes is $ 5S - 4 $. The total number of ice cubes is $ S + (5S - 4) = 116 $. Solving for $ S $:\n\n$$\nS + 5S - 4 = 116 \\\\\n6S = 120 \\\\\nS = 20\n$$\n\nThe number of blueberry cubes is $ 5S - 4 = 5(20) - 4 = 96 $.\n\nAnswer: 96",
+        "finish_reason": "eos",
+        "tokens": 125,
+        "metrics": {
+          "parsed_prediction": "96",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

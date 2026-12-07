@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 516,
+  "record_id": "gsm8k:test:00516",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Joe throws 25 punches per minute.  A fight lasts 5 rounds of 3 minutes.  25 punches per minute * 3 minutes = 75 punches per round.  75 punches per round * 5 rounds = 375 punches.  The answer is 375.",
+        "finish_reason": "eos",
+        "tokens": 67,
+        "metrics": {
+          "parsed_prediction": "375",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Joe throws 25 punches per minute. A fight lasts 5 rounds of 3 minutes each, so 5 * 3 = 15 minutes. 25 punches per minute * 15 minutes = 375 punches. \n\nAnswer: 375",
+        "finish_reason": "eos",
+        "tokens": 58,
+        "metrics": {
+          "parsed_prediction": "375",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 273,
+  "record_id": "gsm8k:test:00273",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The body of the sweater takes 900 stitches to complete. The collar takes a tenth of that number, which is 90. The rosette takes twice as many as the collar, which is 180. The total number of stitches is 900 + 90 + 180 = 1170. The entire sweater is an 1800-stitch project. Therefore, each sleeve takes 1800 - 1170 = 630 stitches.",
+        "finish_reason": "eos",
+        "tokens": 111,
+        "metrics": {
+          "parsed_prediction": "630",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The total number of stitches in the sweater is 1800. The collar takes a tenth of that number, which is 1800 / 10 = 180 stitches. The rosette takes twice as many as the collar, so 2 * 180 = 360 stitches. The body takes 900 stitches. \n\nTo find the number of stitches each sleeve takes, we subtract the collar and rosette from the body: 900 - 180 - 360 = 360. \n\nTherefore, each sleeve takes 360 stitches. \n\nAnswer: 360",
+        "finish_reason": "eos",
+        "tokens": 140,
+        "metrics": {
+          "parsed_prediction": "360",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

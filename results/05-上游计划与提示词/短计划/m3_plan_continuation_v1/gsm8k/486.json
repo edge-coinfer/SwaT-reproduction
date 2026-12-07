@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 486,
+  "record_id": "gsm8k:test:00486",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "James runs 12 miles per day for 5 days a week. 10 miles per hour. 12 * 5 = 60 miles per week. 60 / 10 = 6 hours per week.",
+        "finish_reason": "eos",
+        "tokens": 50,
+        "metrics": {
+          "parsed_prediction": "6",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "James runs 12 miles per day for 5 days a week. If he runs 10 miles per hour, the total distance he runs in a week is 12 * 5 * 10 = 600 miles. To find the time in hours, divide by 10: 600 / 10 = 60 hours. \n\nAnswer: 60",
+        "finish_reason": "eos",
+        "tokens": 84,
+        "metrics": {
+          "parsed_prediction": "60",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

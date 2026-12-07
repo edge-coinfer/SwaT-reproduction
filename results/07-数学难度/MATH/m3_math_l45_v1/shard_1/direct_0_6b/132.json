@@ -1,0 +1,11 @@
+{
+  "prediction": "The problem asks for the number of different combinations of meals that Yann and Camille can order, considering that each can choose any dish from the menu, and dishes can be ordered by either of them.\n\nSince there are 10 items on the menu and each person orders one dish, the total number of combinations is calculated by considering the number of choices for Yann and the number of choices for Camille, multiplied together.\n\n$$\n10 \\times 10 = 100\n$$\n\n#### 100",
+  "finish_reason": "eos",
+  "tokens": 108,
+  "extracted": 100,
+  "correct": true,
+  "gold": 100,
+  "index": 132,
+  "id": "MATH/train/prealgebra/1149",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

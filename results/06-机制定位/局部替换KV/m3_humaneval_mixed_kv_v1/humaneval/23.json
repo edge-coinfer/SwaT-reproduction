@@ -1,0 +1,241 @@
+{
+  "manifest": "357921afc2b60ebb6c633c7bade7fa2e8b750f20206cd6894a3f05c316b7339b",
+  "task_id": "HumanEval/23",
+  "phase": "aligned",
+  "groups": {
+    "native": {
+      "answer_ids": [
+        73594,
+        12669,
+        198,
+        750,
+        9252,
+        3609,
+        25,
+        607,
+        8,
+        1464,
+        526,
+        510,
+        262,
+        4210,
+        5598,
+        279,
+        3084,
+        315,
+        279,
+        2661,
+        914,
+        14442,
+        262,
+        470,
+        2422,
+        3609,
+        340,
+        73594
+      ],
+      "prediction": "```python\ndef prefix(string: str) -> int:\n    \"\"\"Return the length of the given string.\"\"\"\n    return len(string)\n```",
+      "finish_reason": "eos",
+      "execution": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "converted": {
+      "answer_ids": [
+        262,
+        470,
+        2422,
+        3609,
+        340
+      ],
+      "prediction": "    return len(string)\n",
+      "finish_reason": "eos",
+      "execution": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "historical_ids_match": true,
+      "historical_pass": 1.0
+    },
+    "C_target": {
+      "answer_ids": [
+        262,
+        470,
+        2422,
+        3609,
+        340
+      ],
+      "prediction": "    return len(string)\n",
+      "finish_reason": "eos",
+      "execution": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "C_control": {
+      "answer_ids": [
+        262,
+        470,
+        2422,
+        3609,
+        8
+      ],
+      "prediction": "    return len(string)",
+      "finish_reason": "eos",
+      "execution": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "C_turn": {
+      "answer_ids": [
+        262,
+        470,
+        2422,
+        3609,
+        340
+      ],
+      "prediction": "    return len(string)\n",
+      "finish_reason": "eos",
+      "execution": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "N_target": {
+      "answer_ids": [
+        750,
+        9252,
+        3609,
+        25,
+        607,
+        8,
+        1464,
+        526,
+        510,
+        262,
+        4210,
+        3411,
+        279,
+        3084,
+        315,
+        279,
+        2661,
+        914,
+        198,
+        262,
+        12109,
+        9252,
+        37365,
+        262,
+        220,
+        15,
+        198,
+        262,
+        12109,
+        9252,
+        492,
+        13683,
+        1305,
+        262,
+        220,
+        18,
+        198,
+        262,
+        4210
+      ],
+      "prediction": "def prefix(string: str) -> int:\n    \"\"\" Return the length of the given string\n    >>> prefix('')\n    0\n    >>> prefix('abc')\n    3\n    \"\"\"",
+      "finish_reason": "eos",
+      "execution": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "N_control": {
+      "answer_ids": [
+        750,
+        12420,
+        3609,
+        25,
+        607,
+        8,
+        1464,
+        526,
+        510,
+        262,
+        4210,
+        3411,
+        3084,
+        315,
+        2661,
+        914,
+        198,
+        262,
+        12109,
+        12420,
+        37365,
+        262,
+        220,
+        15,
+        198,
+        262,
+        12109,
+        12420,
+        492,
+        13683,
+        1305,
+        262,
+        220,
+        18,
+        198,
+        262,
+        4210
+      ],
+      "prediction": "def strlen(string: str) -> int:\n    \"\"\" Return length of given string\n    >>> strlen('')\n    0\n    >>> strlen('abc')\n    3\n    \"\"\"",
+      "finish_reason": "eos",
+      "execution": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "N_turn": {
+      "answer_ids": [
+        750,
+        9252,
+        3609,
+        25,
+        607,
+        8,
+        1464,
+        526,
+        510,
+        262,
+        4210,
+        5598,
+        279,
+        3084,
+        315,
+        279,
+        2661,
+        914,
+        14442,
+        262,
+        470,
+        2422,
+        3609,
+        8
+      ],
+      "prediction": "def prefix(string: str) -> int:\n    \"\"\"Return the length of the given string.\"\"\"\n    return len(string)",
+      "finish_reason": "eos",
+      "execution": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    }
+  }
+}

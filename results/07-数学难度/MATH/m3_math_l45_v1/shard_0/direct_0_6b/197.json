@@ -1,0 +1,11 @@
+{
+  "prediction": "We are given the equation:\n\n$$\n\\frac{A}{x-5} + B(x+1) = \\frac{-3x^2 + 12x + 22}{x-5}\n$$\n\nTo find $ A + B $, we can equate the numerators of both sides of the equation, assuming $ x \\neq 5 $, which is valid since the denominator in the right-hand side is $ x - 5 $.\n\nFirst, multiply both sides by $ x - 5 $ to eliminate the denominator:\n\n$$\nA + B(x+1)(x-5) = -3x^2 + 12x + 22\n$$\n\nNow expand the left-hand side:\n\n$$\nA + B(x^2 - 5x + x - 5) = A + B(x^2 - 4x - 5)\n$$\n\n$$\nA + Bx^2 - 4Bx - 5B = -3x^2 + 12x + 22\n$$\n\nNow, group like terms:\n\n- $ Bx^2 $\n- $ -4Bx $\n- $ -5B $\n- $ A $\n\nSo the equation becomes:\n\n$$\nBx^2 - 4Bx - 5B + A = -3x^2 + 12x + 22\n$$\n\nNow, equate coefficients of corresponding powers of $ x $:\n\n- Coefficient of $ x^2 $: $ B = -3 $\n- Coefficient of $ x $: $ -4B = 12 \\Rightarrow B = -3 $\n- Constant term: $ -5B + A = 22 \\Rightarrow -5(-3) + A = 22 \\Rightarrow 15 + A = 22 \\Rightarrow A = 7 $\n\nThus, $ A + B = 7 + (-3) = 4 $.\n\n#### 4",
+  "finish_reason": "eos",
+  "tokens": 411,
+  "extracted": 4,
+  "correct": true,
+  "gold": 4,
+  "index": 197,
+  "id": "MATH/train/algebra/102",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

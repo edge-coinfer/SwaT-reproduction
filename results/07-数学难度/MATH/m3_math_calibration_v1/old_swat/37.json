@@ -1,0 +1,12 @@
+{
+  "prediction": "26×33 = 858  \n67×26 = 1742  \n858 + 1742 = 2600",
+  "tokens": 38,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 2600,
+  "index": 37,
+  "id": "MATH/train/algebra/542",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

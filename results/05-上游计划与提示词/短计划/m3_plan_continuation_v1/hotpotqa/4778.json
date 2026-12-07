@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 4778,
+  "record_id": "hotpotqa_bridge:validation:5ae7cb9b5542994a481bbde2",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Elizabeth Kekaaniau La’anuiiohilau Kekaikuihala Kekaikuihala Kekaikuihala Kekaikuihala",
+        "finish_reason": "eos",
+        "tokens": 36,
+        "metrics": {
+          "parsed_prediction": "elizabeth kekaaniau la’anuiiohilau kekaikuihala kekaikuihala kekaikuihala kekaikuihala",
+          "exact_match": 0.0,
+          "f1": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Elizabeth Kekaaniau Laʻanuiiohulauiohulauiohulauiohulauiohulauiohulauiohulauiohulauiohulauiohulauiohulauiohulauiohulauiohul",
+        "finish_reason": "cutoff",
+        "tokens": 64,
+        "metrics": {
+          "parsed_prediction": "elizabeth kekaaniau laʻanuiiohulauiohulauiohulauiohulauiohulauiohulauiohulauiohulauiohulauiohulauiohulauiohulauiohulauiohul",
+          "exact_match": 0.0,
+          "f1": 0.0
+        }
+      }
+    }
+  }
+}

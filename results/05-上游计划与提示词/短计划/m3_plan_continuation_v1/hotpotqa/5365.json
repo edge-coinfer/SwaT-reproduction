@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 5365,
+  "record_id": "hotpotqa_bridge:validation:5a8a5c9855429970aeb702be",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Eric Arthur Blair (25 June 1903 – 21 January 1950), better known by his pen name George Orwell.",
+        "finish_reason": "eos",
+        "tokens": 32,
+        "metrics": {
+          "parsed_prediction": "eric arthur blair 25 june 1903 – 21 january 1950 better known by his pen name george orwell",
+          "exact_match": 0.0,
+          "f1": 0.2857142857142857
+        }
+      },
+      "plan": {
+        "prediction": "George Orwell",
+        "finish_reason": "eos",
+        "tokens": 2,
+        "metrics": {
+          "parsed_prediction": "george orwell",
+          "exact_match": 0.0,
+          "f1": 0.0
+        }
+      }
+    }
+  }
+}

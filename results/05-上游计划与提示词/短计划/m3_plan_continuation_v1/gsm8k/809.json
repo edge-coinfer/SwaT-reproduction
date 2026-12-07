@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 809,
+  "record_id": "gsm8k:test:00809",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "100 + 150 = 250\n250 + 100 = 350\n350 - 150 = 200\n200 - 100 = 100\n\nAnswer: 100",
+        "finish_reason": "eos",
+        "tokens": 62,
+        "metrics": {
+          "parsed_prediction": "100",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Dale started with 100 candies and ordered 150, so he had 100 + 150 = 250 candies.\n2. He then ordered 100 more, so he had 250 + 100 = 350 candies.\n3. He needs to sell all of his candy, so he needs 350 - 100 = 250 candies.\n\nAnswer: 250",
+        "finish_reason": "eos",
+        "tokens": 102,
+        "metrics": {
+          "parsed_prediction": "250",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

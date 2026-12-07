@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 828,
+  "record_id": "gsm8k:test:00828",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Mulan starts with $40. Her father gives her $100, so she has $140. She buys two pairs of jeans at $30 each, totaling $60, and a bag for $20, totaling $80. So, she has $140 - $60 - $20 = $60. \n\nFinal answer: 60",
+        "finish_reason": "eos",
+        "tokens": 83,
+        "metrics": {
+          "parsed_prediction": "60",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Mulan starts with $40. Her father gives her $100, so she has $140. She buys two pairs of jeans at $30 each, totaling $60, and a bag for $20, totaling $80. She spends $140 on these items. The remaining amount is $140 - $140 = $0. \n\nFinal answer: 0",
+        "finish_reason": "eos",
+        "tokens": 88,
+        "metrics": {
+          "parsed_prediction": "0",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

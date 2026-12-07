@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nWhat is the greatest prime factor of 99?\n</TASK>\n\n<ANALYSIS>\nTo find the greatest prime factor of 99, start by factoring 99 into its prime factors. Begin by dividing 99 by the smallest prime numbers until you reach 1. The largest prime number in this factorization will be the greatest prime factor. A useful consistency check is to ensure that the product of the prime factors equals 99. For example, if the prime factors are 3 and 11, then 3 × 11 = 33, which is not 99, so further factorization is needed. Continue this process until all factors are prime. The largest of these primes is the answer.\n</ANALYSIS>",
+  "finish_reason": "eos",
+  "tokens": 160,
+  "index": 48,
+  "id": "MATH/train/prealgebra/603",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

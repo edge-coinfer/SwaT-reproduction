@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 572,
+  "record_id": "gsm8k:test:00572",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The first flower shop orders 20 roses, the second orders 15 roses, and the third orders 30 roses per week. The total number of roses needed per week is 20 + 15 + 30 = 65 roses. Ford grows 40 roses every week. The total number of roses needed per month is 65 roses per week * 4 weeks = 260 roses. The total number of roses Ford lacks is 260 - 40 = 220. \n\nAnswer: 220",
+        "finish_reason": "eos",
+        "tokens": 119,
+        "metrics": {
+          "parsed_prediction": "220",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The total number of roses needed for all the flower shops per week is:\n- First shop: 20 roses\n- Second shop: 15 roses\n- Third shop: 30 roses\n\nTotal roses per week: 20 + 15 + 30 = 65 roses\n\nFord supplies 40 roses every week. The difference is:\n65 - 40 = 25 roses\n\nFord lacks 25 roses to supply all the flower shops every month.\n\nAnswer: 25",
+        "finish_reason": "eos",
+        "tokens": 109,
+        "metrics": {
+          "parsed_prediction": "25",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

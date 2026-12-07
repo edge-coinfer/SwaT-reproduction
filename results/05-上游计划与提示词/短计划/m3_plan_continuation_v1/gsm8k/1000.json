@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1000,
+  "record_id": "gsm8k:test:01000",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Doctor Jones has 9 inpatients at the clinic. He spends 20 minutes per inpatient, which takes 9 * 20 = 180 minutes. He has 10 appointments, which take 30 minutes each, which takes 10 * 30 = 300 minutes. The total time spent is 180 + 300 = 480 minutes. He has 9 hours at the clinic, which is 9 * 60 = 540 minutes. The time left is 540 - 480 = 60 minutes.",
+        "finish_reason": "eos",
+        "tokens": 131,
+        "metrics": {
+          "parsed_prediction": "60",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Doctor Jones has 9 inpatients at the clinic. He spends 20 minutes per inpatient, which takes 9 * 20 = 180 minutes. He has 10 appointments, each taking 30 minutes, which takes 10 * 30 = 300 minutes. Total time spent is 180 + 300 = 480 minutes. Convert 480 minutes to hours: 480 / 60 = 8 hours. Doctor Jones has 9 inpatients, so he has 8 hours left to update his records.",
+        "finish_reason": "eos",
+        "tokens": 128,
+        "metrics": {
+          "parsed_prediction": "8",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

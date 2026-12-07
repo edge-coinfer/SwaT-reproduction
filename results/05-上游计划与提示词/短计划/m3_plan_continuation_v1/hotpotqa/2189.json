@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 2189,
+  "record_id": "hotpotqa_bridge:validation:5a8809d755429938390d3ed6",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Tallahassee City Commission",
+        "finish_reason": "eos",
+        "tokens": 6,
+        "metrics": {
+          "parsed_prediction": "tallahassee city commission",
+          "exact_match": 1.0,
+          "f1": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Senate",
+        "finish_reason": "eos",
+        "tokens": 1,
+        "metrics": {
+          "parsed_prediction": "senate",
+          "exact_match": 0.0,
+          "f1": 0.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "prediction": "To solve the problem, we need to find all right triangles with integer leg lengths such that the area of the triangle is equal to twice the sum of the lengths of its legs.\n\nLet the legs of the right triangle be $ a $ and $ b $, with $ a \\neq b $. The area of the triangle is $ \\frac{1}{2}ab $, and the sum of the legs is $ a + b $. The condition for the triangle to be \"cool\" is:\n\n$$\n\\frac{1}{2}ab = 2(a + b)\n$$\n\nMultiply both sides by 2:\n\n$$\nab = 4(a + b)\n$$\n\nRearranging:\n\n$$\nab - 4a - 4b = 0\n$$\n\nAdd 16 to both sides:\n\n$$\nab - 4a - 4b + 16 = 16\n$$\n\nFactor the left-hand side:\n\n$$\n(a - 4)(b - 4) = 16\n$$\n\nNow, we need to find all integer pairs $ (a, b) $ such that $ (a - 4)(b - 4) = 16 $, and then compute the area $ \\frac{1}{2}ab $ for each such pair.\n\n### Step-by-step solution:\n\n1. Find all integer factor pairs of 16:\n   - $ (1, 16) $\n   - $ (2, 8) $\n   - $ (4, 4) $\n   - $ (8, 2) $\n   - $ (16, 1) $\n\n2. For each factor pair $ (x, y) $, compute $ a = x + 4 $, $ b = y + 4 $, and check if $ a $ and $ b $ are positive integers.\n\n3. Compute the area $ \\frac{1}{2}ab $ for each pair:\n\n- $ (1, 16) \\Rightarrow a = 5, b = 20 \\Rightarrow \\text{Area} = \\frac{1}{2} \\cdot 5 \\cdot 20 = 50 $\n- $ (2, 8) \\Rightarrow a = 6, b = 12 \\Rightarrow \\text{Area} = \\frac{1}{2} \\cdot 6 \\cdot 12 = 36 $\n- $ (4, 4) \\Rightarrow a = 8, b = 8 \\Rightarrow \\text{Area} = \\frac{1}{2} \\cdot 8 \\cdot 8 = 32 $\n- $ (8, 2) \\Rightarrow a = 12, b = 6 \\Rightarrow \\text{Area} = \\frac{1}{2} \\cdot 12 \\cdot 6 = 36 $\n- $ (16, 1) \\Rightarrow a = 20, b = 5 \\Rightarrow \\text{Area} = \\frac{1}{2} \\cdot 20 \\cdot 5 = 50 $\n\n### Final Answer:\n\n$$\n\\boxed{50}\n$$",
+  "finish_reason": "eos",
+  "tokens": 666,
+  "extracted": 50,
+  "correct": false,
+  "gold": 118,
+  "index": 35,
+  "id": "MATH/train/algebra/1499",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

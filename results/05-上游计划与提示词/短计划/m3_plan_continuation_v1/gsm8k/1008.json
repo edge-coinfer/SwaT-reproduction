@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1008,
+  "record_id": "gsm8k:test:01008",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Shandy traveled 45 hours at 45 miles per hour, so she drove 45 * 45 = 2025 miles. Matteo traveled 55 miles per hour for 4 hours, so he drove 55 * 4 = 220 miles. The difference is 2025 - 220 = 1805 miles.",
+        "finish_reason": "eos",
+        "tokens": 84,
+        "metrics": {
+          "parsed_prediction": "1805",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Shandy traveled at 45 miles per hour for 10 hours, so she drove $45 \\times 10 = 450$ miles. Matteo traveled at 55 miles per hour for 4 hours, so he drove $55 \\times 4 = 220$ miles. The difference is $450 - 220 = 230$ miles. \n\nAnswer: 230",
+        "finish_reason": "eos",
+        "tokens": 95,
+        "metrics": {
+          "parsed_prediction": "230",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

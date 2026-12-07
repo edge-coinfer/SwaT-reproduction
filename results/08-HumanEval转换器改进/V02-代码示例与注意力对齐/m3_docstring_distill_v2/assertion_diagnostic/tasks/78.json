@@ -1,0 +1,100 @@
+{
+  "task": "HumanEval/78",
+  "function": "hex_key",
+  "assertions": 7,
+  "passed": 2,
+  "failed": 5,
+  "full_exception": "AssertionError",
+  "finish_reason": "eos",
+  "rows": [
+    {
+      "line": 4,
+      "condition": "assert candidate('AB') == 1, 'First test error: ' + str(candidate('AB'))",
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "converted": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    {
+      "line": 5,
+      "condition": "assert candidate('1077E') == 2, 'Second test error: ' + str(candidate('1077E'))",
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "converted": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    {
+      "line": 6,
+      "condition": "assert candidate('ABED1A33') == 4, 'Third test error: ' + str(candidate('ABED1A33'))",
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "converted": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    {
+      "line": 7,
+      "condition": "assert candidate('2020') == 2, 'Fourth test error: ' + str(candidate('2020'))",
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "converted": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    {
+      "line": 8,
+      "condition": "assert candidate('123456789ABCDEF0') == 6, 'Fifth test error: ' + str(candidate('123456789ABCDEF0'))",
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "converted": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    {
+      "line": 9,
+      "condition": "assert candidate('112233445566778899AABBCCDDEEFF00') == 12, 'Sixth test error: ' + str(candidate('112233445566778899AABBCCDDEEFF00'))",
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "converted": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    {
+      "line": 13,
+      "condition": "assert candidate([]) == 0",
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "converted": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    }
+  ]
+}

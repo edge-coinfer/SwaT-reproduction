@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 838,
+  "record_id": "gsm8k:test:00838",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Adam slices 3 large apples into 15 slices and 5 small apples into 3 pieces. He eats 15 slices. The total number of apple slices is 15 + 15 = 30. He eats 15 slices, so the number of apple slices left is 30 - 15 = 15.",
+        "finish_reason": "eos",
+        "tokens": 74,
+        "metrics": {
+          "parsed_prediction": "15",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Adam slices 3 large apples (each into 5 slices) and 5 small apples (each into 3 slices).  \nTotal slices: $3 \\times 5 + 5 \\times 3 = 15 + 15 = 30$.  \nHe eats 15 slices, so the remaining slices are $30 - 15 = 15$.  \nAnswer: 15",
+        "finish_reason": "eos",
+        "tokens": 86,
+        "metrics": {
+          "parsed_prediction": "15",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1019,
+  "record_id": "gsm8k:test:01019",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. The hotel was completely booked with 100 guests.\n2. 24 guests elected an early checkout.\n3. 15 guests elected for a late checkout.\n4. Twice as many people checked in as those who opted for a late checkout: 15 * 2 = 30.\n5. 7 more people checked in after dinner: 30 + 7 = 37.\n6. Total guests: 100 - 24 - 15 + 37 = 108.\n\nAnswer: 108",
+        "finish_reason": "eos",
+        "tokens": 120,
+        "metrics": {
+          "parsed_prediction": "108",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The hotel now has 100 guests. 24 guests elected an early checkout and 15 elected a late checkout. 15 guests checked in for a late checkout. Twice as many people checked in as those who opted for a late checkout, so 30 people checked in. 7 more people checked in after dinner. 100 - 24 - 15 - 30 - 7 = 40. 40 guests now have a reservation. 40 guests now have a reservation. 40 guests now have a reservation. 40 guests now have a reservation. 40 guests now have a reservation. 40 guests now have a reservation. 40 guests now have a reservation. 40 guests now have a reservation. 40 guests now have a reservation. 40 guests now have a reservation. 40 guests now have a reservation. 40 guests now have a reservation. 40 guests now have a reservation. 40 guests now have a reservation. 40 guests now have a reservation. 40 guests now have a reservation. 40 guests now have a reservation. 40 guests now have a reservation. 40 guests now have a reservation. 40 guests now have a reservation. 40 guests now have a reservation. 40 guests now have a reservation. 40 guests now have a reservation. 40 guests now have a reservation. 40 guests now have a reservation. 40 guests now have a reservation. 40 guests now have a reservation. 40 guests now have a reservation. 40 guests now have a reservation. 40 guests now have a reservation. 40 guests now have a reservation. 40 guests now have a reservation. 40 guests now have a reservation. 40 guests now have a reservation. 40 guests now have a reservation. 40 guests now have a reservation. 40 guests now have a reservation. 40 guests now have a reservation. 40 guests now have a reservation. 40 guests now have a reservation. 40 guests now have a reservation. 40 guests now have a reservation. 40 guests now have a reservation. 40 guests now have a reservation. 40 guests now have a reservation. 40 guests now have a reservation. 40 guests",
+        "finish_reason": "cutoff",
+        "tokens": 512,
+        "metrics": {
+          "parsed_prediction": "40",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

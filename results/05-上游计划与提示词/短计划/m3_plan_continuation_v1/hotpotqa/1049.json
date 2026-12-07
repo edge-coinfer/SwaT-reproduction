@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 1049,
+  "record_id": "hotpotqa_bridge:validation:5add92885542990dbb2f7e72",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "he was one of Lithuania's most talented actors, both in comedy and drama.",
+        "finish_reason": "eos",
+        "tokens": 16,
+        "metrics": {
+          "parsed_prediction": "he was one of lithuanias most talented actors both in comedy and drama",
+          "exact_match": 0.0,
+          "f1": 0.631578947368421
+        }
+      },
+      "plan": {
+        "prediction": "he was one of Lithuania's most talented actors, both in comedy and drama.",
+        "finish_reason": "eos",
+        "tokens": 16,
+        "metrics": {
+          "parsed_prediction": "he was one of lithuanias most talented actors both in comedy and drama",
+          "exact_match": 0.0,
+          "f1": 0.631578947368421
+        }
+      }
+    }
+  }
+}

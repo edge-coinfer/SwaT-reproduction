@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1113,
+  "record_id": "gsm8k:test:01113",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The temperature was 2 degrees Celsius. It dropped 8 degrees Celsius overnight and then increased 3 degrees Celsius in the morning. The final temperature is 2 - 8 + 3 = -3 degrees Celsius.",
+        "finish_reason": "eos",
+        "tokens": 44,
+        "metrics": {
+          "parsed_prediction": "-3",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The temperature was 2 degrees Celsius. It dropped 8 degrees Celsius overnight, so the temperature was 2 - 8 = -6 degrees Celsius. Then it increased 3 degrees Celsius in the morning, so the temperature was -6 + 3 = -3 degrees Celsius. \n\nThe answer is 3.",
+        "finish_reason": "eos",
+        "tokens": 64,
+        "metrics": {
+          "parsed_prediction": "3",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

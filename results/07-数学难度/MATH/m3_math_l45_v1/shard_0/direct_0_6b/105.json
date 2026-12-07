@@ -1,0 +1,11 @@
+{
+  "prediction": "We are given the system of equations:\n\n$$\n2010a + 2014b = 2018 \\quad \\text{(1)}\n$$\n$$\n2012a + 2016b = 2020 \\quad \\text{(2)}\n$$\n\nWe are to find the value of $ a - b $.\n\n### Step 1: Subtract Equation (1) from Equation (2)\n\n$$\n(2012a + 2016b) - (2010a + 2014b) = 2020 - 2018\n$$\n\n$$\n(2012a - 2010a) + (2016b - 2014b) = 2\n$$\n\n$$\n2a + 2b = 2\n$$\n\nDivide both sides by 2:\n\n$$\na + b = 1\n$$\n\n### Step 2: Solve for $ a - b $\n\nWe now know:\n\n$$\na + b = 1\n$$\n\nLet’s solve for $ a $ and $ b $ using this equation. Let’s assume $ a = x $, then $ b = 1 - x $. So:\n\n$$\na - b = x - (1 - x) = 2x - 1\n$$\n\nWe need to find the value of $ a - b $. However, we don't have enough information to determine the exact value of $ x $. This suggests that there might be a mistake in the problem setup or that we need additional information.\n\nBut since the problem asks for a numerical answer, and the only equation we have is the one that gives $ a + b = 1 $, we can only conclude that $ a - b $ is a variable depending on $ x $, and thus the problem as stated does not have a unique solution.\n\nHowever, if we assume that $ a $ and $ b $ are integers, and the equations are consistent, then the only way for $ a - b $ to be a fixed value is if $ a = b $, which would make $ a - b = 0 $. But this is not consistent with the equations.\n\nTherefore, the problem as stated does not have a unique solution.\n\nFinal answer:\n\n#### 0",
+  "finish_reason": "eos",
+  "tokens": 489,
+  "extracted": 0,
+  "correct": false,
+  "gold": -3,
+  "index": 105,
+  "id": "MATH/train/algebra/381",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

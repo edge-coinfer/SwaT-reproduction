@@ -1,0 +1,12 @@
+{
+  "prediction": "The total number of games in a complete season is calculated as follows:\n\n- There are 14 teams in two divisions of 7 teams each.\n- Each team must play every other team in its own division twice.\n- Each team in the other division once.\n\nFor each division, the number of games is:\n- $ 7 \\times 2 = 14 $ games.\n\nFor the two divisions, the total number of games is:\n- $ 14 \\times 14 = 196 $ games.\n\nHowever, since each game involves two teams, we divide by 2:\n- $ 196 / 2 = 98 $ games.\n\nThus, the total number of games in a complete season is 98.",
+  "tokens": 155,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 98,
+  "correct": false,
+  "gold": 133,
+  "index": 50,
+  "id": "MATH/train/prealgebra/1098",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

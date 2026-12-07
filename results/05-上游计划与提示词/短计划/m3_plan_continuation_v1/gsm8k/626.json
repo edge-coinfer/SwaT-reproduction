@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 626,
+  "record_id": "gsm8k:test:00626",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1 Mb = 1000 kb  \nAshley's internet connection speed = 20kb / 1000kb = 0.02 Mb per second  \nAshley's internet connection speed in Mb per hour = 0.02 Mb/s * 3600 seconds/hour = 72 Mb/hour  \nAnswer: 72",
+        "finish_reason": "eos",
+        "tokens": 78,
+        "metrics": {
+          "parsed_prediction": "72",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Ashley's internet connection speed is 20kb per second.\n2. 1 Mb = 1000 kb.\n3. To find the speed in Mb per hour, multiply the speed in kb per second by 3600 (seconds in an hour) and then divide by 1000 (to convert kb to Mb).\n4. Calculation: 20kb/s * 3600s/h = 72000kb/h. Divide by 1000: 72000/1000 = 72 Mb/h.\n5. Final answer: 72.",
+        "finish_reason": "eos",
+        "tokens": 136,
+        "metrics": {
+          "parsed_prediction": "72",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

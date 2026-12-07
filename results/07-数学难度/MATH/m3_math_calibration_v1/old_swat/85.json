@@ -1,0 +1,12 @@
+{
+  "prediction": "We are given that $a\\oplus b = 3a + 4b$ for all real numbers $a$ and $b$. We are to find $3\\oplus 1$.\n\n1. Substitute $a = 3$ and $b = 1$ into the formula:\n   $$\n   3\\oplus 1 = 3 \\cdot 3 + 4 \\cdot 1 = 9 + 4 = 13\n   $$\n\nFinal answer: 13",
+  "tokens": 108,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 13,
+  "correct": true,
+  "gold": 13,
+  "index": 85,
+  "id": "MATH/train/algebra/723",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

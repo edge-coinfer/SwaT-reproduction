@@ -1,0 +1,11 @@
+{
+  "prediction": "To find how many units upward Annie and Barbara walk together to get to Charlie, we first need to determine the point where they meet. This point is equidistant from Annie and Barbara and lies on the line connecting them.\n\n1. **Find the midpoint between Annie and Barbara**:\n   - The midpoint formula is:  \n     $$\n     \\left( \\frac{x_1 + x_2}{2}, \\frac{y_1 + y_2}{2} \\right)\n     $$\n   - Substituting the coordinates:  \n     $$\n     \\left( \\frac{6 + 1}{2}, \\frac{-20 + 14}{2} \\right) = \\left( \\frac{7}{2}, -3 \\right)\n     $$\n\n2. **Calculate the distance from this midpoint to Charlie's location**:\n   - The coordinates of Charlie are $\\left( \\frac{7}{2}, 2 \\right)$.\n   - The distance formula is:  \n     $$\n     \\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}\n     $$\n   - Substituting the values:  \n     $$\n     \\sqrt{\\left( \\frac{7}{2} - \\frac{7}{2} \\right)^2 + (2 - (-3))^2} = \\sqrt{0 + 25} = 5\n     $$\n\n3. **Convert the distance to upward movement**:\n   - Since they walk upward from the midpoint to Charlie, the distance is 5 units upward.\n\nThe final answer is:  \n**5** units upward.",
+  "finish_reason": "eos",
+  "tokens": 346,
+  "extracted": null,
+  "correct": false,
+  "gold": 5,
+  "index": 153,
+  "id": "MATH/train/algebra/886",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

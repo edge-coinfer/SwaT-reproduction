@@ -1,0 +1,8 @@
+{
+  "prediction": "< TASK >\nCompute $95^2$ in your head.\n</ TASK >\n\n< ANALYSIS >\nTo compute $95^2$ mentally, you can use the algebraic identity $(a - b)^2 = a^2 - 2ab + b^2$. Here, $95$ can be thought of as $100 - 5$, so $a = 100$ and $b = 5$. This allows you to break down the calculation into simpler parts: $100^2 - 2 \\cdot 100 \\cdot 5 + 5^2$. This method avoids directly multiplying large numbers and makes mental computation easier.\n\nA useful consistency check is to verify that the result is close to $100^2 = 10000$, since $95$ is just $5$ less than $100$. The result should be slightly less than $10000$, which helps ensure the calculation is in the right ballpark.\n</ ANALYSIS >",
+  "finish_reason": "eos",
+  "tokens": 215,
+  "index": 115,
+  "id": "MATH/train/algebra/593",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 477,
+  "record_id": "gsm8k:test:00477",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "# Calculate the number of kids not allergic to anything\nallergic_to_dairy = 9\nallergic_to_peanuts = 6\nallergic_to_both = 3\ntotal = 32\n\n# Calculate the number of kids allergic to anything\nallergic_to_any = allergic_to_dairy + allergic_to_peanuts - allergic_to_both\n\n# Subtract the number of kids allergic to anything from the total\nnot_allergic = total - allergic_to_any\n\n# Output the result\nnot_allergic\n# 15",
+        "finish_reason": "eos",
+        "tokens": 108,
+        "metrics": {
+          "parsed_prediction": "15",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The problem states that there are 32 kids in the class. Nine are allergic to dairy, 6 to peanuts, and 3 to both. To find the number of kids who are not allergic to anything, we can use the principle of inclusion-exclusion.\n\n1. Total number of kids = 32\n2. Number of kids allergic to dairy = 9\n3. Number of kids allergic to peanuts = 6\n4. Number of kids allergic to both = 3\n\nUsing the inclusion-exclusion principle:\n- Number of kids allergic to dairy or peanuts = 9 + 6 - 3 = 12\n\nTherefore, the number of kids who are not allergic to anything = Total - Number of kids allergic to anything = 32 - 12 = 20\n\nFinal answer: 20",
+        "finish_reason": "eos",
+        "tokens": 171,
+        "metrics": {
+          "parsed_prediction": "20",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

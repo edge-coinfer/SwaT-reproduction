@@ -1,0 +1,11 @@
+{
+  "prediction": "To find the area of triangle $ABC$, which is an isosceles triangle with sides of 25, 25, and 48 centimeters, we can use Heron's formula.\n\n1. **Calculate the semi-perimeter**:\n   $$\n   s = \\frac{25 + 25 + 48}{2} = \\frac{98}{2} = 49\n   $$\n\n2. **Apply Heron's formula**:\n   $$\n   \\text{Area} = \\sqrt{s(s - a)(s - b)(s - c)}\n   $$\n   Substituting the values:\n   $$\n   \\text{Area} = \\sqrt{49(49 - 25)(49 - 25)(49 - 48)} = \\sqrt{49 \\times 24 \\times 24 \\times 1}\n   $$\n\n3. **Simplify**:\n   $$\n   \\text{Area} = 49 \\times 24 = 1176\n   $$\n\nThe area of triangle $ABC$ is $1176$ square centimeters.\n\n#### 1176",
+  "finish_reason": "eos",
+  "tokens": 257,
+  "extracted": 1176,
+  "correct": false,
+  "gold": 168,
+  "index": 34,
+  "id": "MATH/train/prealgebra/434",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

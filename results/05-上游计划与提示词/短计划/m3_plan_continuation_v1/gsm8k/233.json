@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 233,
+  "record_id": "gsm8k:test:00233",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The problem states that there are 36 penguins sunbathing in the snow. One-third of them jump in and swim in the ocean, another one-third go inside the cave to eat their dinner. \n\n1. One-third of 36 is 12. So, 12 penguins jump in and swim in the ocean.\n2. Another one-third of 36 is 12. So, 12 penguins go inside the cave to eat their dinner.\n3. The remaining penguins are 36 - 12 (jumping) - 12 (eating) = 12.\n\nThe answer is 12.",
+        "finish_reason": "eos",
+        "tokens": 138,
+        "metrics": {
+          "parsed_prediction": "12",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The problem states that there are 36 penguins sunbathing in the snow. One-third of them jump in and swim in the ocean, which is 12 penguins. Another one-third go inside the cave to eat their dinner, which is 12 penguins. The remaining penguins are left sunbathing, which is 36 - 12 - 12 = 12. \n\nThe answer is 12.",
+        "finish_reason": "eos",
+        "tokens": 94,
+        "metrics": {
+          "parsed_prediction": "12",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

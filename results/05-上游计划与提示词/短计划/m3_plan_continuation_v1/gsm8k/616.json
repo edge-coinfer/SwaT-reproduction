@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 616,
+  "record_id": "gsm8k:test:00616",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "After the first week, the beanstalk was 3 inches tall. It doubled in the second week, so it was 6 inches tall. It grew another 4 inches in the third week, making it 10 inches tall. The final answer is 10.",
+        "finish_reason": "eos",
+        "tokens": 56,
+        "metrics": {
+          "parsed_prediction": "10",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "After the first week, the beanstalk was 3 inches tall. It doubled in height the second week, so it became 6 inches tall. It grew another 4 inches in the third week, making it 10 inches tall. The final answer is 10.",
+        "finish_reason": "eos",
+        "tokens": 57,
+        "metrics": {
+          "parsed_prediction": "10",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

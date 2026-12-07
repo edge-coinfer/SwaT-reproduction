@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1282,
+  "record_id": "gsm8k:test:01282",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Calculate the total number of hot dogs needed for the party:  \n   $ 20 \\text{ guests} \\times 2 \\text{ hot dogs per guest} = 40 \\text{ hot dogs} $.\n\n2. Add the 4 hot dogs already left over:  \n   $ 40 + 4 = 44 \\text{ hot dogs} $.\n\n3. Calculate the total number of hot dogs needed:  \n   $ 44 \\text{ hot dogs} \\times 6 \\text{ hot dogs per pack} = 264 \\text{ hot dogs} $.\n\n4. Calculate the total cost:  \n   $ 264 \\text{ hot dogs} \\div 6 \\text{ hot dogs per pack} = 44 \\text{ packs} $.\n\n5. Calculate the total cost:  \n   $ 44 \\text{ packs} \\times 2 \\text{ dollars per pack} = 88 \\text{ dollars} $.\n\nAnswer: 88",
+        "finish_reason": "eos",
+        "tokens": 218,
+        "metrics": {
+          "parsed_prediction": "88",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. John invited 20 people to the birthday party.\n2. Each guest will eat 2 hot dogs, so the total number of hot dogs needed is $20 \\times 2 = 40$.\n3. He already has 4 hot dogs left over from a previous party.\n4. A pack of hot dogs contains 6 hot dogs, so the number of packs needed is $40 - 4 = 36$.\n5. Each pack costs $2, so the total cost is $36 \\times 2 = 72$.\n\nAnswer: 72",
+        "finish_reason": "eos",
+        "tokens": 125,
+        "metrics": {
+          "parsed_prediction": "72",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

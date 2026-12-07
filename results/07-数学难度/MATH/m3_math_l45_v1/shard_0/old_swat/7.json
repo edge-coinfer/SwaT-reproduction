@@ -1,0 +1,12 @@
+{
+  "prediction": "We are given the table of values for the function $ f(x) $, and we are to find $ f^{-1} \\left( \\frac{f^{-1}(5) + f^{-1}(13)}{f^{-1}(1)} \\right) $.\n\n1. From the table, we find:\n   - $ f(1) = 3 $\n   - $ f(2) = 13 $\n   - $ f(3) = 8 $\n   - $ f(5) = 1 $\n   - $ f(8) = 5 $\n\n2. From the table, we find:\n   - $ f^{-1}(1) = 5 $\n   - $ f^{-1}(5) = 1 $\n   - $ f^{-1}(13) = 2 $\n\n3. Calculate the numerator:\n   $$\n   \\frac{f^{-1}(5) + f^{-1}(13)}{f^{-1}(1)} = \\frac{1 + 2}{5} = \\frac{3}{5}\n   $$\n\n4. The final result is:\n   $$\n   f^{-1} \\left( \\frac{3}{5} \\right) = 1\n   $$\n\nAnswer: 1",
+  "tokens": 267,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 1,
+  "correct": true,
+  "gold": 1,
+  "index": 7,
+  "id": "MATH/train/algebra/1359",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

@@ -1,0 +1,152 @@
+{
+  "dataset": "humaneval",
+  "index": 44,
+  "record_id": "humaneval:test:HumanEval/44",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "empty": {
+      "empty": {
+        "prediction": "    return str(x) if x < 10 else str(x // 10)\n",
+        "answer_ids": [
+          262,
+          470,
+          607,
+          2075,
+          8,
+          421,
+          856,
+          366,
+          220,
+          16,
+          15,
+          770,
+          607,
+          2075,
+          442,
+          220,
+          16,
+          15,
+          340
+        ],
+        "tokens": 19,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "plan": {
+        "prediction": "    return str(x // base) + str(x % base)\n",
+        "answer_ids": [
+          262,
+          470,
+          607,
+          2075,
+          442,
+          2331,
+          8,
+          488,
+          607,
+          2075,
+          1018,
+          2331,
+          340
+        ],
+        "tokens": 13,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    "plan": {
+      "empty": {
+        "prediction": "    return ''.join(chr(x % base) for x in range(x))\n",
+        "answer_ids": [
+          262,
+          470,
+          42863,
+          5987,
+          75707,
+          2075,
+          1018,
+          2331,
+          8,
+          369,
+          856,
+          304,
+          2088,
+          2075,
+          1171
+        ],
+        "tokens": 15,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "plan": {
+        "prediction": "    return str(x)\n",
+        "answer_ids": [
+          262,
+          470,
+          607,
+          2075,
+          340
+        ],
+        "tokens": 5,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    "original": {
+      "empty": {
+        "prediction": "return str(x) if base < 10 else str(x // base) + str(x % base)",
+        "finish_reason": "eos",
+        "tokens": 23,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "SyntaxError"
+        }
+      },
+      "plan": {
+        "prediction": "def change_base(x: int, base: int):\n    \"\"\"Change numerical base of input number x to base.\n    return string representation after the conversion.\n    base numbers are less than 10.\n    \"\"\"\n    if base < 10:\n        return str(x)\n    else:\n        return str(change_base(x // base, base)) + str(x % base)",
+        "finish_reason": "eos",
+        "tokens": 76,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    }
+  }
+}

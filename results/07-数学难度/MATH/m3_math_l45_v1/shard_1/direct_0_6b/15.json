@@ -1,0 +1,11 @@
+{
+  "prediction": "We are given the original midpoint $ M $ between points $ A(a, b) $ and $ B(c, d) $, and we are told that:\n\n- $ A $ is moved vertically upwards 8 units and horizontally to the right 2 units.\n- $ B $ is moved vertically downwards 2 units and horizontally to the left 10 units.\n\nWe need to find the distance between the new midpoint $ M' $ and the original midpoint $ M $.\n\n### Step 1: Find the new coordinates of $ A $ and $ B $\n\n- Original coordinates of $ A $: $ (a, b) $\n- New coordinates of $ A $: $ (a + 2, b + 8) $\n\n- Original coordinates of $ B $: $ (c, d) $\n- New coordinates of $ B $: $ (c - 10, d - 2) $\n\n### Step 2: Find the new midpoint $ M' $\n\nThe new midpoint $ M' $ is the average of the new coordinates of $ A $ and $ B $:\n\n$$\nM' = \\left( \\frac{(a + 2) + (c - 10)}{2}, \\frac{(b + 8) + (d - 2)}{2} \\right)\n$$\n\nSimplify:\n\n$$\nM' = \\left( \\frac{a + c - 8}{2}, \\frac{b + d + 6}{2} \\right)\n$$\n\n### Step 3: Find the distance between $ M $ and $ M' $\n\nThe original midpoint $ M $ is:\n\n$$\nM = \\left( \\frac{a + c}{2}, \\frac{b + d}{2} \\right)\n$$\n\nThe new midpoint $ M' $ is:\n\n$$\nM' = \\left( \\frac{a + c - 8}{2}, \\frac{b + d + 6}{2} \\right)\n$$\n\nNow, compute the distance between $ M $ and $ M' $:\n\n$$\n\\text{Distance} = \\sqrt{\\left( \\frac{a + c - 8}{2} - \\frac{a + c}{2} \\right)^2 + \\left( \\frac{b + d + 6}{2} - \\frac{b + d}{2} \\right)^2}\n$$\n\nSimplify:\n\n$$\n\\text{Distance} = \\sqrt{ \\left( \\frac{-8}{2} \\right)^2 + \\left( \\frac{6}{2} \\right)^2 } = \\sqrt{ (-4)^2 + 3^2 } = \\sqrt{16 + 9} = \\sqrt{25} = 5\n$$\n\n### Final Answer:\n\n$$\n\\boxed{5}\n$$",
+  "finish_reason": "eos",
+  "tokens": 593,
+  "extracted": 5,
+  "correct": true,
+  "gold": 5,
+  "index": 15,
+  "id": "MATH/train/algebra/1688",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

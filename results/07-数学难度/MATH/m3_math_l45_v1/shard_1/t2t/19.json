@@ -1,0 +1,16 @@
+{
+  "prediction": "#### 1197\n\nThe value of $ n $ is 1197.",
+  "tokens": 20,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nThe terms $x, x + 2, x + 4, \\dots, x + 2n$ form an arithmetic sequence, with $x$ an integer. If each term of the sequence is cubed, the sum of the cubes is $-1197$. What is the value of $n$ if $n > 3$?\n</TASK>\n\n<ANALYSIS>\nWe are given an arithmetic sequence with first term $x$ and common difference 2, containing $n + 1$ terms (from $x$ to $x + 2n$). The sum of the cubes of these terms is $-1197$.\n\nTo solve this, we need to:\n1. Express the sum of the cubes of the sequence terms in terms of $x$ and $n$.\n2. Set this sum equal to $-1197$ and solve for $n$, ensuring $n > 3$.\n\nA useful consistency check is to consider the parity of the sum of cubes. Since the sequence includes both even and odd terms (depending on $x$), the sum of cubes will depend on the number of terms and their values. We can also check whether the sum of cubes being negative implies that the sequence contains negative numbers, which can help narrow down possible values of $x$ and $n$.",
+    "tokens": 282,
+    "finish_reason": "eos"
+  },
+  "extracted": null,
+  "correct": false,
+  "gold": 6,
+  "index": 19,
+  "id": "MATH/train/algebra/951",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

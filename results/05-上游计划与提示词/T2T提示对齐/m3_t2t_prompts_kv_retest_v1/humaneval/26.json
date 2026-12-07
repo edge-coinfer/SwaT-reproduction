@@ -1,0 +1,94 @@
+{
+  "task_id": "HumanEval/26",
+  "manifest": "ed5f43e8ce76b307c19eab9e205781dcc4e6222d5f5ed835114cd4d4305e1760",
+  "source_ids_digest": "a4a2447efd19849468c51ce97e8d1b22efbd521a9344e2d979c400dcec7f5255",
+  "groups": {
+    "prefill_prefill_trained": {
+      "answer_ids": [
+        262,
+        470,
+        1140,
+        14171,
+        47207,
+        1171
+      ],
+      "prediction": "    return list(set(numbers))\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 31195136,
+      "transferred_tokens": 272,
+      "execution": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "decode_prefill_trained": {
+      "answer_ids": [
+        262,
+        3884,
+        284,
+        738,
+        741,
+        262,
+        1102,
+        284,
+        4167,
+        262,
+        369,
+        1629,
+        304,
+        5109,
+        510,
+        286,
+        421,
+        1629,
+        537,
+        304,
+        3884,
+        510,
+        310,
+        3884,
+        1364,
+        8068,
+        340,
+        310,
+        1102,
+        2057,
+        8068,
+        340,
+        262,
+        470,
+        1102,
+        198
+      ],
+      "prediction": "    seen = set()\n    result = []\n    for num in numbers:\n        if num not in seen:\n            seen.add(num)\n            result.append(num)\n    return result\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 77529088,
+      "transferred_tokens": 676,
+      "execution": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "decode_decode_trained": {
+      "answer_ids": [
+        262,
+        470,
+        1140,
+        14171,
+        47207,
+        1171
+      ],
+      "prediction": "    return list(set(numbers))\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 77529088,
+      "transferred_tokens": 676,
+      "execution": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    }
+  }
+}

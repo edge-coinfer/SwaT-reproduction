@@ -1,0 +1,11 @@
+{
+  "prediction": "To find the number of possible words on the island of Mumble, we consider the following:\n\n- The Mumblian alphabet has 5 letters.\n- Each word can have 1, 2, or 3 letters.\n- A word can use a letter more than once, so each position in the word can be filled with any of the 5 letters.\n- We need to calculate the total number of words for each possible length (1, 2, 3 letters) and sum them up.\n\n- For 1-letter words: $5$ words.\n- For 2-letter words: $5 \\times 5 = 25$ words.\n- For 3-letter words: $5 \\times 5 \\times 5 = 125$ words.\n\nAdding these together:  \n$$ 5 + 25 + 125 = 155 $$\n\nThe final answer is:  \n#### 155",
+  "finish_reason": "eos",
+  "tokens": 195,
+  "extracted": 155,
+  "correct": true,
+  "gold": 155,
+  "index": 58,
+  "id": "MATH/train/prealgebra/918",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

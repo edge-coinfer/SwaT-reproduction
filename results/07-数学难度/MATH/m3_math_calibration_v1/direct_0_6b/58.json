@@ -1,0 +1,11 @@
+{
+  "prediction": "To find how many integers fall between $\\sqrt{7}$ and $\\sqrt{77}$ on a number line, we first calculate the approximate values of these square roots:\n\n- $\\sqrt{7} \\approx 2.6458$\n- $\\sqrt{77} \\approx 8.7749$\n\nThe integers between these two values are 3, 4, 5, 6, 7, and 8. This gives us 6 integers.\n\n#### NUMBER = 6",
+  "finish_reason": "eos",
+  "tokens": 106,
+  "extracted": 6,
+  "correct": true,
+  "gold": 6,
+  "index": 58,
+  "id": "MATH/train/prealgebra/1197",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

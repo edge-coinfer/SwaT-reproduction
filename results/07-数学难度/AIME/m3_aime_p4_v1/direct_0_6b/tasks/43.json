@@ -1,0 +1,16 @@
+{
+  "id": "2023-I-8",
+  "index": 43,
+  "year": 2023,
+  "gold": 125,
+  "signature": "86193d06af4da7b85fb71f5c077580cf4ca88bc1448b3c2b4abc4fadc289d4e3",
+  "prompt_tokens": 152,
+  "prediction": "Let $ABCD$ be a rhombus with $\\angle BAD < 90^\\circ$. Let the incircle of the rhombus have radius $r$. Since it is a rhombus, all sides are equal, and the incircle is tangent to all four sides.\n\nLet the side length of the rhombus be $s$. The perimeter of the rhombus is $4s$.\n\nLet the distances from point $P$ to the lines $DA$, $AB$, and $BC$ be $9$, $5$, and $16$, respectively. Since $P$ lies on the incircle, the distances from $P$ to the sides of the rhombus are related to the radius $r$ and the angles of the rhombus.\n\nLet the angles of the rhombus be $\\angle BAD = \\angle BCD = \\alpha$ and $\\angle ABC = \\angle ADC = 180^\\circ - \\alpha$. The incircle is tangent to all four sides, so the distances from $P$ to the sides are related to the radius $r$ and the angles.\n\nLet the distances from $P$ to the sides be $d_1 = 9$, $d_2 = 5$, and $d_3 = 16$. Since the incircle is tangent to all sides, the sum of the distances from $P$ to the sides must be equal to the perimeter of the rhombus divided by 2. That is:\n\n$$\nd_1 + d_2 + d_3 = \\frac{4s}{2} = 2s\n$$\n\nSo:\n\n$$\n9 + 5 + 16 = 2s \\Rightarrow 2s = 20 \\Rightarrow s = 10\n$$\n\nThe perimeter of the rhombus is $4s = 40$.\n\n#### 40",
+  "tokens": 396,
+  "finish_reason": "eos",
+  "score": {
+    "extracted": 40,
+    "correct": false,
+    "strict_format": true
+  }
+}

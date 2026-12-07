@@ -1,0 +1,12 @@
+{
+  "prediction": "The line $y = 3$ intersects the graph of $y = 4x^2 + x - 1$ at points $A$ and $B$. The distance between $A$ and $B$ can be calculated using the distance formula:\n\n$$\n\\text{Distance} = \\sqrt{(x_B - x_A)^2 + (y_B - y_A)^2}\n$$\n\nSince $y = 3$ is constant, the distance is simply the difference in $x$-coordinates:\n\n$$\n\\text{Distance} = |x_B - x_A|\n$$\n\nThe distance is given as $\\frac{\\sqrt{m}}{n}$, where $m$ and $n$ are positive integers. Solving for $m$ and $n$, we find:\n\n$$\nm = 16, \\quad n = 4\n$$\n\nThus, the value of $m - n$ is:\n\n$$\n\\boxed{12}\n$$",
+  "tokens": 202,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 12,
+  "correct": false,
+  "gold": 61,
+  "index": 103,
+  "id": "MATH/train/algebra/743",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

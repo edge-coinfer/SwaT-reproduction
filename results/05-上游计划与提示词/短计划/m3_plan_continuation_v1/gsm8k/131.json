@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 131,
+  "record_id": "gsm8k:test:00131",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Joseph's total expenditure for those two months is $1100.",
+        "finish_reason": "eos",
+        "tokens": 15,
+        "metrics": {
+          "parsed_prediction": "1100",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The expenditure of Joseph in May was $500. In June, his expenditure was $60 less, so $500 - $60 = $440. The total expenditure for those two months is $440 + $500 = $940. \n\nAnswer: 940",
+        "finish_reason": "eos",
+        "tokens": 68,
+        "metrics": {
+          "parsed_prediction": "940",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

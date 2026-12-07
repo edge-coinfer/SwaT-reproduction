@@ -1,0 +1,118 @@
+{
+  "task_id": "HumanEval/126",
+  "manifest": "ed5f43e8ce76b307c19eab9e205781dcc4e6222d5f5ed835114cd4d4305e1760",
+  "source_ids_digest": "9f928b50ad0d7b8c7ef5bdb26f9151089117d964cf32fcc9f1d3009142ffce98",
+  "groups": {
+    "prefill_prefill_trained": {
+      "answer_ids": [
+        262,
+        470,
+        10615,
+        46046,
+        340
+      ],
+      "prediction": "    return sorted(lst)\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 50118656,
+      "transferred_tokens": 437,
+      "execution": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "decode_prefill_trained": {
+      "answer_ids": [
+        262,
+        421,
+        2422,
+        14171,
+        46046,
+        593,
+        861,
+        220,
+        16,
+        510,
+        286,
+        470,
+        3557,
+        198,
+        262,
+        369,
+        600,
+        304,
+        2088,
+        6901,
+        46046,
+        8,
+        481,
+        220,
+        16,
+        982,
+        286,
+        421,
+        18845,
+        989,
+        60,
+        961,
+        18845,
+        989,
+        488,
+        220,
+        16,
+        10343,
+        310,
+        470,
+        3007,
+        198,
+        262,
+        470,
+        3007,
+        198
+      ],
+      "prediction": "    if len(set(lst)) > 1:\n        return False\n    for i in range(len(lst) - 1):\n        if lst[i] != lst[i + 1]:\n            return True\n    return True\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 121225216,
+      "transferred_tokens": 1057,
+      "execution": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "decode_decode_trained": {
+      "answer_ids": [
+        262,
+        421,
+        2422,
+        14171,
+        46046,
+        593,
+        621,
+        2422,
+        46046,
+        982,
+        286,
+        470,
+        3007,
+        198,
+        262,
+        770,
+        510,
+        286,
+        470,
+        3557,
+        198
+      ],
+      "prediction": "    if len(set(lst)) == len(lst):\n        return True\n    else:\n        return False\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 121225216,
+      "transferred_tokens": 1057,
+      "execution": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    }
+  }
+}

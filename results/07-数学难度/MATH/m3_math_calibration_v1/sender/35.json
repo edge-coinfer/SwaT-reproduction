@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nEvaluate $\\lfloor 3.2\\rfloor$.\n</TASK>\n\n<ANALYSIS>\nThe floor function $\\lfloor x \\rfloor$ returns the greatest integer less than or equal to $x$. For $3.2$, the greatest integer less than or equal to $3.2$ is $3$. A useful consistency check is to note that the floor function always returns an integer, and for any real number $x$, $\\lfloor x \\rfloor \\leq x < \\lfloor x \\rfloor + 1$. In this case, $3 \\leq 3.2 < 4$, so $\\lfloor 3.2 \\rfloor = 3$.\n</ANALYSIS>",
+  "finish_reason": "eos",
+  "tokens": 155,
+  "index": 35,
+  "id": "MATH/train/algebra/460",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

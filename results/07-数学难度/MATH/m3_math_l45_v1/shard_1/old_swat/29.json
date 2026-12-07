@@ -1,0 +1,12 @@
+{
+  "prediction": "The expansion of the expression is:\n\n$$\nx+4)(2x^2+3x+9) - 3(x^3-2x^2-7)\n$$\n\nExpanding the terms:\n\n- $ (x+4)(2x^2+3x+9) = 2x^3 + 3x^2 + 9x + 8x^2 + 12x + 36 = 2x^3 + 11x^2 + 21x + 36 $\n- $ -3(x^3-2x^2-7) = -3x^3 + 6x^2 + 21 $\n\nCombining the terms:\n\n$$\n2x^3 + 11x^2 + 21x + 36 - 3x^3 + 6x^2 + 21 = (2x^3 - 3x^3) + (11x^2 + 6x^2) + (21x) + (36 + 21) = -x^3 + 17x^2 + 21x + 57\n$$\n\nThe number of nonzero terms is 4.",
+  "tokens": 265,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 3,
+  "index": 29,
+  "id": "MATH/train/algebra/1070",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

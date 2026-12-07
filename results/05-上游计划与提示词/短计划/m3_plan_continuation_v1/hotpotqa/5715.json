@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 5715,
+  "record_id": "hotpotqa_bridge:validation:5aba52e655429939ce03dc94",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "traditionally, the plays are divided into the genres of tragedy, history, and comedy",
+        "finish_reason": "eos",
+        "tokens": 17,
+        "metrics": {
+          "parsed_prediction": "traditionally plays are divided into genres of tragedy history and comedy",
+          "exact_match": 0.0,
+          "f1": 0.12500000000000003
+        }
+      },
+      "plan": {
+        "prediction": "tragedy",
+        "finish_reason": "eos",
+        "tokens": 3,
+        "metrics": {
+          "parsed_prediction": "tragedy",
+          "exact_match": 0.0,
+          "f1": 0.0
+        }
+      }
+    }
+  }
+}

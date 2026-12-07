@@ -1,0 +1,16 @@
+{
+  "prediction": "#### 21 feet\n\n#### 21",
+  "tokens": 10,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nA ball travels on a parabolic path in which the height (in feet) is given by the expression $-16t^2+80t+21$, where $t$ is the time after launch. What is the maximum height of the ball, in feet?\n</TASK>\n\n<ANALYSIS>\nThe height of the ball is modeled by a quadratic function $h(t) = -16t^2 + 80t + 21$. Since the coefficient of $t^2$ is negative, the parabola opens downward, and the vertex represents the maximum point. The maximum height occurs at the vertex of the parabola. The $t$-coordinate of the vertex can be found using the formula $t = -\\frac{b}{2a}$, where $a = -16$ and $b = 80$. Once you find the time $t$ at which the maximum height occurs, you can substitute this value back into the height equation to find the maximum height. A useful consistency check is to ensure that the vertex formula gives a positive time value, as time cannot be negative. Additionally, you can verify that the height at the vertex is indeed higher than the height at other times, such as $t = 0$ or $t = 1$. \n</ANALYSIS>",
+    "tokens": 281,
+    "finish_reason": "eos"
+  },
+  "extracted": 21,
+  "correct": false,
+  "gold": 121,
+  "index": 107,
+  "id": "MATH/train/algebra/228",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

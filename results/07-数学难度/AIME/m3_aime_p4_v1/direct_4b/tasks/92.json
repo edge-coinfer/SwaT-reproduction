@@ -1,0 +1,16 @@
+{
+  "id": "2025-dataset-2",
+  "index": 92,
+  "year": 2025,
+  "gold": 16,
+  "signature": "3fb232d76af2d499162e361ab8f14750e6ba11f246189d5a0b2e8cb08fdd1eb7",
+  "prompt_tokens": 188,
+  "prediction": "We are given that:\n\n- There are 9 players.\n- Each player chose one of three flavors: chocolate, vanilla, or strawberry.\n- At least one player chose each flavor.\n- The number of players who chose chocolate is greater than the number who chose vanilla, which is greater than the number who chose strawberry.\n- Let $ N $ be the number of such assignments.\n- We are to find $ N \\mod 1000 $.\n\n---\n\n### Step 1: Define variables\n\nLet:\n- $ c $ = number of players who chose chocolate\n- $ v $ = number of players who chose vanilla\n- $ s $ = number of players who chose strawberry\n\nWe are given:\n$$\nc + v + s = 9\n$$\n$$\nc > v > s \\geq 1\n$$\n\nWe need to find all integer solutions to the above equations that satisfy the inequalities.\n\n---\n\n### Step 2: Find all valid triples $ (c, v, s) $\n\nWe will iterate over possible values of $ s $, then $ v $, and compute $ c = 9 - v - s $, checking if $ c > v > s \\geq 1 $.\n\nLet’s list all valid combinations:\n\n#### Case $ s = 1 $:\n- $ v = 2 $: $ c = 9 - 2 - 1 = 6 $ → $ c = 6 > v = 2 > s = 1 $ ✅\n- $ v = 3 $: $ c = 9 - 3 - 1 = 5 $ → $ c = 5 > v = 3 > s = 1 $ ✅\n- $ v = 4 $: $ c = 9 - 4 - 1 = 4 $ → $ c = 4 $ is not greater than $ v = 4 $ ❌\n\n#### Case $ s = 2 $:\n- $ v = 3 $: $ c = 9 - 3 - 2 = 4 $ → $ c = 4 > v = 3 > s = 2 $ ✅\n- $ v = 4 $: $ c = 9 - 4 - 2 = 3 $ → $ c = 3 $ is not greater than $ v = 4 $ ❌\n\n#### Case $ s = 3 $:\n- $ v = 4 $: $ c = 9 - 4 - 3 = 2 $ → $ c = 2 $ is not greater than $ v = 4 $ ❌\n\nSo the valid triples are:\n- $ (6, 2, 1) $\n- $ (5, 3, 1) $\n- $ (4, 3, 2) $\n\n---\n\n### Step 3: Count the number of assignments for each triple\n\nFor each valid triple $ (c, v, s) $, the number of ways to assign the flavors to the 9 players is:\n$$\n\\frac{9!}{c! \\, v! \\, s!}\n$$\n\n#### For $ (6, 2, 1) $:\n$$\n\\frac{9!}{6! \\, 2! \\, 1!} = \\frac{362880}{720 \\cdot 2 \\cdot 1} = \\frac{362880}{1440} = 252\n$$\n\n#### For $ (5, 3, 1) $:\n$$\n\\frac{9!}{5! \\, 3! \\, 1!} = \\frac{362880}{120 \\cdot 6 \\cdot 1} = \\frac{362880}{720} = 504\n$$\n\n#### For $ (4, 3, 2) $:\n$$\n\\frac{9!}{4! \\, 3! \\, 2!} = \\frac{362880}{24 \\cdot 6 \\cdot 2} = \\frac{362880}{288} = 1260\n$$\n\n---\n\n### Step 4: Add the counts\n\n$$\nN = 252 + 504 + 1260 = 2016\n$$\n\nNow compute:\n$$\n2016 \\mod 1000 = 16\n$$\n\n---\n\n### Final Answer:\n#### 16",
+  "tokens": 963,
+  "finish_reason": "eos",
+  "score": {
+    "extracted": 16,
+    "correct": true,
+    "strict_format": true
+  }
+}

@@ -1,0 +1,259 @@
+{
+  "dataset": "humaneval",
+  "index": 43,
+  "record_id": "humaneval:test:HumanEval/43",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "empty": {
+      "empty": {
+        "prediction": "    for i in range(len(l)):\n        for j in range(i + 1, len(l)):\n            if l[i] + l[j] == 0:\n                return True\n    return False\n",
+        "answer_ids": [
+          262,
+          369,
+          600,
+          304,
+          2088,
+          6901,
+          2333,
+          9957,
+          286,
+          369,
+          502,
+          304,
+          2088,
+          1956,
+          488,
+          220,
+          16,
+          11,
+          2422,
+          2333,
+          9957,
+          310,
+          421,
+          326,
+          989,
+          60,
+          488,
+          326,
+          3809,
+          60,
+          621,
+          220,
+          15,
+          510,
+          394,
+          470,
+          3007,
+          198,
+          262,
+          470,
+          3557,
+          198
+        ],
+        "tokens": 42,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 1.0
+        },
+        "execution": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      },
+      "plan": {
+        "prediction": "    sum = 0\n    for i in range(len(l)):\n        for j in range(i + 1, len(l)):\n            if l[i] + l[j] == 0:\n                return True\n    return False\n",
+        "answer_ids": [
+          262,
+          2629,
+          284,
+          220,
+          15,
+          198,
+          262,
+          369,
+          600,
+          304,
+          2088,
+          6901,
+          2333,
+          9957,
+          286,
+          369,
+          502,
+          304,
+          2088,
+          1956,
+          488,
+          220,
+          16,
+          11,
+          2422,
+          2333,
+          9957,
+          310,
+          421,
+          326,
+          989,
+          60,
+          488,
+          326,
+          3809,
+          60,
+          621,
+          220,
+          15,
+          510,
+          394,
+          470,
+          3007,
+          198,
+          262,
+          470,
+          3557,
+          198
+        ],
+        "tokens": 48,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 1.0
+        },
+        "execution": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    "plan": {
+      "empty": {
+        "prediction": "    seen = set()\n    for i in l:\n        if i in seen:\n            return True\n        seen.add(i)\n    return False\n",
+        "answer_ids": [
+          262,
+          3884,
+          284,
+          738,
+          741,
+          262,
+          369,
+          600,
+          304,
+          326,
+          510,
+          286,
+          421,
+          600,
+          304,
+          3884,
+          510,
+          310,
+          470,
+          3007,
+          198,
+          286,
+          3884,
+          1364,
+          1956,
+          340,
+          262,
+          470,
+          3557,
+          198
+        ],
+        "tokens": 30,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "plan": {
+        "prediction": "    for i in range(len(l)):\n        for j in range(i + 1, len(l)):\n            if l[i] + l[j] == 0:\n                return True\n    return False\n",
+        "answer_ids": [
+          262,
+          369,
+          600,
+          304,
+          2088,
+          6901,
+          2333,
+          9957,
+          286,
+          369,
+          502,
+          304,
+          2088,
+          1956,
+          488,
+          220,
+          16,
+          11,
+          2422,
+          2333,
+          9957,
+          310,
+          421,
+          326,
+          989,
+          60,
+          488,
+          326,
+          3809,
+          60,
+          621,
+          220,
+          15,
+          510,
+          394,
+          470,
+          3007,
+          198,
+          262,
+          470,
+          3557,
+          198
+        ],
+        "tokens": 42,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 1.0
+        },
+        "execution": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    "original": {
+      "empty": {
+        "prediction": "return sum(x) == 0 for x in l for y in l if x != y",
+        "finish_reason": "eos",
+        "tokens": 21,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "SyntaxError"
+        }
+      },
+      "plan": {
+        "prediction": "sum = 0\n    for i in range(len(l)):\n        for j in range(i + 1, len(l)):\n            if l[i] + l[j] == 0:\n                return True\n    return False",
+        "finish_reason": "eos",
+        "tokens": 47,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "IndentationError"
+        }
+      }
+    }
+  }
+}

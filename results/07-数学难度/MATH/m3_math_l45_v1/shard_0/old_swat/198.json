@@ -1,0 +1,12 @@
+{
+  "prediction": "Each switch has a direct connection to exactly three other switches. Since there are 20 switches, the number of connections is $20 \\times 3 = 60$. However, each connection is shared between two switches, so we divide by 2: $60 / 2 = 30$. \n\nFinal answer: 30",
+  "tokens": 72,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 30,
+  "correct": true,
+  "gold": 30,
+  "index": 198,
+  "id": "MATH/train/prealgebra/669",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

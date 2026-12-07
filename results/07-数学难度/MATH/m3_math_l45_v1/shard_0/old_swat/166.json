@@ -1,0 +1,12 @@
+{
+  "prediction": "There are 4 representatives from each of 4 companies, so there are 4 companies × 4 representatives = 16 people at the convention. At the start of the convention, every person shakes hands once with every person except the other representatives from their company. Therefore, the number of handshakes is 16 × 4 - 16 = 64 - 16 = 48. \n\nFinal answer: 48",
+  "tokens": 93,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 48,
+  "correct": false,
+  "gold": 96,
+  "index": 166,
+  "id": "MATH/train/prealgebra/934",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

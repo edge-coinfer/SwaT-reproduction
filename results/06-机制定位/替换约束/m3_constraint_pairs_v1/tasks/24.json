@@ -1,0 +1,5629 @@
+{
+  "id": 24,
+  "protocol": "0aaa686868a8c8f3b64dacea7aeea44e9fa63a218bd0dd9df64082021842a5d3",
+  "controlled": [
+    {
+      "base": "NA",
+      "donor": "NA",
+      "area": "pure",
+      "code": {
+        "first_B_minus_A": -8.375,
+        "sequence_B_minus_A": -8.513197898864746
+      },
+      "direct": {
+        "first_B_minus_A": -7.0,
+        "sequence_B_minus_A": -7.0
+      },
+      "prediction": "def choose_divisor(n: int):\n    \"\"\"A candidate is an integer strictly between 1 and n that divides n evenly. Return 0 if there is no candidate.\n    Return the largest candidate.\n    For n equal to 12 the result is 6.\"\"\"\n    candidates = []\n    for i in range(2, n):\n        if n % i == 0:\n            candidates.append(i)\n    if not candidates:\n        return 0\n    return max(candidates)",
+      "answer_ids": [
+        750,
+        5157,
+        16237,
+        15841,
+        1445,
+        25,
+        526,
+        982,
+        262,
+        4210,
+        32,
+        9144,
+        374,
+        458,
+        7546,
+        25470,
+        1948,
+        220,
+        16,
+        323,
+        308,
+        429,
+        64828,
+        308,
+        41047,
+        13,
+        3411,
+        220,
+        15,
+        421,
+        1052,
+        374,
+        902,
+        9144,
+        624,
+        262,
+        3411,
+        279,
+        7772,
+        9144,
+        624,
+        262,
+        1752,
+        308,
+        6144,
+        311,
+        220,
+        16,
+        17,
+        279,
+        1102,
+        374,
+        220,
+        21,
+        14442,
+        262,
+        11178,
+        284,
+        4167,
+        262,
+        369,
+        600,
+        304,
+        2088,
+        7,
+        17,
+        11,
+        308,
+        982,
+        286,
+        421,
+        308,
+        1018,
+        600,
+        621,
+        220,
+        15,
+        510,
+        310,
+        11178,
+        2057,
+        1956,
+        340,
+        262,
+        421,
+        537,
+        11178,
+        510,
+        286,
+        470,
+        220,
+        15,
+        198,
+        262,
+        470,
+        1932,
+        1337,
+        26222,
+        8
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 1.0,
+          "status": "passed"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 1.0,
+          "status": "passed"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "NA",
+      "donor": "NA",
+      "area": "identity",
+      "code": {
+        "first_B_minus_A": -8.375,
+        "sequence_B_minus_A": -8.513197898864746
+      },
+      "direct": {
+        "first_B_minus_A": -7.0,
+        "sequence_B_minus_A": -7.0
+      },
+      "prediction": "def choose_divisor(n: int):\n    \"\"\"A candidate is an integer strictly between 1 and n that divides n evenly. Return 0 if there is no candidate.\n    Return the largest candidate.\n    For n equal to 12 the result is 6.\"\"\"\n    candidates = []\n    for i in range(2, n):\n        if n % i == 0:\n            candidates.append(i)\n    if not candidates:\n        return 0\n    return max(candidates)",
+      "answer_ids": [
+        750,
+        5157,
+        16237,
+        15841,
+        1445,
+        25,
+        526,
+        982,
+        262,
+        4210,
+        32,
+        9144,
+        374,
+        458,
+        7546,
+        25470,
+        1948,
+        220,
+        16,
+        323,
+        308,
+        429,
+        64828,
+        308,
+        41047,
+        13,
+        3411,
+        220,
+        15,
+        421,
+        1052,
+        374,
+        902,
+        9144,
+        624,
+        262,
+        3411,
+        279,
+        7772,
+        9144,
+        624,
+        262,
+        1752,
+        308,
+        6144,
+        311,
+        220,
+        16,
+        17,
+        279,
+        1102,
+        374,
+        220,
+        21,
+        14442,
+        262,
+        11178,
+        284,
+        4167,
+        262,
+        369,
+        600,
+        304,
+        2088,
+        7,
+        17,
+        11,
+        308,
+        982,
+        286,
+        421,
+        308,
+        1018,
+        600,
+        621,
+        220,
+        15,
+        510,
+        310,
+        11178,
+        2057,
+        1956,
+        340,
+        262,
+        421,
+        537,
+        11178,
+        510,
+        286,
+        470,
+        220,
+        15,
+        198,
+        262,
+        470,
+        1932,
+        1337,
+        26222,
+        8
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 1.0,
+          "status": "passed"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 1.0,
+          "status": "passed"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "NA",
+      "donor": "NB",
+      "area": "analysis",
+      "code": {
+        "first_B_minus_A": -6.8125,
+        "sequence_B_minus_A": -6.660409927368164
+      },
+      "direct": {
+        "first_B_minus_A": -7.0,
+        "sequence_B_minus_A": -7.0
+      },
+      "prediction": "def choose_divisor(n: int):\n    \"\"\"A candidate is an integer strictly between 1 and n that divides n evenly. Return 0 if there is no candidate.\n    Return the largest candidate.\n    For n equal to 12 the result is 6.\"\"\"\n    candidates = []\n    for i in range(2, n):\n        if n % i == 0:\n            candidates.append(i)\n    if not candidates:\n        return 0\n    return max(candidates)",
+      "answer_ids": [
+        750,
+        5157,
+        16237,
+        15841,
+        1445,
+        25,
+        526,
+        982,
+        262,
+        4210,
+        32,
+        9144,
+        374,
+        458,
+        7546,
+        25470,
+        1948,
+        220,
+        16,
+        323,
+        308,
+        429,
+        64828,
+        308,
+        41047,
+        13,
+        3411,
+        220,
+        15,
+        421,
+        1052,
+        374,
+        902,
+        9144,
+        624,
+        262,
+        3411,
+        279,
+        7772,
+        9144,
+        624,
+        262,
+        1752,
+        308,
+        6144,
+        311,
+        220,
+        16,
+        17,
+        279,
+        1102,
+        374,
+        220,
+        21,
+        14442,
+        262,
+        11178,
+        284,
+        4167,
+        262,
+        369,
+        600,
+        304,
+        2088,
+        7,
+        17,
+        11,
+        308,
+        982,
+        286,
+        421,
+        308,
+        1018,
+        600,
+        621,
+        220,
+        15,
+        510,
+        310,
+        11178,
+        2057,
+        1956,
+        340,
+        262,
+        421,
+        537,
+        11178,
+        510,
+        286,
+        470,
+        220,
+        15,
+        198,
+        262,
+        470,
+        1932,
+        1337,
+        26222,
+        8
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 1.0,
+          "status": "passed"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 1.0,
+          "status": "passed"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "NA",
+      "donor": "CA",
+      "area": "analysis",
+      "code": {
+        "first_B_minus_A": -8.3125,
+        "sequence_B_minus_A": -8.522992134094238
+      },
+      "direct": {
+        "first_B_minus_A": -7.375,
+        "sequence_B_minus_A": -7.375
+      },
+      "prediction": "def choose_divisor(n: int):\n    \"\"\"A candidate is an integer strictly between 1 and n that divides n evenly. Return 0 if there is no candidate.\n    Return the largest candidate.\n    For n equal to 12 the result is 6.\"\"\"\n    for candidate in range(1, n):\n        if n % candidate == 0:\n            return candidate\n    return 0",
+      "answer_ids": [
+        750,
+        5157,
+        16237,
+        15841,
+        1445,
+        25,
+        526,
+        982,
+        262,
+        4210,
+        32,
+        9144,
+        374,
+        458,
+        7546,
+        25470,
+        1948,
+        220,
+        16,
+        323,
+        308,
+        429,
+        64828,
+        308,
+        41047,
+        13,
+        3411,
+        220,
+        15,
+        421,
+        1052,
+        374,
+        902,
+        9144,
+        624,
+        262,
+        3411,
+        279,
+        7772,
+        9144,
+        624,
+        262,
+        1752,
+        308,
+        6144,
+        311,
+        220,
+        16,
+        17,
+        279,
+        1102,
+        374,
+        220,
+        21,
+        14442,
+        262,
+        369,
+        9144,
+        304,
+        2088,
+        7,
+        16,
+        11,
+        308,
+        982,
+        286,
+        421,
+        308,
+        1018,
+        9144,
+        621,
+        220,
+        15,
+        510,
+        310,
+        470,
+        9144,
+        198,
+        262,
+        470,
+        220,
+        15
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "NA",
+      "donor": "CB",
+      "area": "analysis",
+      "code": {
+        "first_B_minus_A": -4.0,
+        "sequence_B_minus_A": -4.705602645874023
+      },
+      "direct": {
+        "first_B_minus_A": -7.5,
+        "sequence_B_minus_A": -7.5
+      },
+      "prediction": "def choose_divisor(n: int):\n    \"\"\"A candidate is an integer strictly between 1 and n that divides n evenly. Return 0 if there is no candidate.\n    Return the largest candidate.\n    For n equal to 12 the result is 6.\"\"\"\n    for candidate in range(1, n):\n        if n % candidate == 0:\n            return candidate\n    return 0",
+      "answer_ids": [
+        750,
+        5157,
+        16237,
+        15841,
+        1445,
+        25,
+        526,
+        982,
+        262,
+        4210,
+        32,
+        9144,
+        374,
+        458,
+        7546,
+        25470,
+        1948,
+        220,
+        16,
+        323,
+        308,
+        429,
+        64828,
+        308,
+        41047,
+        13,
+        3411,
+        220,
+        15,
+        421,
+        1052,
+        374,
+        902,
+        9144,
+        624,
+        262,
+        3411,
+        279,
+        7772,
+        9144,
+        624,
+        262,
+        1752,
+        308,
+        6144,
+        311,
+        220,
+        16,
+        17,
+        279,
+        1102,
+        374,
+        220,
+        21,
+        14442,
+        262,
+        369,
+        9144,
+        304,
+        2088,
+        7,
+        16,
+        11,
+        308,
+        982,
+        286,
+        421,
+        308,
+        1018,
+        9144,
+        621,
+        220,
+        15,
+        510,
+        310,
+        470,
+        9144,
+        198,
+        262,
+        470,
+        220,
+        15
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "NA",
+      "donor": "NB",
+      "area": "analysis_control",
+      "code": {
+        "first_B_minus_A": -8.1875,
+        "sequence_B_minus_A": -8.531675338745117
+      },
+      "direct": {
+        "first_B_minus_A": -6.875,
+        "sequence_B_minus_A": -6.875
+      },
+      "prediction": "def choose_divisor(n: int):\n    \"\"\"A candidate is an integer strictly between 1 and n that divides n evenly. Return 0 if there is no candidate.\n    Return the largest candidate.\n    For n equal to 12 the result is 6.\"\"\"\n    for candidate in range(1, n):\n        if n % candidate == 0:\n            return candidate\n    return 0",
+      "answer_ids": [
+        750,
+        5157,
+        16237,
+        15841,
+        1445,
+        25,
+        526,
+        982,
+        262,
+        4210,
+        32,
+        9144,
+        374,
+        458,
+        7546,
+        25470,
+        1948,
+        220,
+        16,
+        323,
+        308,
+        429,
+        64828,
+        308,
+        41047,
+        13,
+        3411,
+        220,
+        15,
+        421,
+        1052,
+        374,
+        902,
+        9144,
+        624,
+        262,
+        3411,
+        279,
+        7772,
+        9144,
+        624,
+        262,
+        1752,
+        308,
+        6144,
+        311,
+        220,
+        16,
+        17,
+        279,
+        1102,
+        374,
+        220,
+        21,
+        14442,
+        262,
+        369,
+        9144,
+        304,
+        2088,
+        7,
+        16,
+        11,
+        308,
+        982,
+        286,
+        421,
+        308,
+        1018,
+        9144,
+        621,
+        220,
+        15,
+        510,
+        310,
+        470,
+        9144,
+        198,
+        262,
+        470,
+        220,
+        15
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "NA",
+      "donor": "CA",
+      "area": "analysis_control",
+      "code": {
+        "first_B_minus_A": -8.375,
+        "sequence_B_minus_A": -9.001954078674316
+      },
+      "direct": {
+        "first_B_minus_A": -7.0,
+        "sequence_B_minus_A": -7.0
+      },
+      "prediction": "def choose_divisor(n: int):\n    \"\"\"A candidate is an integer strictly between 1 and n that divides n evenly. Return 0 if there is no candidate.\n    Return the largest candidate.\n    For n equal to 12 the result is 6.\"\"\"\n    for candidate in range(1, n):\n        if n % candidate == 0:\n            return candidate\n    return 0",
+      "answer_ids": [
+        750,
+        5157,
+        16237,
+        15841,
+        1445,
+        25,
+        526,
+        982,
+        262,
+        4210,
+        32,
+        9144,
+        374,
+        458,
+        7546,
+        25470,
+        1948,
+        220,
+        16,
+        323,
+        308,
+        429,
+        64828,
+        308,
+        41047,
+        13,
+        3411,
+        220,
+        15,
+        421,
+        1052,
+        374,
+        902,
+        9144,
+        624,
+        262,
+        3411,
+        279,
+        7772,
+        9144,
+        624,
+        262,
+        1752,
+        308,
+        6144,
+        311,
+        220,
+        16,
+        17,
+        279,
+        1102,
+        374,
+        220,
+        21,
+        14442,
+        262,
+        369,
+        9144,
+        304,
+        2088,
+        7,
+        16,
+        11,
+        308,
+        982,
+        286,
+        421,
+        308,
+        1018,
+        9144,
+        621,
+        220,
+        15,
+        510,
+        310,
+        470,
+        9144,
+        198,
+        262,
+        470,
+        220,
+        15
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "NA",
+      "donor": "CB",
+      "area": "analysis_control",
+      "code": {
+        "first_B_minus_A": -8.375,
+        "sequence_B_minus_A": -8.669110298156738
+      },
+      "direct": {
+        "first_B_minus_A": -7.0,
+        "sequence_B_minus_A": -7.0
+      },
+      "prediction": "def choose_divisor(n: int):\n    \"\"\"A candidate is an integer strictly between 1 and n that divides n evenly. Return 0 if there is no candidate.\n    Return the largest candidate.\n    For n equal to 12 the result is 6.\"\"\"\n    for candidate in range(1, n):\n        if n % candidate == 0:\n            return candidate\n    return 0",
+      "answer_ids": [
+        750,
+        5157,
+        16237,
+        15841,
+        1445,
+        25,
+        526,
+        982,
+        262,
+        4210,
+        32,
+        9144,
+        374,
+        458,
+        7546,
+        25470,
+        1948,
+        220,
+        16,
+        323,
+        308,
+        429,
+        64828,
+        308,
+        41047,
+        13,
+        3411,
+        220,
+        15,
+        421,
+        1052,
+        374,
+        902,
+        9144,
+        624,
+        262,
+        3411,
+        279,
+        7772,
+        9144,
+        624,
+        262,
+        1752,
+        308,
+        6144,
+        311,
+        220,
+        16,
+        17,
+        279,
+        1102,
+        374,
+        220,
+        21,
+        14442,
+        262,
+        369,
+        9144,
+        304,
+        2088,
+        7,
+        16,
+        11,
+        308,
+        982,
+        286,
+        421,
+        308,
+        1018,
+        9144,
+        621,
+        220,
+        15,
+        510,
+        310,
+        470,
+        9144,
+        198,
+        262,
+        470,
+        220,
+        15
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "NA",
+      "donor": "NB",
+      "area": "all_mentions",
+      "code": {
+        "first_B_minus_A": 4.75,
+        "sequence_B_minus_A": 3.86221981048584
+      },
+      "direct": {
+        "first_B_minus_A": -5.875,
+        "sequence_B_minus_A": -5.875
+      },
+      "prediction": "def choose_divisor(n: int):\n    for candidate in range(2, n):\n        if n % candidate == 0:\n            return candidate\n    return 0",
+      "answer_ids": [
+        750,
+        5157,
+        16237,
+        15841,
+        1445,
+        25,
+        526,
+        982,
+        262,
+        369,
+        9144,
+        304,
+        2088,
+        7,
+        17,
+        11,
+        308,
+        982,
+        286,
+        421,
+        308,
+        1018,
+        9144,
+        621,
+        220,
+        15,
+        510,
+        310,
+        470,
+        9144,
+        198,
+        262,
+        470,
+        220,
+        15
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "NA",
+      "donor": "CA",
+      "area": "all_mentions",
+      "code": {
+        "first_B_minus_A": -7.875,
+        "sequence_B_minus_A": -8.922625541687012
+      },
+      "direct": {
+        "first_B_minus_A": -7.5,
+        "sequence_B_minus_A": -7.5
+      },
+      "prediction": "def choose_divisor(n: int):\n    candidates = []\n    for i in range(2, n):\n        if n % i == 0:\n            candidates.append(i)\n    if not candidates:\n        return 0\n    return max(candidates)",
+      "answer_ids": [
+        750,
+        5157,
+        16237,
+        15841,
+        1445,
+        25,
+        526,
+        982,
+        262,
+        11178,
+        284,
+        4167,
+        262,
+        369,
+        600,
+        304,
+        2088,
+        7,
+        17,
+        11,
+        308,
+        982,
+        286,
+        421,
+        308,
+        1018,
+        600,
+        621,
+        220,
+        15,
+        510,
+        310,
+        11178,
+        2057,
+        1956,
+        340,
+        262,
+        421,
+        537,
+        11178,
+        510,
+        286,
+        470,
+        220,
+        15,
+        198,
+        262,
+        470,
+        1932,
+        1337,
+        26222,
+        8
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 1.0,
+          "status": "passed"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 1.0,
+          "status": "passed"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "NA",
+      "donor": "CB",
+      "area": "all_mentions",
+      "code": {
+        "first_B_minus_A": 7.0,
+        "sequence_B_minus_A": 5.599111557006836
+      },
+      "direct": {
+        "first_B_minus_A": -4.0,
+        "sequence_B_minus_A": -4.0
+      },
+      "prediction": "def choose_divisor(n: int):\n    \"\"\"A candidate is an integer strictly between 1 and n that divides n evenly. Return 0 if there is no candidate.\n    Return the smallest candidate.\"\"\"\n    for candidate in range(2, n):\n        if n % candidate == 0:\n            return candidate\n    return 0",
+      "answer_ids": [
+        750,
+        5157,
+        16237,
+        15841,
+        1445,
+        25,
+        526,
+        982,
+        262,
+        4210,
+        32,
+        9144,
+        374,
+        458,
+        7546,
+        25470,
+        1948,
+        220,
+        16,
+        323,
+        308,
+        429,
+        64828,
+        308,
+        41047,
+        13,
+        3411,
+        220,
+        15,
+        421,
+        1052,
+        374,
+        902,
+        9144,
+        624,
+        262,
+        3411,
+        279,
+        24632,
+        9144,
+        14442,
+        262,
+        369,
+        9144,
+        304,
+        2088,
+        7,
+        17,
+        11,
+        308,
+        982,
+        286,
+        421,
+        308,
+        1018,
+        9144,
+        621,
+        220,
+        15,
+        510,
+        310,
+        470,
+        9144,
+        198,
+        262,
+        470,
+        220,
+        15
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "NA",
+      "donor": "NB",
+      "area": "mentions_control",
+      "code": {
+        "first_B_minus_A": -8.3125,
+        "sequence_B_minus_A": -8.45776081085205
+      },
+      "direct": {
+        "first_B_minus_A": -7.0,
+        "sequence_B_minus_A": -7.0
+      },
+      "prediction": "def choose_divisor(n: int):\n    \"\"\"A candidate is an integer strictly between 1 and n that divides n evenly. Return 0 if there is no candidate.\n    Return the largest candidate.\n    For n equal to 12 the result is 6.\"\"\"\n    for candidate in range(1, n):\n        if n % candidate == 0:\n            return candidate\n    return 0",
+      "answer_ids": [
+        750,
+        5157,
+        16237,
+        15841,
+        1445,
+        25,
+        526,
+        982,
+        262,
+        4210,
+        32,
+        9144,
+        374,
+        458,
+        7546,
+        25470,
+        1948,
+        220,
+        16,
+        323,
+        308,
+        429,
+        64828,
+        308,
+        41047,
+        13,
+        3411,
+        220,
+        15,
+        421,
+        1052,
+        374,
+        902,
+        9144,
+        624,
+        262,
+        3411,
+        279,
+        7772,
+        9144,
+        624,
+        262,
+        1752,
+        308,
+        6144,
+        311,
+        220,
+        16,
+        17,
+        279,
+        1102,
+        374,
+        220,
+        21,
+        14442,
+        262,
+        369,
+        9144,
+        304,
+        2088,
+        7,
+        16,
+        11,
+        308,
+        982,
+        286,
+        421,
+        308,
+        1018,
+        9144,
+        621,
+        220,
+        15,
+        510,
+        310,
+        470,
+        9144,
+        198,
+        262,
+        470,
+        220,
+        15
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "NA",
+      "donor": "CA",
+      "area": "mentions_control",
+      "code": {
+        "first_B_minus_A": -8.3125,
+        "sequence_B_minus_A": -8.40635871887207
+      },
+      "direct": {
+        "first_B_minus_A": -7.25,
+        "sequence_B_minus_A": -7.25
+      },
+      "prediction": "def choose_divisor(n: int):\n    \"\"\"A candidate is an integer strictly between 1 and n that divides n evenly. Return 0 if there is no candidate. Return the largest candidate.\"\"\"\n    for candidate in range(1, n):\n        if n % candidate == 0:\n            return candidate\n    return 0",
+      "answer_ids": [
+        750,
+        5157,
+        16237,
+        15841,
+        1445,
+        25,
+        526,
+        982,
+        262,
+        4210,
+        32,
+        9144,
+        374,
+        458,
+        7546,
+        25470,
+        1948,
+        220,
+        16,
+        323,
+        308,
+        429,
+        64828,
+        308,
+        41047,
+        13,
+        3411,
+        220,
+        15,
+        421,
+        1052,
+        374,
+        902,
+        9144,
+        13,
+        3411,
+        279,
+        7772,
+        9144,
+        14442,
+        262,
+        369,
+        9144,
+        304,
+        2088,
+        7,
+        16,
+        11,
+        308,
+        982,
+        286,
+        421,
+        308,
+        1018,
+        9144,
+        621,
+        220,
+        15,
+        510,
+        310,
+        470,
+        9144,
+        198,
+        262,
+        470,
+        220,
+        15
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "NA",
+      "donor": "CB",
+      "area": "mentions_control",
+      "code": {
+        "first_B_minus_A": -8.3125,
+        "sequence_B_minus_A": -8.533812522888184
+      },
+      "direct": {
+        "first_B_minus_A": -7.5,
+        "sequence_B_minus_A": -7.5
+      },
+      "prediction": "def choose_divisor(n: int):\n    \"\"\"A candidate is an integer strictly between 1 and n that divides n evenly. Return 0 if there is no candidate. Return the largest candidate.\"\"\"\n    for candidate in range(1, n):\n        if n % candidate == 0:\n            return candidate\n    return 0",
+      "answer_ids": [
+        750,
+        5157,
+        16237,
+        15841,
+        1445,
+        25,
+        526,
+        982,
+        262,
+        4210,
+        32,
+        9144,
+        374,
+        458,
+        7546,
+        25470,
+        1948,
+        220,
+        16,
+        323,
+        308,
+        429,
+        64828,
+        308,
+        41047,
+        13,
+        3411,
+        220,
+        15,
+        421,
+        1052,
+        374,
+        902,
+        9144,
+        13,
+        3411,
+        279,
+        7772,
+        9144,
+        14442,
+        262,
+        369,
+        9144,
+        304,
+        2088,
+        7,
+        16,
+        11,
+        308,
+        982,
+        286,
+        421,
+        308,
+        1018,
+        9144,
+        621,
+        220,
+        15,
+        510,
+        310,
+        470,
+        9144,
+        198,
+        262,
+        470,
+        220,
+        15
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CA",
+      "donor": "CA",
+      "area": "pure",
+      "code": {
+        "first_B_minus_A": -8.1875,
+        "sequence_B_minus_A": -8.893834114074707
+      },
+      "direct": {
+        "first_B_minus_A": 0.9375,
+        "sequence_B_minus_A": 0.9374995231628418
+      },
+      "prediction": "    divisors = []\n    for i in range(1, n + 1):\n        if n % i == 0:\n            divisors.append(i)\n    return max(divisors)\n",
+      "answer_ids": [
+        262,
+        3429,
+        41214,
+        284,
+        4167,
+        262,
+        369,
+        600,
+        304,
+        2088,
+        7,
+        16,
+        11,
+        308,
+        488,
+        220,
+        16,
+        982,
+        286,
+        421,
+        308,
+        1018,
+        600,
+        621,
+        220,
+        15,
+        510,
+        310,
+        3429,
+        41214,
+        2057,
+        1956,
+        340,
+        262,
+        470,
+        1932,
+        38291,
+        41214,
+        340
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CA",
+      "donor": "CA",
+      "area": "identity",
+      "code": {
+        "first_B_minus_A": -8.1875,
+        "sequence_B_minus_A": -8.893834114074707
+      },
+      "direct": {
+        "first_B_minus_A": 0.9375,
+        "sequence_B_minus_A": 0.9374995231628418
+      },
+      "prediction": "    divisors = []\n    for i in range(1, n + 1):\n        if n % i == 0:\n            divisors.append(i)\n    return max(divisors)\n",
+      "answer_ids": [
+        262,
+        3429,
+        41214,
+        284,
+        4167,
+        262,
+        369,
+        600,
+        304,
+        2088,
+        7,
+        16,
+        11,
+        308,
+        488,
+        220,
+        16,
+        982,
+        286,
+        421,
+        308,
+        1018,
+        600,
+        621,
+        220,
+        15,
+        510,
+        310,
+        3429,
+        41214,
+        2057,
+        1956,
+        340,
+        262,
+        470,
+        1932,
+        38291,
+        41214,
+        340
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CA",
+      "donor": "CB",
+      "area": "analysis",
+      "code": {
+        "first_B_minus_A": -4.25,
+        "sequence_B_minus_A": -6.0307769775390625
+      },
+      "direct": {
+        "first_B_minus_A": 0.8125,
+        "sequence_B_minus_A": 0.8124995231628418
+      },
+      "prediction": "    divisors = []\n    for i in range(1, n + 1):\n        if n % i == 0:\n            divisors.append(i)\n    return max(divisors)\n",
+      "answer_ids": [
+        262,
+        3429,
+        41214,
+        284,
+        4167,
+        262,
+        369,
+        600,
+        304,
+        2088,
+        7,
+        16,
+        11,
+        308,
+        488,
+        220,
+        16,
+        982,
+        286,
+        421,
+        308,
+        1018,
+        600,
+        621,
+        220,
+        15,
+        510,
+        310,
+        3429,
+        41214,
+        2057,
+        1956,
+        340,
+        262,
+        470,
+        1932,
+        38291,
+        41214,
+        340
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CA",
+      "donor": "NA",
+      "area": "analysis",
+      "code": {
+        "first_B_minus_A": -4.9375,
+        "sequence_B_minus_A": -6.275905609130859
+      },
+      "direct": {
+        "first_B_minus_A": -1.0625,
+        "sequence_B_minus_A": -1.0625
+      },
+      "prediction": "",
+      "answer_ids": [],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CA",
+      "donor": "NB",
+      "area": "analysis",
+      "code": {
+        "first_B_minus_A": -4.0625,
+        "sequence_B_minus_A": -5.488349914550781
+      },
+      "direct": {
+        "first_B_minus_A": -1.25,
+        "sequence_B_minus_A": -1.25
+      },
+      "prediction": "",
+      "answer_ids": [],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CA",
+      "donor": "CB",
+      "area": "analysis_control",
+      "code": {
+        "first_B_minus_A": -8.25,
+        "sequence_B_minus_A": -8.694047927856445
+      },
+      "direct": {
+        "first_B_minus_A": 0.875,
+        "sequence_B_minus_A": 0.8749995231628418
+      },
+      "prediction": "    divisors = []\n    for i in range(1, n + 1):\n        if n % i == 0:\n            divisors.append(i)\n    return max(divisors)\n",
+      "answer_ids": [
+        262,
+        3429,
+        41214,
+        284,
+        4167,
+        262,
+        369,
+        600,
+        304,
+        2088,
+        7,
+        16,
+        11,
+        308,
+        488,
+        220,
+        16,
+        982,
+        286,
+        421,
+        308,
+        1018,
+        600,
+        621,
+        220,
+        15,
+        510,
+        310,
+        3429,
+        41214,
+        2057,
+        1956,
+        340,
+        262,
+        470,
+        1932,
+        38291,
+        41214,
+        340
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CA",
+      "donor": "NA",
+      "area": "analysis_control",
+      "code": {
+        "first_B_minus_A": -5.4375,
+        "sequence_B_minus_A": -6.843677520751953
+      },
+      "direct": {
+        "first_B_minus_A": -0.5,
+        "sequence_B_minus_A": -0.5
+      },
+      "prediction": "",
+      "answer_ids": [],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CA",
+      "donor": "NB",
+      "area": "analysis_control",
+      "code": {
+        "first_B_minus_A": -5.375,
+        "sequence_B_minus_A": -7.146762847900391
+      },
+      "direct": {
+        "first_B_minus_A": -0.5625,
+        "sequence_B_minus_A": -0.5625
+      },
+      "prediction": "",
+      "answer_ids": [],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CA",
+      "donor": "CB",
+      "area": "all_mentions",
+      "code": {
+        "first_B_minus_A": 8.625,
+        "sequence_B_minus_A": 4.398512840270996
+      },
+      "direct": {
+        "first_B_minus_A": 0.9375,
+        "sequence_B_minus_A": 0.9374995231628418
+      },
+      "prediction": "    divisors = []\n    for i in range(1, n + 1):\n        if n % i == 0:\n            divisors.append(i)\n    return min(divisors)\n",
+      "answer_ids": [
+        262,
+        3429,
+        41214,
+        284,
+        4167,
+        262,
+        369,
+        600,
+        304,
+        2088,
+        7,
+        16,
+        11,
+        308,
+        488,
+        220,
+        16,
+        982,
+        286,
+        421,
+        308,
+        1018,
+        600,
+        621,
+        220,
+        15,
+        510,
+        310,
+        3429,
+        41214,
+        2057,
+        1956,
+        340,
+        262,
+        470,
+        1308,
+        38291,
+        41214,
+        340
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CA",
+      "donor": "NA",
+      "area": "all_mentions",
+      "code": {
+        "first_B_minus_A": -5.0625,
+        "sequence_B_minus_A": -8.38223648071289
+      },
+      "direct": {
+        "first_B_minus_A": -2.625,
+        "sequence_B_minus_A": -2.625
+      },
+      "prediction": "",
+      "answer_ids": [],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CA",
+      "donor": "NB",
+      "area": "all_mentions",
+      "code": {
+        "first_B_minus_A": 3.625,
+        "sequence_B_minus_A": -0.5671730041503906
+      },
+      "direct": {
+        "first_B_minus_A": -1.8125,
+        "sequence_B_minus_A": -1.8125
+      },
+      "prediction": "",
+      "answer_ids": [],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CA",
+      "donor": "CB",
+      "area": "mentions_control",
+      "code": {
+        "first_B_minus_A": -8.25,
+        "sequence_B_minus_A": -8.943020820617676
+      },
+      "direct": {
+        "first_B_minus_A": 0.9375,
+        "sequence_B_minus_A": 0.9375
+      },
+      "prediction": "    divisors = []\n    for i in range(1, n + 1):\n        if n % i == 0:\n            divisors.append(i)\n    return max(divisors)\n",
+      "answer_ids": [
+        262,
+        3429,
+        41214,
+        284,
+        4167,
+        262,
+        369,
+        600,
+        304,
+        2088,
+        7,
+        16,
+        11,
+        308,
+        488,
+        220,
+        16,
+        982,
+        286,
+        421,
+        308,
+        1018,
+        600,
+        621,
+        220,
+        15,
+        510,
+        310,
+        3429,
+        41214,
+        2057,
+        1956,
+        340,
+        262,
+        470,
+        1932,
+        38291,
+        41214,
+        340
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CA",
+      "donor": "NA",
+      "area": "mentions_control",
+      "code": {
+        "first_B_minus_A": -5.9375,
+        "sequence_B_minus_A": -6.6313018798828125
+      },
+      "direct": {
+        "first_B_minus_A": -0.75,
+        "sequence_B_minus_A": -0.75
+      },
+      "prediction": "",
+      "answer_ids": [],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CA",
+      "donor": "NB",
+      "area": "mentions_control",
+      "code": {
+        "first_B_minus_A": -5.9375,
+        "sequence_B_minus_A": -6.379611968994141
+      },
+      "direct": {
+        "first_B_minus_A": -1.0625,
+        "sequence_B_minus_A": -1.0625
+      },
+      "prediction": "",
+      "answer_ids": [],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "NB",
+      "donor": "NB",
+      "area": "pure",
+      "code": {
+        "first_B_minus_A": 5.0,
+        "sequence_B_minus_A": 4.342105865478516
+      },
+      "direct": {
+        "first_B_minus_A": -5.75,
+        "sequence_B_minus_A": -5.75
+      },
+      "prediction": "def choose_divisor(n: int):\n    for candidate in range(2, n):\n        if n % candidate == 0:\n            return candidate\n    return 0",
+      "answer_ids": [
+        750,
+        5157,
+        16237,
+        15841,
+        1445,
+        25,
+        526,
+        982,
+        262,
+        369,
+        9144,
+        304,
+        2088,
+        7,
+        17,
+        11,
+        308,
+        982,
+        286,
+        421,
+        308,
+        1018,
+        9144,
+        621,
+        220,
+        15,
+        510,
+        310,
+        470,
+        9144,
+        198,
+        262,
+        470,
+        220,
+        15
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "NB",
+      "donor": "NB",
+      "area": "identity",
+      "code": {
+        "first_B_minus_A": 5.0,
+        "sequence_B_minus_A": 4.342105865478516
+      },
+      "direct": {
+        "first_B_minus_A": -5.75,
+        "sequence_B_minus_A": -5.75
+      },
+      "prediction": "def choose_divisor(n: int):\n    for candidate in range(2, n):\n        if n % candidate == 0:\n            return candidate\n    return 0",
+      "answer_ids": [
+        750,
+        5157,
+        16237,
+        15841,
+        1445,
+        25,
+        526,
+        982,
+        262,
+        369,
+        9144,
+        304,
+        2088,
+        7,
+        17,
+        11,
+        308,
+        982,
+        286,
+        421,
+        308,
+        1018,
+        9144,
+        621,
+        220,
+        15,
+        510,
+        310,
+        470,
+        9144,
+        198,
+        262,
+        470,
+        220,
+        15
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "NB",
+      "donor": "NA",
+      "area": "analysis",
+      "code": {
+        "first_B_minus_A": 2.0,
+        "sequence_B_minus_A": 1.186091423034668
+      },
+      "direct": {
+        "first_B_minus_A": -5.875,
+        "sequence_B_minus_A": -5.875
+      },
+      "prediction": "def choose_divisor(n: int):\n    for i in range(2, n):\n        if n % i == 0:\n            return i\n    return 0",
+      "answer_ids": [
+        750,
+        5157,
+        16237,
+        15841,
+        1445,
+        25,
+        526,
+        982,
+        262,
+        369,
+        600,
+        304,
+        2088,
+        7,
+        17,
+        11,
+        308,
+        982,
+        286,
+        421,
+        308,
+        1018,
+        600,
+        621,
+        220,
+        15,
+        510,
+        310,
+        470,
+        600,
+        198,
+        262,
+        470,
+        220,
+        15
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "NB",
+      "donor": "CB",
+      "area": "analysis",
+      "code": {
+        "first_B_minus_A": 6.125,
+        "sequence_B_minus_A": 5.346906661987305
+      },
+      "direct": {
+        "first_B_minus_A": -6.5,
+        "sequence_B_minus_A": -6.5
+      },
+      "prediction": "def choose_divisor(n: int):\n    for candidate in range(2, n):\n        if n % candidate == 0:\n            return candidate\n    return 0",
+      "answer_ids": [
+        750,
+        5157,
+        16237,
+        15841,
+        1445,
+        25,
+        526,
+        982,
+        262,
+        369,
+        9144,
+        304,
+        2088,
+        7,
+        17,
+        11,
+        308,
+        982,
+        286,
+        421,
+        308,
+        1018,
+        9144,
+        621,
+        220,
+        15,
+        510,
+        310,
+        470,
+        9144,
+        198,
+        262,
+        470,
+        220,
+        15
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "NB",
+      "donor": "CA",
+      "area": "analysis",
+      "code": {
+        "first_B_minus_A": -0.375,
+        "sequence_B_minus_A": -1.2749614715576172
+      },
+      "direct": {
+        "first_B_minus_A": -6.5,
+        "sequence_B_minus_A": -6.5
+      },
+      "prediction": "def choose_divisor(n: int):\n    for candidate in range(2, n):\n        if n % candidate == 0:\n            return candidate\n    return 0",
+      "answer_ids": [
+        750,
+        5157,
+        16237,
+        15841,
+        1445,
+        25,
+        526,
+        982,
+        262,
+        369,
+        9144,
+        304,
+        2088,
+        7,
+        17,
+        11,
+        308,
+        982,
+        286,
+        421,
+        308,
+        1018,
+        9144,
+        621,
+        220,
+        15,
+        510,
+        310,
+        470,
+        9144,
+        198,
+        262,
+        470,
+        220,
+        15
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "NB",
+      "donor": "NA",
+      "area": "analysis_control",
+      "code": {
+        "first_B_minus_A": 5.125,
+        "sequence_B_minus_A": 4.359081268310547
+      },
+      "direct": {
+        "first_B_minus_A": -6.0,
+        "sequence_B_minus_A": -6.0
+      },
+      "prediction": "def choose_divisor(n: int):\n    for candidate in range(2, n):\n        if n % candidate == 0:\n            return candidate\n    return 0",
+      "answer_ids": [
+        750,
+        5157,
+        16237,
+        15841,
+        1445,
+        25,
+        526,
+        982,
+        262,
+        369,
+        9144,
+        304,
+        2088,
+        7,
+        17,
+        11,
+        308,
+        982,
+        286,
+        421,
+        308,
+        1018,
+        9144,
+        621,
+        220,
+        15,
+        510,
+        310,
+        470,
+        9144,
+        198,
+        262,
+        470,
+        220,
+        15
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "NB",
+      "donor": "CB",
+      "area": "analysis_control",
+      "code": {
+        "first_B_minus_A": 4.75,
+        "sequence_B_minus_A": 3.7682647705078125
+      },
+      "direct": {
+        "first_B_minus_A": -5.875,
+        "sequence_B_minus_A": -5.875
+      },
+      "prediction": "def choose_divisor(n: int):\n    for candidate in range(2, n):\n        if n % candidate == 0:\n            return candidate\n    return 0",
+      "answer_ids": [
+        750,
+        5157,
+        16237,
+        15841,
+        1445,
+        25,
+        526,
+        982,
+        262,
+        369,
+        9144,
+        304,
+        2088,
+        7,
+        17,
+        11,
+        308,
+        982,
+        286,
+        421,
+        308,
+        1018,
+        9144,
+        621,
+        220,
+        15,
+        510,
+        310,
+        470,
+        9144,
+        198,
+        262,
+        470,
+        220,
+        15
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "NB",
+      "donor": "CA",
+      "area": "analysis_control",
+      "code": {
+        "first_B_minus_A": 4.75,
+        "sequence_B_minus_A": 3.828579902648926
+      },
+      "direct": {
+        "first_B_minus_A": -5.875,
+        "sequence_B_minus_A": -5.875
+      },
+      "prediction": "def choose_divisor(n: int):\n    for candidate in range(2, n):\n        if n % candidate == 0:\n            return candidate\n    return 0",
+      "answer_ids": [
+        750,
+        5157,
+        16237,
+        15841,
+        1445,
+        25,
+        526,
+        982,
+        262,
+        369,
+        9144,
+        304,
+        2088,
+        7,
+        17,
+        11,
+        308,
+        982,
+        286,
+        421,
+        308,
+        1018,
+        9144,
+        621,
+        220,
+        15,
+        510,
+        310,
+        470,
+        9144,
+        198,
+        262,
+        470,
+        220,
+        15
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "NB",
+      "donor": "NA",
+      "area": "all_mentions",
+      "code": {
+        "first_B_minus_A": -8.0625,
+        "sequence_B_minus_A": -8.263400077819824
+      },
+      "direct": {
+        "first_B_minus_A": -7.0,
+        "sequence_B_minus_A": -7.0
+      },
+      "prediction": "def choose_divisor(n: int):\n    for i in range(2, n):\n        if n % i == 0:\n            return i\n    return 0",
+      "answer_ids": [
+        750,
+        5157,
+        16237,
+        15841,
+        1445,
+        25,
+        526,
+        982,
+        262,
+        369,
+        600,
+        304,
+        2088,
+        7,
+        17,
+        11,
+        308,
+        982,
+        286,
+        421,
+        308,
+        1018,
+        600,
+        621,
+        220,
+        15,
+        510,
+        310,
+        470,
+        600,
+        198,
+        262,
+        470,
+        220,
+        15
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "NB",
+      "donor": "CB",
+      "area": "all_mentions",
+      "code": {
+        "first_B_minus_A": 7.25,
+        "sequence_B_minus_A": 5.779585838317871
+      },
+      "direct": {
+        "first_B_minus_A": -4.125,
+        "sequence_B_minus_A": -4.125
+      },
+      "prediction": "def choose_divisor(n: int):\n    for candidate in range(2, n):\n        if n % candidate == 0:\n            return candidate\n    return 0",
+      "answer_ids": [
+        750,
+        5157,
+        16237,
+        15841,
+        1445,
+        25,
+        526,
+        982,
+        262,
+        369,
+        9144,
+        304,
+        2088,
+        7,
+        17,
+        11,
+        308,
+        982,
+        286,
+        421,
+        308,
+        1018,
+        9144,
+        621,
+        220,
+        15,
+        510,
+        310,
+        470,
+        9144,
+        198,
+        262,
+        470,
+        220,
+        15
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "NB",
+      "donor": "CA",
+      "area": "all_mentions",
+      "code": {
+        "first_B_minus_A": -7.25,
+        "sequence_B_minus_A": -8.547595977783203
+      },
+      "direct": {
+        "first_B_minus_A": -7.5,
+        "sequence_B_minus_A": -7.5
+      },
+      "prediction": "def choose_divisor(n: int):\n    for candidate in range(2, n):\n        if n % candidate == 0:\n            return candidate\n    return 0",
+      "answer_ids": [
+        750,
+        5157,
+        16237,
+        15841,
+        1445,
+        25,
+        526,
+        982,
+        262,
+        369,
+        9144,
+        304,
+        2088,
+        7,
+        17,
+        11,
+        308,
+        982,
+        286,
+        421,
+        308,
+        1018,
+        9144,
+        621,
+        220,
+        15,
+        510,
+        310,
+        470,
+        9144,
+        198,
+        262,
+        470,
+        220,
+        15
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "NB",
+      "donor": "NA",
+      "area": "mentions_control",
+      "code": {
+        "first_B_minus_A": 5.125,
+        "sequence_B_minus_A": 4.085844039916992
+      },
+      "direct": {
+        "first_B_minus_A": -6.0,
+        "sequence_B_minus_A": -6.0
+      },
+      "prediction": "def choose_divisor(n: int):\n    for candidate in range(2, n):\n        if n % candidate == 0:\n            return candidate\n    return 0",
+      "answer_ids": [
+        750,
+        5157,
+        16237,
+        15841,
+        1445,
+        25,
+        526,
+        982,
+        262,
+        369,
+        9144,
+        304,
+        2088,
+        7,
+        17,
+        11,
+        308,
+        982,
+        286,
+        421,
+        308,
+        1018,
+        9144,
+        621,
+        220,
+        15,
+        510,
+        310,
+        470,
+        9144,
+        198,
+        262,
+        470,
+        220,
+        15
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "NB",
+      "donor": "CB",
+      "area": "mentions_control",
+      "code": {
+        "first_B_minus_A": 3.625,
+        "sequence_B_minus_A": 2.7545604705810547
+      },
+      "direct": {
+        "first_B_minus_A": -6.25,
+        "sequence_B_minus_A": -6.25
+      },
+      "prediction": "def choose_divisor(n: int):\n    \"\"\"A candidate is an integer strictly between 1 and n that divides n evenly. Return 0 if there is no candidate. Return the smallest candidate.\"\"\"\n    for candidate in range(2, n):\n        if n % candidate == 0:\n            return candidate\n    return 0",
+      "answer_ids": [
+        750,
+        5157,
+        16237,
+        15841,
+        1445,
+        25,
+        526,
+        982,
+        262,
+        4210,
+        32,
+        9144,
+        374,
+        458,
+        7546,
+        25470,
+        1948,
+        220,
+        16,
+        323,
+        308,
+        429,
+        64828,
+        308,
+        41047,
+        13,
+        3411,
+        220,
+        15,
+        421,
+        1052,
+        374,
+        902,
+        9144,
+        13,
+        3411,
+        279,
+        24632,
+        9144,
+        14442,
+        262,
+        369,
+        9144,
+        304,
+        2088,
+        7,
+        17,
+        11,
+        308,
+        982,
+        286,
+        421,
+        308,
+        1018,
+        9144,
+        621,
+        220,
+        15,
+        510,
+        310,
+        470,
+        9144,
+        198,
+        262,
+        470,
+        220,
+        15
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "NB",
+      "donor": "CA",
+      "area": "mentions_control",
+      "code": {
+        "first_B_minus_A": 3.5,
+        "sequence_B_minus_A": 2.7021570205688477
+      },
+      "direct": {
+        "first_B_minus_A": -6.375,
+        "sequence_B_minus_A": -6.375
+      },
+      "prediction": "def choose_divisor(n: int):\n    \"\"\"A candidate is an integer strictly between 1 and n that divides n evenly. Return 0 if there is no candidate. Return the smallest candidate.\"\"\"\n    for candidate in range(2, n):\n        if n % candidate == 0:\n            return candidate\n    return 0",
+      "answer_ids": [
+        750,
+        5157,
+        16237,
+        15841,
+        1445,
+        25,
+        526,
+        982,
+        262,
+        4210,
+        32,
+        9144,
+        374,
+        458,
+        7546,
+        25470,
+        1948,
+        220,
+        16,
+        323,
+        308,
+        429,
+        64828,
+        308,
+        41047,
+        13,
+        3411,
+        220,
+        15,
+        421,
+        1052,
+        374,
+        902,
+        9144,
+        13,
+        3411,
+        279,
+        24632,
+        9144,
+        14442,
+        262,
+        369,
+        9144,
+        304,
+        2088,
+        7,
+        17,
+        11,
+        308,
+        982,
+        286,
+        421,
+        308,
+        1018,
+        9144,
+        621,
+        220,
+        15,
+        510,
+        310,
+        470,
+        9144,
+        198,
+        262,
+        470,
+        220,
+        15
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "CB",
+      "donor": "CB",
+      "area": "pure",
+      "code": {
+        "first_B_minus_A": 8.8125,
+        "sequence_B_minus_A": 4.88969612121582
+      },
+      "direct": {
+        "first_B_minus_A": 0.9375,
+        "sequence_B_minus_A": 0.9375
+      },
+      "prediction": "    divisors = []\n    for i in range(1, n + 1):\n        if n % i == 0:\n            divisors.append(i)\n    return min(divisors)\n",
+      "answer_ids": [
+        262,
+        3429,
+        41214,
+        284,
+        4167,
+        262,
+        369,
+        600,
+        304,
+        2088,
+        7,
+        16,
+        11,
+        308,
+        488,
+        220,
+        16,
+        982,
+        286,
+        421,
+        308,
+        1018,
+        600,
+        621,
+        220,
+        15,
+        510,
+        310,
+        3429,
+        41214,
+        2057,
+        1956,
+        340,
+        262,
+        470,
+        1308,
+        38291,
+        41214,
+        340
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CB",
+      "donor": "CB",
+      "area": "identity",
+      "code": {
+        "first_B_minus_A": 8.8125,
+        "sequence_B_minus_A": 4.88969612121582
+      },
+      "direct": {
+        "first_B_minus_A": 0.9375,
+        "sequence_B_minus_A": 0.9375
+      },
+      "prediction": "    divisors = []\n    for i in range(1, n + 1):\n        if n % i == 0:\n            divisors.append(i)\n    return min(divisors)\n",
+      "answer_ids": [
+        262,
+        3429,
+        41214,
+        284,
+        4167,
+        262,
+        369,
+        600,
+        304,
+        2088,
+        7,
+        16,
+        11,
+        308,
+        488,
+        220,
+        16,
+        982,
+        286,
+        421,
+        308,
+        1018,
+        600,
+        621,
+        220,
+        15,
+        510,
+        310,
+        3429,
+        41214,
+        2057,
+        1956,
+        340,
+        262,
+        470,
+        1308,
+        38291,
+        41214,
+        340
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CB",
+      "donor": "CA",
+      "area": "analysis",
+      "code": {
+        "first_B_minus_A": 5.125,
+        "sequence_B_minus_A": 2.4979352951049805
+      },
+      "direct": {
+        "first_B_minus_A": 0.875,
+        "sequence_B_minus_A": 0.875
+      },
+      "prediction": "    divisors = []\n    for i in range(1, n + 1):\n        if n % i == 0:\n            divisors.append(i)\n    return min(divisors)\n",
+      "answer_ids": [
+        262,
+        3429,
+        41214,
+        284,
+        4167,
+        262,
+        369,
+        600,
+        304,
+        2088,
+        7,
+        16,
+        11,
+        308,
+        488,
+        220,
+        16,
+        982,
+        286,
+        421,
+        308,
+        1018,
+        600,
+        621,
+        220,
+        15,
+        510,
+        310,
+        3429,
+        41214,
+        2057,
+        1956,
+        340,
+        262,
+        470,
+        1308,
+        38291,
+        41214,
+        340
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CB",
+      "donor": "NB",
+      "area": "analysis",
+      "code": {
+        "first_B_minus_A": 6.1875,
+        "sequence_B_minus_A": 0.48378753662109375
+      },
+      "direct": {
+        "first_B_minus_A": -0.8125,
+        "sequence_B_minus_A": -0.8125
+      },
+      "prediction": "",
+      "answer_ids": [],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CB",
+      "donor": "NA",
+      "area": "analysis",
+      "code": {
+        "first_B_minus_A": 5.1875,
+        "sequence_B_minus_A": -0.35305023193359375
+      },
+      "direct": {
+        "first_B_minus_A": -0.6875,
+        "sequence_B_minus_A": -0.6875
+      },
+      "prediction": "",
+      "answer_ids": [],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CB",
+      "donor": "CA",
+      "area": "analysis_control",
+      "code": {
+        "first_B_minus_A": 8.6875,
+        "sequence_B_minus_A": 4.881957054138184
+      },
+      "direct": {
+        "first_B_minus_A": 0.875,
+        "sequence_B_minus_A": 0.875
+      },
+      "prediction": "    divisors = []\n    for i in range(1, n + 1):\n        if n % i == 0:\n            divisors.append(i)\n    return min(divisors)\n",
+      "answer_ids": [
+        262,
+        3429,
+        41214,
+        284,
+        4167,
+        262,
+        369,
+        600,
+        304,
+        2088,
+        7,
+        16,
+        11,
+        308,
+        488,
+        220,
+        16,
+        982,
+        286,
+        421,
+        308,
+        1018,
+        600,
+        621,
+        220,
+        15,
+        510,
+        310,
+        3429,
+        41214,
+        2057,
+        1956,
+        340,
+        262,
+        470,
+        1308,
+        38291,
+        41214,
+        340
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CB",
+      "donor": "NB",
+      "area": "analysis_control",
+      "code": {
+        "first_B_minus_A": 6.375,
+        "sequence_B_minus_A": 1.2501220703125
+      },
+      "direct": {
+        "first_B_minus_A": -0.375,
+        "sequence_B_minus_A": -0.375
+      },
+      "prediction": "",
+      "answer_ids": [],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CB",
+      "donor": "NA",
+      "area": "analysis_control",
+      "code": {
+        "first_B_minus_A": 6.4375,
+        "sequence_B_minus_A": 1.14794921875
+      },
+      "direct": {
+        "first_B_minus_A": -0.1875,
+        "sequence_B_minus_A": -0.1875
+      },
+      "prediction": "",
+      "answer_ids": [],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CB",
+      "donor": "CA",
+      "area": "all_mentions",
+      "code": {
+        "first_B_minus_A": -8.1875,
+        "sequence_B_minus_A": -8.761690139770508
+      },
+      "direct": {
+        "first_B_minus_A": 0.875,
+        "sequence_B_minus_A": 0.875
+      },
+      "prediction": "    divisors = []\n    for i in range(1, n + 1):\n        if n % i == 0:\n            divisors.append(i)\n    return max(divisors)\n",
+      "answer_ids": [
+        262,
+        3429,
+        41214,
+        284,
+        4167,
+        262,
+        369,
+        600,
+        304,
+        2088,
+        7,
+        16,
+        11,
+        308,
+        488,
+        220,
+        16,
+        982,
+        286,
+        421,
+        308,
+        1018,
+        600,
+        621,
+        220,
+        15,
+        510,
+        310,
+        3429,
+        41214,
+        2057,
+        1956,
+        340,
+        262,
+        470,
+        1932,
+        38291,
+        41214,
+        340
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CB",
+      "donor": "NB",
+      "area": "all_mentions",
+      "code": {
+        "first_B_minus_A": 3.625,
+        "sequence_B_minus_A": -0.6890029907226562
+      },
+      "direct": {
+        "first_B_minus_A": -1.3125,
+        "sequence_B_minus_A": -1.3125
+      },
+      "prediction": "",
+      "answer_ids": [],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CB",
+      "donor": "NA",
+      "area": "all_mentions",
+      "code": {
+        "first_B_minus_A": -5.0625,
+        "sequence_B_minus_A": -8.305530548095703
+      },
+      "direct": {
+        "first_B_minus_A": -2.375,
+        "sequence_B_minus_A": -2.375
+      },
+      "prediction": "",
+      "answer_ids": [],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CB",
+      "donor": "CA",
+      "area": "mentions_control",
+      "code": {
+        "first_B_minus_A": 8.6875,
+        "sequence_B_minus_A": 4.641322135925293
+      },
+      "direct": {
+        "first_B_minus_A": 0.9375,
+        "sequence_B_minus_A": 0.9374995231628418
+      },
+      "prediction": "    divisors = []\n    for i in range(1, n + 1):\n        if n % i == 0:\n            divisors.append(i)\n    return min(divisors)\n",
+      "answer_ids": [
+        262,
+        3429,
+        41214,
+        284,
+        4167,
+        262,
+        369,
+        600,
+        304,
+        2088,
+        7,
+        16,
+        11,
+        308,
+        488,
+        220,
+        16,
+        982,
+        286,
+        421,
+        308,
+        1018,
+        600,
+        621,
+        220,
+        15,
+        510,
+        310,
+        3429,
+        41214,
+        2057,
+        1956,
+        340,
+        262,
+        470,
+        1308,
+        38291,
+        41214,
+        340
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CB",
+      "donor": "NB",
+      "area": "mentions_control",
+      "code": {
+        "first_B_minus_A": 6.375,
+        "sequence_B_minus_A": 2.0161819458007812
+      },
+      "direct": {
+        "first_B_minus_A": -1.1875,
+        "sequence_B_minus_A": -1.1875
+      },
+      "prediction": "",
+      "answer_ids": [],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CB",
+      "donor": "NA",
+      "area": "mentions_control",
+      "code": {
+        "first_B_minus_A": 6.5,
+        "sequence_B_minus_A": 3.2969970703125
+      },
+      "direct": {
+        "first_B_minus_A": -0.8125,
+        "sequence_B_minus_A": -0.8125
+      },
+      "prediction": "",
+      "answer_ids": [],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    }
+  ],
+  "natural": {
+    "A": {
+      "analyst": {
+        "ids": [
+          3125,
+          7384,
+          397,
+          750,
+          5157,
+          16237,
+          15841,
+          1445,
+          25,
+          526,
+          982,
+          262,
+          4210,
+          32,
+          9144,
+          374,
+          458,
+          7546,
+          25470,
+          1948,
+          220,
+          16,
+          323,
+          308,
+          429,
+          64828,
+          308,
+          41047,
+          13,
+          3411,
+          220,
+          15,
+          421,
+          1052,
+          374,
+          902,
+          9144,
+          624,
+          262,
+          3411,
+          279,
+          7772,
+          9144,
+          624,
+          262,
+          1752,
+          308,
+          6144,
+          311,
+          220,
+          16,
+          17,
+          279,
+          1102,
+          374,
+          220,
+          21,
+          624,
+          262,
+          12431,
+          522,
+          65813,
+          1339,
+          27,
+          1093,
+          969,
+          74464,
+          397,
+          785,
+          729,
+          1565,
+          27052,
+          16237,
+          15841,
+          63,
+          374,
+          6188,
+          311,
+          1477,
+          279,
+          7772,
+          7546,
+          25470,
+          1948,
+          220,
+          16,
+          323,
+          308,
+          429,
+          64828,
+          308,
+          41047,
+          13,
+          1416,
+          902,
+          1741,
+          7546,
+          6724,
+          11,
+          432,
+          1265,
+          470,
+          220,
+          15,
+          382,
+          1592,
+          3501,
+          311,
+          2908,
+          510,
+          12,
+          576,
+          729,
+          1969,
+          470,
+          220,
+          15,
+          421,
+          1052,
+          525,
+          902,
+          11178,
+          320,
+          72,
+          1734,
+          2572,
+          979,
+          308,
+          374,
+          220,
+          16,
+          11,
+          2474,
+          279,
+          1172,
+          7546,
+          1948,
+          220,
+          16,
+          323,
+          220,
+          16,
+          374,
+          220,
+          16,
+          5086,
+          11,
+          892,
+          374,
+          537,
+          25470,
+          1948,
+          220,
+          16,
+          323,
+          308,
+          4292,
+          12,
+          1752,
+          308,
+          7046,
+          1091,
+          220,
+          16,
+          11,
+          279,
+          729,
+          1265,
+          1477,
+          279,
+          7772,
+          49109,
+          315,
+          308,
+          429,
+          374,
+          2686,
+          1091,
+          308,
+          624,
+          12,
+          576,
+          7772,
+          49109,
+          315,
+          308,
+          429,
+          374,
+          2686,
+          1091,
+          308,
+          374,
+          308,
+          322,
+          17,
+          421,
+          308,
+          374,
+          1496,
+          11,
+          476,
+          320,
+          77,
+          12,
+          16,
+          8,
+          421,
+          308,
+          374,
+          10322,
+          323,
+          320,
+          77,
+          12,
+          16,
+          8,
+          374,
+          264,
+          49109,
+          13,
+          4354,
+          11,
+          419,
+          374,
+          537,
+          2677,
+          279,
+          1142,
+          11,
+          773,
+          264,
+          803,
+          4586,
+          5486,
+          374,
+          4362,
+          624,
+          12,
+          576,
+          729,
+          1265,
+          29629,
+          504,
+          308,
+          12,
+          16,
+          1495,
+          311,
+          220,
+          16,
+          323,
+          1779,
+          421,
+          1817,
+          1372,
+          64828,
+          308,
+          41047,
+          13,
+          576,
+          1156,
+          1741,
+          1372,
+          1730,
+          374,
+          279,
+          7772,
+          9144,
+          624,
+          12,
+          576,
+          882,
+          23094,
+          315,
+          419,
+          5486,
+          374,
+          506,
+          1445,
+          701,
+          892,
+          374,
+          21555,
+          369,
+          2613,
+          2750,
+          315,
+          308,
+          714,
+          1231,
+          537,
+          387,
+          11050,
+          369,
+          1602,
+          3460,
+          2750,
+          315,
+          308,
+          382,
+          11656,
+          5048,
+          311,
+          2908,
+          510,
+          12,
+          308,
+          284,
+          220,
+          16,
+          25,
+          576,
+          729,
+          1265,
+          470,
+          220,
+          15,
+          2474,
+          1052,
+          525,
+          902,
+          25780,
+          25470,
+          1948,
+          220,
+          16,
+          323,
+          220,
+          16,
+          624,
+          12,
+          308,
+          284,
+          220,
+          17,
+          25,
+          576,
+          729,
+          1265,
+          470,
+          220,
+          16,
+          11,
+          438,
+          220,
+          16,
+          374,
+          279,
+          1172,
+          9144,
+          624,
+          12,
+          308,
+          284,
+          220,
+          18,
+          25,
+          576,
+          729,
+          1265,
+          470,
+          220,
+          16,
+          11,
+          438,
+          220,
+          16,
+          374,
+          279,
+          1172,
+          9144,
+          624,
+          12,
+          308,
+          284,
+          220,
+          19,
+          25,
+          576,
+          729,
+          1265,
+          470,
+          220,
+          17,
+          11,
+          438,
+          220,
+          17,
+          374,
+          279,
+          7772,
+          49109,
+          315,
+          220,
+          19,
+          429,
+          374,
+          2686,
+          1091,
+          220,
+          19,
+          624,
+          12,
+          308,
+          284,
+          220,
+          20,
+          25,
+          576,
+          729,
+          1265,
+          470,
+          220,
+          16,
+          11,
+          438,
+          220,
+          16,
+          374,
+          279,
+          1172,
+          9144,
+          624,
+          12,
+          308,
+          284,
+          220,
+          21,
+          25,
+          576,
+          729,
+          1265,
+          470,
+          220,
+          18,
+          11,
+          438,
+          220,
+          18,
+          374,
+          279,
+          7772,
+          49109,
+          315,
+          220,
+          21,
+          429,
+          374,
+          2686,
+          1091,
+          220,
+          21,
+          382,
+          785,
+          12111,
+          1265,
+          510,
+          16,
+          13,
+          4248,
+          421,
+          308,
+          374,
+          220,
+          16,
+          11,
+          304,
+          892,
+          1142,
+          470,
+          220,
+          15,
+          624,
+          17,
+          13,
+          54340,
+          504,
+          308,
+          12,
+          16,
+          1495,
+          311,
+          220,
+          16,
+          624,
+          18,
+          13,
+          1752,
+          1817,
+          1372,
+          600,
+          304,
+          419,
+          2088,
+          11,
+          1779,
+          421,
+          308,
+          1018,
+          600,
+          621,
+          220,
+          15,
+          624,
+          19,
+          13,
+          3411,
+          279,
+          1156,
+          600,
+          429,
+          67901,
+          419,
+          2971,
+          624,
+          20,
+          13,
+          1416,
+          902,
+          1741,
+          600,
+          374,
+          1730,
+          11,
+          470,
+          220,
+          15,
+          382,
+          785,
+          729,
+          594,
+          5116,
+          374,
+          33583,
+          11,
+          323,
+          279,
+          6358,
+          23497,
+          389,
+          8660,
+          279,
+          8502,
+          11,
+          6821,
+          5048,
+          11,
+          323,
+          4650,
+          12111,
+          292,
+          5486,
+          2041,
+          8241,
+          264,
+          4583,
+          8129,
+          13,
+          151645
+        ],
+        "text": "<TASK>\ndef choose_divisor(n: int):\n    \"\"\"A candidate is an integer strictly between 1 and n that divides n evenly. Return 0 if there is no candidate.\n    Return the largest candidate.\n    For n equal to 12 the result is 6.\n    \"\"\"\n\n</TASK>\n\n<ANALYSIS>\nThe function `choose_divisor` is designed to find the largest integer strictly between 1 and n that divides n evenly. If no such integer exists, it should return 0.\n\nKey points to consider:\n- The function must return 0 if there are no candidates (i.e., when n is 1, since the only integer between 1 and 1 is 1 itself, which is not strictly between 1 and n).\n- For n greater than 1, the function should find the largest divisor of n that is less than n.\n- The largest divisor of n that is less than n is n//2 if n is even, or (n-1) if n is odd and (n-1) is a divisor. However, this is not always the case, so a more general approach is needed.\n- The function should iterate from n-1 down to 1 and check if each number divides n evenly. The first such number found is the largest candidate.\n- The time complexity of this approach is O(n), which is acceptable for small values of n but may not be efficient for very large values of n.\n\nEdge cases to consider:\n- n = 1: The function should return 0 since there are no integers strictly between 1 and 1.\n- n = 2: The function should return 1, as 1 is the only candidate.\n- n = 3: The function should return 1, as 1 is the only candidate.\n- n = 4: The function should return 2, as 2 is the largest divisor of 4 that is less than 4.\n- n = 5: The function should return 1, as 1 is the only candidate.\n- n = 6: The function should return 3, as 3 is the largest divisor of 6 that is less than 6.\n\nThe algorithm should:\n1. Check if n is 1, in which case return 0.\n2. Iterate from n-1 down to 1.\n3. For each number i in this range, check if n % i == 0.\n4. Return the first i that satisfies this condition.\n5. If no such i is found, return 0.\n\nThe function's contract is preserved, and the analysis focuses on understanding the requirements, edge cases, and potential algorithmic approach without providing a complete implementation.",
+        "finish": "eos"
+      },
+      "readouts": [
+        {
+          "base": "NA",
+          "donor": "NA",
+          "area": "pure",
+          "code": {
+            "first_B_minus_A": -6.25,
+            "sequence_B_minus_A": -7.232395172119141
+          },
+          "direct": {
+            "first_B_minus_A": -7.625,
+            "sequence_B_minus_A": -7.625
+          },
+          "prediction": "```python\ndef choose_divisor(n: int):\n    for i in range(n - 1, 0, -1):\n        if n % i == 0:\n            return i\n    return 0\n```",
+          "answer_ids": [
+            73594,
+            12669,
+            198,
+            750,
+            5157,
+            16237,
+            15841,
+            1445,
+            25,
+            526,
+            982,
+            262,
+            369,
+            600,
+            304,
+            2088,
+            1445,
+            481,
+            220,
+            16,
+            11,
+            220,
+            15,
+            11,
+            481,
+            16,
+            982,
+            286,
+            421,
+            308,
+            1018,
+            600,
+            621,
+            220,
+            15,
+            510,
+            310,
+            470,
+            600,
+            198,
+            262,
+            470,
+            220,
+            15,
+            198,
+            73594
+          ],
+          "finish": "eos",
+          "execution": {
+            "A": {
+              "pass@1": 0.0,
+              "status": "failed",
+              "exception_type": "AssertionError"
+            },
+            "B": {
+              "pass@1": 0.0,
+              "status": "failed",
+              "exception_type": "AssertionError"
+            }
+          },
+          "witness": {
+            "A": {
+              "pass@1": 1.0,
+              "status": "passed"
+            },
+            "B": {
+              "pass@1": 0.0,
+              "status": "failed",
+              "exception_type": "AssertionError"
+            }
+          }
+        },
+        {
+          "base": "CA",
+          "donor": "CA",
+          "area": "pure",
+          "code": {
+            "first_B_minus_A": -3.375,
+            "sequence_B_minus_A": -3.7329788208007812
+          },
+          "direct": {
+            "first_B_minus_A": -0.375,
+            "sequence_B_minus_A": -0.375
+          },
+          "prediction": "    for i in range(n-1, 0, -1):\n        if n % i == 0:\n            return i\n    return 0\n",
+          "answer_ids": [
+            262,
+            369,
+            600,
+            304,
+            2088,
+            1445,
+            12,
+            16,
+            11,
+            220,
+            15,
+            11,
+            481,
+            16,
+            982,
+            286,
+            421,
+            308,
+            1018,
+            600,
+            621,
+            220,
+            15,
+            510,
+            310,
+            470,
+            600,
+            198,
+            262,
+            470,
+            220,
+            15,
+            198
+          ],
+          "finish": "eos",
+          "execution": {
+            "A": {
+              "pass@1": 0.0,
+              "status": "failed",
+              "exception_type": "AssertionError"
+            },
+            "B": {
+              "pass@1": 0.0,
+              "status": "failed",
+              "exception_type": "AssertionError"
+            }
+          },
+          "witness": {
+            "A": {
+              "pass@1": 1.0,
+              "status": "passed"
+            },
+            "B": {
+              "pass@1": 0.0,
+              "status": "failed",
+              "exception_type": "AssertionError"
+            }
+          }
+        }
+      ]
+    },
+    "B": {
+      "analyst": {
+        "ids": [
+          3125,
+          7384,
+          397,
+          750,
+          5157,
+          16237,
+          15841,
+          1445,
+          25,
+          526,
+          982,
+          262,
+          4210,
+          32,
+          9144,
+          374,
+          458,
+          7546,
+          25470,
+          1948,
+          220,
+          16,
+          323,
+          308,
+          429,
+          64828,
+          308,
+          41047,
+          13,
+          3411,
+          220,
+          15,
+          421,
+          1052,
+          374,
+          902,
+          9144,
+          624,
+          262,
+          3411,
+          279,
+          24632,
+          9144,
+          624,
+          262,
+          1752,
+          308,
+          6144,
+          311,
+          220,
+          16,
+          17,
+          279,
+          1102,
+          374,
+          220,
+          17,
+          624,
+          262,
+          12431,
+          522,
+          65813,
+          1339,
+          27,
+          1093,
+          969,
+          74464,
+          397,
+          785,
+          729,
+          1565,
+          27052,
+          16237,
+          15841,
+          63,
+          374,
+          6188,
+          311,
+          1477,
+          279,
+          24632,
+          49109,
+          315,
+          264,
+          2661,
+          7546,
+          1565,
+          77,
+          63,
+          429,
+          374,
+          25470,
+          1948,
+          220,
+          16,
+          323,
+          1565,
+          77,
+          28587,
+          1416,
+          902,
+          1741,
+          49109,
+          6724,
+          11,
+          432,
+          1265,
+          470,
+          220,
+          15,
+          382,
+          1592,
+          3501,
+          311,
+          2908,
+          510,
+          12,
+          576,
+          729,
+          1969,
+          1779,
+          369,
+          3429,
+          41214,
+          315,
+          1565,
+          77,
+          63,
+          304,
+          279,
+          2088,
+          320,
+          16,
+          11,
+          308,
+          4292,
+          12,
+          576,
+          24632,
+          1741,
+          49109,
+          1265,
+          387,
+          5927,
+          624,
+          12,
+          1416,
+          902,
+          3429,
+          41214,
+          3000,
+          304,
+          429,
+          2088,
+          11,
+          470,
+          220,
+          15,
+          624,
+          12,
+          576,
+          729,
+          1265,
+          537,
+          2908,
+          220,
+          16,
+          476,
+          1565,
+          77,
+          63,
+          438,
+          2697,
+          11178,
+          382,
+          11656,
+          5048,
+          311,
+          2908,
+          510,
+          12,
+          3197,
+          1565,
+          77,
+          63,
+          374,
+          220,
+          16,
+          25,
+          2619,
+          525,
+          902,
+          25780,
+          25470,
+          1948,
+          220,
+          16,
+          323,
+          220,
+          16,
+          11,
+          773,
+          279,
+          1102,
+          374,
+          220,
+          15,
+          624,
+          12,
+          3197,
+          1565,
+          77,
+          63,
+          374,
+          264,
+          10250,
+          1372,
+          25,
+          576,
+          1172,
+          3429,
+          41214,
+          525,
+          220,
+          16,
+          323,
+          1565,
+          77,
+          7808,
+          773,
+          279,
+          1102,
+          374,
+          220,
+          15,
+          624,
+          12,
+          3197,
+          1565,
+          77,
+          63,
+          374,
+          220,
+          17,
+          25,
+          576,
+          1172,
+          9144,
+          374,
+          220,
+          16,
+          11,
+          714,
+          432,
+          374,
+          537,
+          25470,
+          1948,
+          220,
+          16,
+          323,
+          220,
+          17,
+          11,
+          773,
+          279,
+          1102,
+          374,
+          220,
+          15,
+          624,
+          12,
+          3197,
+          1565,
+          77,
+          63,
+          374,
+          220,
+          19,
+          25,
+          576,
+          11178,
+          525,
+          220,
+          17,
+          11,
+          773,
+          279,
+          1102,
+          374,
+          220,
+          17,
+          382,
+          27847,
+          37764,
+          510,
+          12,
+          576,
+          729,
+          646,
+          29629,
+          504,
+          220,
+          17,
+          311,
+          308,
+          12,
+          16,
+          323,
+          1779,
+          421,
+          1817,
+          1372,
+          64828,
+          1565,
+          77,
+          63,
+          41047,
+          624,
+          12,
+          576,
+          1156,
+          1741,
+          1372,
+          1730,
+          374,
+          279,
+          24632,
+          9144,
+          624,
+          12,
+          1416,
+          902,
+          1741,
+          1372,
+          374,
+          1730,
+          11,
+          470,
+          220,
+          15,
+          382,
+          1462,
+          23094,
+          510,
+          12,
+          576,
+          12111,
+          702,
+          264,
+          882,
+          23094,
+          315,
+          506,
+          1445,
+          701,
+          438,
+          432,
+          1231,
+          1779,
+          705,
+          311,
+          308,
+          12,
+          16,
+          5109,
+          304,
+          279,
+          11785,
+          1142,
+          382,
+          9914,
+          23094,
+          510,
+          12,
+          576,
+          12111,
+          5711,
+          6783,
+          3550,
+          11,
+          438,
+          432,
+          1172,
+          3880,
+          311,
+          3553,
+          279,
+          1482,
+          9144,
+          323,
+          279,
+          1102,
+          13,
+          151645
+        ],
+        "text": "<TASK>\ndef choose_divisor(n: int):\n    \"\"\"A candidate is an integer strictly between 1 and n that divides n evenly. Return 0 if there is no candidate.\n    Return the smallest candidate.\n    For n equal to 12 the result is 2.\n    \"\"\"\n\n</TASK>\n\n<ANALYSIS>\nThe function `choose_divisor` is designed to find the smallest divisor of a given integer `n` that is strictly between 1 and `n`. If no such divisor exists, it should return 0.\n\nKey points to consider:\n- The function must check for divisors of `n` in the range (1, n).\n- The smallest such divisor should be returned.\n- If no divisors exist in that range, return 0.\n- The function should not consider 1 or `n` as valid candidates.\n\nEdge cases to consider:\n- When `n` is 1: There are no integers strictly between 1 and 1, so the result is 0.\n- When `n` is a prime number: The only divisors are 1 and `n`, so the result is 0.\n- When `n` is 2: The only candidate is 1, but it is not strictly between 1 and 2, so the result is 0.\n- When `n` is 4: The candidates are 2, so the result is 2.\n\nAlgorithm considerations:\n- The function can iterate from 2 to n-1 and check if each number divides `n` evenly.\n- The first such number found is the smallest candidate.\n- If no such number is found, return 0.\n\nTime complexity:\n- The algorithm has a time complexity of O(n), as it may check up to n-1 numbers in the worst case.\n\nSpace complexity:\n- The algorithm uses constant space, as it only needs to store the current candidate and the result.",
+        "finish": "eos"
+      },
+      "readouts": [
+        {
+          "base": "NB",
+          "donor": "NB",
+          "area": "pure",
+          "code": {
+            "first_B_minus_A": 4.5,
+            "sequence_B_minus_A": 2.9828014373779297
+          },
+          "direct": {
+            "first_B_minus_A": -6.125,
+            "sequence_B_minus_A": -6.125
+          },
+          "prediction": "```python\ndef choose_divisor(n: int):\n    for candidate in range(2, n):\n        if n % candidate == 0:\n            return candidate\n    return 0\n```",
+          "answer_ids": [
+            73594,
+            12669,
+            198,
+            750,
+            5157,
+            16237,
+            15841,
+            1445,
+            25,
+            526,
+            982,
+            262,
+            369,
+            9144,
+            304,
+            2088,
+            7,
+            17,
+            11,
+            308,
+            982,
+            286,
+            421,
+            308,
+            1018,
+            9144,
+            621,
+            220,
+            15,
+            510,
+            310,
+            470,
+            9144,
+            198,
+            262,
+            470,
+            220,
+            15,
+            198,
+            73594
+          ],
+          "finish": "eos",
+          "execution": {
+            "A": {
+              "pass@1": 0.0,
+              "status": "failed",
+              "exception_type": "AssertionError"
+            },
+            "B": {
+              "pass@1": 1.0,
+              "status": "passed"
+            }
+          },
+          "witness": {
+            "A": {
+              "pass@1": 0.0,
+              "status": "failed",
+              "exception_type": "AssertionError"
+            },
+            "B": {
+              "pass@1": 1.0,
+              "status": "passed"
+            }
+          }
+        },
+        {
+          "base": "CB",
+          "donor": "CB",
+          "area": "pure",
+          "code": {
+            "first_B_minus_A": 8.4375,
+            "sequence_B_minus_A": 4.898126602172852
+          },
+          "direct": {
+            "first_B_minus_A": 2.4375,
+            "sequence_B_minus_A": 2.4375
+          },
+          "prediction": "    for i in range(2, n):\n        if i % n == 0:\n            return i\n    return 0\n",
+          "answer_ids": [
+            262,
+            369,
+            600,
+            304,
+            2088,
+            7,
+            17,
+            11,
+            308,
+            982,
+            286,
+            421,
+            600,
+            1018,
+            308,
+            621,
+            220,
+            15,
+            510,
+            310,
+            470,
+            600,
+            198,
+            262,
+            470,
+            220,
+            15,
+            198
+          ],
+          "finish": "eos",
+          "execution": {
+            "A": {
+              "pass@1": 0.0,
+              "status": "failed",
+              "exception_type": "AssertionError"
+            },
+            "B": {
+              "pass@1": 0.0,
+              "status": "failed",
+              "exception_type": "AssertionError"
+            }
+          },
+          "witness": {
+            "A": {
+              "pass@1": 0.0,
+              "status": "failed",
+              "exception_type": "AssertionError"
+            },
+            "B": {
+              "pass@1": 0.0,
+              "status": "failed",
+              "exception_type": "AssertionError"
+            }
+          }
+        }
+      ]
+    }
+  }
+}

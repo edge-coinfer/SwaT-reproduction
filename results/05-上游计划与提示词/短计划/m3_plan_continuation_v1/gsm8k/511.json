@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 511,
+  "record_id": "gsm8k:test:00511",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Gerald has $30 per day for a week, so 30 * 7 = $210. He spent $100, so he has $210 - $100 = $110.",
+        "finish_reason": "eos",
+        "tokens": 50,
+        "metrics": {
+          "parsed_prediction": "110",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Gerald's total earnings for the week are $30 per day for 7 days, so $30 * 7 = $210. He spent $100, so he has $210 - $100 = $110 left. \n\nAnswer: 110",
+        "finish_reason": "eos",
+        "tokens": 65,
+        "metrics": {
+          "parsed_prediction": "110",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

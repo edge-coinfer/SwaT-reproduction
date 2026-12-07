@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 688,
+  "record_id": "gsm8k:test:00688",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "John has 20 minutes of math homework, 40 minutes of reading homework, and 3 hours (180 minutes) of history homework. The total time he has is 20 + 40 + 180 = 240 minutes. He wants to finish his homework first, so he has 240 - 20 - 40 - 3 hours = 180 minutes to nap. \n\nAnswer: 180",
+        "finish_reason": "eos",
+        "tokens": 100,
+        "metrics": {
+          "parsed_prediction": "180",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Calculate the total time John has available: 20 + 40 + 3 hours = 20 + 40 + 180 = 240 minutes.\n2. Subtract the time he needs to nap from the total available time: 240 - 20 = 220 minutes.\n3. The answer is 220 minutes.",
+        "finish_reason": "eos",
+        "tokens": 82,
+        "metrics": {
+          "parsed_prediction": "220",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

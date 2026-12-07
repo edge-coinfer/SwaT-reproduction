@@ -1,0 +1,16 @@
+{
+  "prediction": "#### 18\n\n#### 18",
+  "tokens": 9,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nGiven $\\frac{x}{y}=\\frac{10}{4}.$ If $y = 18$, what is the value of $x$?\n</TASK>\n\n<ANALYSIS>\nThe given equation $\\frac{x}{y} = \\frac{10}{4}$ represents a proportion. To find $x$ when $y = 18$, we can use cross-multiplication. The key is to recognize that the ratio of $x$ to $y$ is the same as the ratio of 10 to 4. A useful consistency check is to ensure that the ratio $\\frac{x}{18}$ simplifies to $\\frac{10}{4}$ after solving for $x$. This helps verify that the solution maintains the original proportion.",
+    "tokens": 162,
+    "finish_reason": "eos"
+  },
+  "extracted": 18,
+  "correct": false,
+  "gold": 45,
+  "index": 2,
+  "id": "MATH/train/prealgebra/422",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

@@ -1,0 +1,53 @@
+{
+  "task_id": "HumanEval/159",
+  "protocol": "c1d28f198dff4a00360ebf4a6bf7ba7c6a6612a7d02dd222762210fb6ca44d09",
+  "selected_sha": "b014ee51e27e716c2e80255a03406f75ff804a28cd65258826aef40bc5c76ef6",
+  "student": {
+    "answer_ids": [
+      73594,
+      12669,
+      198,
+      750,
+      8180,
+      17918,
+      11,
+      1184,
+      11,
+      9664,
+      982,
+      262,
+      2790,
+      284,
+      1372,
+      488,
+      1184,
+      198,
+      262,
+      9664,
+      284,
+      9664,
+      481,
+      1184,
+      198,
+      262,
+      470,
+      508,
+      5035,
+      11,
+      9664,
+      921,
+      73594
+    ],
+    "prediction": "```python\ndef eat(number, need, remaining):\n    total = number + need\n    remaining = remaining - need\n    return [total, remaining]\n```",
+    "finish_reason": "eos",
+    "execution": {
+      "pass@1": 0.0,
+      "status": "failed",
+      "exception_type": "AssertionError"
+    }
+  },
+  "original_pass": 0.0,
+  "native_pass": 0.0,
+  "round1_pass": 0.0,
+  "parent_replay": null
+}

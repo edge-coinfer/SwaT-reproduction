@@ -1,0 +1,11 @@
+{
+  "prediction": "Jay walks 0.75 miles every 15 minutes, so in 1.5 hours (which is 90 minutes), he walks $ 0.75 \\times 6 = 4.5 $ miles.\n\nPaul walks 2.5 miles every 30 minutes, so in 1.5 hours (90 minutes), he walks $ 2.5 \\times 3 = 7.5 $ miles.\n\nAfter 1.5 hours, the distance between Jay and Paul is $ 4.5 + 7.5 = 12 $ miles.\n\n#### 12 miles.",
+  "finish_reason": "eos",
+  "tokens": 130,
+  "extracted": null,
+  "correct": false,
+  "gold": 12,
+  "index": 60,
+  "id": "MATH/train/prealgebra/406",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

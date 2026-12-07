@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nOut of 1200 people polled, $30\\%$ do not like radio, and $10\\%$ of the people who do not like radio also do not like music.  How many people polled do not like both radio and music?\n</TASK>\n\n<ANALYSIS>\nWe are given that 30% of 1200 people do not like radio.  This is 0.30 * 1200 = 360 people.  Then, we are told that 10% of these 360 people also do not like music.  This is 0.10 * 360 = 36 people.  Therefore, 36 people do not like both radio and music.\n\nA useful consistency check is to ensure that the number of people who do not like both radio and music is less than or equal to the number of people who do not like radio.  In this case, 36 is less than 360, so this is consistent.  Additionally, the percentage of people who do not like both radio and music (36/1200 = 3%) is less than the percentage of people who do not like radio (30%), which is also consistent.",
+  "finish_reason": "eos",
+  "tokens": 270,
+  "index": 204,
+  "id": "MATH/train/prealgebra/1125",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

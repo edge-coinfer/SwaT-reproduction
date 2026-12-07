@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 881,
+  "record_id": "gsm8k:test:00881",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Let's solve the problem step by step:\n\n1. Let Melanie's current age be $ x $.\n2. In 10 years, her age will be $ x + 10 $.\n3. According to the problem, in 10 years, her age will be 3 times her present age. So:\n   $$\n   x + 10 = 3x\n   $$\n4. Solving for $ x $:\n   $$\n   10 = 2x \\Rightarrow x = 5\n   $$\n5. Therefore, in 10 years, her age will be $ 5 + 10 = 15 $, which is 3 times her present age (5).\n\nThe answer is 10 years.",
+        "finish_reason": "eos",
+        "tokens": 160,
+        "metrics": {
+          "parsed_prediction": "10",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Let's solve the problem step by step:\n\n1. Let Melanie's current age be $ x $.\n2. In 10 years, her age will be $ x + 10 $.\n3. According to the problem, in 10 years, her age will be 18 years old.\n4. So, we can set up the equation:\n   $$\n   x + 10 = 18\n   $$\n5. Solving for $ x $:\n   $$\n   x = 18 - 10 = 8\n   $$\n6. Therefore, Melanie's current age is 8 years old.\n7. In how many years will her age be thrice her present age? Let's denote the number of years as $ y $.\n8. So, her age in $ y $ years will be $ 8 + y $.\n9. According to the problem, this age will be thrice her present age:\n   $$\n   8 + y = 3 \\times 8 = 24\n   $$\n10. Solving for $ y $:\n    $$\n    y = 24 - 8 = 16\n    $$\n\n### Final Answer:\n$$\n\\boxed{16}\n$$",
+        "finish_reason": "eos",
+        "tokens": 266,
+        "metrics": {
+          "parsed_prediction": "16",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

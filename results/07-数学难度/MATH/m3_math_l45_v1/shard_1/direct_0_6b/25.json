@@ -1,0 +1,11 @@
+{
+  "prediction": "To solve the problem, we consider all points $(x, y)$ such that one coordinate is exactly twice the other. This means:\n\n- $x = 2y$ or $y = 2x$.\n\nWe plot all such points and determine how many regions they divide the plane into.\n\n### Step 1: Understand the lines\nThe equations $x = 2y$ and $y = 2x$ represent two straight lines. These lines intersect at the origin (0,0), and they are symmetric with respect to the line $y = x$.\n\n### Step 2: Determine the number of regions\nEach line divides the plane into two regions. Since there are two lines, the total number of regions is:\n\n$$\n2 + 2 = 4\n$$\n\n### Final Answer:\n#### 4",
+  "finish_reason": "eos",
+  "tokens": 169,
+  "extracted": 4,
+  "correct": true,
+  "gold": 4,
+  "index": 25,
+  "id": "MATH/train/algebra/612",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

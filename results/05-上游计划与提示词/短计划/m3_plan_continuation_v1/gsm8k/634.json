@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 634,
+  "record_id": "gsm8k:test:00634",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Tommy caught 3 more fish than Darren, and Darren caught 6 less than Naomi. Naomi caught 17 fish. \n\nSo, Darren caught 17 - 6 = 11 fish. Tommy caught 3 more than Darren, so 11 + 3 = 14 fish. \n\nAnswer: 14",
+        "finish_reason": "eos",
+        "tokens": 70,
+        "metrics": {
+          "parsed_prediction": "14",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Tommy caught 3 more fish than Darren, and Darren caught 6 less than Naomi. Naomi caught 17 fish. \n\nSo, Darren caught 17 - 6 = 11 fish. \n\nTommy caught 3 more than Darren, so 11 + 3 = 14 fish. \n\nAnswer: 14",
+        "finish_reason": "eos",
+        "tokens": 72,
+        "metrics": {
+          "parsed_prediction": "14",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

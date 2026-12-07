@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 436,
+  "record_id": "gsm8k:test:00436",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Rory and her mom each have a piece. The cake weighs 20 ounces. She cuts into 8 pieces, so each piece weighs 20 / 8 = 2.5 ounces. The remaining cake is 20 - 2 * 2.5 = 15 ounces.",
+        "finish_reason": "eos",
+        "tokens": 63,
+        "metrics": {
+          "parsed_prediction": "15",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The cake weighs 20 ounces. Rory cuts it into 8 pieces, and she and her mom each have a piece. The remaining cake is 20 - 8 = 12 ounces.",
+        "finish_reason": "eos",
+        "tokens": 42,
+        "metrics": {
+          "parsed_prediction": "12",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

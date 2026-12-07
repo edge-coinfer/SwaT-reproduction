@@ -1,0 +1,11 @@
+{
+  "prediction": "To find the number of three-digit positive integers where all digits are either 2 or 5, we consider all possible combinations of three digits, each being either 2 or 5.\n\n- There are 2 choices for each digit (2 or 5).\n- For three digits, the number of combinations is $2^3 = 8$.\n\nThus, the number of such three-digit integers is:\n\n#### 8",
+  "finish_reason": "eos",
+  "tokens": 86,
+  "extracted": 8,
+  "correct": true,
+  "gold": 8,
+  "index": 16,
+  "id": "MATH/train/prealgebra/83",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

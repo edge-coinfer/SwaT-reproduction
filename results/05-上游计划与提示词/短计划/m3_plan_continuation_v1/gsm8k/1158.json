@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1158,
+  "record_id": "gsm8k:test:01158",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The Hortex company produces 4200 bottles of carrot juices every day. Each juice can cover 20% of 1 person's daily energy demand. To satisfy 100% of the daily energy needs of 2300 people, the total energy demand is 2300 * 100% = 2300. \n\nTo find the number of bottles needed, we calculate:\n\nTotal bottles needed = Total energy demand / (Energy coverage per juice)\nTotal bottles needed = 2300 / 0.20\nTotal bottles needed = 11500\n\nHortex needs to produce 11500 bottles to satisfy the daily energy needs of 2300 people. \n\nThe answer is 11500.",
+        "finish_reason": "eos",
+        "tokens": 167,
+        "metrics": {
+          "parsed_prediction": "11500",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "To solve the problem, we need to determine how many more bottles of juices Hortex would have to produce to satisfy 100% of the daily energy needs of 2300 people.\n\n1. **Calculate the daily energy demand of 2300 people:**\n   - Each juice can cover 20% of 1 person's daily energy demand.\n   - So, 2300 people × 20% = 460 units of energy per day.\n\n2. **Determine the number of bottles needed to cover this energy demand:**\n   - Each bottle can cover 20% of 1 person's energy demand.\n   - Therefore, 460 units of energy per day × (1 bottle / 0.2) = 2300 bottles.\n\n3. **Calculate the additional bottles needed:**\n   - Hortex currently produces 4200 bottles per day.\n   - The additional bottles needed = 2300 - 4200 = 1900.\n\n4. **Final answer:**\n   - Hortex would have to produce **1900** more bottles of juices to satisfy 100% of the daily energy needs of 2300 people.",
+        "finish_reason": "eos",
+        "tokens": 264,
+        "metrics": {
+          "parsed_prediction": "2300",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

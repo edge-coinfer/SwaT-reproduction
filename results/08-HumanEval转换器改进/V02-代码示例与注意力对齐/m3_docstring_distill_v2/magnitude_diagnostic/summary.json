@@ -1,0 +1,28 @@
+{
+  "protocol": "29fc15597794276fc3b143988baa8ace31d3c79c0b7a2caeca03fb69ab4305f8",
+  "questions": 47,
+  "results": {
+    "parent": {
+      "passed": 23,
+      "kl": 0.03114928322982915,
+      "gained": 0,
+      "lost": 0,
+      "kl_improves": 0
+    },
+    "prefix": {
+      "passed": 26,
+      "kl": 0.03419153053967401,
+      "gained": 4,
+      "lost": 1,
+      "kl_improves": 14
+    },
+    "token": {
+      "passed": 22,
+      "kl": 0.05729792082801144,
+      "gained": 3,
+      "lost": 4,
+      "kl_improves": 3
+    }
+  },
+  "benchmark": "Independent MBPP validation with block-replayed sender. Native per-task magnitudes are oracle-only diagnostic inputs."
+}

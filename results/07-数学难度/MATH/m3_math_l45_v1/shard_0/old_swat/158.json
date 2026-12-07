@@ -1,0 +1,12 @@
+{
+  "prediction": "The difference when the product of 4 and a number is subtracted from 16 is greater than 10. Let the number be $ x $. Then:\n\n$$\n16 - 4x > 10\n$$\n\nSolving for $ x $:\n\n$$\n4x < 6 \\Rightarrow x < 1.5\n$$\n\nSince $ x $ must be a positive integer, the only possible value is $ x = 1 $.\n\nThus, the number of positive integers that satisfy the given conditions is 1.",
+  "tokens": 112,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 1,
+  "correct": true,
+  "gold": 1,
+  "index": 158,
+  "id": "MATH/train/prealgebra/1042",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

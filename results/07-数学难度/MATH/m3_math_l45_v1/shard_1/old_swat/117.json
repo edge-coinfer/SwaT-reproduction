@@ -1,0 +1,12 @@
+{
+  "prediction": "The smallest positive integer $ b $ for which $ x^2+bx+2008 $ factors into a product of two binomials is $ b = 1008 $.",
+  "tokens": 40,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 259,
+  "index": 117,
+  "id": "MATH/train/algebra/1657",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

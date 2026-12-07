@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 782,
+  "record_id": "gsm8k:test:00782",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "# Calculate the total number of times they ride their bikes a week\n# They ride 3 times a day for 5 days, and 2 times on two other days\n# Total days in a week: 7\n# Total rides: 3*5 + 2*2 = 15 + 4 = 19\n\n# Calculate the total rides\nrides = 3 * 5 + 2 * 2\n# Add 19 to get the total number of times they ride their bikes a week\ntotal_ride_times = rides + 19\n\n# Output the result\ntotal_ride_times\n# The answer is 19",
+        "finish_reason": "eos",
+        "tokens": 138,
+        "metrics": {
+          "parsed_prediction": "19",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. The problem states that they ride their bikes thrice a day for 5 days, which is 3 × 5 = 15 times a week.\n2. On two other days, they ride twice the times they do on usual days, so 2 × 15 = 30 times a week.\n3. Adding the two results together: 15 + 30 = 45 times a week.\n\nAnswer: 45",
+        "finish_reason": "eos",
+        "tokens": 95,
+        "metrics": {
+          "parsed_prediction": "45",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

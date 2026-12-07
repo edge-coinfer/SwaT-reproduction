@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 542,
+  "record_id": "gsm8k:test:00542",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Calculate the total cost of the fruits:\n   - Apples: 3 × $1.50 = $4.50\n   - Oranges: 5 × $0.80 = $4.00\n   - Peaches: 6 × $0.75 = $4.50\n   - Total cost: $4.50 + $4.00 + $4.50 = $13.00\n\n2. Subtract the total cost from the amount given:\n   - $20 - $13.00 = $7.00\n\n3. The change received is $7.00.\n\nAnswer: 7",
+        "finish_reason": "eos",
+        "tokens": 146,
+        "metrics": {
+          "parsed_prediction": "7",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Calculate the total cost of the fruits:\n   - Apples: $1.50 × 3 = $4.50\n   - Oranges: $0.80 × 5 = $4.00\n   - Peaches: $0.75 × 6 = $4.50\n\n2. Add the total costs:\n   $4.50 + $4.00 + $4.50 = $13.00\n\n3. Subtract the total amount given:\n   $20 - $13.00 = $7.00\n\n4. The change received is $7.00.\n\nAnswer: 7",
+        "finish_reason": "eos",
+        "tokens": 145,
+        "metrics": {
+          "parsed_prediction": "7",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 1003,
+  "record_id": "hotpotqa_bridge:validation:5ae305355542992decbdcdc2",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Samantha Jade Lewis",
+        "finish_reason": "eos",
+        "tokens": 5,
+        "metrics": {
+          "parsed_prediction": "samantha jade lewis",
+          "exact_match": 0.0,
+          "f1": 0.4
+        }
+      },
+      "plan": {
+        "prediction": "Samantha Jade",
+        "finish_reason": "eos",
+        "tokens": 4,
+        "metrics": {
+          "parsed_prediction": "samantha jade",
+          "exact_match": 0.0,
+          "f1": 0.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "prediction": "Let the sides of the right-angled triangle be $ a $, $ b $, and $ c $, where $ c $ is the hypotenuse. Then:\n\n$$\na^2 + b^2 + c^2 = 1800\n$$\n\nSince $ c^2 = a^2 + b^2 $, we can substitute:\n\n$$\na^2 + b^2 + (a^2 + b^2) = 1800\n$$\n\n$$\n2(a^2 + b^2) = 1800\n$$\n\n$$\na^2 + b^2 = 900\n$$\n\nNow, we know that $ c^2 = a^2 + b^2 = 900 $, so:\n\n$$\nc = \\sqrt{900} = 30\n$$\n\nThe length of the hypotenuse is:\n\n$$\n\\boxed{30}\n$$",
+  "finish_reason": "eos",
+  "tokens": 203,
+  "extracted": 30,
+  "correct": true,
+  "gold": 30,
+  "index": 146,
+  "id": "MATH/train/prealgebra/1192",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

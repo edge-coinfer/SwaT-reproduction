@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 958,
+  "record_id": "gsm8k:test:00958",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. The original number of people at the concert was 48.\n2. Kelly said that Courtney had overstated the number by 20%, which means she added 20% of 48 to the original number.\n3. 20% of 48 is 9.6, so adding that to 48 gives 57.6.\n4. However, Kelly was right, so the actual number of people at the concert is 57.6.\n5. Since the number of people must be an integer, we round 57.6 to 58.\n\nAnswer: 58",
+        "finish_reason": "eos",
+        "tokens": 131,
+        "metrics": {
+          "parsed_prediction": "58",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The number of people at the concert is 48, but Kelly said that Courtney had overstated the number by 20%. To find the actual number, we calculate 48 * (1 - 0.20) = 48 * 0.80 = 38.4. Since the number of people must be an integer, we round to the nearest whole number, which is 38. Therefore, the correct answer is 38.",
+        "finish_reason": "eos",
+        "tokens": 99,
+        "metrics": {
+          "parsed_prediction": "38",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

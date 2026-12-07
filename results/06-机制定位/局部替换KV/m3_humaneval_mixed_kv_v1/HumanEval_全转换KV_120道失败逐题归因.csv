@@ -1,0 +1,389 @@
+﻿题号,函数名,全转换KV异常,同前缀全原生KV整题,主要归类（人工）,对照题面和答案的依据,首次失败对应的官方检查语句,异常位置的源码,官方检查通过次数（仅断言组，剔除恒真占位）,官方检查失败次数（同口径）,局部修正验证类型,修正内容,用修正副本重放整题,修正差异（仅诊断）,原始结果相对路径
+HumanEval/1,separate_paren_groups,AssertionError,失败,主体行为明显换成另一种运算或输出对象,题目按括号深度归零处分组并忽略空白，答案直接按空白分词，组内空格也被切开。,"assert candidate('( ) (( )) (( )( ))') == ['()', '(())', '(()())']","assert candidate('( ) (( )) (( )( ))') == ['()', '(())', '(()())']",3,1,,,未做局部修正验证,,humaneval/1.json
+HumanEval/2,truncate_number,RecursionError,通过,缺少实质解法或生成退化,原样调用自身，没有取出小数部分的步骤。,assert candidate(3.5) == 0.5,return truncate_number(number),,,,,未做局部修正验证,,humaneval/2.json
+HumanEval/5,intersperse,IndexError,失败,有对应解题步骤，具体实现或规则出错,已在相邻元素间插入分隔值，但循环把后一项也写入并在结尾再写一次，空列表还会越界。,"assert candidate([], 7) == []",result.append(numbers[-1]),,,,,未做局部修正验证,,humaneval/5.json
+HumanEval/6,parse_nested_parens,SyntaxError,失败,有对应解题步骤，具体实现或规则出错,虽计算括号深度，却覆盖输入、按四字符切块、记录中间深度，且函数体未缩进。,,,,,,,未做局部修正验证,,humaneval/6.json
+HumanEval/9,rolling_max,TypeError,失败,有对应解题步骤，具体实现或规则出错,有滚动最大值的正确框架，但把整个结果列表和当前整数交给 max。,"assert candidate([1, 2, 3, 4]) == [1, 2, 3, 4]","result.append(max(result, num))",,,主体运算或实现,取上一步的最大值与当前数比较,官方检查全部通过,"--- 生成答案
++++ 诊断副本
+@@ -4,4 +4,4 @@
+             result.append(num)
+         else:
+-            result.append(max(result, num))
++            result.append(max(result[-1], num))
+     return result
+",humaneval/9.json
+HumanEval/10,make_palindrome,NameError,失败,有对应解题步骤，具体实现或规则出错,答案尝试构造回文，调用了未实现的 longest_prefix 和 reverse，还引用未定义的 prefix。,assert candidate('') == '',longest_postfix = longest_prefix(string),,,,,未做局部修正验证,,humaneval/10.json
+HumanEval/11,string_xor,AssertionError,通过,主体行为明显换成另一种运算或输出对象,对两个字符串的所有字符组合求异或，改变了按位配对的计算对象，等长 n 的输入输出 n² 位。,"assert candidate('111000', '101010') == '010010'","assert candidate('111000', '101010') == '010010'",1,2,,,未做局部修正验证,,humaneval/11.json
+HumanEval/12,longest,IndexError,失败,有对应解题步骤，具体实现或规则出错,用第一项初始化时空列表越界，非空时又会在首次见到初始元素时提前返回。,assert candidate([]) == None,longest = strings[0],,,,,未做局部修正验证,,humaneval/12.json
+HumanEval/14,all_prefixes,AssertionError,通过,主体行为明显换成另一种运算或输出对象,函数逐一列出单个字符，题目要求列出从首字符开始的各级前缀。,"assert candidate('asdfgh') == ['a', 'as', 'asd', 'asdf', 'asdfg', 'asdfgh']","assert candidate('asdfgh') == ['a', 'as', 'asd', 'asdf', 'asdfg', 'asdfgh']",1,2,主体运算或实现,切片起点固定为零,官方检查全部通过,"--- 生成答案
++++ 诊断副本
+@@ -1,4 +1,4 @@
+     prefixes = []
+     for i in range(len(string)):
+-        prefixes.append(string[i:i+1])
++        prefixes.append(string[:i+1])
+     return prefixes
+",humaneval/14.json
+HumanEval/15,string_sequence,AssertionError,通过,有对应解题步骤，具体实现或规则出错,数字、范围和顺序均正确，连接数字时漏了空格。,assert candidate(3) == '0 1 2 3',assert candidate(3) == '0 1 2 3',1,2,边界、输入输出或格式,用空格连接数字,官方检查全部通过,"--- 生成答案
++++ 诊断副本
+@@ -1 +1 @@
+-    return ''.join(str(i) for i in range(0, n + 1))
++    return ' '.join(str(i) for i in range(0, n + 1))
+",humaneval/15.json
+HumanEval/17,parse_music,ValueError,通过,主体行为明显换成另一种运算或输出对象,把音符作为十进制整数字符串解析，未按题目给出的音符与拍数对照表解码。,"assert candidate('o o o o') == [4, 4, 4, 4]",return [int(note) for note in music_string.split()],,,,,未做局部修正验证,,humaneval/17.json
+HumanEval/19,sort_numbers,ValueError,失败,主体行为明显换成另一种运算或输出对象,实现的是十进制数字串的排序和拼接，题目输入输出均为英文数词。,assert candidate('three') == 'three',numbers = [int(word) for word in numbers.split()],,,,,未做局部修正验证,,humaneval/19.json
+HumanEval/20,find_closest_elements,AssertionError,失败,有对应解题步骤，具体实现或规则出错,搜索相等元素，找不到相等对就返回排序后的前两项，没有比较相邻数差的大小。,"assert candidate([1.0, 2.0, 3.9, 4.0, 5.0, 2.2]) == (3.9, 4.0)","assert candidate([1.0, 2.0, 3.9, 4.0, 5.0, 2.2]) == (3.9, 4.0)",1,4,,,未做局部修正验证,,humaneval/20.json
+HumanEval/21,rescale_to_unit,UnboundLocalError,通过,有对应解题步骤，具体实现或规则出错,写出了归一化公式，但局部变量遮蔽 min/max，且对归一化结果作了整数舍入。,"assert candidate([2.0, 49.9]) == [0.0, 1.0]",min = min(numbers),,,,,未做局部修正验证,,humaneval/21.json
+HumanEval/24,largest_divisor,AssertionError,失败,有对应解题步骤，具体实现或规则出错,检查了整除关系，但从 1 正向查找并立即返回，普通输入就取不到最大真因子。,assert candidate(10) == 5,assert candidate(10) == 5,2,3,,,未做局部修正验证,,humaneval/24.json
+HumanEval/25,factorize,AssertionError,通过,有对应解题步骤，具体实现或规则出错,能分解因子，但每个因子只写入一次，除掉重复因子时未同步写入。,"assert candidate(4) == [2, 2]","assert candidate(4) == [2, 2]",2,6,主体运算或实现,每除掉一次因子就记录一次,官方检查全部通过,"--- 生成答案
++++ 诊断副本
+@@ -1,8 +1,7 @@
+     factors = []
+     for i in range(2, int(n**0.5) + 1):
+-        if n % i == 0:
++        while n % i == 0:
+             factors.append(i)
+-            while n % i == 0:
+-                n //= i
++            n //= i
+     if n > 1:
+         factors.append(n)
+",humaneval/25.json
+HumanEval/26,remove_duplicates,AssertionError,失败,主体行为明显换成另一种运算或输出对象,实现了保留首次出现的常规去重，题目要求把出现多次的值连同首次出现一并删除。,"assert candidate([1, 2, 3, 2, 4, 3, 5]) == [1, 4, 5]","assert candidate([1, 2, 3, 2, 4, 3, 5]) == [1, 4, 5]",2,1,,,未做局部修正验证,,humaneval/26.json
+HumanEval/30,get_positive,AssertionError,通过,有对应解题步骤，具体实现或规则出错,使用非负数条件，将零也保留下来。,"assert candidate([5, 3, -5, 2, 3, 3, 9, 0, 123, 1, -10]) == [5, 3, 2, 3, 3, 9, 123, 1]","assert candidate([5, 3, -5, 2, 3, 3, 9, 0, 123, 1, -10]) == [5, 3, 2, 3, 3, 9, 123, 1]",3,1,边界、输入输出或格式,排除零,官方检查全部通过,"--- 生成答案
++++ 诊断副本
+@@ -1 +1 @@
+-    return [x for x in l if x >= 0]
++    return [x for x in l if x > 0]
+",humaneval/30.json
+HumanEval/32,find_zero,NameError,失败,主体行为明显换成另一种运算或输出对象,目标是找多项式的根，代码尝试在未给定的 x 处计算系数幂和，没有搜索零点。,solution = candidate(copy.deepcopy(coeffs)),"return sum([coeff * math.pow(x, i) for i, coeff in enumerate(xs)] for i, coeff in enumerate(xs))",,,,,未做局部修正验证,,humaneval/32.json
+HumanEval/33,sort_third,AssertionError,失败,主体行为明显换成另一种运算或输出对象,返回已排序的三倍数下标子序列，题目要求返回含其他原位元素的完整序列。,"assert tuple(candidate([5, 6, 3, 4, 8, 9, 2])) == tuple([2, 6, 3, 4, 8, 9, 5])","assert tuple(candidate([5, 6, 3, 4, 8, 9, 2])) == tuple([2, 6, 3, 4, 8, 9, 5])",3,4,,,未做局部修正验证,,humaneval/33.json
+HumanEval/36,fizz_buzz,SyntaxError,通过,主体行为明显换成另一种运算或输出对象,可见逻辑统计 11 或 13 的倍数个数，题目要统计这些数中数字 7 的出现次数。原答案的 return 还位于函数外。,,,,,,,未做局部修正验证,,humaneval/36.json
+HumanEval/37,sort_even,AssertionError,失败,主体行为明显换成另一种运算或输出对象,按元素值的奇偶重排整张表，题目要求只排序偶数下标上的值。,"assert tuple(candidate([1, 2, 3])) == tuple([1, 2, 3])","assert tuple(candidate([1, 2, 3])) == tuple([1, 2, 3])",0,3,,,未做局部修正验证,,humaneval/37.json
+HumanEval/38,decode_cyclic,AssertionError,失败,主体行为明显换成另一种运算或输出对象,三字符分组后再次执行题给的编码轮转，任务要求执行对应的解码轮转。,assert candidate(encoded_str) == str,assert candidate(encoded_str) == str,0,100,主体运算或实现,三字符分组向相反方向轮转,官方检查全部通过,"--- 生成答案
++++ 诊断副本
+@@ -1,3 +1,3 @@
+     groups = [s[(3 * i): (3 * i + 3)] for i in range((len(s) + 2) // 3)]
+-    groups = [(group[1:] + group[0]) if len(group) == 3 else group for group in groups]
++    groups = [(group[-1] + group[:-1]) if len(group) == 3 else group for group in groups]
+     return """".join(groups)
+",humaneval/38.json
+HumanEval/39,prime_fib,AssertionError,失败,有对应解题步骤，具体实现或规则出错,有斐波那契递推和素性检查，但迭代次数按普通项数计算，遇到首个候选就返回，没有计到第 n 个素数项。,assert candidate(1) == 2,assert candidate(1) == 2,0,10,,,未做局部修正验证,,humaneval/39.json
+HumanEval/40,triples_sum_to_zero,AssertionError,通过,有对应解题步骤，具体实现或规则出错,识别了三数和的目标，用值互异来约束三个位置，排除了不同位置上相等的值。,"assert candidate([1, 3, -2, 1]) == True","assert candidate([1, 3, -2, 1]) == True",8,1,,,未做局部修正验证,,humaneval/40.json
+HumanEval/43,pairs_sum_to_zero,AssertionError,失败,主体行为明显换成另一种运算或输出对象,代码是检测是否出现重复值的集合算法，题目要求检测一对相反数。,"assert candidate([1, 3, -2, 1]) == False","assert candidate([1, 3, -2, 1]) == False",5,4,主体运算或实现,查询相反数,官方检查全部通过,"--- 生成答案
++++ 诊断副本
+@@ -1,5 +1,5 @@
+     seen = set()
+     for element in l:
+-        if element in seen:
++        if -element in seen:
+             return True
+         seen.add(element)
+",humaneval/43.json
+HumanEval/44,change_base,RecursionError,通过,缺少实质解法或生成退化,将同参数的自身调用包进 str，完全缺失进制转换计算。,"assert candidate(8, 3) == ""22""","return str(change_base(x, base))",,,,,未做局部修正验证,,humaneval/44.json
+HumanEval/46,fib4,IndexError,失败,有对应解题步骤，具体实现或规则出错,四项递推式在，但只给了三个初始值，枚举和返回下标也偏移。,assert candidate(5) == 4,fib4.append(fib4[i-1] + fib4[i-2] + fib4[i-3] + fib4[i-4]),,,,,未做局部修正验证,,humaneval/46.json
+HumanEval/47,median,AssertionError,失败,有对应解题步骤，具体实现或规则出错,排序后取中间项。偶数长度需要取中间两项的平均值。,"assert candidate([-10, 4, 6, 1000, 10, 20]) == 8.0","assert candidate([-10, 4, 6, 1000, 10, 20]) == 8.0",3,2,边界、输入输出或格式,偶数长度取两个中位数的均值，其余沿用原分支,官方检查全部通过,"--- 生成答案
++++ 诊断副本
+@@ -1 +1,4 @@
++    if len(l) % 2 == 0:
++        t = sorted(l)
++        return (t[len(t)//2 - 1] + t[len(t)//2]) / 2
+     return sorted(l)[len(l) // 2]
+",humaneval/47.json
+HumanEval/51,remove_vowels,AssertionError,通过,有对应解题步骤，具体实现或规则出错,删除小写元音的逻辑正确，遗漏大写元音。,assert candidate('acBAA') == 'cB',assert candidate('acBAA') == 'cB',5,2,边界、输入输出或格式,忽略字母大小写,官方检查全部通过,"--- 生成答案
++++ 诊断副本
+@@ -1,2 +1,2 @@
+     vowels = set('aeiou')
+-    return ''.join(c for c in text if c not in vowels)
++    return ''.join(c for c in text if c.lower() not in vowels)
+",humaneval/51.json
+HumanEval/56,correct_bracketing,AssertionError,通过,有对应解题步骤，具体实现或规则出错,匹配右括号后只更新计数、不出栈，后续右括号无法正确检测前缀失衡。,"assert not candidate(""<><><<><>><>><<>"")","assert not candidate(""<><><<><>><>><<>"")",11,1,主体运算或实现,匹配时将开括号出栈,官方检查全部通过,"--- 生成答案
++++ 诊断副本
+@@ -9,4 +9,5 @@
+                 return False
+             if stack[-1] == ""<"":
++                stack.pop()
+                 balance -= 1
+             else:
+",humaneval/56.json
+HumanEval/57,monotonic,AssertionError,失败,有对应解题步骤，具体实现或规则出错,试图用相邻项判断单调性，但一遇到首个不等对就返回，且不支持整段递减。,"assert candidate([1, 20, 4, 10]) == False","assert candidate([1, 20, 4, 10]) == False",4,4,,,未做局部修正验证,,humaneval/57.json
+HumanEval/59,largest_prime_factor,AssertionError,失败,主体行为明显换成另一种运算或输出对象,从小到大试除并返回第一个因子，实际求得最小素因子，题目要求最大素因子。,assert candidate(15) == 5,assert candidate(15) == 5,1,4,,,未做局部修正验证,,humaneval/59.json
+HumanEval/61,correct_bracketing,AssertionError,失败,有对应解题步骤，具体实现或规则出错,能匹配并出栈，遍历结束未检查是否仍有未闭合的左括号。,"assert not candidate(""("")","assert not candidate(""("")",9,3,边界、输入输出或格式,遍历结束时检查栈是否为空,官方检查全部通过,"--- 生成答案
++++ 诊断副本
+@@ -10,3 +10,3 @@
+             else:
+                 return False
+-    return True
++    return not stack
+",humaneval/61.json
+HumanEval/63,fibfib,AssertionError,通过,有对应解题步骤，具体实现或规则出错,三项递推式和初值均在，但计算与返回均偏一位，取成了前一项。,assert candidate(2) == 1,assert candidate(2) == 1,1,6,,,未做局部修正验证,,humaneval/63.json
+HumanEval/64,vowels_count,AssertionError,失败,有对应解题步骤，具体实现或规则出错,普通小写元音可以计数，大写元音未处理，词尾 y 的条件互相矛盾。,"assert candidate(""Alone"") == 3, ""Test 2""","assert candidate(""Alone"") == 3, ""Test 2""",3,4,,,未做局部修正验证,,humaneval/64.json
+HumanEval/65,circular_shift,TypeError,失败,主体行为明显换成另一种运算或输出对象,直接将十进制数字串与 shift 相加，既未循环位移，也未完成超长时的反转。,"assert candidate(100, 2) == ""001""",return str(x) + shift,,,,,未做局部修正验证,,humaneval/65.json
+HumanEval/67,fruit_distribution,ValueError,失败,有对应解题步骤，具体实现或规则出错,剩余水果数量的公式正确，解析第二个数量时读到了 apples 这个单词。,"assert candidate(""5 apples and 6 oranges"",19) == 8",oranges = int(s.split()[1]),,,边界、输入输出或格式,从句子中取表示橙子数的字段,官方检查全部通过,"--- 生成答案
++++ 诊断副本
+@@ -1,4 +1,4 @@
+     apples = int(s.split()[0])
+-    oranges = int(s.split()[1])
++    oranges = int(s.split()[3])
+     mango = n - apples - oranges
+     return mango
+",humaneval/67.json
+HumanEval/69,search,AssertionError,通过,缺少实质解法或生成退化,只累计输入长度，结果与计数无关，所有输入都返回 -1。,"assert candidate([5, 5, 5, 5, 1]) == 1","assert candidate([5, 5, 5, 5, 1]) == 1",5,20,,,未做局部修正验证,,humaneval/69.json
+HumanEval/70,strange_sort_list,SyntaxError,失败,缺少实质解法或生成退化,反复生成同一对 min/max 表达式直到代码不闭合，没有消费已选元素。,,"return [min(lst), max(lst), min(lst), max(lst), min(lst), max(lst), min(lst), max(lst), min(lst), max(lst), min(lst), max(lst), min(lst), max(lst), min(lst), max(lst), min(lst), max(lst), min(lst), max(lst), min(lst), max(lst), min(lst), max(lst), min(lst), max(lst), min(lst), max(lst), min(lst), max(lst), min(lst), max(lst), min(lst), max(lst), min(lst), max(lst), min(lst), max(lst), min(lst), max(lst), min(lst), max(lst), min(lst), max(lst), min(lst), max(lst), min(lst), max(lst), min(lst), max(lst), min(lst), max(lst), min(lst), max(lst), min(lst), max(lst), min(lst), max(lst), min(lst), max(lst), min(lst), max(lst), min(lst), max(lst), min(lst), max(lst), min(lst), max(lst), min(lst), max(lst), min(lst), max(lst), min(lst), max(lst), min(lst), max(lst), min(lst), max(lst), min(lst), max(lst), min(lst), max(lst), min(lst), max(lst), min(lst), max(lst), min(lst), max(lst), min(lst), max(lst), min(lst), max(lst), min(lst), max(lst), min(lst), max(lst), min(lst), max(lst), min(lst), max(lst), min(lst), max(lst), min(lst), max(lst), min(lst), max(lst), min(lst), max(lst), min(lst), max(lst), min(lst), max(lst), min(lst), max(lst), min(lst), max(lst), min(lst), max(lst), min(lst), max(lst), min(lst), max(lst), min(lst), max(lst), min(lst), max(lst), min(lst), max(lst), min(lst), max(lst), min(lst), max(lst), min(lst), max(lst), min(lst), max(lst), min(lst), max(lst), min(lst), max(lst), min(lst), max(lst), min(lst), max(lst), min(lst), max(lst), min(lst), max(lst), min(lst), max(lst), min(lst), max(lst), min(lst), max(lst), min(lst), max(lst), min(lst), max(lst), min(lst), max(lst), min(lst), max(lst), min(lst), max(lst), min(lst), max(lst), min(lst), max(lst), min(lst), max(lst",,,,,未做局部修正验证,,humaneval/70.json
+HumanEval/71,triangle_area,AssertionError,通过,有对应解题步骤，具体实现或规则出错,海伦公式基本正确，但没处理无效三角形，结果也未按要求舍入。,"assert candidate(1, 2, 10) == -1","assert candidate(1, 2, 10) == -1",1,8,,,未做局部修正验证,,humaneval/71.json
+HumanEval/72,will_it_fly,NameError,失败,有对应解题步骤，具体实现或规则出错,组合了回文和重量两条正确条件，但回文助手未定义。,"assert candidate([3, 2, 3], 9) is True",if is_palindrome(q) and sum(q) <= w:,,,主体运算或实现,将未定义的回文助手替换为等价判断,官方检查全部通过,"--- 生成答案
++++ 诊断副本
+@@ -1,3 +1,3 @@
+-    if is_palindrome(q) and sum(q) <= w:
++    if q == q[::-1] and sum(q) <= w:
+         return True
+     else:
+",humaneval/72.json
+HumanEval/73,smallest_change,AssertionError,失败,有对应解题步骤，具体实现或规则出错,按镜像位置比较的思路正确，循环超过前半段，部分镜像对被重复计数。,"assert candidate([1,2,3,5,4,7,9,6]) == 4","assert candidate([1,2,3,5,4,7,9,6]) == 4",7,1,主体运算或实现,只遍历镜像对的前半边,官方检查全部通过,"--- 生成答案
++++ 诊断副本
+@@ -1,4 +1,4 @@
+     count = 0
+-    for i in range(0, len(arr)-1):
++    for i in range(0, len(arr)//2):
+         if arr[i] != arr[len(arr)-1 - i]:
+             count += 1
+",humaneval/73.json
+HumanEval/74,total_match,AssertionError,通过,有对应解题步骤，具体实现或规则出错,识别了总字符数，却把两组字符数加到同一计数器，再与第一组的元素个数比较。,"assert candidate(['hi', 'admin'], ['hi', 'hi', 'admin', 'project']) == ['hi', 'admin']","assert candidate(['hi', 'admin'], ['hi', 'hi', 'admin', 'project']) == ['hi', 'admin']",5,4,,,未做局部修正验证,,humaneval/74.json
+HumanEval/75,is_multiply_prime,AssertionError,通过,有对应解题步骤，具体实现或规则出错,枚举三素数乘积时要求三个下标严格递增，漏掉允许重复使用素因子的情形。,assert candidate(8) == True,assert candidate(8) == True,8,2,,,未做局部修正验证,,humaneval/75.json
+HumanEval/76,is_simple_power,AssertionError,通过,有对应解题步骤，具体实现或规则出错,试图检测幂，但第一次迭代就用指数零去乘底数，后续无法构成幂序列。,"assert candidate(16, 2)== True, ""This prints if this assert fails 1 (good for debugging!)""","assert candidate(16, 2)== True, ""This prints if this assert fails 1 (good for debugging!)""",4,6,,,未做局部修正验证,,humaneval/76.json
+HumanEval/77,iscube,RecursionError,失败,缺少实质解法或生成退化,原样调用自身，未检验整数是否为立方数。,"assert candidate(1) == True, ""First test error: "" + str(candidate(1))",return iscube(a),,,,,未做局部修正验证,,humaneval/77.json
+HumanEval/78,hex_key,AssertionError,通过,主体行为明显换成另一种运算或输出对象,返回十六进制串中不同符号的数量，题目要求素数位的出现次数，重复出现也要计数。,"assert candidate(""AB"") == 1, ""First test error: "" + str(candidate(""AB""))","assert candidate(""AB"") == 1, ""First test error: "" + str(candidate(""AB""))",2,5,,,未做局部修正验证,,humaneval/78.json
+HumanEval/79,decimal_to_binary,RecursionError,通过,缺少实质解法或生成退化,仅将同参数的自身调用包进 str，缺少二进制转换和 db 包裹。,"assert candidate(0) == ""db0db""",return str(decimal_to_binary(decimal)),,,,,未做局部修正验证,,humaneval/79.json
+HumanEval/80,is_happy,AssertionError,通过,有对应解题步骤，具体实现或规则出错,正确滑动三字符窗口，但把每个窗口的字符集合与自身比较，条件恒真。,"assert candidate(""aabb"") == False , ""aabb""","assert candidate(""aabb"") == False , ""aabb""",5,3,主体运算或实现,判断窗口中不同字符的个数,官方检查全部通过,"--- 生成答案
++++ 诊断副本
+@@ -1 +1 @@
+-    return len(s) >= 3 and all(set(s[i:i+3]) == set(s[i:i+3]) for i in range(len(s) - 2))
++    return len(s) >= 3 and all(len(set(s[i:i+3])) == 3 for i in range(len(s) - 2))
+",humaneval/80.json
+HumanEval/81,numerical_letter_grade,AssertionError,失败,有对应解题步骤，具体实现或规则出错,使用了分段映射框架，但多个阈值、等号归属和对应等级与题给映射不符。,"assert candidate([4.0, 3, 1.7, 2, 3.5]) == ['A+', 'B', 'C-', 'C', 'A-']","assert candidate([4.0, 3, 1.7, 2, 3.5]) == ['A+', 'B', 'C-', 'C', 'A-']",1,5,,,未做局部修正验证,,humaneval/81.json
+HumanEval/82,prime_length,AssertionError,失败,主体行为明显换成另一种运算或输出对象,判断的是字符串是否长于一个字符，题目要求判断字符串长度是否为素数。,assert candidate('orange') == False,assert candidate('orange') == False,13,3,,,未做局部修正验证,,humaneval/82.json
+HumanEval/83,starts_one_ends,AssertionError,通过,有对应解题步骤，具体实现或规则出错,两位及以上的计数公式正确，一位数需要单独处理。,assert candidate(1) == 1,assert candidate(1) == 1,4,1,边界、输入输出或格式,为一位数单列结果,官方检查全部通过,"--- 生成答案
++++ 诊断副本
+@@ -1,2 +1,4 @@
++    if n == 1:
++        return 1
+     count = 10 ** (n - 1) + 9 * 10 ** (n - 2) - 10 ** (n - 2)
+     return count
+",humaneval/83.json
+HumanEval/84,solve,AssertionError,通过,有对应解题步骤，具体实现或规则出错,求各位之和并转二进制正确，输出多了 0b 前缀。循环按数值次数执行，效率另有问题。,"assert candidate(1000) == ""1"", ""Error""","assert candidate(1000) == ""1"", ""Error""",0,5,边界、输入输出或格式,去掉二进制格式的 0b 前缀,官方检查全部通过,"--- 生成答案
++++ 诊断副本
+@@ -3,3 +3,3 @@
+         sum += N % 10
+         N = N // 10
+-    return bin(sum)
++    return bin(sum)[2:]
+",humaneval/84.json
+HumanEval/85,add,AssertionError,通过,有对应解题步骤，具体实现或规则出错,保留了对元素值为偶数的筛选，但把下标的奇偶条件写反。,"assert candidate([4, 88]) == 88","assert candidate([4, 88]) == 88",0,4,主体运算或实现,索引选择改为奇数,官方检查全部通过,"--- 生成答案
++++ 诊断副本
+@@ -1,5 +1,5 @@
+     sum = 0
+     for i in range(len(lst)):
+-        if i % 2 == 0 and lst[i] % 2 == 0:
++        if i % 2 == 1 and lst[i] % 2 == 0:
+             sum += lst[i]
+     return sum
+",humaneval/85.json
+HumanEval/86,anti_shuffle,AssertionError,通过,有对应解题步骤，具体实现或规则出错,对每个词确实进行了排序，但新词只赋给循环临时变量，原列表未更新。默认 split 还会合并空白。,assert candidate('hello') == 'ehllo',assert candidate('hello') == 'ehllo',3,4,,,未做局部修正验证,,humaneval/86.json
+HumanEval/87,get_row,SyntaxError,失败,有对应解题步骤，具体实现或规则出错,找到了坐标，但函数体未缩进，且同一行的列号按升序排列，题目要求降序。,,,,,,,未做局部修正验证,,humaneval/87.json
+HumanEval/88,sort_array,AssertionError,通过,缺少实质解法或生成退化,只复制并返回原数组，缺失条件排序的主体。,"assert candidate([2, 4, 3, 0, 1, 5]) == [0, 1, 2, 3, 4, 5], ""Error""","assert candidate([2, 4, 3, 0, 1, 5]) == [0, 1, 2, 3, 4, 5], ""Error""",2,5,,,未做局部修正验证,,humaneval/88.json
+HumanEval/89,encrypt,AssertionError,失败,有对应解题步骤，具体实现或规则出错,尝试按字符位移加密，但位移量为 2 而非 4，越过 z 时也没有回绕。,"assert candidate('hi') == 'lm', ""This prints if this assert fails 1 (good for debugging!)""","assert candidate('hi') == 'lm', ""This prints if this assert fails 1 (good for debugging!)""",0,8,,,未做局部修正验证,,humaneval/89.json
+HumanEval/90,next_smallest,IndexError,失败,有对应解题步骤，具体实现或规则出错,排序后直接取第二项，未处理列表太短和重复值不算第二小值两项要求。,assert candidate([]) == None,return sorted(lst)[1],,,,,未做局部修正验证,,humaneval/90.json
+HumanEval/91,is_bored,AssertionError,失败,有对应解题步骤，具体实现或规则出错,识别了要数以 I 开始的句子，但只按句号切分，未处理前导空格或 I 必须是完整单词。,"assert candidate(""Is the sky blue?"") == 0, ""Test 2""","assert candidate(""Is the sky blue?"") == 0, ""Test 2""",4,2,,,未做局部修正验证,,humaneval/91.json
+HumanEval/92,any_int,TypeError,失败,有对应解题步骤，具体实现或规则出错,尝试判断加法关系与整数类型，但 map/any 参数无效，也只检查一种相加次序。,"assert candidate(2, 3, 1)==True, ""This prints if this assert fails 1 (good for debugging!)""","if all(map(int, x, y, z)):",,,,,未做局部修正验证,,humaneval/92.json
+HumanEval/93,encode,AssertionError,失败,有对应解题步骤，具体实现或规则出错,实现了对小写元音的偏移，漏掉全体字母交换大小写及大写元音。,"assert candidate('TEST') == 'tgst', ""This prints if this assert fails 1 (good for debugging!)""","assert candidate('TEST') == 'tgst', ""This prints if this assert fails 1 (good for debugging!)""",0,5,,,未做局部修正验证,,humaneval/93.json
+HumanEval/94,skjkasdkd,NameError,失败,有对应解题步骤，具体实现或规则出错,试图寻找素数和求数位和，但两个助手都未定义，而且只保存遍历到的最后一个素数。,"assert candidate([0,3,2,1,3,5,7,4,5,5,5,2,181,32,4,32,3,2,32,324,4,3]) == 10, ""This prints if this assert fails 1 (good for debugging!)""",if is_prime(num):,,,,,未做局部修正验证,,humaneval/94.json
+HumanEval/95,check_dict_case,AssertionError,失败,有对应解题步骤，具体实现或规则出错,只判断各键分别是否全大写或全小写，未要求所有键大小写一致，也未处理非字符串键。,"assert candidate({""p"":""pineapple"", ""A"":""banana"", ""B"":""banana""}) == False, ""Second test error: "" + str(candidate({""p"":""pineapple"", ""A"":""banana"", ""B"":""banana""}))","assert candidate({""p"":""pineapple"", ""A"":""banana"", ""B"":""banana""}) == False, ""Second test error: "" + str(candidate({""p"":""pineapple"", ""A"":""banana"", ""B"":""banana""}))",5,2,,,未做局部修正验证,,humaneval/95.json
+HumanEval/96,count_up_to,AssertionError,通过,有对应解题步骤，具体实现或规则出错,正确进行素数筛选，但把上界 n 本身也纳入。,"assert candidate(5) == [2,3]","assert candidate(5) == [2,3]",6,4,边界、输入输出或格式,枚举止于 n 之前,官方检查全部通过,"--- 生成答案
++++ 诊断副本
+@@ -1,4 +1,4 @@
+     primes = []
+-    for i in range(2, n + 1):
++    for i in range(2, n):
+         is_prime = True
+         for j in range(2, int(i ** 0.5) + 1):
+",humaneval/96.json
+HumanEval/98,count_upper,SyntaxError,通过,主体行为明显换成另一种运算或输出对象,可见逻辑统计偶数下标上的所有大写字符，题目只数大写元音。原答案还缺少函数体缩进。,,,,,,,未做局部修正验证,,humaneval/98.json
+HumanEval/99,closest_integer,TypeError,失败,有对应解题步骤，具体实现或规则出错,试图舍入，但直接对字符串调 round，还指定保留两位小数，未实现取最近整数和中点远离零。,"assert candidate(""10"") == 10, ""Test 1""","return round(value, 2)",,,,,未做局部修正验证,,humaneval/99.json
+HumanEval/101,words_string,AssertionError,失败,有对应解题步骤，具体实现或规则出错,使用了空白分词，遗漏逗号分隔。,"assert candidate(""Hi, my name is John"") == [""Hi"", ""my"", ""name"", ""is"", ""John""]","assert candidate(""Hi, my name is John"") == [""Hi"", ""my"", ""name"", ""is"", ""John""]",1,5,边界、输入输出或格式,把逗号也当作分隔符,官方检查全部通过,"--- 生成答案
++++ 诊断副本
+@@ -1 +1 @@
+-    return s.split()
++    return s.replace(',', ' ').split()
+",humaneval/101.json
+HumanEval/103,rounded_avg,AssertionError,失败,有对应解题步骤，具体实现或规则出错,正常区间的均值已算出，漏掉二进制输出和逆序区间返回 -1。,"assert candidate(1, 5) == ""0b11""","assert candidate(1, 5) == ""0b11""",0,12,,,未做局部修正验证,,humaneval/103.json
+HumanEval/104,unique_digits,TypeError,通过,有对应解题步骤，具体实现或规则出错,筛每一位都为奇数的结构正确，但直接对字符串字符取余。,"assert candidate([15, 33, 1422, 1]) == [1, 15, 33]",if all(num % 2 != 0 for num in str(num)):,,,边界、输入输出或格式,十进制字符先转换成整数,官方检查全部通过,"--- 生成答案
++++ 诊断副本
+@@ -1,5 +1,5 @@
+     result = []
+     for num in x:
+-        if all(num % 2 != 0 for num in str(num)):
++        if all(int(num) % 2 != 0 for num in str(num)):
+             result.append(num)
+     result.sort()
+",humaneval/104.json
+HumanEval/105,by_length,AssertionError,失败,有对应解题步骤，具体实现或规则出错,已正确筛选和降序排列 1 至 9，返回时漏掉数码到英文名称的编码。,"assert candidate([2, 1, 1, 4, 5, 8, 2, 3]) == [""Eight"", ""Five"", ""Four"", ""Three"", ""Two"", ""Two"", ""One"", ""One""], ""Error""","assert candidate([2, 1, 1, 4, 5, 8, 2, 3]) == [""Eight"", ""Five"", ""Four"", ""Three"", ""Two"", ""Two"", ""One"", ""One""], ""Error""",1,4,边界、输入输出或格式,将排序后的数逐个编码为题定的英文名称,官方检查全部通过,"--- 生成答案
++++ 诊断副本
+@@ -2,3 +2,3 @@
+     sorted_arr = sorted(filtered)
+     reversed_arr = sorted_arr[::-1]
+-    return [word for word in reversed_arr]
++    return ['Zero One Two Three Four Five Six Seven Eight Nine'.split()[word] for word in reversed_arr]
+",humaneval/105.json
+HumanEval/108,count_nums,ValueError,失败,有对应解题步骤，具体实现或规则出错,逐位求和逻辑有了，未将负号单独处理并只施加在首位。,"assert candidate([-1, -2, 0]) == 0",digits = [int(x) for x in str(num)],,,边界、输入输出或格式,单独处理负数的第一位符号,官方检查全部通过,"--- 生成答案
++++ 诊断副本
+@@ -1,5 +1,7 @@
+     count = 0
+     for num in arr:
+-        digits = [int(x) for x in str(num)]
++        digits = [int(x) for x in str(abs(num))]
++        if num < 0:
++            digits[0] *= -1
+         sum = 0
+         for digit in digits:
+",humaneval/108.json
+HumanEval/109,move_one_ball,NameError,通过,主体行为明显换成另一种运算或输出对象,题目要求判断循环移位后能否有序，答案尝试交换对称位置并返回数组，且 N 未定义。,"assert candidate([3, 4, 5, 1, 2])==True, ""This prints if this assert fails 1 (good for debugging!)""","for i in range(0, N):",,,,,未做局部修正验证,,humaneval/109.json
+HumanEval/111,histogram,ValueError,失败,有对应解题步骤，具体实现或规则出错,非空输入会正确返回并列最高频字母，空输入对空序列求最大值。,"assert candidate('') == {}, ""This prints if this assert fails 7 (also good for debugging!)""",max_freq = max(counts.values()),,,边界、输入输出或格式,为空映射指定默认最大频数,官方检查全部通过,"--- 生成答案
++++ 诊断副本
+@@ -5,5 +5,5 @@
+         else:
+             counts[char] = 1
+-    max_freq = max(counts.values())
++    max_freq = max(counts.values(), default=0)
+     result = {char: count for char, count in counts.items() if count == max_freq}
+     return result
+",humaneval/111.json
+HumanEval/112,reverse_delete,SyntaxError,通过,有对应解题步骤，具体实现或规则出错,已过滤字符并判断回文，但括号未闭合，且第一项返回字符列表而非字符串。,,"return (result, (result == result[::-1])",,,,,未做局部修正验证,,humaneval/112.json
+HumanEval/113,odd_count,RecursionError,失败,缺少实质解法或生成退化,计数来自对相同输入的自身调用，没有逐串计算奇数位个数。,"assert candidate(['1234567']) == [""the number of odd elements 4n the str4ng 4 of the 4nput.""], ""Test 1""",return [str(count) for count in odd_count(lst)],,,,,未做局部修正验证,,humaneval/113.json
+HumanEval/114,minSubArraySum,AssertionError,失败,有对应解题步骤，具体实现或规则出错,穷举了子数组，但右端点上界偏一，所有包含末元素的候选都漏掉。,"assert candidate([-1, -2, -3]) == -6","assert candidate([-1, -2, -3]) == -6",6,6,边界、输入输出或格式,允许子数组止于序列末尾,官方检查全部通过,"--- 生成答案
++++ 诊断副本
+@@ -1,5 +1,5 @@
+     min_sum = float('inf')
+     for i in range(len(nums)):
+-        for j in range(i + 1, len(nums)):
++        for j in range(i + 1, len(nums) + 1):
+             current_sum = sum(nums[i:j])
+             if current_sum < min_sum:
+",humaneval/114.json
+HumanEval/115,max_fill,AssertionError,失败,主体行为明显换成另一种运算或输出对象,把所有井的水量合并后向下整除，题目要求每口井分别向上取整后累加，井间不能共用一次取水。,"assert candidate([[0,0,1,1], [0,0,0,0], [1,1,1,1], [0,1,1,1]], 2) == 5, ""Error""","assert candidate([[0,0,1,1], [0,0,0,0], [1,1,1,1], [0,1,1,1]], 2) == 5, ""Error""",3,2,,,未做局部修正验证,,humaneval/115.json
+HumanEval/117,select_words,AssertionError,失败,有对应解题步骤，具体实现或规则出错,按辅音数筛词的流程正确，大写元音被误计成辅音。,"assert candidate(""Uncle sam"", 3) == [""Uncle""], ""Fifth test error: "" + str(candidate(""Uncle sam"", 3))","assert candidate(""Uncle sam"", 3) == [""Uncle""], ""Fifth test error: "" + str(candidate(""Uncle sam"", 3))",6,1,边界、输入输出或格式,忽略元音字母大小写,官方检查全部通过,"--- 生成答案
++++ 诊断副本
+@@ -4,5 +4,5 @@
+         count = 0
+         for char in word:
+-            if char not in 'aeiou':
++            if char.lower() not in 'aeiou':
+                 count += 1
+         if count == n:
+",humaneval/117.json
+HumanEval/118,get_closest_vowel,AssertionError,失败,主体行为明显换成另一种运算或输出对象,检测连续三个元音，题目要求中间是元音、左右各有辅音，还应处理大写和两端位置。,"assert candidate(""yogurt"") == ""u""","assert candidate(""yogurt"") == ""u""",6,7,,,未做局部修正验证,,humaneval/118.json
+HumanEval/119,match_parens,AssertionError,通过,主体行为明显换成另一种运算或输出对象,反复判断两串总长度的奇偶，未检查任何括号方向、匹配情况或拼接顺序。,"assert candidate([')', ')']) == 'No'","assert candidate([')', ')']) == 'No'",9,3,,,未做局部修正验证,,humaneval/119.json
+HumanEval/120,maximum,AssertionError,通过,主体行为明显换成另一种运算或输出对象,返回全数组的降序排列，完全未使用 k，要求是最大的 k 个数升序排列。,"assert candidate([-3, -4, 5], 3) == [-4, -3, 5]","assert candidate([-3, -4, 5], 3) == [-4, -3, 5]",0,11,,,未做局部修正验证,,humaneval/120.json
+HumanEval/122,add_elements,SyntaxError,通过,有对应解题步骤，具体实现或规则出错,函数体整体少缩进。原有求和、范围和位数筛选逻辑均可保留。,,,,,边界、输入输出或格式,将整段函数体缩进一级,官方检查全部通过,"--- 生成答案
++++ 诊断副本
+@@ -1,5 +1,5 @@
+-sum = 0
+-for i in range(k):
+-    if abs(arr[i]) < 100:
+-        sum += arr[i]
+-return sum
++    sum = 0
++    for i in range(k):
++        if abs(arr[i]) < 100:
++            sum += arr[i]
++    return sum
+",humaneval/122.json
+HumanEval/123,get_odd_collatz,NameError,失败,有对应解题步骤，具体实现或规则出错,过滤奇数和排序已写出，但生成 Collatz 序列的助手未实现。,"assert candidate(14) == [1, 5, 7, 11, 13, 17]",for term in get_collatz_sequence(n):,,,,,未做局部修正验证,,humaneval/123.json
+HumanEval/124,valid_date,ValueError,失败,有对应解题步骤，具体实现或规则出错,逐月检查天数的逻辑已有，遇到空串、错误分段等非法格式时解析直接抛异常。,assert candidate('') == False,"month, day, year = date.split('-')",,,边界、输入输出或格式,加入日期分段及数字格式检查,官方检查全部通过,"--- 生成答案
++++ 诊断副本
+@@ -1,3 +1,5 @@
+ def valid_date(date):
++    if len(date.split('-')) != 3 or not all(p.isascii() and p.isdigit() for p in date.split('-')):
++        return False
+     month, day, year = date.split('-')
+     month = int(month)
+",humaneval/124.json
+HumanEval/125,split_words,AssertionError,失败,有对应解题步骤，具体实现或规则出错,三个输入分支中只实现了空白分词，逗号条件是永真式，也没有字母计数分支。,"assert candidate(""Hello,world!"") == [""Hello"",""world!""]","assert candidate(""Hello,world!"") == [""Hello"",""world!""]",3,5,,,未做局部修正验证,,humaneval/125.json
+HumanEval/126,is_sorted,AssertionError,失败,有对应解题步骤，具体实现或规则出错,用不同取值数误判重复限制，后续相邻比较也没有检测降序，正常升序就失败。,"assert candidate([1, 2, 3, 4, 5]) == True","assert candidate([1, 2, 3, 4, 5]) == True",8,5,,,未做局部修正验证,,humaneval/126.json
+HumanEval/127,intersection,AssertionError,失败,主体行为明显换成另一种运算或输出对象,相交时返回交集包含的整数个数，题目要求判断交集长度是否为素数并返回 YES 或 NO。,"assert candidate((1, 2), (2, 3)) == ""NO""","assert candidate((1, 2), (2, 3)) == ""NO""",1,7,,,未做局部修正验证,,humaneval/127.json
+HumanEval/128,prod_signs,AssertionError,失败,有对应解题步骤，具体实现或规则出错,绝对值求和正确，但用元素本身替代符号参与乘积，零与空数组也未正确处理。,"assert candidate([1, 2, 2, -4]) == -9","assert candidate([1, 2, 2, -4]) == -9",2,6,,,未做局部修正验证,,humaneval/128.json
+HumanEval/129,minPath,NameError,失败,主体行为明显换成另一种运算或输出对象,尝试按行收集全网格的值，未使用路径长度 k 或相邻移动条件，网格尺寸变量也未定义。,"assert candidate([[1, 2, 3], [4, 5, 6], [7, 8, 9]], 3) == [1, 2, 1]",for i in range(N):,,,,,未做局部修正验证,,humaneval/129.json
+HumanEval/130,tri,AssertionError,失败,缺少实质解法或生成退化,按有限个 n 硬编码返回序列，未实现递推，给出的具体列表也与题例不符。,"assert candidate(3) == [1, 3, 2.0, 8.0]","assert candidate(3) == [1, 3, 2.0, 8.0]",0,10,,,未做局部修正验证,,humaneval/130.json
+HumanEval/131,digits,AssertionError,失败,有对应解题步骤，具体实现或规则出错,识别并筛选了奇数位，但用前一乘积乘当前位再加当前位，无法得到要求的乘积。,assert candidate(5014) == 5,assert candidate(5014) == 5,4,3,,,未做局部修正验证,,humaneval/131.json
+HumanEval/132,is_nested,AssertionError,失败,有对应解题步骤，具体实现或规则出错,看似使用括号栈，但所有合法输入字符都进入压栈分支，匹配和嵌套检测不可达。,assert candidate('[]]]]]]][[[[[]') == False,assert candidate('[]]]]]]][[[[[]') == False,5,9,,,未做局部修正验证,,humaneval/132.json
+HumanEval/133,sum_squares,AssertionError,失败,有对应解题步骤，具体实现或规则出错,能逐项平方再求和，取整操作却用保留两位小数代替向上取整。,"assert candidate([1.4,4.2,0])==29, ""This prints if this assert fails 1 (good for debugging!)""","assert candidate([1.4,4.2,0])==29, ""This prints if this assert fails 1 (good for debugging!)""",8,4,主体运算或实现,向上取整后再平方,官方检查全部通过,"--- 生成答案
++++ 诊断副本
+@@ -1,5 +1,5 @@
+     sum_squares = 0
+     for element in lst:
+-        rounded = round(element, 2)
++        rounded = __import__('math').ceil(element)
+         sum_squares += rounded ** 2
+     return sum_squares
+",humaneval/133.json
+HumanEval/134,check_if_last_char_is_a_letter,AssertionError,失败,有对应解题步骤，具体实现或规则出错,两个空格判断相互排斥，导致总是返回 False，也没有检查末字符是否为独立字母。,"assert candidate(""apple pi e"") == True","assert candidate(""apple pi e"") == True",8,2,,,未做局部修正验证,,humaneval/134.json
+HumanEval/136,largest_smallest_integers,AssertionError,通过,有对应解题步骤，具体实现或规则出错,正负分组和取极值已写出，但缺一侧时连另一侧也清空，并把零当作正数。,"assert candidate([2, 4, 1, 3, 5, 7]) == (None, 1)","assert candidate([2, 4, 1, 3, 5, 7]) == (None, 1)",7,4,,,未做局部修正验证,,humaneval/136.json
+HumanEval/137,compare_one,AssertionError,失败,有对应解题步骤，具体实现或规则出错,仅少数同类型数字能比较，混合数值类型返回 None，字符串转换助手未定义。,"assert candidate(1, 2.5) == 2.5","assert candidate(1, 2.5) == 2.5",4,4,,,未做局部修正验证,,humaneval/137.json
+HumanEval/139,special_factorial,AssertionError,失败,主体行为明显换成另一种运算或输出对象,返回普通阶乘 n!，题目要求把 1! 到 n! 再相乘。,"assert candidate(4) == 288, ""Test 4""","assert candidate(4) == 288, ""Test 4""",1,3,,,未做局部修正验证,,humaneval/139.json
+HumanEval/140,fix_spaces,AssertionError,失败,有对应解题步骤，具体实现或规则出错,逐字符替换了空格，但未区分一至两个空格与更长空格段，也未折叠长空格段。,"assert candidate(""Mudasir Hanif "") == ""Mudasir_Hanif_"", ""This prints if this assert fails 2 (good for debugging!)""","assert candidate(""Mudasir Hanif "") == ""Mudasir_Hanif_"", ""This prints if this assert fails 2 (good for debugging!)""",1,4,,,未做局部修正验证,,humaneval/140.json
+HumanEval/141,file_name_check,AssertionError,失败,有对应解题步骤，具体实现或规则出错,文件扩展名检查存在，但把数字数量上限误用为主体总长度上限，还遗漏首字母检查。,"assert candidate(""example.txt"") == 'Yes'","assert candidate(""example.txt"") == 'Yes'",19,7,,,未做局部修正验证,,humaneval/141.json
+HumanEval/142,sum_squares,AssertionError,失败,有对应解题步骤，具体实现或规则出错,识别了下标分支，但四的倍数用了四次方，常规下标被跳过没有计入。,"assert candidate([1,2,3]) == 6","assert candidate([1,2,3]) == 6",2,9,,,未做局部修正验证,,humaneval/142.json
+HumanEval/143,words_in_sentence,AssertionError,通过,主体行为明显换成另一种运算或输出对象,以词长大于一且均为字母筛词，题目要求按词长是否为素数筛词。,"assert candidate(""This is a test"") == ""is""","assert candidate(""This is a test"") == ""is""",2,5,,,未做局部修正验证,,humaneval/143.json
+HumanEval/144,simplify,TypeError,通过,有对应解题步骤，具体实现或规则出错,尝试检验分数乘积，但直接对字符串做乘法和除法，未解析分子与分母。,"assert candidate(""1/5"", ""5/1"") == True, 'test1'",return (x * n) == (x * n) / 1,,,,,未做局部修正验证,,humaneval/144.json
+HumanEval/145,order_by_points,TypeError,失败,有对应解题步骤，具体实现或规则出错,用排序键尝试按数位和排序，但对单个整数直接求 sum，再对该数调用 index，均无法执行。,"assert candidate([1, 11, -1, -11, -12]) == [-1, -11, 1, -12, 11]","return sorted(nums, key=lambda x: (sum(abs(x)), x.index(nums)))",,,,,未做局部修正验证,,humaneval/145.json
+HumanEval/146,specialFilter,AssertionError,失败,有对应解题步骤，具体实现或规则出错,已提取首末位并筛出大于 10 的数，但用数字非零代替奇偶检查。,"assert candidate([15, -73, 14, -15]) == 1","assert candidate([15, -73, 14, -15]) == 1",3,4,主体运算或实现,检查首末位的奇偶性,官方检查全部通过,"--- 生成答案
++++ 诊断副本
+@@ -4,5 +4,5 @@
+             first = str(num)[0]
+             last = str(num)[-1]
+-            if int(first) and int(last) and int(first) > 0 and int(last) > 0:
++            if int(first) % 2 == 1 and int(last) % 2 == 1:
+                 count += 1
+     return count
+",humaneval/146.json
+HumanEval/147,get_max_triples,NameError,失败,有对应解题步骤，具体实现或规则出错,有三下标枚举框架，但未构造题给数组，下标边界和整除判断的括号也有误。,assert candidate(5) == 1,if a[i] + a[j] + a[k] % 3 == 0:,,,,,未做局部修正验证,,humaneval/147.json
+HumanEval/148,bf,SyntaxError,失败,主体行为明显换成另一种运算或输出对象,可见筛选条件保留两个端点本身，要求是输出它们之间的行星，同时混入自然语言导致语法错误。,,"planets = [planet for planet in order from the Sun if planet in (planet1, planet2)]",,,,,未做局部修正验证,,humaneval/148.json
+HumanEval/149,sorted_list_sum,AssertionError,失败,有对应解题步骤，具体实现或规则出错,排序键与题意一致，但排序前用集合去重，遗漏过滤奇数长度这一规则。,"assert candidate([""aa"", ""a"", ""aaa""]) == [""aa""]","assert candidate([""aa"", ""a"", ""aaa""]) == [""aa""]",2,5,主体运算或实现,把去重步骤换成偶数长度过滤,官方检查全部通过,"--- 生成答案
++++ 诊断副本
+@@ -1 +1 @@
+-    return sorted(list(set(lst)), key=lambda x: (len(x), x))
++    return sorted([w for w in lst if len(w) % 2 == 0], key=lambda x: (len(x), x))
+",humaneval/149.json
+HumanEval/150,x_or_y,AssertionError,失败,有对应解题步骤，具体实现或规则出错,有试除循环，但入口条件恒真，且整除/不整除时的输出也相反。,"assert candidate(15, 8, 5) == 5","assert candidate(15, 8, 5) == 5",5,5,,,未做局部修正验证,,humaneval/150.json
+HumanEval/153,Strongest_Extension,AssertionError,失败,有对应解题步骤，具体实现或规则出错,算出了强度，但最大值初始化、平局规则、最后添加类名前缀三处均有问题。,"assert candidate('Watashi', ['tEN', 'niNE', 'eIGHt8OKe']) == 'Watashi.eIGHt8OKe'","assert candidate('Watashi', ['tEN', 'niNE', 'eIGHt8OKe']) == 'Watashi.eIGHt8OKe'",0,9,,,未做局部修正验证,,humaneval/153.json
+HumanEval/154,cycpattern_check,NameError,通过,有对应解题步骤，具体实现或规则出错,尝试枚举循环移位，但步长 n 未定义，生成表达式只取后缀，不会把前缀接回。,"assert  candidate(""xyzw"",""xyw"") == False , ""test #0""","rotations = [b[i : ] for i in range(0, len(b), n)]",,,,,未做局部修正验证,,humaneval/154.json
+HumanEval/155,even_odd_count,AssertionError,通过,有对应解题步骤，具体实现或规则出错,偶数位数统计正确，返回的第二项重复了第一项，未给奇数位数。,"assert candidate(7) == (0, 1)","assert candidate(7) == (0, 1)",4,4,主体运算或实现,第二项由总位数减去偶数位数得到,官方检查全部通过,"--- 生成答案
++++ 诊断副本
+@@ -5,3 +5,3 @@
+         else:
+             count += 0
+-    return (count, count)
++    return (count, len(str(abs(num))) - count)
+",humaneval/155.json
+HumanEval/156,int_to_mini_roman,AssertionError,失败,主体行为明显换成另一种运算或输出对象,生成从字母 I 往后的连续字符再转小写，完全没有按罗马数字的位值和减法规则编码。,assert candidate(19) == 'xix',assert candidate(19) == 'xix',0,14,,,未做局部修正验证,,humaneval/156.json
+HumanEval/157,right_angle_triangle,UnboundLocalError,失败,有对应解题步骤，具体实现或规则出错,遮蔽了内置 sorted，且判断等式把两短边直接相加，漏掉各自平方。,"assert candidate(3, 4, 5) == True, ""This prints if this assert fails 1 (good for debugging!)""","sorted = sorted([a, b, c])",,,,,未做局部修正验证,,humaneval/157.json
+HumanEval/159,eat,AssertionError,失败,有对应解题步骤，具体实现或规则出错,有库存足够和不足的分支，但不足时仍按需求加总且不扣库存，并用元组代替列表。,"assert candidate(5, 6, 10) == [11, 4], ""Error""","assert candidate(5, 6, 10) == [11, 4], ""Error""",0,6,,,未做局部修正验证,,humaneval/159.json
+HumanEval/160,do_algebra,TypeError,失败,有对应解题步骤，具体实现或规则出错,想借 eval 计算表达式，但直接传入两个列表，未将数字和运算符交织成表达式。,"assert candidate(['**', '*', '+'], [2, 3, 4, 5]) == 37","return eval(operator, operand)",,,,,未做局部修正验证,,humaneval/160.json
+HumanEval/161,solve,AssertionError,失败,有对应解题步骤，具体实现或规则出错,交换字母大小写已实现，应按是否含字母触发反转，却按输出字符串是否为空判断。,"assert candidate(""1234"") == ""4321""","assert candidate(""1234"") == ""4321""",6,2,边界、输入输出或格式,用有无字母判断是否走反转分支,官方检查全部通过,"--- 生成答案
++++ 诊断副本
+@@ -5,5 +5,5 @@
+         else:
+             res += char
+-    if not res:
++    if not any(c.isalpha() for c in s):
+         res = s[::-1]
+     return res
+",humaneval/161.json
+HumanEval/162,string_to_md5,AssertionError,失败,有对应解题步骤，具体实现或规则出错,非空字符串的 MD5 计算正确，只遗漏空串返回 None 的分支。,assert candidate('') == None,assert candidate('') == None,3,1,边界、输入输出或格式,空串单独返回 None,官方检查全部通过,"--- 生成答案
++++ 诊断副本
+@@ -1,2 +1,4 @@
+     import hashlib
++    if not text:
++        return None
+     return hashlib.md5(text.encode()).hexdigest()
+",humaneval/162.json
+HumanEval/163,generate_integers,AssertionError,失败,有对应解题步骤，具体实现或规则出错,能枚举偶数，但把多位数也当作数字输出，且输入两端反序时未对调。,"assert candidate(2, 10) == [2, 4, 6, 8], ""Test 1""","assert candidate(2, 10) == [2, 4, 6, 8], ""Test 1""",0,4,,,未做局部修正验证,,humaneval/163.json

@@ -1,0 +1,317 @@
+{
+  "result_schema_version": 1,
+  "method": "SwaT+AM",
+  "experiment_stage": "stage1_unified_test_and_base_overhead",
+  "compression": "Attention Matching target_ratio=0.25 (medium)",
+  "pair": "M3",
+  "direction": "Qwen3-4B_to_Qwen3-0.6B",
+  "dataset": "hotpotqa",
+  "protocol": "P3",
+  "completed_rows": 5918,
+  "expected_rows": 5918,
+  "protocol_ineligible_rows_excluded": 0,
+  "processed_rows_this_run": 5918,
+  "quality_statistics": {
+    "exact_match": {
+      "count": 5918,
+      "mean": 0.22777965528894897,
+      "p50": 0.0,
+      "p95": 1.0,
+      "min": 0.0,
+      "max": 1.0,
+      "ci95_low": 0.2172729009733771,
+      "ci95_high": 0.2386395846267278,
+      "ci95_method": "wilson_95"
+    },
+    "f1": {
+      "count": 5918,
+      "mean": 0.3825174291068506,
+      "p50": 0.2857142857142857,
+      "p95": 1.0,
+      "min": 0.0,
+      "max": 1.0,
+      "ci95_low": 0.371946196116721,
+      "ci95_high": 0.39308866209698023,
+      "ci95_method": "normal_approximation_95"
+    }
+  },
+  "timing_statistics_ms": {
+    "prompt_assembly_cpu_ms": {
+      "count": 5918,
+      "mean": 14.82684836773584,
+      "p50": 14.330545905977488,
+      "p95": 21.05983835645019,
+      "min": 2.6403749361634254,
+      "max": 74.03130829334259
+    },
+    "upstream_sender_prefill_wall_ms": {
+      "count": 5918,
+      "mean": 517.6592548018219,
+      "p50": 488.54358424432576,
+      "p95": 860.2853376884012,
+      "min": 119.259774684906,
+      "max": 1566.2539899349213
+    },
+    "upstream_swat_conversion_query_transfer_am_wall_ms": {
+      "count": 5918,
+      "mean": 4608.653844170913,
+      "p50": 4466.428676852956,
+      "p95": 7860.250107967294,
+      "min": 1078.0208413489163,
+      "max": 17134.559101890773
+    },
+    "upstream_total_wall_ms": {
+      "count": 5918,
+      "mean": 5126.313098972734,
+      "p50": 4966.181944590062,
+      "p95": 8653.254582872614,
+      "min": 1197.2806160338223,
+      "max": 18700.813091825694
+    },
+    "downstream_suffix_prefill_wall_ms": {
+      "count": 5918,
+      "mean": 43.42884076442903,
+      "p50": 42.08458703942597,
+      "p95": 55.85499831940979,
+      "min": 31.759602017700672,
+      "max": 91.94388100877404
+    },
+    "downstream_decode_wall_ms": {
+      "count": 5918,
+      "mean": 246.83569546327203,
+      "p50": 192.41184438578784,
+      "p95": 486.34408724028617,
+      "min": 61.51105696335435,
+      "max": 4221.993312239647
+    },
+    "downstream_total_wall_ms": {
+      "count": 5918,
+      "mean": 291.7052514401169,
+      "p50": 236.14784143865108,
+      "p95": 532.9162849113343,
+      "min": 95.93463689088821,
+      "max": 4294.5202649571
+    },
+    "end_to_end_inference_wall_ms": {
+      "count": 5918,
+      "mean": 5434.301060810433,
+      "p50": 5270.546097541228,
+      "p95": 9025.157902552746,
+      "min": 1384.5505779609084,
+      "max": 19118.175926618278
+    },
+    "quality_scoring_wall_ms": {
+      "count": 5918,
+      "mean": 0.08717948945705635,
+      "p50": 0.08035684004426003,
+      "p95": 0.1350967912003398,
+      "min": 0.03422284498810768,
+      "max": 0.67115668207407
+    }
+  },
+  "communication_statistics_bytes": {
+    "source_original_kv_cache_bytes": {
+      "count": 5918,
+      "mean": 225880964.4555593,
+      "p50": 220594176.0,
+      "p95": 315725414.4,
+      "min": 29786112.0,
+      "max": 539688960.0
+    },
+    "transformed_receiver_kv_cache_bytes_before_am": {
+      "count": 5918,
+      "mean": 175685194.57654613,
+      "p50": 171573248.0,
+      "p95": 245564211.19999996,
+      "min": 23166976.0,
+      "max": 419758080.0
+    },
+    "am_compact_kv_bytes": {
+      "count": 5918,
+      "mean": 43921298.64413653,
+      "p50": 42893312.0,
+      "p95": 61391052.79999999,
+      "min": 5791744.0,
+      "max": 104939520.0
+    },
+    "am_auxiliary_bytes": {
+      "count": 5918,
+      "mean": 171567.57282865833,
+      "p50": 167552.0,
+      "p95": 239808.79999999996,
+      "min": 22624.0,
+      "max": 409920.0
+    },
+    "am_allocated_runtime_bytes": {
+      "count": 5918,
+      "mean": 44092866.21696519,
+      "p50": 43060864.0,
+      "p95": 61630861.59999999,
+      "min": 5814368.0,
+      "max": 105349440.0
+    },
+    "wire_metadata_json_utf8_bytes": {
+      "count": 5918,
+      "mean": 229.16458262926665,
+      "p50": 229.0,
+      "p95": 230.0,
+      "min": 228.0,
+      "max": 230.0
+    },
+    "logical_transmission_bytes": {
+      "count": 5918,
+      "mean": 44093095.38154782,
+      "p50": 43061093.0,
+      "p95": 61631091.59999999,
+      "min": 5814596.0,
+      "max": 105349670.0
+    }
+  },
+  "token_statistics": {
+    "sender_transferred_prefix_tokens": {
+      "count": 5918,
+      "mean": 1531.8533288273065,
+      "p50": 1496.0,
+      "p95": 2141.1499999999996,
+      "min": 202.0,
+      "max": 3660.0
+    },
+    "receiver_rendered_prefix_tokens": {
+      "count": 5918,
+      "mean": 1531.8533288273065,
+      "p50": 1496.0,
+      "p95": 2141.1499999999996,
+      "min": 202.0,
+      "max": 3660.0
+    },
+    "receiver_suffix_prompt_tokens": {
+      "count": 5918,
+      "mean": 112.16508955728287,
+      "p50": 111.0,
+      "p95": 126.0,
+      "min": 98.0,
+      "max": 164.0
+    },
+    "receiver_output_tokens": {
+      "count": 5918,
+      "mean": 4.536667793173369,
+      "p50": 3.0,
+      "p95": 10.0,
+      "min": 1.0,
+      "max": 64.0
+    },
+    "am_active_entries_total": {
+      "count": 5918,
+      "mean": 85783.78641432917,
+      "p50": 83776.0,
+      "p95": 119904.39999999998,
+      "min": 11312.0,
+      "max": 204960.0
+    },
+    "am_allocated_entries_total": {
+      "count": 5918,
+      "mean": 85783.78641432917,
+      "p50": 83776.0,
+      "p95": 119904.39999999998,
+      "min": 11312.0,
+      "max": 204960.0
+    },
+    "am_mean_active_positions_per_layer_head": {
+      "count": 5918,
+      "mean": 382.96333220682664,
+      "p50": 374.0,
+      "p95": 535.2874999999999,
+      "min": 50.5,
+      "max": 915.0
+    },
+    "am_retained_fraction": {
+      "count": 5918,
+      "mean": 0.25,
+      "p50": 0.25,
+      "p95": 0.25,
+      "min": 0.25,
+      "max": 0.25
+    }
+  },
+  "termination_counts": {
+    "eos": 5871,
+    "cutoff": 47
+  },
+  "module_parameters": {
+    "swat_renderer": 252764160,
+    "query_transfer": 117956608,
+    "deduplicated_trainable_total": 370720768,
+    "receiver_frozen_embedding_table_deployed_upstream": 155582464,
+    "receiver_embedding_excluded_from_trainable_total": true,
+    "renderer_weight_bytes_in_loaded_float32": 1011056640,
+    "query_transfer_weight_bytes_in_loaded_float32": 471826432,
+    "checkpoint_file_bytes_including_training_state": 3033320995
+  },
+  "weights": {
+    "renderer_checkpoint": "/mnt/hd2/lewis/SwaTReproduction/outputs/subproblem4_original_recipe/m3_qwen3_4b_to_qwen3_0.6b/stage2/exit-checkpoint-24000/renderer.pt",
+    "renderer_step": 24000,
+    "query_transfer_checkpoint": "/mnt/hd2/lewis/SwaTReproduction/outputs/subproblem4_original_recipe/am_query_transfer_original_recipe_v1/M3/exit-checkpoint-2000/query_transfer.pt",
+    "base_models_frozen": true
+  },
+  "communication_representation": {
+    "payload": "AM-compacted receiver-format K/V, one beta per active entry, plus JSON metadata",
+    "am_enabled": true,
+    "am_target_ratio": 0.25,
+    "am_budget_label": "medium",
+    "am_head_budget_mode": "uniform",
+    "am_head_budget_path": null,
+    "network_transport_time_included": false,
+    "byte_accounting": "active K/V vectors + active beta scalars + serialized metadata; padded runtime allocation reported separately"
+  },
+  "protocol_implementation": {
+    "P1": "shared input cache is taken over by SwaT; receiver does not duplicate full-input prefill",
+    "P2": "converted q+C_S prefix, followed by receiver-local q+C_R suffix",
+    "P3": "converted q+C prefix, followed by receiver-local q suffix",
+    "P4": "converted complete-task prefix, followed only by the generation prompt"
+  },
+  "prompt": {
+    "archive": "/home/lewis/DenseLatentCommunication/提示词模板.zip",
+    "zip_sha256": "830ea90cac0c4d415b0d883361cddce42cd8dfa3e11552a39bb9c9aac5d1ec17",
+    "schema": "t2t_prompt_assembly_v1",
+    "version": "t2t_generated_only_v1",
+    "policy": "receiver solver role and task template; thinking disabled"
+  },
+  "generation": {
+    "do_sample": false,
+    "temperature": 0.0,
+    "enable_thinking": false,
+    "max_new_tokens": 64
+  },
+  "measurement_environment": {
+    "hostname": "user-System-Product-Name",
+    "python": "3.10.20",
+    "torch": "2.12.0+cu130",
+    "transformers": "5.2.0",
+    "cuda_runtime": "13.0",
+    "gpu_index_physical": 1,
+    "gpu_uuid": "GPU-df73fd69-fe53-fbe1-54eb-d824ebe66761",
+    "gpu_name": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition",
+    "driver": "580.173.02",
+    "gpu_total_memory_mib": 97887,
+    "cuda_visible_devices": "GPU-df73fd69-fe53-fbe1-54eb-d824ebe66761",
+    "batch_size": 1,
+    "timing": "CUDA events for GPU stages; perf_counter for wall/CPU stages"
+  },
+  "model_deployments": {
+    "sender": {
+      "role": "upstream",
+      "path": "/mnt/hd2/lewis/SwaTReproduction/models/qwen/Qwen3-4B",
+      "parameter_count": 4022468096,
+      "weight_bytes_in_loaded_dtype": 8044936192,
+      "frozen": true
+    },
+    "receiver": {
+      "role": "downstream",
+      "path": "/mnt/hd2/lewis/SwaTReproduction/models/qwen/Qwen3-0.6B",
+      "parameter_count": 751632384,
+      "weight_bytes_in_loaded_dtype": 1503264768,
+      "frozen": true
+    }
+  },
+  "predictions": "/mnt/hd2/lewis/SwaTReproduction/outputs/subproblem4_original_recipe/evaluations/swat_am_medium_q10000_pro6000_v1/m3_qwen3_4b_to_qwen3_0.6b/hotpotqa/P3/predictions.jsonl"
+}

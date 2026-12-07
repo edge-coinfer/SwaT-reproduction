@@ -1,0 +1,12 @@
+{
+  "prediction": "The vertex of the parabola is (m, n). The equation of the parabola is $y = -3x^2 - 30x - 81$. To find the vertex, we can use the formula $x = -\\frac{b}{2a}$, where $a = -3$ and $b = -30$. \n\nCalculating $x$:\n$$\nx = -\\frac{-30}{2(-3)} = \\frac{30}{6} = 5\n$$\n\nNow, substitute $x = 5$ into the equation to find $y$:\n$$\ny = -3(5)^2 - 30(5) - 81 = -75 - 150 - 81 = -306\n$$\n\nThe vertex is (5, -306). Therefore, $n = -306$. \n\nFinal answer: 306",
+  "tokens": 203,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 306,
+  "correct": false,
+  "gold": -6,
+  "index": 81,
+  "id": "MATH/train/algebra/1501",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

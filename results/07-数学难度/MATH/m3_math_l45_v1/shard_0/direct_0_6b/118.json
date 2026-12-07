@@ -1,0 +1,11 @@
+{
+  "prediction": "To find the average percent score, we first sum all the percent scores and divide by the total number of students.\n\n1. Sum of percent scores:\n   $$\n   100 + 90 + 80 + 70 + 60 + 50 + 40 = 490\n   $$\n\n2. Total number of students:\n   $$\n   7 + 18 + 35 + 25 + 10 + 3 + 2 = 100\n   $$\n\n3. Average percent score:\n   $$\n   \\frac{490}{100} = 4.9\n   $$\n\nThe average percent score for these 100 students is **4.9**. \n\n#### 49",
+  "finish_reason": "eos",
+  "tokens": 168,
+  "extracted": 49,
+  "correct": false,
+  "gold": 77,
+  "index": 118,
+  "id": "MATH/train/prealgebra/68",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

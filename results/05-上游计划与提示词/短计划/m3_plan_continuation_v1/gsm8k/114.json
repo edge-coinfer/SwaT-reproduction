@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 114,
+  "record_id": "gsm8k:test:00114",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Jamal's phone can hold 1800 photographs.  \nThe maximum number of photographs that Brittany's phone can hold is 50 times more than the number of birds in Jamal's photograph of ducks at the zoo.  \nSo, the number of birds in Jamal's photograph of ducks at the zoo is 1800 / 50 = 36.  \nTherefore, the number of ducks that can be seen in Jamal's photograph of ducks at the zoo is 36.  \n\nAnswer: 36",
+        "finish_reason": "eos",
+        "tokens": 108,
+        "metrics": {
+          "parsed_prediction": "36",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Jamal's phone can hold 1800 photographs.  \nThe maximum number of photographs that Brittany's phone can hold is 50 times more than the number of birds in Jamal's photograph of ducks at the zoo.  \nSo, the number of birds in Jamal's photograph of ducks at the zoo is 1800 / 50 = 36.  \nTherefore, the number of ducks that can be seen in Jamal's photograph of ducks at the zoo is 36.  \n\nAnswer: 36",
+        "finish_reason": "eos",
+        "tokens": 108,
+        "metrics": {
+          "parsed_prediction": "36",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

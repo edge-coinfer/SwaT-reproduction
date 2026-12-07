@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 1205,
+  "record_id": "hotpotqa_bridge:validation:5ae7954b554299540e5a5620",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Piaggio",
+        "finish_reason": "eos",
+        "tokens": 2,
+        "metrics": {
+          "parsed_prediction": "piaggio",
+          "exact_match": 1.0,
+          "f1": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Piaggio",
+        "finish_reason": "eos",
+        "tokens": 2,
+        "metrics": {
+          "parsed_prediction": "piaggio",
+          "exact_match": 1.0,
+          "f1": 1.0
+        }
+      }
+    }
+  }
+}

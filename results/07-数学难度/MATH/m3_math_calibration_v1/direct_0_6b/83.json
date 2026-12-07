@@ -1,0 +1,11 @@
+{
+  "prediction": "The total hike for the first and third days was 26 miles. The second and third days averaged 13 miles per day, so the total for those two days is $ 13 \\times 2 = 26 $ miles. The last two days hiked a total of 30 miles. \n\nAdding these together:  \n- First two days: 22 miles  \n- Second and third days: 26 miles  \n- Last two days: 30 miles  \n\nTotal hike:  \n$ 22 + 26 + 30 = 78 $ miles.\n\nThe trail was 78 miles long.  \n\n#### 78",
+  "finish_reason": "eos",
+  "tokens": 139,
+  "extracted": 78,
+  "correct": false,
+  "gold": 52,
+  "index": 83,
+  "id": "MATH/train/algebra/190",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

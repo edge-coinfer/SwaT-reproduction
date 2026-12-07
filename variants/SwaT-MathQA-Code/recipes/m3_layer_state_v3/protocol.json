@@ -1,0 +1,27 @@
+{
+  "parent": {
+    "file": "/mnt/hd2/lewis/SwaT-MathQA-Code/outputs/m3_native_kv_distill_v1/selected/renderer.pt",
+    "step": 720,
+    "sha256": "46989909f9a096c44592a2172628fe97806e474c651a165d67e22f4801e5feac",
+    "matched_renderer_tensors": 122,
+    "tested_loader": "multiagent.model.cache_renderer.load_renderer_checkpoint"
+  },
+  "contracts": "58acb48ba9012c86ae331ca71c6d8fbba709bf8ab872dc683674281f2b5cff5c",
+  "upstream": "8131291dade4598f8204a593224b9cf56d845e28f3a3eba45be4fadd4725157e",
+  "teacher": "edb6e0ee57b8eb9dacc706ba10893be25e8b3bad2069181a2e4a8818b2e0dbd9",
+  "train": 346,
+  "valid": 48,
+  "ridge": 0.02,
+  "seed": 202612022,
+  "blends": [
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "runner_sha": "9a772eb36043a71f09b480600a801e5e86b1063258cf59a9f41f7cc9cc80d5c8",
+  "model_sha": "95c3c02b8c4b06984b9b9d8af05dadb764dfa52d7e34e121109a89d51557cf8d",
+  "criterion": "Highest held-out MBPP execution count, then lowest native greedy trajectory KL, then smallest blend",
+  "objective": "Fit one normalized receiver residual per layer from its aligned sender K/V, parent K/V, and token embedding. Apply frozen pointwise K and V projections to each common state. No receiver attention in this prefix conversion."
+}

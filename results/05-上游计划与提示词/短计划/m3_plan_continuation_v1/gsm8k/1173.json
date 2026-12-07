@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1173,
+  "record_id": "gsm8k:test:01173",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "100 / 20 = 5\n5 * 1 = 5\nAnswer: 5",
+        "finish_reason": "eos",
+        "tokens": 23,
+        "metrics": {
+          "parsed_prediction": "5",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. The original box has 100 dishwasher pods and costs $12.\n2. The special box has 20% more pods, so it has 100 + 20% of 100 = 120 pods.\n3. The cost of the special box is the same, $12.\n4. To find out how many dishwashing cycles you can run with the new box, divide the number of pods by the number of pods used per cycle.\n5. So, 120 / 1 = 120 cycles.\n\nAnswer: 120",
+        "finish_reason": "eos",
+        "tokens": 127,
+        "metrics": {
+          "parsed_prediction": "120",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

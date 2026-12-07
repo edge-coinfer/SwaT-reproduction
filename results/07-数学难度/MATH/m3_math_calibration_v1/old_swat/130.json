@@ -1,0 +1,12 @@
+{
+  "prediction": "We are given that 60% of the students selected soda, and 20% selected milk. If 72 students selected soda, then the number of students who selected milk is:\n\n$$\n72 \\times 20\\% = 72 \\times 0.2 = 14.4\n$$\n\nSince the number of students must be an integer, we round to the nearest whole number. However, the problem does not specify rounding, so we assume the exact value is 14.4. But since the answer must be an integer, we round to 14.\n\nFinal answer: 14",
+  "tokens": 132,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 14,
+  "correct": false,
+  "gold": 24,
+  "index": 130,
+  "id": "MATH/train/prealgebra/438",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

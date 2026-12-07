@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 139,
+  "record_id": "gsm8k:test:00139",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Let the number of blue gumballs be $ x $. According to the problem, there are 22 more than four times the number of pink gumballs as there are blue gumballs. So, the number of pink gumballs is $ 4x - 22 $. We are told that there are 12 blue gumballs, so $ x = 12 $. Substituting into the equation for pink gumballs, we get $ 4(12) - 22 = 48 - 22 = 26 $. Therefore, the number of pink gumballs is 26. The answer is 26.",
+        "finish_reason": "eos",
+        "tokens": 141,
+        "metrics": {
+          "parsed_prediction": "26",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "We are told that there are 12 blue gumballs. The problem states that there are 22 more than four times the number of pink gumballs as there are blue gumballs. Let's denote the number of pink gumballs as $ x $. \n\nWe are told that the number of pink gumballs is 22 more than four times the number of blue gumballs. So, we can write the equation:\n\n$$\nx = 4 \\times 12 + 22\n$$\n\n$$\nx = 48 + 22\n$$\n\n$$\nx = 70\n$$\n\nTherefore, the number of pink gumballs is 70. \n\nThe answer is 70.",
+        "finish_reason": "eos",
+        "tokens": 156,
+        "metrics": {
+          "parsed_prediction": "70",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

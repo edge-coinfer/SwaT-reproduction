@@ -1,0 +1,12 @@
+{
+  "prediction": "The polynomial $x^2-5x+t$ has only positive integer roots. Let the roots be $r_1$ and $r_2$, where $r_1 < r_2$. Then, by Vieta's formulas, we have:\n\n$$\nr_1 + r_2 = 5 \\quad \\text{and} \\quad r_1 r_2 = t\n$$\n\nSince $r_1$ and $r_2$ are positive integers, the possible pairs of roots are:\n\n- (1, 4): $t = 1 \\times 4 = 4$\n- (2, 3): $t = 2 \\times 3 = 6$\n\nThe average of all distinct possible values of $t$ is:\n\n$$\n\\frac{4 + 6}{2} = 5\n$$\n\nThus, the answer is 5.",
+  "tokens": 187,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 5,
+  "correct": true,
+  "gold": 5,
+  "index": 107,
+  "id": "MATH/train/algebra/373",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

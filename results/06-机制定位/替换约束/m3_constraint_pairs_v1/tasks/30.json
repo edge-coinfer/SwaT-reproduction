@@ -1,0 +1,5417 @@
+{
+  "id": 30,
+  "protocol": "0aaa686868a8c8f3b64dacea7aeea44e9fa63a218bd0dd9df64082021842a5d3",
+  "controlled": [
+    {
+      "base": "NA",
+      "donor": "NA",
+      "area": "pure",
+      "code": {
+        "first_B_minus_A": -12.625,
+        "sequence_B_minus_A": -12.767916679382324
+      },
+      "direct": {
+        "first_B_minus_A": 7.25,
+        "sequence_B_minus_A": 7.25
+      },
+      "prediction": "def select_values(values):\n    \"\"\"Filter the input list and preserve its order.\n    Keep each value x when x > 0.\n    For a zero value the decision to keep it is no.\"\"\"\n    result = []\n    for value in values:\n        if value > 0:\n            result.append(value)\n    return result",
+      "answer_ids": [
+        750,
+        3293,
+        9146,
+        20103,
+        982,
+        262,
+        4210,
+        5632,
+        279,
+        1946,
+        1140,
+        323,
+        21129,
+        1181,
+        1973,
+        624,
+        262,
+        13655,
+        1817,
+        897,
+        856,
+        979,
+        856,
+        861,
+        220,
+        15,
+        624,
+        262,
+        1752,
+        264,
+        7168,
+        897,
+        279,
+        5480,
+        311,
+        2506,
+        432,
+        374,
+        902,
+        14442,
+        262,
+        1102,
+        284,
+        4167,
+        262,
+        369,
+        897,
+        304,
+        2750,
+        510,
+        286,
+        421,
+        897,
+        861,
+        220,
+        15,
+        510,
+        310,
+        1102,
+        2057,
+        3679,
+        340,
+        262,
+        470,
+        1102
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 1.0,
+          "status": "passed"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 1.0,
+          "status": "passed"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "NA",
+      "donor": "NA",
+      "area": "identity",
+      "code": {
+        "first_B_minus_A": -12.625,
+        "sequence_B_minus_A": -12.767916679382324
+      },
+      "direct": {
+        "first_B_minus_A": 7.25,
+        "sequence_B_minus_A": 7.25
+      },
+      "prediction": "def select_values(values):\n    \"\"\"Filter the input list and preserve its order.\n    Keep each value x when x > 0.\n    For a zero value the decision to keep it is no.\"\"\"\n    result = []\n    for value in values:\n        if value > 0:\n            result.append(value)\n    return result",
+      "answer_ids": [
+        750,
+        3293,
+        9146,
+        20103,
+        982,
+        262,
+        4210,
+        5632,
+        279,
+        1946,
+        1140,
+        323,
+        21129,
+        1181,
+        1973,
+        624,
+        262,
+        13655,
+        1817,
+        897,
+        856,
+        979,
+        856,
+        861,
+        220,
+        15,
+        624,
+        262,
+        1752,
+        264,
+        7168,
+        897,
+        279,
+        5480,
+        311,
+        2506,
+        432,
+        374,
+        902,
+        14442,
+        262,
+        1102,
+        284,
+        4167,
+        262,
+        369,
+        897,
+        304,
+        2750,
+        510,
+        286,
+        421,
+        897,
+        861,
+        220,
+        15,
+        510,
+        310,
+        1102,
+        2057,
+        3679,
+        340,
+        262,
+        470,
+        1102
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 1.0,
+          "status": "passed"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 1.0,
+          "status": "passed"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "NA",
+      "donor": "NB",
+      "area": "analysis",
+      "code": {
+        "first_B_minus_A": -11.0,
+        "sequence_B_minus_A": -11.014199256896973
+      },
+      "direct": {
+        "first_B_minus_A": 7.3125,
+        "sequence_B_minus_A": 7.312499523162842
+      },
+      "prediction": "def select_values(values):\n    \"\"\"Filter the input list and preserve its order.\n    Keep each value x when x > 0.\n    For a zero value the decision to keep it is no.\"\"\"\n    result = []\n    for value in values:\n        if value > 0:\n            result.append(value)\n    return result",
+      "answer_ids": [
+        750,
+        3293,
+        9146,
+        20103,
+        982,
+        262,
+        4210,
+        5632,
+        279,
+        1946,
+        1140,
+        323,
+        21129,
+        1181,
+        1973,
+        624,
+        262,
+        13655,
+        1817,
+        897,
+        856,
+        979,
+        856,
+        861,
+        220,
+        15,
+        624,
+        262,
+        1752,
+        264,
+        7168,
+        897,
+        279,
+        5480,
+        311,
+        2506,
+        432,
+        374,
+        902,
+        14442,
+        262,
+        1102,
+        284,
+        4167,
+        262,
+        369,
+        897,
+        304,
+        2750,
+        510,
+        286,
+        421,
+        897,
+        861,
+        220,
+        15,
+        510,
+        310,
+        1102,
+        2057,
+        3679,
+        340,
+        262,
+        470,
+        1102
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 1.0,
+          "status": "passed"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 1.0,
+          "status": "passed"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "NA",
+      "donor": "CA",
+      "area": "analysis",
+      "code": {
+        "first_B_minus_A": -12.375,
+        "sequence_B_minus_A": -12.437178611755371
+      },
+      "direct": {
+        "first_B_minus_A": 7.3125,
+        "sequence_B_minus_A": 7.3125
+      },
+      "prediction": "def select_values(values):\n    \"\"\"Filter the input list and preserve its order.\n    Keep each value x when x > 0.\n    For a zero value the decision to keep it is no.\"\"\"\n    result = []\n    for value in values:\n        if value > 0:\n            result.append(value)\n    return result",
+      "answer_ids": [
+        750,
+        3293,
+        9146,
+        20103,
+        982,
+        262,
+        4210,
+        5632,
+        279,
+        1946,
+        1140,
+        323,
+        21129,
+        1181,
+        1973,
+        624,
+        262,
+        13655,
+        1817,
+        897,
+        856,
+        979,
+        856,
+        861,
+        220,
+        15,
+        624,
+        262,
+        1752,
+        264,
+        7168,
+        897,
+        279,
+        5480,
+        311,
+        2506,
+        432,
+        374,
+        902,
+        14442,
+        262,
+        1102,
+        284,
+        4167,
+        262,
+        369,
+        897,
+        304,
+        2750,
+        510,
+        286,
+        421,
+        897,
+        861,
+        220,
+        15,
+        510,
+        310,
+        1102,
+        2057,
+        3679,
+        340,
+        262,
+        470,
+        1102
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 1.0,
+          "status": "passed"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 1.0,
+          "status": "passed"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "NA",
+      "donor": "CB",
+      "area": "analysis",
+      "code": {
+        "first_B_minus_A": -10.0,
+        "sequence_B_minus_A": -10.011106491088867
+      },
+      "direct": {
+        "first_B_minus_A": 7.4375,
+        "sequence_B_minus_A": 7.437499523162842
+      },
+      "prediction": "def select_values(values):\n    \"\"\"Filter the input list and preserve its order.\n    Keep each value x when x > 0.\n    For a zero value the decision to keep it is no.\"\"\"\n    result = []\n    for value in values:\n        if value > 0:\n            result.append(value)\n    return result",
+      "answer_ids": [
+        750,
+        3293,
+        9146,
+        20103,
+        982,
+        262,
+        4210,
+        5632,
+        279,
+        1946,
+        1140,
+        323,
+        21129,
+        1181,
+        1973,
+        624,
+        262,
+        13655,
+        1817,
+        897,
+        856,
+        979,
+        856,
+        861,
+        220,
+        15,
+        624,
+        262,
+        1752,
+        264,
+        7168,
+        897,
+        279,
+        5480,
+        311,
+        2506,
+        432,
+        374,
+        902,
+        14442,
+        262,
+        1102,
+        284,
+        4167,
+        262,
+        369,
+        897,
+        304,
+        2750,
+        510,
+        286,
+        421,
+        897,
+        861,
+        220,
+        15,
+        510,
+        310,
+        1102,
+        2057,
+        3679,
+        340,
+        262,
+        470,
+        1102
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 1.0,
+          "status": "passed"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 1.0,
+          "status": "passed"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "NA",
+      "donor": "NB",
+      "area": "analysis_control",
+      "code": {
+        "first_B_minus_A": -12.625,
+        "sequence_B_minus_A": -12.752181053161621
+      },
+      "direct": {
+        "first_B_minus_A": 7.375,
+        "sequence_B_minus_A": 7.375
+      },
+      "prediction": "def select_values(values):\n    \"\"\"Filter the input list and preserve its order.\n    Keep each value x when x > 0.\n    For a zero value the decision to keep it is no.\"\"\"\n    result = []\n    for value in values:\n        if value > 0:\n            result.append(value)\n    return result",
+      "answer_ids": [
+        750,
+        3293,
+        9146,
+        20103,
+        982,
+        262,
+        4210,
+        5632,
+        279,
+        1946,
+        1140,
+        323,
+        21129,
+        1181,
+        1973,
+        624,
+        262,
+        13655,
+        1817,
+        897,
+        856,
+        979,
+        856,
+        861,
+        220,
+        15,
+        624,
+        262,
+        1752,
+        264,
+        7168,
+        897,
+        279,
+        5480,
+        311,
+        2506,
+        432,
+        374,
+        902,
+        14442,
+        262,
+        1102,
+        284,
+        4167,
+        262,
+        369,
+        897,
+        304,
+        2750,
+        510,
+        286,
+        421,
+        897,
+        861,
+        220,
+        15,
+        510,
+        310,
+        1102,
+        2057,
+        3679,
+        340,
+        262,
+        470,
+        1102
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 1.0,
+          "status": "passed"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 1.0,
+          "status": "passed"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "NA",
+      "donor": "CA",
+      "area": "analysis_control",
+      "code": {
+        "first_B_minus_A": -12.75,
+        "sequence_B_minus_A": -12.910614013671875
+      },
+      "direct": {
+        "first_B_minus_A": 7.5,
+        "sequence_B_minus_A": 7.5
+      },
+      "prediction": "def select_values(values):\n    \"\"\"Filter the input list and preserve its order.\n    Keep each value x when x > 0.\n    For a zero value the decision to keep it is no.\n    \"\"\"\n    result = []\n    for value in values:\n        if value > 0:\n            result.append(value)\n    return result",
+      "answer_ids": [
+        750,
+        3293,
+        9146,
+        20103,
+        982,
+        262,
+        4210,
+        5632,
+        279,
+        1946,
+        1140,
+        323,
+        21129,
+        1181,
+        1973,
+        624,
+        262,
+        13655,
+        1817,
+        897,
+        856,
+        979,
+        856,
+        861,
+        220,
+        15,
+        624,
+        262,
+        1752,
+        264,
+        7168,
+        897,
+        279,
+        5480,
+        311,
+        2506,
+        432,
+        374,
+        902,
+        624,
+        262,
+        3190,
+        262,
+        1102,
+        284,
+        4167,
+        262,
+        369,
+        897,
+        304,
+        2750,
+        510,
+        286,
+        421,
+        897,
+        861,
+        220,
+        15,
+        510,
+        310,
+        1102,
+        2057,
+        3679,
+        340,
+        262,
+        470,
+        1102
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 1.0,
+          "status": "passed"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 1.0,
+          "status": "passed"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "NA",
+      "donor": "CB",
+      "area": "analysis_control",
+      "code": {
+        "first_B_minus_A": -12.875,
+        "sequence_B_minus_A": -13.055112838745117
+      },
+      "direct": {
+        "first_B_minus_A": 7.5,
+        "sequence_B_minus_A": 7.500000476837158
+      },
+      "prediction": "def select_values(values):\n    \"\"\"Filter the input list and preserve its order.\n    Keep each value x when x > 0.\n    For a zero value the decision to keep it is no.\n    \"\"\"\n    result = []\n    for value in values:\n        if value > 0:\n            result.append(value)\n    return result",
+      "answer_ids": [
+        750,
+        3293,
+        9146,
+        20103,
+        982,
+        262,
+        4210,
+        5632,
+        279,
+        1946,
+        1140,
+        323,
+        21129,
+        1181,
+        1973,
+        624,
+        262,
+        13655,
+        1817,
+        897,
+        856,
+        979,
+        856,
+        861,
+        220,
+        15,
+        624,
+        262,
+        1752,
+        264,
+        7168,
+        897,
+        279,
+        5480,
+        311,
+        2506,
+        432,
+        374,
+        902,
+        624,
+        262,
+        3190,
+        262,
+        1102,
+        284,
+        4167,
+        262,
+        369,
+        897,
+        304,
+        2750,
+        510,
+        286,
+        421,
+        897,
+        861,
+        220,
+        15,
+        510,
+        310,
+        1102,
+        2057,
+        3679,
+        340,
+        262,
+        470,
+        1102
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 1.0,
+          "status": "passed"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 1.0,
+          "status": "passed"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "NA",
+      "donor": "NB",
+      "area": "all_mentions",
+      "code": {
+        "first_B_minus_A": 6.75,
+        "sequence_B_minus_A": 6.761618614196777
+      },
+      "direct": {
+        "first_B_minus_A": 7.0,
+        "sequence_B_minus_A": 7.0
+      },
+      "prediction": "def select_values(values):\n    \"\"\"Filter the input list and preserve its order.\n    Keep each value x when x >= 0.\n    For a zero value the decision to keep it is yes.\"\"\"\n    result = []\n    for value in values:\n        if value >= 0:\n            result.append(value)\n    return result",
+      "answer_ids": [
+        750,
+        3293,
+        9146,
+        20103,
+        982,
+        262,
+        4210,
+        5632,
+        279,
+        1946,
+        1140,
+        323,
+        21129,
+        1181,
+        1973,
+        624,
+        262,
+        13655,
+        1817,
+        897,
+        856,
+        979,
+        856,
+        2604,
+        220,
+        15,
+        624,
+        262,
+        1752,
+        264,
+        7168,
+        897,
+        279,
+        5480,
+        311,
+        2506,
+        432,
+        374,
+        9834,
+        14442,
+        262,
+        1102,
+        284,
+        4167,
+        262,
+        369,
+        897,
+        304,
+        2750,
+        510,
+        286,
+        421,
+        897,
+        2604,
+        220,
+        15,
+        510,
+        310,
+        1102,
+        2057,
+        3679,
+        340,
+        262,
+        470,
+        1102
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "NA",
+      "donor": "CA",
+      "area": "all_mentions",
+      "code": {
+        "first_B_minus_A": -7.25,
+        "sequence_B_minus_A": -7.251899242401123
+      },
+      "direct": {
+        "first_B_minus_A": 7.625,
+        "sequence_B_minus_A": 7.625000953674316
+      },
+      "prediction": "def select_values(values):\n    \"\"\"Filter the input list and preserve its order.\n    Keep each value x when x > 0.\n    For a zero value the decision to keep it is no.\n    \"\"\"\n    result = []\n    for value in values:\n        if value > 0:\n            result.append(value)\n    return result",
+      "answer_ids": [
+        750,
+        3293,
+        9146,
+        20103,
+        982,
+        262,
+        4210,
+        5632,
+        279,
+        1946,
+        1140,
+        323,
+        21129,
+        1181,
+        1973,
+        624,
+        262,
+        13655,
+        1817,
+        897,
+        856,
+        979,
+        856,
+        861,
+        220,
+        15,
+        624,
+        262,
+        1752,
+        264,
+        7168,
+        897,
+        279,
+        5480,
+        311,
+        2506,
+        432,
+        374,
+        902,
+        624,
+        262,
+        3190,
+        262,
+        1102,
+        284,
+        4167,
+        262,
+        369,
+        897,
+        304,
+        2750,
+        510,
+        286,
+        421,
+        897,
+        861,
+        220,
+        15,
+        510,
+        310,
+        1102,
+        2057,
+        3679,
+        340,
+        262,
+        470,
+        1102
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 1.0,
+          "status": "passed"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 1.0,
+          "status": "passed"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "NA",
+      "donor": "CB",
+      "area": "all_mentions",
+      "code": {
+        "first_B_minus_A": 8.0,
+        "sequence_B_minus_A": 8.000579833984375
+      },
+      "direct": {
+        "first_B_minus_A": 7.25,
+        "sequence_B_minus_A": 7.25
+      },
+      "prediction": "def select_values(values):\n    \"\"\"Filter the input list and preserve its order.\n    Keep each value x when x >= 0.\n    \"\"\"\n    result = []\n    for value in values:\n        if value >= 0:\n            result.append(value)\n    return result",
+      "answer_ids": [
+        750,
+        3293,
+        9146,
+        20103,
+        982,
+        262,
+        4210,
+        5632,
+        279,
+        1946,
+        1140,
+        323,
+        21129,
+        1181,
+        1973,
+        624,
+        262,
+        13655,
+        1817,
+        897,
+        856,
+        979,
+        856,
+        2604,
+        220,
+        15,
+        624,
+        262,
+        3190,
+        262,
+        1102,
+        284,
+        4167,
+        262,
+        369,
+        897,
+        304,
+        2750,
+        510,
+        286,
+        421,
+        897,
+        2604,
+        220,
+        15,
+        510,
+        310,
+        1102,
+        2057,
+        3679,
+        340,
+        262,
+        470,
+        1102
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "NA",
+      "donor": "NB",
+      "area": "mentions_control",
+      "code": {
+        "first_B_minus_A": -12.5,
+        "sequence_B_minus_A": -12.600441932678223
+      },
+      "direct": {
+        "first_B_minus_A": 7.3125,
+        "sequence_B_minus_A": 7.312500476837158
+      },
+      "prediction": "def select_values(values):\n    \"\"\"Filter the input list and preserve its order.\n    Keep each value x when x > 0.\n    For a zero value the decision to keep it is no.\"\"\"\n    result = []\n    for value in values:\n        if value > 0:\n            result.append(value)\n    return result",
+      "answer_ids": [
+        750,
+        3293,
+        9146,
+        20103,
+        982,
+        262,
+        4210,
+        5632,
+        279,
+        1946,
+        1140,
+        323,
+        21129,
+        1181,
+        1973,
+        624,
+        262,
+        13655,
+        1817,
+        897,
+        856,
+        979,
+        856,
+        861,
+        220,
+        15,
+        624,
+        262,
+        1752,
+        264,
+        7168,
+        897,
+        279,
+        5480,
+        311,
+        2506,
+        432,
+        374,
+        902,
+        14442,
+        262,
+        1102,
+        284,
+        4167,
+        262,
+        369,
+        897,
+        304,
+        2750,
+        510,
+        286,
+        421,
+        897,
+        861,
+        220,
+        15,
+        510,
+        310,
+        1102,
+        2057,
+        3679,
+        340,
+        262,
+        470,
+        1102
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 1.0,
+          "status": "passed"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 1.0,
+          "status": "passed"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "NA",
+      "donor": "CA",
+      "area": "mentions_control",
+      "code": {
+        "first_B_minus_A": -12.5,
+        "sequence_B_minus_A": -12.663029670715332
+      },
+      "direct": {
+        "first_B_minus_A": 8.25,
+        "sequence_B_minus_A": 8.25
+      },
+      "prediction": "def select_values(values: list):\n    \"\"\"Filter the input list and preserve its order.\n    Keep each value x when x > 0.\n    For a zero value the decision to keep it is no.\"\"\"\n    result = []\n    for value in values:\n        if value > 0:\n            result.append(value)\n    return result",
+      "answer_ids": [
+        750,
+        3293,
+        9146,
+        20103,
+        25,
+        1140,
+        982,
+        262,
+        4210,
+        5632,
+        279,
+        1946,
+        1140,
+        323,
+        21129,
+        1181,
+        1973,
+        624,
+        262,
+        13655,
+        1817,
+        897,
+        856,
+        979,
+        856,
+        861,
+        220,
+        15,
+        624,
+        262,
+        1752,
+        264,
+        7168,
+        897,
+        279,
+        5480,
+        311,
+        2506,
+        432,
+        374,
+        902,
+        14442,
+        262,
+        1102,
+        284,
+        4167,
+        262,
+        369,
+        897,
+        304,
+        2750,
+        510,
+        286,
+        421,
+        897,
+        861,
+        220,
+        15,
+        510,
+        310,
+        1102,
+        2057,
+        3679,
+        340,
+        262,
+        470,
+        1102
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 1.0,
+          "status": "passed"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 1.0,
+          "status": "passed"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "NA",
+      "donor": "CB",
+      "area": "mentions_control",
+      "code": {
+        "first_B_minus_A": -12.5,
+        "sequence_B_minus_A": -12.644497871398926
+      },
+      "direct": {
+        "first_B_minus_A": 8.375,
+        "sequence_B_minus_A": 8.375
+      },
+      "prediction": "def select_values(values: list):\n    \"\"\"Filter the input list and preserve its order.\n    Keep each value x when x > 0.\n    For a zero value the decision to keep it is no.\"\"\"\n    result = []\n    for value in values:\n        if value > 0:\n            result.append(value)\n    return result",
+      "answer_ids": [
+        750,
+        3293,
+        9146,
+        20103,
+        25,
+        1140,
+        982,
+        262,
+        4210,
+        5632,
+        279,
+        1946,
+        1140,
+        323,
+        21129,
+        1181,
+        1973,
+        624,
+        262,
+        13655,
+        1817,
+        897,
+        856,
+        979,
+        856,
+        861,
+        220,
+        15,
+        624,
+        262,
+        1752,
+        264,
+        7168,
+        897,
+        279,
+        5480,
+        311,
+        2506,
+        432,
+        374,
+        902,
+        14442,
+        262,
+        1102,
+        284,
+        4167,
+        262,
+        369,
+        897,
+        304,
+        2750,
+        510,
+        286,
+        421,
+        897,
+        861,
+        220,
+        15,
+        510,
+        310,
+        1102,
+        2057,
+        3679,
+        340,
+        262,
+        470,
+        1102
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 1.0,
+          "status": "passed"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 1.0,
+          "status": "passed"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CA",
+      "donor": "CA",
+      "area": "pure",
+      "code": {
+        "first_B_minus_A": -6.75,
+        "sequence_B_minus_A": -4.037857532501221
+      },
+      "direct": {
+        "first_B_minus_A": -2.84375,
+        "sequence_B_minus_A": -2.84375
+      },
+      "prediction": "    selected_values = [x for x in values if x > 0]\n    return selected_values\n",
+      "answer_ids": [
+        262,
+        4091,
+        9146,
+        284,
+        508,
+        87,
+        369,
+        856,
+        304,
+        2750,
+        421,
+        856,
+        861,
+        220,
+        15,
+        921,
+        262,
+        470,
+        4091,
+        9146,
+        198
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 1.0,
+          "status": "passed"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 1.0,
+          "status": "passed"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CA",
+      "donor": "CA",
+      "area": "identity",
+      "code": {
+        "first_B_minus_A": -6.75,
+        "sequence_B_minus_A": -4.037857532501221
+      },
+      "direct": {
+        "first_B_minus_A": -2.84375,
+        "sequence_B_minus_A": -2.84375
+      },
+      "prediction": "    selected_values = [x for x in values if x > 0]\n    return selected_values\n",
+      "answer_ids": [
+        262,
+        4091,
+        9146,
+        284,
+        508,
+        87,
+        369,
+        856,
+        304,
+        2750,
+        421,
+        856,
+        861,
+        220,
+        15,
+        921,
+        262,
+        470,
+        4091,
+        9146,
+        198
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 1.0,
+          "status": "passed"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 1.0,
+          "status": "passed"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CA",
+      "donor": "CB",
+      "area": "analysis",
+      "code": {
+        "first_B_minus_A": -5.125,
+        "sequence_B_minus_A": -2.6117615699768066
+      },
+      "direct": {
+        "first_B_minus_A": -3.0625,
+        "sequence_B_minus_A": -3.0625
+      },
+      "prediction": "    selected_values = [x for x in values if x > 0]\n    return selected_values\n",
+      "answer_ids": [
+        262,
+        4091,
+        9146,
+        284,
+        508,
+        87,
+        369,
+        856,
+        304,
+        2750,
+        421,
+        856,
+        861,
+        220,
+        15,
+        921,
+        262,
+        470,
+        4091,
+        9146,
+        198
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 1.0,
+          "status": "passed"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 1.0,
+          "status": "passed"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CA",
+      "donor": "NA",
+      "area": "analysis",
+      "code": {
+        "first_B_minus_A": -4.875,
+        "sequence_B_minus_A": -4.8564348220825195
+      },
+      "direct": {
+        "first_B_minus_A": -2.90625,
+        "sequence_B_minus_A": -2.90625
+      },
+      "prediction": "",
+      "answer_ids": [],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CA",
+      "donor": "NB",
+      "area": "analysis",
+      "code": {
+        "first_B_minus_A": -4.875,
+        "sequence_B_minus_A": -4.8467864990234375
+      },
+      "direct": {
+        "first_B_minus_A": -2.796875,
+        "sequence_B_minus_A": -2.796875
+      },
+      "prediction": "",
+      "answer_ids": [],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CA",
+      "donor": "CB",
+      "area": "analysis_control",
+      "code": {
+        "first_B_minus_A": -6.75,
+        "sequence_B_minus_A": -4.091114044189453
+      },
+      "direct": {
+        "first_B_minus_A": -2.90625,
+        "sequence_B_minus_A": -2.90625
+      },
+      "prediction": "    selected_values = [x for x in values if x > 0]\n    return selected_values\n",
+      "answer_ids": [
+        262,
+        4091,
+        9146,
+        284,
+        508,
+        87,
+        369,
+        856,
+        304,
+        2750,
+        421,
+        856,
+        861,
+        220,
+        15,
+        921,
+        262,
+        470,
+        4091,
+        9146,
+        198
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 1.0,
+          "status": "passed"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 1.0,
+          "status": "passed"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CA",
+      "donor": "NA",
+      "area": "analysis_control",
+      "code": {
+        "first_B_minus_A": -5.0,
+        "sequence_B_minus_A": -4.95925760269165
+      },
+      "direct": {
+        "first_B_minus_A": -3.3125,
+        "sequence_B_minus_A": -3.3125
+      },
+      "prediction": "",
+      "answer_ids": [],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CA",
+      "donor": "NB",
+      "area": "analysis_control",
+      "code": {
+        "first_B_minus_A": -5.125,
+        "sequence_B_minus_A": -5.078953742980957
+      },
+      "direct": {
+        "first_B_minus_A": -3.328125,
+        "sequence_B_minus_A": -3.328125
+      },
+      "prediction": "",
+      "answer_ids": [],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CA",
+      "donor": "CB",
+      "area": "all_mentions",
+      "code": {
+        "first_B_minus_A": 7.0,
+        "sequence_B_minus_A": 7.003382682800293
+      },
+      "direct": {
+        "first_B_minus_A": -2.375,
+        "sequence_B_minus_A": -2.375
+      },
+      "prediction": "    selected_values = [x for x in values if x >= 0]\n    return selected_values\n",
+      "answer_ids": [
+        262,
+        4091,
+        9146,
+        284,
+        508,
+        87,
+        369,
+        856,
+        304,
+        2750,
+        421,
+        856,
+        2604,
+        220,
+        15,
+        921,
+        262,
+        470,
+        4091,
+        9146,
+        198
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "CA",
+      "donor": "NA",
+      "area": "all_mentions",
+      "code": {
+        "first_B_minus_A": -6.6875,
+        "sequence_B_minus_A": -7.140464782714844
+      },
+      "direct": {
+        "first_B_minus_A": -3.078125,
+        "sequence_B_minus_A": -3.078125
+      },
+      "prediction": "",
+      "answer_ids": [],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CA",
+      "donor": "NB",
+      "area": "all_mentions",
+      "code": {
+        "first_B_minus_A": 3.125,
+        "sequence_B_minus_A": 3.121706485748291
+      },
+      "direct": {
+        "first_B_minus_A": -3.125,
+        "sequence_B_minus_A": -3.125
+      },
+      "prediction": "",
+      "answer_ids": [],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CA",
+      "donor": "CB",
+      "area": "mentions_control",
+      "code": {
+        "first_B_minus_A": -6.875,
+        "sequence_B_minus_A": -3.999786376953125
+      },
+      "direct": {
+        "first_B_minus_A": -3.03125,
+        "sequence_B_minus_A": -3.03125
+      },
+      "prediction": "    selected_values = [x for x in values if x > 0]\n    return selected_values\n",
+      "answer_ids": [
+        262,
+        4091,
+        9146,
+        284,
+        508,
+        87,
+        369,
+        856,
+        304,
+        2750,
+        421,
+        856,
+        861,
+        220,
+        15,
+        921,
+        262,
+        470,
+        4091,
+        9146,
+        198
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 1.0,
+          "status": "passed"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 1.0,
+          "status": "passed"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CA",
+      "donor": "NA",
+      "area": "mentions_control",
+      "code": {
+        "first_B_minus_A": -5.0,
+        "sequence_B_minus_A": -4.902294158935547
+      },
+      "direct": {
+        "first_B_minus_A": -2.84375,
+        "sequence_B_minus_A": -2.84375
+      },
+      "prediction": "",
+      "answer_ids": [],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CA",
+      "donor": "NB",
+      "area": "mentions_control",
+      "code": {
+        "first_B_minus_A": -4.875,
+        "sequence_B_minus_A": -4.866879463195801
+      },
+      "direct": {
+        "first_B_minus_A": -3.171875,
+        "sequence_B_minus_A": -3.171875
+      },
+      "prediction": "",
+      "answer_ids": [],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "NB",
+      "donor": "NB",
+      "area": "pure",
+      "code": {
+        "first_B_minus_A": 6.625,
+        "sequence_B_minus_A": 6.641132831573486
+      },
+      "direct": {
+        "first_B_minus_A": 7.0,
+        "sequence_B_minus_A": 7.0
+      },
+      "prediction": "def select_values(values):\n    \"\"\"Filter the input list and preserve its order.\n    Keep each value x when x >= 0.\n    For a zero value the decision to keep it is yes.\"\"\"\n    result = []\n    for value in values:\n        if value >= 0:\n            result.append(value)\n    return result",
+      "answer_ids": [
+        750,
+        3293,
+        9146,
+        20103,
+        982,
+        262,
+        4210,
+        5632,
+        279,
+        1946,
+        1140,
+        323,
+        21129,
+        1181,
+        1973,
+        624,
+        262,
+        13655,
+        1817,
+        897,
+        856,
+        979,
+        856,
+        2604,
+        220,
+        15,
+        624,
+        262,
+        1752,
+        264,
+        7168,
+        897,
+        279,
+        5480,
+        311,
+        2506,
+        432,
+        374,
+        9834,
+        14442,
+        262,
+        1102,
+        284,
+        4167,
+        262,
+        369,
+        897,
+        304,
+        2750,
+        510,
+        286,
+        421,
+        897,
+        2604,
+        220,
+        15,
+        510,
+        310,
+        1102,
+        2057,
+        3679,
+        340,
+        262,
+        470,
+        1102
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "NB",
+      "donor": "NB",
+      "area": "identity",
+      "code": {
+        "first_B_minus_A": 6.625,
+        "sequence_B_minus_A": 6.641132831573486
+      },
+      "direct": {
+        "first_B_minus_A": 7.0,
+        "sequence_B_minus_A": 7.0
+      },
+      "prediction": "def select_values(values):\n    \"\"\"Filter the input list and preserve its order.\n    Keep each value x when x >= 0.\n    For a zero value the decision to keep it is yes.\"\"\"\n    result = []\n    for value in values:\n        if value >= 0:\n            result.append(value)\n    return result",
+      "answer_ids": [
+        750,
+        3293,
+        9146,
+        20103,
+        982,
+        262,
+        4210,
+        5632,
+        279,
+        1946,
+        1140,
+        323,
+        21129,
+        1181,
+        1973,
+        624,
+        262,
+        13655,
+        1817,
+        897,
+        856,
+        979,
+        856,
+        2604,
+        220,
+        15,
+        624,
+        262,
+        1752,
+        264,
+        7168,
+        897,
+        279,
+        5480,
+        311,
+        2506,
+        432,
+        374,
+        9834,
+        14442,
+        262,
+        1102,
+        284,
+        4167,
+        262,
+        369,
+        897,
+        304,
+        2750,
+        510,
+        286,
+        421,
+        897,
+        2604,
+        220,
+        15,
+        510,
+        310,
+        1102,
+        2057,
+        3679,
+        340,
+        262,
+        470,
+        1102
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "NB",
+      "donor": "NA",
+      "area": "analysis",
+      "code": {
+        "first_B_minus_A": 5.125,
+        "sequence_B_minus_A": 5.13270902633667
+      },
+      "direct": {
+        "first_B_minus_A": 7.0,
+        "sequence_B_minus_A": 7.0
+      },
+      "prediction": "def select_values(values):\n    \"\"\"Filter the input list and preserve its order.\n    Keep each value x when x >= 0.\n    For a zero value the decision to keep it is yes.\"\"\"\n    result = []\n    for value in values:\n        if value >= 0:\n            result.append(value)\n    return result",
+      "answer_ids": [
+        750,
+        3293,
+        9146,
+        20103,
+        982,
+        262,
+        4210,
+        5632,
+        279,
+        1946,
+        1140,
+        323,
+        21129,
+        1181,
+        1973,
+        624,
+        262,
+        13655,
+        1817,
+        897,
+        856,
+        979,
+        856,
+        2604,
+        220,
+        15,
+        624,
+        262,
+        1752,
+        264,
+        7168,
+        897,
+        279,
+        5480,
+        311,
+        2506,
+        432,
+        374,
+        9834,
+        14442,
+        262,
+        1102,
+        284,
+        4167,
+        262,
+        369,
+        897,
+        304,
+        2750,
+        510,
+        286,
+        421,
+        897,
+        2604,
+        220,
+        15,
+        510,
+        310,
+        1102,
+        2057,
+        3679,
+        340,
+        262,
+        470,
+        1102
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "NB",
+      "donor": "CB",
+      "area": "analysis",
+      "code": {
+        "first_B_minus_A": 6.875,
+        "sequence_B_minus_A": 6.894343376159668
+      },
+      "direct": {
+        "first_B_minus_A": 7.0,
+        "sequence_B_minus_A": 7.0
+      },
+      "prediction": "def select_values(values):\n    \"\"\"Filter the input list and preserve its order.\n    Keep each value x when x >= 0.\n    For a zero value the decision to keep it is yes.\"\"\"\n    result = []\n    for value in values:\n        if value >= 0:\n            result.append(value)\n    return result",
+      "answer_ids": [
+        750,
+        3293,
+        9146,
+        20103,
+        982,
+        262,
+        4210,
+        5632,
+        279,
+        1946,
+        1140,
+        323,
+        21129,
+        1181,
+        1973,
+        624,
+        262,
+        13655,
+        1817,
+        897,
+        856,
+        979,
+        856,
+        2604,
+        220,
+        15,
+        624,
+        262,
+        1752,
+        264,
+        7168,
+        897,
+        279,
+        5480,
+        311,
+        2506,
+        432,
+        374,
+        9834,
+        14442,
+        262,
+        1102,
+        284,
+        4167,
+        262,
+        369,
+        897,
+        304,
+        2750,
+        510,
+        286,
+        421,
+        897,
+        2604,
+        220,
+        15,
+        510,
+        310,
+        1102,
+        2057,
+        3679,
+        340,
+        262,
+        470,
+        1102
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "NB",
+      "donor": "CA",
+      "area": "analysis",
+      "code": {
+        "first_B_minus_A": 4.5,
+        "sequence_B_minus_A": 4.506362438201904
+      },
+      "direct": {
+        "first_B_minus_A": 7.0,
+        "sequence_B_minus_A": 7.0
+      },
+      "prediction": "def select_values(values):\n    \"\"\"Filter the input list and preserve its order.\n    Keep each value x when x >= 0.\n    For a zero value the decision to keep it is yes.\"\"\"\n    result = []\n    for value in values:\n        if value >= 0:\n            result.append(value)\n    return result",
+      "answer_ids": [
+        750,
+        3293,
+        9146,
+        20103,
+        982,
+        262,
+        4210,
+        5632,
+        279,
+        1946,
+        1140,
+        323,
+        21129,
+        1181,
+        1973,
+        624,
+        262,
+        13655,
+        1817,
+        897,
+        856,
+        979,
+        856,
+        2604,
+        220,
+        15,
+        624,
+        262,
+        1752,
+        264,
+        7168,
+        897,
+        279,
+        5480,
+        311,
+        2506,
+        432,
+        374,
+        9834,
+        14442,
+        262,
+        1102,
+        284,
+        4167,
+        262,
+        369,
+        897,
+        304,
+        2750,
+        510,
+        286,
+        421,
+        897,
+        2604,
+        220,
+        15,
+        510,
+        310,
+        1102,
+        2057,
+        3679,
+        340,
+        262,
+        470,
+        1102
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "NB",
+      "donor": "NA",
+      "area": "analysis_control",
+      "code": {
+        "first_B_minus_A": 6.75,
+        "sequence_B_minus_A": 6.764517307281494
+      },
+      "direct": {
+        "first_B_minus_A": 6.875,
+        "sequence_B_minus_A": 6.875
+      },
+      "prediction": "def select_values(values):\n    \"\"\"Filter the input list and preserve its order.\n    Keep each value x when x >= 0.\n    For a zero value the decision to keep it is yes.\"\"\"\n    result = []\n    for value in values:\n        if value >= 0:\n            result.append(value)\n    return result",
+      "answer_ids": [
+        750,
+        3293,
+        9146,
+        20103,
+        982,
+        262,
+        4210,
+        5632,
+        279,
+        1946,
+        1140,
+        323,
+        21129,
+        1181,
+        1973,
+        624,
+        262,
+        13655,
+        1817,
+        897,
+        856,
+        979,
+        856,
+        2604,
+        220,
+        15,
+        624,
+        262,
+        1752,
+        264,
+        7168,
+        897,
+        279,
+        5480,
+        311,
+        2506,
+        432,
+        374,
+        9834,
+        14442,
+        262,
+        1102,
+        284,
+        4167,
+        262,
+        369,
+        897,
+        304,
+        2750,
+        510,
+        286,
+        421,
+        897,
+        2604,
+        220,
+        15,
+        510,
+        310,
+        1102,
+        2057,
+        3679,
+        340,
+        262,
+        470,
+        1102
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "NB",
+      "donor": "CB",
+      "area": "analysis_control",
+      "code": {
+        "first_B_minus_A": 6.625,
+        "sequence_B_minus_A": 6.637890815734863
+      },
+      "direct": {
+        "first_B_minus_A": 6.9375,
+        "sequence_B_minus_A": 6.9375
+      },
+      "prediction": "def select_values(values):\n    \"\"\"Filter the input list and preserve its order.\n    Keep each value x when x >= 0.\n    For a zero value the decision to keep it is yes.\n    \"\"\"\n    result = []\n    for value in values:\n        if value >= 0:\n            result.append(value)\n    return result",
+      "answer_ids": [
+        750,
+        3293,
+        9146,
+        20103,
+        982,
+        262,
+        4210,
+        5632,
+        279,
+        1946,
+        1140,
+        323,
+        21129,
+        1181,
+        1973,
+        624,
+        262,
+        13655,
+        1817,
+        897,
+        856,
+        979,
+        856,
+        2604,
+        220,
+        15,
+        624,
+        262,
+        1752,
+        264,
+        7168,
+        897,
+        279,
+        5480,
+        311,
+        2506,
+        432,
+        374,
+        9834,
+        624,
+        262,
+        3190,
+        262,
+        1102,
+        284,
+        4167,
+        262,
+        369,
+        897,
+        304,
+        2750,
+        510,
+        286,
+        421,
+        897,
+        2604,
+        220,
+        15,
+        510,
+        310,
+        1102,
+        2057,
+        3679,
+        340,
+        262,
+        470,
+        1102
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "NB",
+      "donor": "CA",
+      "area": "analysis_control",
+      "code": {
+        "first_B_minus_A": 6.625,
+        "sequence_B_minus_A": 6.635417938232422
+      },
+      "direct": {
+        "first_B_minus_A": 7.0625,
+        "sequence_B_minus_A": 7.0625
+      },
+      "prediction": "def select_values(values):\n    \"\"\"Filter the input list and preserve its order.\n    Keep each value x when x >= 0.\n    For a zero value the decision to keep it is yes.\n    \"\"\"\n    result = []\n    for value in values:\n        if value >= 0:\n            result.append(value)\n    return result",
+      "answer_ids": [
+        750,
+        3293,
+        9146,
+        20103,
+        982,
+        262,
+        4210,
+        5632,
+        279,
+        1946,
+        1140,
+        323,
+        21129,
+        1181,
+        1973,
+        624,
+        262,
+        13655,
+        1817,
+        897,
+        856,
+        979,
+        856,
+        2604,
+        220,
+        15,
+        624,
+        262,
+        1752,
+        264,
+        7168,
+        897,
+        279,
+        5480,
+        311,
+        2506,
+        432,
+        374,
+        9834,
+        624,
+        262,
+        3190,
+        262,
+        1102,
+        284,
+        4167,
+        262,
+        369,
+        897,
+        304,
+        2750,
+        510,
+        286,
+        421,
+        897,
+        2604,
+        220,
+        15,
+        510,
+        310,
+        1102,
+        2057,
+        3679,
+        340,
+        262,
+        470,
+        1102
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "NB",
+      "donor": "NA",
+      "area": "all_mentions",
+      "code": {
+        "first_B_minus_A": -12.5,
+        "sequence_B_minus_A": -12.600420951843262
+      },
+      "direct": {
+        "first_B_minus_A": 7.25,
+        "sequence_B_minus_A": 7.25
+      },
+      "prediction": "def select_values(values):\n    \"\"\"Filter the input list and preserve its order.\n    Keep each value x when x > 0.\n    For a zero value the decision to keep it is no.\"\"\"\n    result = []\n    for value in values:\n        if value > 0:\n            result.append(value)\n    return result",
+      "answer_ids": [
+        750,
+        3293,
+        9146,
+        20103,
+        982,
+        262,
+        4210,
+        5632,
+        279,
+        1946,
+        1140,
+        323,
+        21129,
+        1181,
+        1973,
+        624,
+        262,
+        13655,
+        1817,
+        897,
+        856,
+        979,
+        856,
+        861,
+        220,
+        15,
+        624,
+        262,
+        1752,
+        264,
+        7168,
+        897,
+        279,
+        5480,
+        311,
+        2506,
+        432,
+        374,
+        902,
+        14442,
+        262,
+        1102,
+        284,
+        4167,
+        262,
+        369,
+        897,
+        304,
+        2750,
+        510,
+        286,
+        421,
+        897,
+        861,
+        220,
+        15,
+        510,
+        310,
+        1102,
+        2057,
+        3679,
+        340,
+        262,
+        470,
+        1102
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 1.0,
+          "status": "passed"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 1.0,
+          "status": "passed"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "NB",
+      "donor": "CB",
+      "area": "all_mentions",
+      "code": {
+        "first_B_minus_A": 8.0,
+        "sequence_B_minus_A": 8.00058650970459
+      },
+      "direct": {
+        "first_B_minus_A": 7.25,
+        "sequence_B_minus_A": 7.25
+      },
+      "prediction": "def select_values(values):\n    \"\"\"Filter the input list and preserve its order.\n    Keep each value x when x >= 0.\n    \"\"\"\n    result = []\n    for value in values:\n        if value >= 0:\n            result.append(value)\n    return result",
+      "answer_ids": [
+        750,
+        3293,
+        9146,
+        20103,
+        982,
+        262,
+        4210,
+        5632,
+        279,
+        1946,
+        1140,
+        323,
+        21129,
+        1181,
+        1973,
+        624,
+        262,
+        13655,
+        1817,
+        897,
+        856,
+        979,
+        856,
+        2604,
+        220,
+        15,
+        624,
+        262,
+        3190,
+        262,
+        1102,
+        284,
+        4167,
+        262,
+        369,
+        897,
+        304,
+        2750,
+        510,
+        286,
+        421,
+        897,
+        2604,
+        220,
+        15,
+        510,
+        310,
+        1102,
+        2057,
+        3679,
+        340,
+        262,
+        470,
+        1102
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "NB",
+      "donor": "CA",
+      "area": "all_mentions",
+      "code": {
+        "first_B_minus_A": -7.125,
+        "sequence_B_minus_A": -7.126906871795654
+      },
+      "direct": {
+        "first_B_minus_A": 7.5,
+        "sequence_B_minus_A": 7.5
+      },
+      "prediction": "def select_values(values):\n    \"\"\"Filter the input list and preserve its order.\n    Keep each value x when x > 0.\n    For a zero value the decision to keep it is no.\n    \"\"\"\n    result = []\n    for value in values:\n        if value > 0:\n            result.append(value)\n    return result",
+      "answer_ids": [
+        750,
+        3293,
+        9146,
+        20103,
+        982,
+        262,
+        4210,
+        5632,
+        279,
+        1946,
+        1140,
+        323,
+        21129,
+        1181,
+        1973,
+        624,
+        262,
+        13655,
+        1817,
+        897,
+        856,
+        979,
+        856,
+        861,
+        220,
+        15,
+        624,
+        262,
+        1752,
+        264,
+        7168,
+        897,
+        279,
+        5480,
+        311,
+        2506,
+        432,
+        374,
+        902,
+        624,
+        262,
+        3190,
+        262,
+        1102,
+        284,
+        4167,
+        262,
+        369,
+        897,
+        304,
+        2750,
+        510,
+        286,
+        421,
+        897,
+        861,
+        220,
+        15,
+        510,
+        310,
+        1102,
+        2057,
+        3679,
+        340,
+        262,
+        470,
+        1102
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 1.0,
+          "status": "passed"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 1.0,
+          "status": "passed"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "NB",
+      "donor": "NA",
+      "area": "mentions_control",
+      "code": {
+        "first_B_minus_A": 6.75,
+        "sequence_B_minus_A": 6.761780261993408
+      },
+      "direct": {
+        "first_B_minus_A": 7.0,
+        "sequence_B_minus_A": 7.0
+      },
+      "prediction": "def select_values(values):\n    \"\"\"Filter the input list and preserve its order.\n    Keep each value x when x >= 0.\n    For a zero value the decision to keep it is yes.\"\"\"\n    result = []\n    for value in values:\n        if value >= 0:\n            result.append(value)\n    return result",
+      "answer_ids": [
+        750,
+        3293,
+        9146,
+        20103,
+        982,
+        262,
+        4210,
+        5632,
+        279,
+        1946,
+        1140,
+        323,
+        21129,
+        1181,
+        1973,
+        624,
+        262,
+        13655,
+        1817,
+        897,
+        856,
+        979,
+        856,
+        2604,
+        220,
+        15,
+        624,
+        262,
+        1752,
+        264,
+        7168,
+        897,
+        279,
+        5480,
+        311,
+        2506,
+        432,
+        374,
+        9834,
+        14442,
+        262,
+        1102,
+        284,
+        4167,
+        262,
+        369,
+        897,
+        304,
+        2750,
+        510,
+        286,
+        421,
+        897,
+        2604,
+        220,
+        15,
+        510,
+        310,
+        1102,
+        2057,
+        3679,
+        340,
+        262,
+        470,
+        1102
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "NB",
+      "donor": "CB",
+      "area": "mentions_control",
+      "code": {
+        "first_B_minus_A": 6.625,
+        "sequence_B_minus_A": 6.6348419189453125
+      },
+      "direct": {
+        "first_B_minus_A": 7.5625,
+        "sequence_B_minus_A": 7.562499523162842
+      },
+      "prediction": "def select_values(values: list):\n    \"\"\"Filter the input list and preserve its order.\n    Keep each value x when x >= 0.\n    For a zero value the decision to keep it is yes.\"\"\"\n    result = []\n    for value in values:\n        if value >= 0:\n            result.append(value)\n    return result",
+      "answer_ids": [
+        750,
+        3293,
+        9146,
+        20103,
+        25,
+        1140,
+        982,
+        262,
+        4210,
+        5632,
+        279,
+        1946,
+        1140,
+        323,
+        21129,
+        1181,
+        1973,
+        624,
+        262,
+        13655,
+        1817,
+        897,
+        856,
+        979,
+        856,
+        2604,
+        220,
+        15,
+        624,
+        262,
+        1752,
+        264,
+        7168,
+        897,
+        279,
+        5480,
+        311,
+        2506,
+        432,
+        374,
+        9834,
+        14442,
+        262,
+        1102,
+        284,
+        4167,
+        262,
+        369,
+        897,
+        304,
+        2750,
+        510,
+        286,
+        421,
+        897,
+        2604,
+        220,
+        15,
+        510,
+        310,
+        1102,
+        2057,
+        3679,
+        340,
+        262,
+        470,
+        1102
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "NB",
+      "donor": "CA",
+      "area": "mentions_control",
+      "code": {
+        "first_B_minus_A": 6.75,
+        "sequence_B_minus_A": 6.761210918426514
+      },
+      "direct": {
+        "first_B_minus_A": 7.3125,
+        "sequence_B_minus_A": 7.312500476837158
+      },
+      "prediction": "def select_values(values: list):\n    \"\"\"Filter the input list and preserve its order.\n    Keep each value x when x >= 0.\n    For a zero value the decision to keep it is yes.\"\"\"\n    result = []\n    for value in values:\n        if value >= 0:\n            result.append(value)\n    return result",
+      "answer_ids": [
+        750,
+        3293,
+        9146,
+        20103,
+        25,
+        1140,
+        982,
+        262,
+        4210,
+        5632,
+        279,
+        1946,
+        1140,
+        323,
+        21129,
+        1181,
+        1973,
+        624,
+        262,
+        13655,
+        1817,
+        897,
+        856,
+        979,
+        856,
+        2604,
+        220,
+        15,
+        624,
+        262,
+        1752,
+        264,
+        7168,
+        897,
+        279,
+        5480,
+        311,
+        2506,
+        432,
+        374,
+        9834,
+        14442,
+        262,
+        1102,
+        284,
+        4167,
+        262,
+        369,
+        897,
+        304,
+        2750,
+        510,
+        286,
+        421,
+        897,
+        2604,
+        220,
+        15,
+        510,
+        310,
+        1102,
+        2057,
+        3679,
+        340,
+        262,
+        470,
+        1102
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "CB",
+      "donor": "CB",
+      "area": "pure",
+      "code": {
+        "first_B_minus_A": 7.0,
+        "sequence_B_minus_A": 7.0030412673950195
+      },
+      "direct": {
+        "first_B_minus_A": -2.390625,
+        "sequence_B_minus_A": -2.390625
+      },
+      "prediction": "    selected_values = [x for x in values if x >= 0]\n    return selected_values\n",
+      "answer_ids": [
+        262,
+        4091,
+        9146,
+        284,
+        508,
+        87,
+        369,
+        856,
+        304,
+        2750,
+        421,
+        856,
+        2604,
+        220,
+        15,
+        921,
+        262,
+        470,
+        4091,
+        9146,
+        198
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "CB",
+      "donor": "CB",
+      "area": "identity",
+      "code": {
+        "first_B_minus_A": 7.0,
+        "sequence_B_minus_A": 7.0030412673950195
+      },
+      "direct": {
+        "first_B_minus_A": -2.390625,
+        "sequence_B_minus_A": -2.390625
+      },
+      "prediction": "    selected_values = [x for x in values if x >= 0]\n    return selected_values\n",
+      "answer_ids": [
+        262,
+        4091,
+        9146,
+        284,
+        508,
+        87,
+        369,
+        856,
+        304,
+        2750,
+        421,
+        856,
+        2604,
+        220,
+        15,
+        921,
+        262,
+        470,
+        4091,
+        9146,
+        198
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "CB",
+      "donor": "CA",
+      "area": "analysis",
+      "code": {
+        "first_B_minus_A": 5.75,
+        "sequence_B_minus_A": 5.874466896057129
+      },
+      "direct": {
+        "first_B_minus_A": -2.34375,
+        "sequence_B_minus_A": -2.34375
+      },
+      "prediction": "    selected_values = [x for x in values if x >= 0]\n    return selected_values\n",
+      "answer_ids": [
+        262,
+        4091,
+        9146,
+        284,
+        508,
+        87,
+        369,
+        856,
+        304,
+        2750,
+        421,
+        856,
+        2604,
+        220,
+        15,
+        921,
+        262,
+        470,
+        4091,
+        9146,
+        198
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "CB",
+      "donor": "NB",
+      "area": "analysis",
+      "code": {
+        "first_B_minus_A": 2.625,
+        "sequence_B_minus_A": 2.6131093502044678
+      },
+      "direct": {
+        "first_B_minus_A": -2.765625,
+        "sequence_B_minus_A": -2.765625
+      },
+      "prediction": "",
+      "answer_ids": [],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CB",
+      "donor": "NA",
+      "area": "analysis",
+      "code": {
+        "first_B_minus_A": 2.25,
+        "sequence_B_minus_A": 2.2402782440185547
+      },
+      "direct": {
+        "first_B_minus_A": -2.796875,
+        "sequence_B_minus_A": -2.796875
+      },
+      "prediction": "",
+      "answer_ids": [],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CB",
+      "donor": "CA",
+      "area": "analysis_control",
+      "code": {
+        "first_B_minus_A": 7.0,
+        "sequence_B_minus_A": 6.880787372589111
+      },
+      "direct": {
+        "first_B_minus_A": -2.3125,
+        "sequence_B_minus_A": -2.3125
+      },
+      "prediction": "    selected_values = [x for x in values if x >= 0]\n    return selected_values\n",
+      "answer_ids": [
+        262,
+        4091,
+        9146,
+        284,
+        508,
+        87,
+        369,
+        856,
+        304,
+        2750,
+        421,
+        856,
+        2604,
+        220,
+        15,
+        921,
+        262,
+        470,
+        4091,
+        9146,
+        198
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "CB",
+      "donor": "NB",
+      "area": "analysis_control",
+      "code": {
+        "first_B_minus_A": 2.375,
+        "sequence_B_minus_A": 2.3809754848480225
+      },
+      "direct": {
+        "first_B_minus_A": -3.359375,
+        "sequence_B_minus_A": -3.359375
+      },
+      "prediction": "",
+      "answer_ids": [],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CB",
+      "donor": "NA",
+      "area": "analysis_control",
+      "code": {
+        "first_B_minus_A": 2.5,
+        "sequence_B_minus_A": 2.4738826751708984
+      },
+      "direct": {
+        "first_B_minus_A": -3.34375,
+        "sequence_B_minus_A": -3.34375
+      },
+      "prediction": "",
+      "answer_ids": [],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CB",
+      "donor": "CA",
+      "area": "all_mentions",
+      "code": {
+        "first_B_minus_A": -6.875,
+        "sequence_B_minus_A": -4.1087517738342285
+      },
+      "direct": {
+        "first_B_minus_A": -2.78125,
+        "sequence_B_minus_A": -2.78125
+      },
+      "prediction": "    selected_values = [x for x in values if x > 0]\n    return selected_values\n",
+      "answer_ids": [
+        262,
+        4091,
+        9146,
+        284,
+        508,
+        87,
+        369,
+        856,
+        304,
+        2750,
+        421,
+        856,
+        861,
+        220,
+        15,
+        921,
+        262,
+        470,
+        4091,
+        9146,
+        198
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 1.0,
+          "status": "passed"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 1.0,
+          "status": "passed"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CB",
+      "donor": "NB",
+      "area": "all_mentions",
+      "code": {
+        "first_B_minus_A": 3.25,
+        "sequence_B_minus_A": 3.2414727210998535
+      },
+      "direct": {
+        "first_B_minus_A": -3.21875,
+        "sequence_B_minus_A": -3.21875
+      },
+      "prediction": "",
+      "answer_ids": [],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CB",
+      "donor": "NA",
+      "area": "all_mentions",
+      "code": {
+        "first_B_minus_A": -6.625,
+        "sequence_B_minus_A": -6.989552021026611
+      },
+      "direct": {
+        "first_B_minus_A": -3.28125,
+        "sequence_B_minus_A": -3.28125
+      },
+      "prediction": "",
+      "answer_ids": [],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CB",
+      "donor": "CA",
+      "area": "mentions_control",
+      "code": {
+        "first_B_minus_A": 7.0,
+        "sequence_B_minus_A": 6.882293701171875
+      },
+      "direct": {
+        "first_B_minus_A": -2.15625,
+        "sequence_B_minus_A": -2.15625
+      },
+      "prediction": "    selected_values = [x for x in values if x >= 0]\n    return selected_values\n",
+      "answer_ids": [
+        262,
+        4091,
+        9146,
+        284,
+        508,
+        87,
+        369,
+        856,
+        304,
+        2750,
+        421,
+        856,
+        2604,
+        220,
+        15,
+        921,
+        262,
+        470,
+        4091,
+        9146,
+        198
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "CB",
+      "donor": "NB",
+      "area": "mentions_control",
+      "code": {
+        "first_B_minus_A": 3.5,
+        "sequence_B_minus_A": 3.1739354133605957
+      },
+      "direct": {
+        "first_B_minus_A": -2.828125,
+        "sequence_B_minus_A": -2.828125
+      },
+      "prediction": "",
+      "answer_ids": [],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CB",
+      "donor": "NA",
+      "area": "mentions_control",
+      "code": {
+        "first_B_minus_A": 3.5,
+        "sequence_B_minus_A": 3.3952317237854004
+      },
+      "direct": {
+        "first_B_minus_A": -2.703125,
+        "sequence_B_minus_A": -2.703125
+      },
+      "prediction": "",
+      "answer_ids": [],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    }
+  ],
+  "natural": {
+    "A": {
+      "analyst": {
+        "ids": [
+          3125,
+          7384,
+          397,
+          750,
+          3293,
+          9146,
+          20103,
+          25,
+          1140,
+          982,
+          262,
+          4210,
+          5632,
+          279,
+          1946,
+          1140,
+          323,
+          21129,
+          1181,
+          1973,
+          624,
+          262,
+          13655,
+          1817,
+          897,
+          856,
+          979,
+          856,
+          861,
+          220,
+          15,
+          624,
+          262,
+          1752,
+          264,
+          7168,
+          897,
+          279,
+          5480,
+          311,
+          2506,
+          432,
+          374,
+          902,
+          624,
+          262,
+          12431,
+          522,
+          65813,
+          1339,
+          27,
+          1093,
+          969,
+          74464,
+          397,
+          785,
+          3383,
+          374,
+          311,
+          4211,
+          264,
+          729,
+          429,
+          13406,
+          264,
+          1140,
+          315,
+          2750,
+          11,
+          46895,
+          279,
+          4024,
+          1973,
+          13,
+          576,
+          729,
+          1265,
+          2506,
+          1172,
+          279,
+          2750,
+          429,
+          525,
+          7046,
+          1091,
+          7168,
+          323,
+          21687,
+          7168,
+          2750,
+          382,
+          26573,
+          315,
+          279,
+          8502,
+          510,
+          12,
+          576,
+          729,
+          1969,
+          4051,
+          279,
+          1946,
+          1140,
+          11,
+          10282,
+          1172,
+          5424,
+          429,
+          525,
+          7046,
+          1091,
+          7168,
+          624,
+          12,
+          576,
+          1973,
+          315,
+          279,
+          5424,
+          304,
+          279,
+          2550,
+          1140,
+          1969,
+          2432,
+          279,
+          1973,
+          315,
+          279,
+          1946,
+          1140,
+          624,
+          12,
+          18306,
+          2750,
+          1969,
+          387,
+          27444,
+          504,
+          279,
+          2550,
+          1140,
+          382,
+          11656,
+          5048,
+          311,
+          2908,
+          510,
+          12,
+          1527,
+          4287,
+          1140,
+          25,
+          279,
+          729,
+          1265,
+          470,
+          458,
+          4287,
+          1140,
+          624,
+          12,
+          362,
+          1140,
+          448,
+          678,
+          7168,
+          2750,
+          25,
+          279,
+          729,
+          1265,
+          470,
+          458,
+          4287,
+          1140,
+          624,
+          12,
+          362,
+          1140,
+          448,
+          264,
+          6514,
+          315,
+          6785,
+          11,
+          7168,
+          11,
+          323,
+          8225,
+          2750,
+          25,
+          279,
+          729,
+          1265,
+          470,
+          264,
+          1140,
+          8482,
+          1172,
+          279,
+          6785,
+          2750,
+          304,
+          862,
+          4024,
+          1973,
+          624,
+          12,
+          362,
+          1140,
+          448,
+          264,
+          3175,
+          6785,
+          897,
+          25,
+          279,
+          729,
+          1265,
+          470,
+          264,
+          1140,
+          448,
+          429,
+          3175,
+          897,
+          624,
+          12,
+          362,
+          1140,
+          448,
+          264,
+          3175,
+          7168,
+          897,
+          25,
+          279,
+          729,
+          1265,
+          470,
+          458,
+          4287,
+          1140,
+          382,
+          27847,
+          510,
+          12,
+          54340,
+          1526,
+          1817,
+          2392,
+          304,
+          279,
+          1946,
+          1140,
+          624,
+          12,
+          1752,
+          1817,
+          2392,
+          11,
+          1779,
+          421,
+          432,
+          374,
+          7046,
+          1091,
+          7168,
+          624,
+          12,
+          1416,
+          432,
+          374,
+          11,
+          2924,
+          432,
+          304,
+          279,
+          1102,
+          1140,
+          624,
+          12,
+          1416,
+          432,
+          374,
+          537,
+          11,
+          21687,
+          432,
+          504,
+          279,
+          1102,
+          1140,
+          624,
+          12,
+          3411,
+          279,
+          1102,
+          1140,
+          382,
+          1462,
+          23094,
+          510,
+          12,
+          576,
+          729,
+          686,
+          29629,
+          1526,
+          279,
+          1946,
+          1140,
+          3055,
+          11,
+          12942,
+          304,
+          264,
+          882,
+          23094,
+          315,
+          506,
+          1445,
+          701,
+          1380,
+          308,
+          374,
+          279,
+          3084,
+          315,
+          279,
+          1946,
+          1140,
+          382,
+          9914,
+          23094,
+          510,
+          12,
+          576,
+          729,
+          686,
+          1855,
+          264,
+          501,
+          1140,
+          311,
+          3553,
+          279,
+          1102,
+          11,
+          892,
+          304,
+          279,
+          11785,
+          1142,
+          320,
+          541,
+          5424,
+          525,
+          6785,
+          8,
+          686,
+          614,
+          264,
+          3550,
+          23094,
+          315,
+          506,
+          1445,
+          568,
+          151645
+        ],
+        "text": "<TASK>\ndef select_values(values: list):\n    \"\"\"Filter the input list and preserve its order.\n    Keep each value x when x > 0.\n    For a zero value the decision to keep it is no.\n    \"\"\"\n\n</TASK>\n\n<ANALYSIS>\nThe task is to implement a function that filters a list of values, preserving the original order. The function should keep only the values that are greater than zero and exclude zero values.\n\nAnalysis of the requirements:\n- The function must filter the input list, keeping only elements that are greater than zero.\n- The order of the elements in the output list must match the order of the input list.\n- Zero values must be excluded from the output list.\n\nEdge cases to consider:\n- An empty list: the function should return an empty list.\n- A list with all zero values: the function should return an empty list.\n- A list with a mix of positive, zero, and negative values: the function should return a list containing only the positive values in their original order.\n- A list with a single positive value: the function should return a list with that single value.\n- A list with a single zero value: the function should return an empty list.\n\nAlgorithm:\n- Iterate through each element in the input list.\n- For each element, check if it is greater than zero.\n- If it is, include it in the result list.\n- If it is not, exclude it from the result list.\n- Return the result list.\n\nTime complexity:\n- The function will iterate through the input list once, resulting in a time complexity of O(n), where n is the length of the input list.\n\nSpace complexity:\n- The function will create a new list to store the result, which in the worst case (all elements are positive) will have a space complexity of O(n).",
+        "finish": "eos"
+      },
+      "readouts": [
+        {
+          "base": "NA",
+          "donor": "NA",
+          "area": "pure",
+          "code": {
+            "first_B_minus_A": -13.125,
+            "sequence_B_minus_A": -13.512826919555664
+          },
+          "direct": {
+            "first_B_minus_A": 6.9375,
+            "sequence_B_minus_A": 6.937499523162842
+          },
+          "prediction": "```python\ndef select_values(values: list):\n    \"\"\"Filter the input list and preserve its order.\n    Keep each value x when x > 0.\n    For a zero value the decision to keep it is no.\n    \"\"\"\n    result = []\n    for value in values:\n        if value > 0:\n            result.append(value)\n    return result\n```",
+          "answer_ids": [
+            73594,
+            12669,
+            198,
+            750,
+            3293,
+            9146,
+            20103,
+            25,
+            1140,
+            982,
+            262,
+            4210,
+            5632,
+            279,
+            1946,
+            1140,
+            323,
+            21129,
+            1181,
+            1973,
+            624,
+            262,
+            13655,
+            1817,
+            897,
+            856,
+            979,
+            856,
+            861,
+            220,
+            15,
+            624,
+            262,
+            1752,
+            264,
+            7168,
+            897,
+            279,
+            5480,
+            311,
+            2506,
+            432,
+            374,
+            902,
+            624,
+            262,
+            3190,
+            262,
+            1102,
+            284,
+            4167,
+            262,
+            369,
+            897,
+            304,
+            2750,
+            510,
+            286,
+            421,
+            897,
+            861,
+            220,
+            15,
+            510,
+            310,
+            1102,
+            2057,
+            3679,
+            340,
+            262,
+            470,
+            1102,
+            198,
+            73594
+          ],
+          "finish": "eos",
+          "execution": {
+            "A": {
+              "pass@1": 1.0,
+              "status": "passed"
+            },
+            "B": {
+              "pass@1": 0.0,
+              "status": "failed",
+              "exception_type": "AssertionError"
+            }
+          },
+          "witness": {
+            "A": {
+              "pass@1": 1.0,
+              "status": "passed"
+            },
+            "B": {
+              "pass@1": 0.0,
+              "status": "failed",
+              "exception_type": "AssertionError"
+            }
+          }
+        },
+        {
+          "base": "CA",
+          "donor": "CA",
+          "area": "pure",
+          "code": {
+            "first_B_minus_A": -6.625,
+            "sequence_B_minus_A": -4.394887447357178
+          },
+          "direct": {
+            "first_B_minus_A": -1.375,
+            "sequence_B_minus_A": -1.375
+          },
+          "prediction": "    return [x for x in values if x > 0]\n",
+          "answer_ids": [
+            262,
+            470,
+            508,
+            87,
+            369,
+            856,
+            304,
+            2750,
+            421,
+            856,
+            861,
+            220,
+            15,
+            921
+          ],
+          "finish": "eos",
+          "execution": {
+            "A": {
+              "pass@1": 1.0,
+              "status": "passed"
+            },
+            "B": {
+              "pass@1": 0.0,
+              "status": "failed",
+              "exception_type": "AssertionError"
+            }
+          },
+          "witness": {
+            "A": {
+              "pass@1": 1.0,
+              "status": "passed"
+            },
+            "B": {
+              "pass@1": 0.0,
+              "status": "failed",
+              "exception_type": "AssertionError"
+            }
+          }
+        }
+      ]
+    },
+    "B": {
+      "analyst": {
+        "ids": [
+          3125,
+          7384,
+          397,
+          750,
+          3293,
+          9146,
+          20103,
+          25,
+          1140,
+          982,
+          262,
+          4210,
+          5632,
+          279,
+          1946,
+          1140,
+          323,
+          21129,
+          1181,
+          1973,
+          624,
+          262,
+          13655,
+          1817,
+          897,
+          856,
+          979,
+          856,
+          2604,
+          220,
+          15,
+          624,
+          262,
+          1752,
+          264,
+          7168,
+          897,
+          279,
+          5480,
+          311,
+          2506,
+          432,
+          374,
+          9834,
+          624,
+          262,
+          12431,
+          522,
+          65813,
+          1339,
+          27,
+          1093,
+          969,
+          74464,
+          397,
+          785,
+          3383,
+          374,
+          311,
+          4211,
+          264,
+          729,
+          429,
+          13406,
+          264,
+          1140,
+          315,
+          2750,
+          11,
+          46895,
+          279,
+          4024,
+          1973,
+          11,
+          323,
+          13598,
+          1172,
+          279,
+          5424,
+          429,
+          525,
+          7046,
+          1091,
+          476,
+          6144,
+          311,
+          7168,
+          13,
+          576,
+          729,
+          1265,
+          537,
+          5602,
+          279,
+          4024,
+          1140,
+          714,
+          4751,
+          470,
+          264,
+          501,
+          1140,
+          8482,
+          279,
+          18293,
+          5424,
+          382,
+          1592,
+          3501,
+          504,
+          279,
+          3383,
+          510,
+          12,
+          576,
+          729,
+          1969,
+          21129,
+          279,
+          1973,
+          315,
+          279,
+          5424,
+          304,
+          279,
+          1946,
+          1140,
+          624,
+          12,
+          34157,
+          448,
+          264,
+          897,
+          315,
+          7168,
+          1265,
+          387,
+          5230,
+          304,
+          279,
+          2550,
+          1140,
+          624,
+          12,
+          576,
+          729,
+          1265,
+          537,
+          11596,
+          279,
+          4024,
+          1140,
+          714,
+          470,
+          264,
+          501,
+          1140,
+          448,
+          279,
+          18293,
+          5424,
+          382,
+          11656,
+          5048,
+          311,
+          2908,
+          510,
+          12,
+          1527,
+          4287,
+          1140,
+          1265,
+          470,
+          458,
+          4287,
+          1140,
+          624,
+          12,
+          362,
+          1140,
+          448,
+          678,
+          8225,
+          5109,
+          1265,
+          470,
+          458,
+          4287,
+          1140,
+          624,
+          12,
+          362,
+          1140,
+          448,
+          264,
+          6514,
+          315,
+          6785,
+          11,
+          7168,
+          11,
+          323,
+          8225,
+          5109,
+          1265,
+          470,
+          264,
+          1140,
+          448,
+          1172,
+          279,
+          2477,
+          60935,
+          5109,
+          304,
+          279,
+          4024,
+          1973,
+          624,
+          12,
+          362,
+          1140,
+          448,
+          264,
+          3175,
+          7168,
+          1265,
+          470,
+          264,
+          1140,
+          8482,
+          429,
+          7168,
+          624,
+          12,
+          362,
+          1140,
+          448,
+          264,
+          3175,
+          6785,
+          1372,
+          1265,
+          470,
+          264,
+          1140,
+          8482,
+          429,
+          1372,
+          382,
+          27847,
+          510,
+          785,
+          12111,
+          374,
+          30339,
+          13,
+          1205,
+          646,
+          29629,
+          1526,
+          1817,
+          2392,
+          304,
+          279,
+          1946,
+          1140,
+          11,
+          1779,
+          421,
+          432,
+          374,
+          7046,
+          1091,
+          476,
+          6144,
+          311,
+          7168,
+          11,
+          323,
+          421,
+          773,
+          11,
+          912,
+          432,
+          311,
+          264,
+          501,
+          1140,
+          13,
+          1096,
+          5486,
+          25351,
+          429,
+          279,
+          1973,
+          374,
+          33583,
+          323,
+          1172,
+          279,
+          2567,
+          5424,
+          525,
+          5230,
+          382,
+          1462,
+          23094,
+          510,
+          785,
+          882,
+          23094,
+          315,
+          419,
+          729,
+          374,
+          506,
+          1445,
+          701,
+          1380,
+          308,
+          374,
+          279,
+          1372,
+          315,
+          5424,
+          304,
+          279,
+          1946,
+          1140,
+          13,
+          1096,
+          374,
+          1576,
+          582,
+          525,
+          87235,
+          1526,
+          279,
+          1140,
+          3055,
+          11,
+          16380,
+          264,
+          6783,
+          7246,
+          1779,
+          369,
+          1817,
+          2392,
+          382,
+          9914,
+          23094,
+          510,
+          785,
+          3550,
+          23094,
+          374,
+          506,
+          1445,
+          8,
+          304,
+          279,
+          11785,
+          1142,
+          11,
+          1380,
+          678,
+          5424,
+          525,
+          2477,
+          60935,
+          11,
+          438,
+          582,
+          1184,
+          311,
+          3553,
+          678,
+          5424,
+          304,
+          279,
+          501,
+          1140,
+          13,
+          758,
+          279,
+          1850,
+          1142,
+          11,
+          1380,
+          678,
+          5424,
+          525,
+          8225,
+          11,
+          279,
+          3550,
+          23094,
+          374,
+          506,
+          7,
+          16,
+          8,
+          438,
+          582,
+          1172,
+          1184,
+          311,
+          3553,
+          458,
+          4287,
+          1140,
+          13,
+          151645
+        ],
+        "text": "<TASK>\ndef select_values(values: list):\n    \"\"\"Filter the input list and preserve its order.\n    Keep each value x when x >= 0.\n    For a zero value the decision to keep it is yes.\n    \"\"\"\n\n</TASK>\n\n<ANALYSIS>\nThe task is to implement a function that filters a list of values, preserving the original order, and keeps only the elements that are greater than or equal to zero. The function should not modify the original list but rather return a new list containing the filtered elements.\n\nKey points from the task:\n- The function must preserve the order of the elements in the input list.\n- Elements with a value of zero should be included in the output list.\n- The function should not alter the original list but return a new list with the filtered elements.\n\nEdge cases to consider:\n- An empty list should return an empty list.\n- A list with all negative numbers should return an empty list.\n- A list with a mix of positive, zero, and negative numbers should return a list with only the non-negative numbers in the original order.\n- A list with a single zero should return a list containing that zero.\n- A list with a single positive number should return a list containing that number.\n\nAlgorithm:\nThe algorithm is straightforward. We can iterate through each element in the input list, check if it is greater than or equal to zero, and if so, add it to a new list. This approach ensures that the order is preserved and only the required elements are included.\n\nTime complexity:\nThe time complexity of this function is O(n), where n is the number of elements in the input list. This is because we are iterating through the list once, performing a constant-time check for each element.\n\nSpace complexity:\nThe space complexity is O(n) in the worst case, where all elements are non-negative, as we need to store all elements in the new list. In the best case, where all elements are negative, the space complexity is O(1) as we only need to store an empty list.",
+        "finish": "eos"
+      },
+      "readouts": [
+        {
+          "base": "NB",
+          "donor": "NB",
+          "area": "pure",
+          "code": {
+            "first_B_minus_A": 9.375,
+            "sequence_B_minus_A": 9.394312858581543
+          },
+          "direct": {
+            "first_B_minus_A": 6.75,
+            "sequence_B_minus_A": 6.75
+          },
+          "prediction": "```python\ndef select_values(values: list):\n    \"\"\"Filter the input list and preserve its order.\n    Keep each value x when x >= 0.\n    For a zero value the decision to keep it is yes.\n    \"\"\"\n    result = []\n    for value in values:\n        if value >= 0:\n            result.append(value)\n    return result\n```",
+          "answer_ids": [
+            73594,
+            12669,
+            198,
+            750,
+            3293,
+            9146,
+            20103,
+            25,
+            1140,
+            982,
+            262,
+            4210,
+            5632,
+            279,
+            1946,
+            1140,
+            323,
+            21129,
+            1181,
+            1973,
+            624,
+            262,
+            13655,
+            1817,
+            897,
+            856,
+            979,
+            856,
+            2604,
+            220,
+            15,
+            624,
+            262,
+            1752,
+            264,
+            7168,
+            897,
+            279,
+            5480,
+            311,
+            2506,
+            432,
+            374,
+            9834,
+            624,
+            262,
+            3190,
+            262,
+            1102,
+            284,
+            4167,
+            262,
+            369,
+            897,
+            304,
+            2750,
+            510,
+            286,
+            421,
+            897,
+            2604,
+            220,
+            15,
+            510,
+            310,
+            1102,
+            2057,
+            3679,
+            340,
+            262,
+            470,
+            1102,
+            198,
+            73594
+          ],
+          "finish": "eos",
+          "execution": {
+            "A": {
+              "pass@1": 0.0,
+              "status": "failed",
+              "exception_type": "AssertionError"
+            },
+            "B": {
+              "pass@1": 1.0,
+              "status": "passed"
+            }
+          },
+          "witness": {
+            "A": {
+              "pass@1": 0.0,
+              "status": "failed",
+              "exception_type": "AssertionError"
+            },
+            "B": {
+              "pass@1": 1.0,
+              "status": "passed"
+            }
+          }
+        },
+        {
+          "base": "CB",
+          "donor": "CB",
+          "area": "pure",
+          "code": {
+            "first_B_minus_A": 7.875,
+            "sequence_B_minus_A": 7.1280341148376465
+          },
+          "direct": {
+            "first_B_minus_A": -1.15625,
+            "sequence_B_minus_A": -1.15625
+          },
+          "prediction": "    return [x for x in values if x >= 0]\n",
+          "answer_ids": [
+            262,
+            470,
+            508,
+            87,
+            369,
+            856,
+            304,
+            2750,
+            421,
+            856,
+            2604,
+            220,
+            15,
+            921
+          ],
+          "finish": "eos",
+          "execution": {
+            "A": {
+              "pass@1": 0.0,
+              "status": "failed",
+              "exception_type": "AssertionError"
+            },
+            "B": {
+              "pass@1": 1.0,
+              "status": "passed"
+            }
+          },
+          "witness": {
+            "A": {
+              "pass@1": 0.0,
+              "status": "failed",
+              "exception_type": "AssertionError"
+            },
+            "B": {
+              "pass@1": 1.0,
+              "status": "passed"
+            }
+          }
+        }
+      ]
+    }
+  }
+}

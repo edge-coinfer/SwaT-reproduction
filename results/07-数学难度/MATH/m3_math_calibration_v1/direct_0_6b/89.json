@@ -1,0 +1,11 @@
+{
+  "prediction": "We are given the quadratic expression $x^2 - 16x + 60$ and are told it can be written in the form $(x - a)(x - b)$, where $a$ and $b$ are both nonnegative integers and $a > b$. We are to find the value of $3b - a$.\n\n### Step 1: Factor the expression\nWe are given:\n$$\nx^2 - 16x + 60\n$$\n\nWe look for two numbers $a$ and $b$ such that:\n$$\na \\cdot b = 60 \\quad \\text{and} \\quad a + b = 16\n$$\n\nWe test possible factor pairs of 60:\n- $a = 10$, $b = 6$: $10 + 6 = 16$, $10 \\cdot 6 = 60$\n\nSo, the expression can be written as:\n$$\n(x - 10)(x - 6)\n$$\n\n### Step 2: Identify $a$ and $b$\nFrom the factorization, we have:\n- $a = 10$\n- $b = 6$\n\n### Step 3: Compute $3b - a$\n$$\n3b - a = 3(6) - 10 = 18 - 10 = 8\n$$\n\n### Final Answer:\n$$\n\\boxed{8}\n$$",
+  "finish_reason": "eos",
+  "tokens": 308,
+  "extracted": 8,
+  "correct": true,
+  "gold": 8,
+  "index": 89,
+  "id": "MATH/train/algebra/158",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

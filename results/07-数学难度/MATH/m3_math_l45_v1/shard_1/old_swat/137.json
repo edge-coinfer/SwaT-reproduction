@@ -1,0 +1,12 @@
+{
+  "prediction": "The average of all the integer values of $ M $ such that $ \\frac{M}{56} $ is strictly between $ \\frac{3}{7} $ and $ \\frac{1}{4} $ is $ 12 $.",
+  "tokens": 51,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 19,
+  "index": 137,
+  "id": "MATH/train/algebra/631",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

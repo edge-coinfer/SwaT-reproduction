@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 145,
+  "record_id": "gsm8k:test:00145",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "100 * 10 * 3 * 12 = 36000",
+        "finish_reason": "eos",
+        "tokens": 21,
+        "metrics": {
+          "parsed_prediction": "36000",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. John has 10 hectares of pineapple field.\n2. There are 100 pineapples per hectare.\n3. He can harvest every 3 months.\n4. He can harvest his pineapples every 3 months.\n5. In a year, there are 12 months.\n6. So, the total number of pineapples he can harvest in a year is 10 * 100 * 12 / 3 = 4000.\n\nAnswer: 4000",
+        "finish_reason": "eos",
+        "tokens": 111,
+        "metrics": {
+          "parsed_prediction": "4000",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

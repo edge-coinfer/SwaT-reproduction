@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 5667,
+  "record_id": "hotpotqa_bridge:validation:5a8208ee5542990a1d231f1e",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "the silhouette of a large green dinosaur",
+        "finish_reason": "eos",
+        "tokens": 7,
+        "metrics": {
+          "parsed_prediction": "silhouette of large green dinosaur",
+          "exact_match": 0.0,
+          "f1": 0.33333333333333337
+        }
+      },
+      "plan": {
+        "prediction": "the silhouette of a large green dinosaur",
+        "finish_reason": "eos",
+        "tokens": 7,
+        "metrics": {
+          "parsed_prediction": "silhouette of large green dinosaur",
+          "exact_match": 0.0,
+          "f1": 0.33333333333333337
+        }
+      }
+    }
+  }
+}

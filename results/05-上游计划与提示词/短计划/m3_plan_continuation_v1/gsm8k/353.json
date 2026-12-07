@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 353,
+  "record_id": "gsm8k:test:00353",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. John spends 6 hours boating and half that time swimming.  \n   Boating: 6 hours  \n   Swimming: 6 / 2 = 3 hours  \n\n2. He also watched 3 different shows which were 2 hours each.  \n   Shows: 3 × 2 = 6 hours  \n\n3. This was 30% of the time he spent.  \n   Total time: 6 + 3 + 6 = 15 hours  \n   30% of 15 = 4.5 hours  \n\n4. He spent 40% of his time sightseeing.  \n   Sightseeing: 4.5 × 0.4 = 1.8 hours  \n\nAnswer: 1.8",
+        "finish_reason": "eos",
+        "tokens": 157,
+        "metrics": {
+          "parsed_prediction": "1.8",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. John spends 6 hours boating.\n2. He spends half that time swimming, so 6 / 2 = 3 hours swimming.\n3. He watched 3 different shows, each 2 hours, so 3 * 2 = 6 hours.\n4. This was 30% of the time he spent, so total time is 6 + 3 + 6 = 15 hours.\n5. He spent 40% of his time sightseeing, so 15 * 0.4 = 6 hours.\n\nAnswer: 6",
+        "finish_reason": "eos",
+        "tokens": 120,
+        "metrics": {
+          "parsed_prediction": "6",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

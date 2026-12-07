@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 547,
+  "record_id": "gsm8k:test:00547",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Ali calls 3 families.\n2. Each family calls 3 other families, so 3 * 3 = 9 families.\n3. The process continues, so after the fourth round, 9 families will be notified.",
+        "finish_reason": "eos",
+        "tokens": 48,
+        "metrics": {
+          "parsed_prediction": "9",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Ali calls 3 families.\n2. Each family calls 3 other families, so 3 families * 3 = 9 families.\n3. The process continues, so after the fourth round, 9 families will be notified.\n\nAnswer: 9",
+        "finish_reason": "eos",
+        "tokens": 53,
+        "metrics": {
+          "parsed_prediction": "9",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "prediction": "To find the largest possible number of pies that had none of the ingredients, we need to subtract the total number of pies that contain at least one ingredient from the total number of pies.\n\n- Total number of pies: $3 \\text{ dozen} = 36$\n- Pies with at least one ingredient:  \n  - Half of 36: $18$  \n  - Two-thirds of 36: $24$  \n  - Three-fourths of 36: $27$  \n  - One-sixth of 36: $6$\n\nTotal pies with at least one ingredient:  \n$$ 18 + 24 + 27 + 6 = 75 $$\n\nLargest possible number of pies with none of the ingredients:  \n$$ 36 - 75 = -39 $$\n\n#### -39",
+  "finish_reason": "eos",
+  "tokens": 181,
+  "extracted": -39,
+  "correct": false,
+  "gold": 9,
+  "index": 48,
+  "id": "MATH/train/prealgebra/51",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

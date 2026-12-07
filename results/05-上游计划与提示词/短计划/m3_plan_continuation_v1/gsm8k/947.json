@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 947,
+  "record_id": "gsm8k:test:00947",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "15 + 7 + 5 = 27",
+        "finish_reason": "eos",
+        "tokens": 12,
+        "metrics": {
+          "parsed_prediction": "27",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Jasmine was given 15 stickers for participating in class.\n2. She lost 7 stickers during playtime.\n3. Her teacher gave her another 5 stickers for helping her classmates.\n4. Total stickers = 15 - 7 + 5 = 13.\n\nAnswer: 13",
+        "finish_reason": "eos",
+        "tokens": 64,
+        "metrics": {
+          "parsed_prediction": "13",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

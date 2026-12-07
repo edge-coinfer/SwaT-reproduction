@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 4325,
+  "record_id": "hotpotqa_bridge:validation:5a7c67c15542990527d55498",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Division of Barton Arthuron",
+        "finish_reason": "eos",
+        "tokens": 5,
+        "metrics": {
+          "parsed_prediction": "division of barton arthuron",
+          "exact_match": 0.0,
+          "f1": 0.28571428571428575
+        }
+      },
+      "plan": {
+        "prediction": "Division of Bartonon",
+        "finish_reason": "eos",
+        "tokens": 4,
+        "metrics": {
+          "parsed_prediction": "division of bartonon",
+          "exact_match": 0.0,
+          "f1": 0.0
+        }
+      }
+    }
+  }
+}

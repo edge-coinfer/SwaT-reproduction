@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 400,
+  "record_id": "gsm8k:test:00400",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. The glass of milk is 8 ounces of milk.\n2. John drinks 2 glasses of milk.\n3. Each glass has 8 ounces, so 2 glasses = 2 × 8 = 16 ounces.\n4. Milk has 3 calories per ounce, so 16 ounces × 3 calories/ounce = 48 calories.\n5. The answer is 48.",
+        "finish_reason": "eos",
+        "tokens": 84,
+        "metrics": {
+          "parsed_prediction": "48",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "1. A glass of milk is 8 ounces of milk.\n2. John drinks 2 glasses of milk.\n3. The total amount of milk consumed is 2 * 8 = 16 ounces.\n4. The milk has 3 calories per ounce.\n5. The total calories consumed is 16 * 3 = 48.\n\nAnswer: 48",
+        "finish_reason": "eos",
+        "tokens": 77,
+        "metrics": {
+          "parsed_prediction": "48",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

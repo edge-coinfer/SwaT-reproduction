@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 837,
+  "record_id": "gsm8k:test:00837",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Erika has $80 in her purse, and she has $150 from her part-time job. That's a total of $230. She needs $50 to buy the laptop, so she has $230 - $50 = $180 in her purse. However, the sales assistant told her that if she traded in her old laptop, the price would be reduced by $200. So, she would have $180 - $200 = $-20. But since she already has $80, she can't afford the laptop. Therefore, the correct answer is $180.",
+        "finish_reason": "eos",
+        "tokens": 137,
+        "metrics": {
+          "parsed_prediction": "180",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Erika has $80 in her purse and $150 for her part-time job, totaling $230. She needs $50 to buy the laptop, so she has $230 - $50 = $180 in her purse. However, the sales assistant told her that if she traded in her old laptop, the price would be reduced by $200, so the new laptop would cost $600 - $200 = $400. Therefore, she needs $400 - $50 = $350. But she already has $230, so she has $230 - $350 = $100 in her purse. However, the problem states that she now only needs $50 to buy the laptop, so the correct answer is $100.",
+        "finish_reason": "eos",
+        "tokens": 180,
+        "metrics": {
+          "parsed_prediction": "100",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

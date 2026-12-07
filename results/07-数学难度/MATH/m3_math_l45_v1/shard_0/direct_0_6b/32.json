@@ -1,0 +1,11 @@
+{
+  "prediction": "To find the smallest possible sum of four consecutive positive prime numbers that is divisible by three, we need to check sequences of four consecutive primes and compute their sums. \n\nAfter checking various sequences, the smallest such sum is:\n\n#### 13 + 17 + 19 + 23 = 72\n\nThis sum is divisible by 3, and the sequence of primes is 13, 17, 19, 23. \n\n#### 72",
+  "finish_reason": "eos",
+  "tokens": 100,
+  "extracted": 72,
+  "correct": false,
+  "gold": 36,
+  "index": 32,
+  "id": "MATH/train/prealgebra/276",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

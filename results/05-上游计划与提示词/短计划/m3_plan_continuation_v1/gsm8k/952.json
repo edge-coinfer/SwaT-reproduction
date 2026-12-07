@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 952,
+  "record_id": "gsm8k:test:00952",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Calculate the total time in minutes: 11:00 PM - 8:00 AM = 3 hours = 180 minutes.\n2. Multiply by the number of reports per minute: 180 * 30 = 5400.\n3. The answer is 5400.",
+        "finish_reason": "eos",
+        "tokens": 71,
+        "metrics": {
+          "parsed_prediction": "5400",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Vince can staple 30 reports every 15 minutes. From 8:00 AM to 11:00 PM, there are 15 minutes * 12 hours = 1800 minutes. Dividing by 15 gives 120 reports. \n\nAnswer: 120",
+        "finish_reason": "eos",
+        "tokens": 69,
+        "metrics": {
+          "parsed_prediction": "120",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

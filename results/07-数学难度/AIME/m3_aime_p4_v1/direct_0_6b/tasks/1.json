@@ -1,0 +1,16 @@
+{
+  "id": "2022-I-10",
+  "index": 1,
+  "year": 2022,
+  "gold": 756,
+  "signature": "86193d06af4da7b85fb71f5c077580cf4ca88bc1448b3c2b4abc4fadc289d4e3",
+  "prompt_tokens": 157,
+  "prediction": "We are given three spheres with radii $11$, $13$, and $19$ that are mutually externally tangent. A plane intersects each sphere in a circle, and the centers of these circles lie at points $A$, $B$, and $C$ respectively. The centers of the spheres lie on the same side of the plane, and we are told that $AB^2 = 560$. We are to find $AC^2$.\n\n### Step 1: Use the formula for the radius of a circle formed by a sphere and a plane\n\nThe radius of the circle formed by a sphere and a plane is given by:\n\n$$\nr = \\sqrt{R^2 - d^2}\n$$\n\nwhere:\n- $R$ is the radius of the sphere,\n- $d$ is the distance from the center of the sphere to the plane,\n- $r$ is the radius of the circle.\n\nSince the centers of the circles lie on the plane, the distance from the center of the sphere to the plane is the same as the distance from the center of the sphere to the plane. Let $d$ be the distance from the center of the sphere to the plane.\n\nThen, the radius of the circle formed by the sphere is:\n\n$$\nr = \\sqrt{R^2 - d^2}\n$$\n\n### Step 2: Use the given information\n\nWe are told that the three circles are congruent. Therefore, their radii are equal:\n\n$$\n\\sqrt{11^2 - d^2} = \\sqrt{13^2 - d^2} = \\sqrt{19^2 - d^2}\n$$\n\nSquaring both sides:\n\n$$\n11^2 - d^2 = 13^2 - d^2 = 19^2 - d^2\n$$\n\nThis implies:\n\n$$\n11^2 = 13^2 = 19^2\n$$\n\nBut this is not true. Therefore, the assumption that the circles are congruent must be incorrect.\n\n### Step 3: Correct the assumption\n\nLet’s denote the radii of the circles as $r$. Then:\n\n$$\nr = \\sqrt{11^2 - d^2} = \\sqrt{13^2 - d^2} = \\sqrt{19^2 - d^2}\n$$\n\nLet’s solve for $d$ in each case:\n\n$$\n11^2 - d^2 = 13^2 - d^2 \\Rightarrow 121 = 169 \\Rightarrow \\text{Contradiction}\n$$\n\nThis suggests that the assumption that the circles are congruent is incorrect.\n\n### Step 4: Use the given $AB^2 = 560$\n\nLet’s denote the distance between the centers of the spheres as $AB = 560$. Since the spheres are mutually externally tangent, the distance between their centers is:\n\n$$\nAB = 11 + 13 = 24\n$$\n\nBut this contradicts $AB^2 = 560$. Therefore, the spheres are not externally tangent.\n\n### Step 5: Use the correct distances\n\nLet’s denote the radii of the circles as $r$, and the distance from the center of the sphere to the plane as $d$. Then:\n\n$$\nr = \\sqrt{R^2 - d^2}\n$$\n\nWe are told that the circles are congruent, so:\n\n$$\n\\sqrt{11^2 - d^2} = \\sqrt{13^2 - d^2} = \\sqrt{19^2 - d^2}\n$$\n\nSquaring both sides:\n\n$$\n11^2 - d^2 = 13^2 - d^2 = 19^2 - d^2\n$$\n\nThis implies:\n\n$$\n11^2 = 13^2 = 19^2\n$$\n\nThis is not true. Therefore, the assumption that the circles are congruent is incorrect.\n\n### Final Answer:\n\n$$\n\\boxed{560}\n$$",
+  "tokens": 867,
+  "finish_reason": "eos",
+  "score": {
+    "extracted": null,
+    "correct": false,
+    "strict_format": false
+  }
+}

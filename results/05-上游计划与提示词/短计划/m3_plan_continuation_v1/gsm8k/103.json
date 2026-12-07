@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 103,
+  "record_id": "gsm8k:test:00103",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The fog bank takes 10 minutes to cover every 3 miles of the city. The city is 42 miles across from the oceanfront to the opposite inland edge. \n\nTo find the total time, divide the total distance by the distance covered per 10 minutes:  \n42 miles / 3 miles = 14  \n14 * 10 minutes = 140 minutes.\n\nAnswer: 140",
+        "finish_reason": "eos",
+        "tokens": 90,
+        "metrics": {
+          "parsed_prediction": "140",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The city is 42 miles across from the oceanfront to the opposite inland edge. The fog bank takes 10 minutes to cover every 3 miles. To cover the entire city, we need to calculate the total number of 3-mile segments in 42 miles. \n\n42 miles divided by 3 miles per segment equals 14 segments. \n\n14 segments multiplied by 10 minutes per segment equals 140 minutes.\n\nFinal answer: 140",
+        "finish_reason": "eos",
+        "tokens": 100,
+        "metrics": {
+          "parsed_prediction": "140",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1153,
+  "record_id": "gsm8k:test:01153",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Jim collected 27 seashells, which was 5 more than what Carlos collected. So, Carlos collected 27 - 5 = 22 seashells. Carlos collected twice as many as Carrey, so Carrey collected 22 / 2 = 11 seashells. They gathered all their seashells and divided them equally between themselves. So, each person got 27 + 22 + 11 = 60 seashells. Dividing 60 by 3, each person got 20 seashells. \n\nAnswer: 20",
+        "finish_reason": "eos",
+        "tokens": 127,
+        "metrics": {
+          "parsed_prediction": "20",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Jim collected 27 seashells.\n2. Jim's collection is 5 more than Carlos' collection, so Carlos collected 27 - 5 = 22 seashells.\n3. Carlos collected twice as many as Carrey, so Carrey collected 22 / 2 = 11 seashells.\n4. Total seashells collected: 27 + 22 + 11 = 60.\n5. Divided equally between themselves: 60 / 3 = 20.\n\nEach person got 20 seashells.",
+        "finish_reason": "eos",
+        "tokens": 124,
+        "metrics": {
+          "parsed_prediction": "20",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

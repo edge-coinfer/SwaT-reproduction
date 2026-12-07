@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 709,
+  "record_id": "gsm8k:test:00709",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "100 quarts * 2 hours = 200 quarts\n50 quarts * 4 hours = 200 quarts\n200 quarts + 200 quarts = 400 quarts\n400 quarts * 48 hours = 19200 quarts\n19200 quarts / 48 hours = 400 quarts\n\nAnswer: 19200",
+        "finish_reason": "eos",
+        "tokens": 101,
+        "metrics": {
+          "parsed_prediction": "19200",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The factory makes 100 quarts of chocolate ice cream in 2 hours and 50 quarts of vanilla ice cream in 4 hours. \n\nIn 2 hours, it makes 100 quarts of chocolate ice cream and 50 quarts of vanilla ice cream. \n\nIn 4 hours, it makes 100 quarts of chocolate ice cream and 50 quarts of vanilla ice cream. \n\nIn 48 hours, it makes 100 quarts of chocolate ice cream and 50 quarts of vanilla ice cream. \n\nTotal quarts made in 48 hours: 100 + 50 = 150 quarts. \n\nAnswer: 150",
+        "finish_reason": "eos",
+        "tokens": 154,
+        "metrics": {
+          "parsed_prediction": "150",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

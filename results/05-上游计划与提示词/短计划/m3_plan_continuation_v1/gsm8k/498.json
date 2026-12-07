@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 498,
+  "record_id": "gsm8k:test:00498",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Ashley brought 5 boxes with 10 oranges each, so 5 × 10 = 50 oranges.\n2. Brianne brought 20 more oranges than Ashley, so 50 + 20 = 70 oranges.\n3. One greek orange pie needs 3 oranges, so 70 ÷ 3 = 23.33.\n4. Since they can't make a fraction of a pie, they can make 23 pies.\n\nAnswer: 23",
+        "finish_reason": "eos",
+        "tokens": 108,
+        "metrics": {
+          "parsed_prediction": "23",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Ashley brought 5 boxes with 10 oranges each, so she brought $ 5 \\times 10 = 50 $ oranges.\n2. Brianne brought 20 more oranges than Ashley, so she brought $ 50 + 20 = 70 $ oranges.\n3. One greek orange pie needs 3 oranges, so the number of pies they can make is $ 70 \\div 3 = 23 $.\n\nAnswer: 23",
+        "finish_reason": "eos",
+        "tokens": 103,
+        "metrics": {
+          "parsed_prediction": "23",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

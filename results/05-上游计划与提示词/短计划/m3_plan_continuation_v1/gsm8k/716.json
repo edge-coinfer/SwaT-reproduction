@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 716,
+  "record_id": "gsm8k:test:00716",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The omelet contains 2 eggs, 2 oz of cheese, and 2 oz of ham.  \nEggs are 75 calories each: 2 * 75 = 150 calories.  \nCheese is 120 calories per ounce: 2 * 120 = 240 calories.  \nHam is 40 calories per ounce: 2 * 40 = 80 calories.  \nTotal calories: 150 + 240 + 80 = 470 calories.  \n\nThe omelet contains 470 calories.",
+        "finish_reason": "eos",
+        "tokens": 130,
+        "metrics": {
+          "parsed_prediction": "470",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The omelet contains 2 eggs, 2 oz of cheese, and 2 oz of ham.  \nEggs are 75 calories each: 2 × 75 = 150 calories.  \nCheese is 120 calories per ounce: 2 × 120 = 240 calories.  \nHam is 40 calories per ounce: 2 × 40 = 80 calories.  \nTotal calories: 150 + 240 + 80 = 470 calories.  \n\nAnswer: 470",
+        "finish_reason": "eos",
+        "tokens": 125,
+        "metrics": {
+          "parsed_prediction": "470",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

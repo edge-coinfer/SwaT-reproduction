@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1217,
+  "record_id": "gsm8k:test:01217",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "# Initial visit cost\ninitial_cost = 2\n\n# After 5 years, the cost increases by 150%\ncost_after_5_years = initial_cost * 1.5\n\n# Pauline decides not to give up any visit and continues for 3 more years\n# So total years = 5 + 3 = 8 years\n# Total cost = initial cost * 8\n\ntotal_cost = initial_cost * 8\n\n# Output the total cost\ntotal_cost\n# 120",
+        "finish_reason": "eos",
+        "tokens": 106,
+        "metrics": {
+          "parsed_prediction": "120",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The cost of one visit increased by 150% after 5 years. This means the cost of one visit is $2 * 1.5 = $3. Pauline continued to go to the museum for 3 more years, so the total cost is $3 * 3 = $9. However, the problem states that Pauline decided not to give up any visit and continued for 3 more years, so the total cost is $9. \n\nAnswer: 9",
+        "finish_reason": "eos",
+        "tokens": 100,
+        "metrics": {
+          "parsed_prediction": "9",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

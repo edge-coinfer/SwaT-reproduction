@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1035,
+  "record_id": "gsm8k:test:01035",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. The driveway is 24 feet wide, and Richard wants to place a bottle every 3 feet. This means he will place 24 / 3 = 8 bottles.\n2. Starting at the first bottle, it will take 5 seconds to go from one soda bottle to the next.\n3. Total time = 8 bottles * 5 seconds = 40 seconds.\n\nAnswer: 40",
+        "finish_reason": "eos",
+        "tokens": 86,
+        "metrics": {
+          "parsed_prediction": "40",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. The driveway is 24 feet wide.\n2. Richard wants to place a bottle of soda every 3 feet.\n3. Starting at the first bottle, he will drop the candy in 5 seconds.\n4. The total number of bottles is 24 / 3 = 8.\n5. The total time is 8 * 5 = 40 seconds.\n\nAnswer: 40",
+        "finish_reason": "eos",
+        "tokens": 84,
+        "metrics": {
+          "parsed_prediction": "40",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 787,
+  "record_id": "gsm8k:test:00787",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The store sold a total of 40 TVs. One-fourth of their sales are smart TVs, one-eighth are analog TVs, and the rest are OLED TVs. \n\nWe can calculate the number of OLED TVs as follows:\n\n1. Calculate the number of smart TVs:  \n   $ \\frac{1}{4} \\times 40 = 10 $\n\n2. Calculate the number of analog TVs:  \n   $ \\frac{1}{8} \\times 40 = 5 $\n\n3. Subtract the number of smart and analog TVs from the total to find the number of OLED TVs:  \n   $ 40 - 10 - 5 = 25 $\n\nTherefore, the number of OLED TVs they were able to sell is 25.",
+        "finish_reason": "eos",
+        "tokens": 160,
+        "metrics": {
+          "parsed_prediction": "25",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The store sold a total of 40 TVs. One-fourth of the sales are smart TVs, one-eighth are analog TVs, and the rest are OLED TVs. \n\nWe can calculate the number of OLED TVs as follows:\n\n1. Calculate the number of smart TVs:  \n   $ \\frac{1}{4} \\times 40 = 10 $\n\n2. Calculate the number of analog TVs:  \n   $ \\frac{1}{8} \\times 40 = 5 $\n\n3. Subtract the number of smart and analog TVs from the total to find the number of OLED TVs:  \n   $ 40 - 10 - 5 = 25 $\n\nTherefore, the number of OLED TVs they were able to sell is 25.",
+        "finish_reason": "eos",
+        "tokens": 160,
+        "metrics": {
+          "parsed_prediction": "25",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1120,
+  "record_id": "gsm8k:test:01120",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Calculate the distance for one round trip:  \n   Distance = Speed × Time  \n   Time = 2 × 70 mph = 140 mph  \n   Distance = 140 mph × 2 = 280 miles  \n\n2. Add the distance for one round trip to itself:  \n   280 miles × 2 = 560 miles  \n\n3. The answer is 560.",
+        "finish_reason": "eos",
+        "tokens": 92,
+        "metrics": {
+          "parsed_prediction": "560",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "1. John drives to his parents' home at a speed of 70 mph.\n2. The round trip takes 2 hours.\n3. The distance for one way is $70 \\, \\text{mph} \\times 2 \\, \\text{hours} = 140 \\, \\text{miles}$.\n4. The round trip distance is $140 \\, \\text{miles} \\times 2 = 280 \\, \\text{miles}$.\n\nAnswer: 280",
+        "finish_reason": "eos",
+        "tokens": 114,
+        "metrics": {
+          "parsed_prediction": "280",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

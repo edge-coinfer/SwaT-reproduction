@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1301,
+  "record_id": "gsm8k:test:01301",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Randy has 9 oatmeal cookies, 4 chocolate chip cookies, and 5 sugar cookies. He ate 3 cookies for an early day snack, one of each flavor. He ate 2 oatmeal cookies for lunch. He gives 2 sugar cookies to his friends. Then, he bakes 4 of each flavor for dinner. \n\nTotal cookies: 9 + 4 + 5 = 18  \nAte: 3 + 2 + 2 = 7  \nGave: 2  \nBaked: 4 * 4 = 16  \nTotal cookies now: 18 - 7 - 2 + 16 = 29\n\nAnswer: 29",
+        "finish_reason": "eos",
+        "tokens": 148,
+        "metrics": {
+          "parsed_prediction": "29",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Start with the total number of cookies:  \n   9 oatmeal + 4 chocolate chip + 5 sugar = 18 cookies.\n\n2. Subtract the cookies eaten:  \n   - 3 oatmeal for snack + 1 chocolate chip + 2 sugar = 6 cookies eaten.\n\n3. Subtract the remaining cookies:  \n   18 - 6 = 12 cookies.\n\n4. Add the cookies baked for dinner:  \n   12 + 4 oatmeal + 4 chocolate chip + 4 sugar = 24 cookies.\n\n5. Final answer: 24.",
+        "finish_reason": "eos",
+        "tokens": 126,
+        "metrics": {
+          "parsed_prediction": "24",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

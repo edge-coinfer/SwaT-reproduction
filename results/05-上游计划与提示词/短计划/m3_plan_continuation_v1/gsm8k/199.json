@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 199,
+  "record_id": "gsm8k:test:00199",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1000",
+        "finish_reason": "eos",
+        "tokens": 5,
+        "metrics": {
+          "parsed_prediction": "1000",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Publisher A pays 5 cents per sentence, and Publisher B pays twice that, so 10 cents per sentence. Mark edits 1000 sentences, so he makes 1000 * 10 = 10,000 cents. \n\nAnswer: 1000",
+        "finish_reason": "eos",
+        "tokens": 63,
+        "metrics": {
+          "parsed_prediction": "1000",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

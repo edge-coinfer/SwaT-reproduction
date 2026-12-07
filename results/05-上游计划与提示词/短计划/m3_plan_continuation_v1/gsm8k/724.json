@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 724,
+  "record_id": "gsm8k:test:00724",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "12 slices per pizza\nBryce and two friends ate 2/3 of their pizzas: 12 * 2/3 = 8 slices\nThe two remaining friends ate 3/4 of their pizzas: 12 * 3/4 = 9 slices\nTotal slices eaten: 8 + 9 = 17 slices\nTotal slices left: 12 - 17 = 5 slices\n\nAnswer: 5",
+        "finish_reason": "eos",
+        "tokens": 95,
+        "metrics": {
+          "parsed_prediction": "5",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Each pizza had 12 slices.\n2. Bryce and two friends ate 2/3 of their pizzas. Each of them ate 2/3 of 12 slices, so 2/3 * 12 = 8 slices.\n3. The two remaining friends ate 2/3 of their pizzas. Each of them ate 2/3 of 12 slices, so 2/3 * 12 = 8 slices.\n4. Total slices eaten: 8 + 8 = 16 slices.\n5. Total slices available: 4 * 12 = 48 slices.\n6. Slices left: 48 - 16 = 32 slices.\n\nAnswer: 32",
+        "finish_reason": "eos",
+        "tokens": 155,
+        "metrics": {
+          "parsed_prediction": "32",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

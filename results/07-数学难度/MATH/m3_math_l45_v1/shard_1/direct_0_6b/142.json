@@ -1,0 +1,11 @@
+{
+  "prediction": "The problem asks how many squares in the same plane as an equilateral triangle $ \\Delta ABC $ share two vertices with the triangle.\n\n### Step 1: Understand the configuration\n- $ \\Delta ABC $ is an equilateral triangle.\n- A square shares two vertices with the triangle.\n\n### Step 2: Consider all possible squares that share two vertices with the triangle\n- Since the triangle is equilateral, the two vertices that can form a square with the triangle are:\n  - One vertex of the triangle and one vertex of the triangle.\n  - The other two vertices of the triangle can also form squares with the triangle.\n\n### Step 3: Count the number of squares\n- For each side of the triangle, there are two possible squares that can be formed:\n  - One square with the triangle's side and one square with the triangle's other side.\n- Since the triangle has three sides, there are $ 3 \\times 2 = 6 $ squares.\n\n### Final Answer:\n#### 6\n\n$$\n\\boxed{6}\n$$",
+  "finish_reason": "eos",
+  "tokens": 214,
+  "extracted": 6,
+  "correct": false,
+  "gold": 9,
+  "index": 142,
+  "id": "MATH/train/prealgebra/429",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

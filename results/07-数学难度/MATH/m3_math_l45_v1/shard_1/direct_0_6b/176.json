@@ -1,0 +1,11 @@
+{
+  "prediction": "To find the greatest common divisor (GCD) of 9,009 and 14,014, we can use the Euclidean algorithm.\n\n1. Divide 14,014 by 9,009:\n   $$\n   14,014 \\div 9,009 = 1 \\text{ remainder } 5,005\n   $$\n\n2. Now divide 9,009 by 5,005:\n   $$\n   9,009 \\div 5,005 = 1 \\text{ remainder } 4,004\n   $$\n\n3. Divide 5,005 by 4,004:\n   $$\n   5,005 \\div 4,004 = 1 \\text{ remainder } 1,001\n   $$\n\n4. Divide 4,004 by 1,001:\n   $$\n   4,004 \\div 1,001 = 4 \\text{ remainder } 0\n   $$\n\nSince the remainder is now 0, the GCD is the last non-zero remainder, which is 1,001.\n\n#### 1001",
+  "finish_reason": "eos",
+  "tokens": 278,
+  "extracted": 1001,
+  "correct": true,
+  "gold": 1001,
+  "index": 176,
+  "id": "MATH/train/prealgebra/936",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

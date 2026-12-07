@@ -1,0 +1,12 @@
+{
+  "prediction": "1. Let the number of school days be $ x $.\n2. The number of days each tutor works is given by the formula $ x \\div 3 $, $ x \\div 4 $, $ x \\div 6 $, and $ x \\div 7 $, respectively.\n3. The least common multiple (LCM) of 3, 4, 6, and 7 is 84.\n4. Therefore, the number of school days from today until they next be together is 84.\n\nAnswer: 84",
+  "tokens": 116,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 84,
+  "correct": true,
+  "gold": 84,
+  "index": 40,
+  "id": "MATH/train/prealgebra/138",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

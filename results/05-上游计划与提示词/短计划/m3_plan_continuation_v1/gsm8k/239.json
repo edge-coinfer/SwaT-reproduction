@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 239,
+  "record_id": "gsm8k:test:00239",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The number of students who went out through exit C is 1000 - 30% of 1000 - 3/5 of the remaining - 1000. \n\n1000 - 30% of 1000 = 700\n3/5 of 700 = 420\n1000 - 700 - 420 = 100\n\nAnswer: 100",
+        "finish_reason": "eos",
+        "tokens": 104,
+        "metrics": {
+          "parsed_prediction": "100",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The number of students who went out through exit C is 1000 - 30% of 1000 - 3/5 of the remaining 700 students. \n\n1. 30% of 1000 = 300 students\n2. 3/5 of 700 = 420 students\n3. 1000 - 300 - 420 = 280 students\n\nAnswer: 280",
+        "finish_reason": "eos",
+        "tokens": 109,
+        "metrics": {
+          "parsed_prediction": "280",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

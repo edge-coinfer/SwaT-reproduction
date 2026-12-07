@@ -1,0 +1,11 @@
+{
+  "prediction": "We are given that the graphs of $ y = h(x) $ and $ y = j(x) $ intersect at the points $ (2, 2) $, $ (4, 6) $, $ (6, 12) $, and $ (8, 12) $. We are also told that the graphs of $ y = h(2x) $ and $ y = 2j(x) $ must intersect at a single point. We are to find the sum of the coordinates of that point.\n\nLet’s find the point of intersection between $ y = h(2x) $ and $ y = 2j(x) $.\n\nWe are given that $ h(2x) = 2j(x) $, so the graphs of $ y = h(2x) $ and $ y = 2j(x) $ are identical. Therefore, they intersect at all the points given.\n\nThe point of intersection is $ (2, 2) $, $ (4, 6) $, $ (6, 12) $, and $ (8, 12) $.\n\nThe sum of the coordinates of the point of intersection is:\n\n$$\n2 + 2 = 4\n$$\n\nFinal answer: 4.",
+  "finish_reason": "eos",
+  "tokens": 267,
+  "extracted": 4,
+  "correct": false,
+  "gold": 16,
+  "index": 51,
+  "id": "MATH/train/algebra/124",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

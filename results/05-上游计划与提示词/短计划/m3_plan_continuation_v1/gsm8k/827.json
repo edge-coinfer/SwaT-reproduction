@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 827,
+  "record_id": "gsm8k:test:00827",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The shipping company charges $0.35 per pound plus $0.08 per mile. The book weighs 4 pounds, so the shipping cost is 4 * $0.35 = $1.40. The book is 20 miles away, so the shipping cost is 20 * $0.08 = $1.60. Total shipping cost is $1.40 + $1.60 = $3.00. Amazon will only refund 75% of the book's purchase price, which is $32. So, the refund is 75% of $32 = $24. Milly will lose $24.",
+        "finish_reason": "eos",
+        "tokens": 146,
+        "metrics": {
+          "parsed_prediction": "24",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The shipping company charges $0.35 per pound plus $0.08 per mile. The book weighs 4 pounds and is 20 miles away. The total shipping cost is $0.35 * 4 + $0.08 * 20 = $1.40 + $1.60 = $3.00. Amazon will only refund 75% of the book's purchase price, which is $32. The refund amount is 75% of $32, which is $24. However, the shipping cost is $3.00, which is less than the refund amount. Therefore, Milly will lose $24 - $3.00 = $11.00.\n\nAnswer: 11",
+        "finish_reason": "eos",
+        "tokens": 164,
+        "metrics": {
+          "parsed_prediction": "11",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

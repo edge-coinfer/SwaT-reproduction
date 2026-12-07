@@ -1,5 +1,7 @@
 # SwaT 独立复现仓库
 
+逐题预测、评分、token、推理耗时和通信量已随仓库发布。[查看逐题结果与条件合计](results/README.md)。 [后续实验脚本与复评入口](reproduction/replay/README.md) · [转换器与实验对应表](weights/experiments.json)。
+
 > 这是 2026-11-18 的独立可迁移快照，不继承原项目 Git 历史或 remote。
 > 除 SwaT 主体源码外，还包含本次 M1/M2/M3 统一测评、SwaT+AM 队列以及
 > SwaT-Code 变体。模型、数据和检查点的迁移方法见 [`MIGRATION.md`](MIGRATION.md)。

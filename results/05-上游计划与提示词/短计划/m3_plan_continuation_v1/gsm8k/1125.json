@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1125,
+  "record_id": "gsm8k:test:01125",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Calculate the total number of M&M in the large bags:  \n   $ 3 \\text{ bags} \\times 10 \\text{ ounces each} = 30 \\text{ ounces} $\n\n2. Calculate the number of small bags needed:  \n   $ 30 \\text{ ounces} \\div 10 \\text{ ounces per small bag} = 3 \\text{ small bags} $\n\n3. The answer is 3.",
+        "finish_reason": "eos",
+        "tokens": 97,
+        "metrics": {
+          "parsed_prediction": "3",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Calculate the total weight of M&M in ounces:  \n   $ 3 \\text{ large bags} \\times 10 \\text{ ounces each} = 30 \\text{ ounces} $\n\n2. Determine how many small bags can be made:  \n   $ 30 \\text{ ounces} \\div 10 \\text{ ounces per small bag} = 3 \\text{ small bags} $\n\n3. The answer is:  \n   $ \\boxed{3} $",
+        "finish_reason": "eos",
+        "tokens": 104,
+        "metrics": {
+          "parsed_prediction": "3",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

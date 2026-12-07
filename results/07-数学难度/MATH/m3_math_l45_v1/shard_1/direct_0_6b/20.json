@@ -1,0 +1,11 @@
+{
+  "prediction": "The average age of the 40 members is 17 years.  \nThe average age of the girls is 15, and the average age of the boys is 16.  \n\nGirls: 20 people × 15 = 300  \nBoys: 15 people × 16 = 240  \n\nTotal age of all members = 300 + 240 = 540  \n\nTotal age of adults = 540 - 300 - 240 = 0  \n\nThe average age of the adults is 0.  \n\n#### 0",
+  "finish_reason": "eos",
+  "tokens": 131,
+  "extracted": 0,
+  "correct": false,
+  "gold": 28,
+  "index": 20,
+  "id": "MATH/train/prealgebra/285",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

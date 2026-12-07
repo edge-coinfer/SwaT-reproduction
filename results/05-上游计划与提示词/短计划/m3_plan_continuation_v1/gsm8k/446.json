@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 446,
+  "record_id": "gsm8k:test:00446",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Rozanne uses 4 dozen eggs (48 eggs) and 2 eggs in the cupboard, totaling 50 eggs.\n2. Each glass needs 5 eggs, so the number of glasses is 50 / 5 = 10.\n3. Each tray holds 5 glasses, so the number of trays is 10 / 5 = 2.\n\nAnswer: 2",
+        "finish_reason": "eos",
+        "tokens": 83,
+        "metrics": {
+          "parsed_prediction": "2",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Rozanne uses 4 dozen eggs in cases and 2 eggs in the cupboard.  \n2. Each glass needs 5 eggs, and there are 5 glasses per tray.  \n3. Total eggs needed per tray: 5 eggs × 5 glasses = 25 eggs.  \n4. Total eggs available: 4 dozen (48 eggs) + 2 eggs = 50 eggs.  \n5. Number of trays: 50 eggs ÷ 25 eggs per tray = 2 trays.  \n\nAnswer: 2",
+        "finish_reason": "eos",
+        "tokens": 114,
+        "metrics": {
+          "parsed_prediction": "2",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

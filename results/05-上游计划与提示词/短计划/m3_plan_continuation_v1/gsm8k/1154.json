@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1154,
+  "record_id": "gsm8k:test:01154",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Mason eats 4 carrots on weekdays (Monday, Tuesday, Wednesday, Thursday) and 5 carrots on Saturday and Sunday.\n2. There are 5 weekdays and 2 days (Saturday and Sunday) in a week.\n3. Total carrots eaten = (4 carrots/weekday) * 5 weekdays + (5 carrots/Saturday) + (5 carrots/Sunday) = 20 + 5 + 5 = 30.\n4. The answer is 30.",
+        "finish_reason": "eos",
+        "tokens": 102,
+        "metrics": {
+          "parsed_prediction": "30",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Let's calculate the total number of carrots Mason eats in a week:\n\n- He eats 4 carrots on weekdays (Monday to Friday).\n- He eats 5 carrots on Saturday and Sunday.\n\nSo, the total number of carrots is:\n$$\n4 \\times 5 = 20\n$$\n\nTherefore, the answer is 20.",
+        "finish_reason": "eos",
+        "tokens": 70,
+        "metrics": {
+          "parsed_prediction": "20",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "prediction": "After calculating, the interest earned by Lisa is 1000 * (1 + 0.01)^5 = 1000 * 1.05101 = 1051.01. Rounded to the nearest dollar, the answer is 1051.",
+  "tokens": 65,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 1051,
+  "correct": false,
+  "gold": 51,
+  "index": 21,
+  "id": "MATH/train/algebra/1718",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

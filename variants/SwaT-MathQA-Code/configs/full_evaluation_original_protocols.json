@@ -1,0 +1,35 @@
+{
+  "schema": "swat-mathqa-code-full-evaluation-v1",
+  "device": {
+    "physical_index": 0,
+    "required_name_substring": "RTX 3090"
+  },
+  "pairs": ["M1", "M2", "M3"],
+  "conditions": [
+    {"dataset": "hotpotqa", "protocol": "P3", "rows_per_pair": 5918},
+    {"dataset": "gsm8k", "protocol": "P4", "rows_per_pair": 1319},
+    {"dataset": "humaneval", "protocol": "P4", "rows_per_pair": 164}
+  ],
+  "rows_per_pair": 7401,
+  "rows_total": 22203,
+  "evaluation": {
+    "evaluator": "/home/lewis/Subproblem4UnifiedReproduction/scripts/evaluate_swat_unified_no_am.py",
+    "evaluator_sha256": "2bacc58cae69389f90822cfae9c6d39b117f5abce8606c6aa1c12acce60e12d6",
+    "prompt_archive": "/home/lewis/DenseLatentCommunication/提示词模板.zip",
+    "prompt_archive_sha256": "830ea90cac0c4d415b0d883361cddce42cd8dfa3e11552a39bb9c9aac5d1ec17",
+    "max_length": 8192,
+    "max_new_tokens": {"hotpotqa": 64, "gsm8k": 512, "humaneval": 512},
+    "do_sample": false,
+    "temperature": 0.0,
+    "enable_thinking": false,
+    "batch_size": 1,
+    "compression": "none",
+    "limit": null
+  },
+  "checkpoints": {
+    "M1": "/mnt/hd2/lewis/SwaT-MathQA-Code/outputs/m1_qwen3_0.6b_to_qwen3_1.7b/stage2_balanced_mqc/exit-checkpoint-24000/renderer.pt",
+    "M2": "/mnt/hd2/lewis/SwaT-MathQA-Code/outputs/m2_qwen3_0.6b_to_qwen3_4b/stage2_balanced_mqc/exit-checkpoint-24000/renderer.pt",
+    "M3": "/mnt/hd2/lewis/SwaT-MathQA-Code/outputs/m3_qwen3_4b_to_qwen3_0.6b/stage2_balanced_mqc/exit-checkpoint-24000/renderer.pt"
+  },
+  "output_root": "/mnt/hd2/lewis/SwaT-MathQA-Code/evaluations/full_hotp3_gsm8k_humaneval_p4_v1"
+}

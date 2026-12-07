@@ -1,0 +1,11 @@
+{
+  "prediction": "We are given the line $ y = 3 $ and the quadratic equation $ y = 4x^2 + x - 1 $. To find the points of intersection, we set the equations equal:\n\n$$\n3 = 4x^2 + x - 1\n$$\n\n$$\n4x^2 + x - 4 = 0\n$$\n\nThis is a quadratic equation. We solve it using the quadratic formula:\n\n$$\nx = \\frac{-1 \\pm \\sqrt{1^2 - 4(4)(-4)}}{2(4)} = \\frac{-1 \\pm \\sqrt{1 + 64}}{8} = \\frac{-1 \\pm \\sqrt{65}}{8}\n$$\n\nThe two x-coordinates of the points $ A $ and $ B $ are $ \\frac{-1 + \\sqrt{65}}{8} $ and $ \\frac{-1 - \\sqrt{65}}{8} $.\n\nThe distance between $ A $ and $ B $ is:\n\n$$\n\\sqrt{\\left( \\frac{-1 + \\sqrt{65}}{8} - \\frac{-1 - \\sqrt{65}}{8} \\right)^2} = \\sqrt{\\left( \\frac{2\\sqrt{65}}{8} \\right)^2} = \\sqrt{\\left( \\frac{\\sqrt{65}}{4} \\right)^2} = \\frac{\\sqrt{65}}{4}\n$$\n\nThus, the distance is $ \\frac{\\sqrt{65}}{4} $, and $ m = 65 $, $ n = 4 $.\n\nThe value of $ m - n $ is:\n\n$$\n\\boxed{61}\n$$",
+  "finish_reason": "eos",
+  "tokens": 374,
+  "extracted": 61,
+  "correct": true,
+  "gold": 61,
+  "index": 103,
+  "id": "MATH/train/algebra/743",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

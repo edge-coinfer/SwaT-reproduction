@@ -1,0 +1,16 @@
+{
+  "prediction": "The number of dollars in the cost of transporting a 250 g control module is #### 2200.",
+  "tokens": 25,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nThe NASA Space Shuttle transports material to the International Space Station at a cost of $\\$22,\\!000$ per kilogram. What is the number of dollars in the cost of transporting a 250 g control module?\n</TASK>\n\n<ANALYSIS>\nTo solve this problem, you need to convert the mass of the control module from grams to kilograms, then multiply by the cost per kilogram. A useful consistency check is to ensure that the final answer is in dollars and that the units are correctly converted (1 kilogram = 1000 grams).",
+    "tokens": 122,
+    "finish_reason": "eos"
+  },
+  "extracted": 2200,
+  "correct": false,
+  "gold": 5500,
+  "index": 144,
+  "id": "MATH/train/prealgebra/90",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

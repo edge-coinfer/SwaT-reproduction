@@ -1,0 +1,12 @@
+{
+  "prediction": "Solve the equation $\\frac{x+4}{x-2} = 3$ for $x$.\n\nStep 1: Multiply both sides of the equation by $x - 2$ to eliminate the denominator.\n\n$$\nx + 4 = 3(x - 2)\n$$\n\nStep 2: Distribute the 3 on the right side.\n\n$$\nx + 4 = 3x - 6\n$$\n\nStep 3: Subtract $x$ from both sides.\n\n$$\n4 = 2x - 6\n$$\n\nStep 4: Add 6 to both sides.\n\n$$\n10 = 2x\n$$\n\nStep 5: Divide both sides by 2.\n\n$$\nx = 5\n$$\n\nFinal answer: $x = 5$",
+  "tokens": 167,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 5,
+  "correct": true,
+  "gold": 5,
+  "index": 97,
+  "id": "MATH/train/algebra/1272",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

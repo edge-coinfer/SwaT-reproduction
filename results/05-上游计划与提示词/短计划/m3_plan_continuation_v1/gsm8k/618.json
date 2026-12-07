@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 618,
+  "record_id": "gsm8k:test:00618",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The school auditorium has 4 rows of seats, with 18 seats in each row. One-fourth of the seats were occupied by administrators, so 18 * 1/4 = 4.5 seats occupied by administrators. One-third of the remaining seats were occupied by parents, so 4.5 * 1/3 = 1.5 seats occupied by parents. The rest of the seats were occupied by students, so 18 - 4.5 - 1.5 = 12 seats. Therefore, the number of students was 12.",
+        "finish_reason": "eos",
+        "tokens": 122,
+        "metrics": {
+          "parsed_prediction": "12",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The school auditorium has 4 rows of seats, with 18 seats in each row. Total seats = 4 × 18 = 72 seats.\n\nOne-fourth of the seats were occupied by administrators: 72 × (1/4) = 18 seats.\n\nOne-third of the remaining seats were occupied by parents: 72 - 18 = 54 seats. 54 × (1/3) = 18 seats.\n\nThe rest of the seats were occupied by students: 72 - 18 - 18 = 36 seats.\n\nAnswer: 36",
+        "finish_reason": "eos",
+        "tokens": 132,
+        "metrics": {
+          "parsed_prediction": "36",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

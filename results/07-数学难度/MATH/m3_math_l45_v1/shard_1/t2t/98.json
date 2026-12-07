@@ -1,0 +1,16 @@
+{
+  "prediction": "#### 46",
+  "tokens": 4,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nThe arithmetic mean of 12 scores is 82. When the highest and lowest scores are removed, the new mean becomes 84. If the highest of the 12 scores is 98, what is the lowest score?\n</TASK>\n\n<ANALYSIS>\nWe know the mean of 12 scores is 82, so the total sum of the 12 scores is 12 * 82 = 984. When the highest (98) and lowest scores are removed, there are 10 scores left, and their mean is 84, so their total sum is 10 * 84 = 840. The sum of the highest and lowest scores is therefore 984 - 840 = 144. Since the highest score is 98, the lowest score is 144 - 98 = 46. A useful consistency check is to verify that the total sum of all 12 scores is indeed 984 and that removing 98 and 46 results in a sum of 840 for the remaining 10 scores.\n</ANALYSIS>",
+    "tokens": 252,
+    "finish_reason": "eos"
+  },
+  "extracted": 46,
+  "correct": true,
+  "gold": 46,
+  "index": 98,
+  "id": "MATH/train/prealgebra/921",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

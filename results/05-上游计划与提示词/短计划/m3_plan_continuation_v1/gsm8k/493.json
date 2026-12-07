@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 493,
+  "record_id": "gsm8k:test:00493",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Calculate the cost of 2 packs: 2 * $4.00 = $8.00\n2. Apply the discount: $8.00 - $2.00 = $6.00\n3. Convert to cents: $6.00 = 600 cents\n4. Add the coupon: 600 + 2 = 602 cents\n5. The final answer is 602 cents.",
+        "finish_reason": "eos",
+        "tokens": 99,
+        "metrics": {
+          "parsed_prediction": "602",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Calculate the cost of one razor: $4.00 / 4 = $1.00 per razor.\n2. Apply the discount: $1.00 * 2 = $2.00.\n3. Apply the coupon: $2.00 - $2.00 = $0.00.\n4. Convert to cents: $0.00 = 0 cents.\n5. The final answer is 0 cents.",
+        "finish_reason": "eos",
+        "tokens": 97,
+        "metrics": {
+          "parsed_prediction": "0",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

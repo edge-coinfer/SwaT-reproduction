@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nHomewood Middle School has 1200 students, and 730 of these students attend a summer picnic. If two-thirds of the girls in the school and one-half of the boys in the school attend the picnic, how many girls attend the picnic?  (Assume that each student in the school is either a boy or a girl.)\n</TASK>\n\n<ANALYSIS>\nTo solve this problem, we need to determine the number of girls in the school first. Let's denote the number of girls as $ G $ and the number of boys as $ B $. We know that the total number of students is 1200, so:\n\n$$\nG + B = 1200\n$$\n\nWe are also told that two-thirds of the girls and one-half of the boys attend the picnic. The total number of students attending the picnic is 730, so:\n\n$$\n\\frac{2}{3}G + \\frac{1}{2}B = 730\n$$\n\nWe can use these two equations to solve for $ G $ and $ B $. Once we have $ G $, we can calculate the number of girls attending the picnic as $ \\frac{2}{3}G $.\n\nA useful consistency check is to ensure that the total number of students attending the picnic (730) is consistent with the values of $ G $ and $ B $ derived from the equations. Additionally, the values of $ G $ and $ B $ should be whole numbers since they represent the number of students.",
+  "finish_reason": "eos",
+  "tokens": 323,
+  "index": 77,
+  "id": "MATH/train/algebra/812",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

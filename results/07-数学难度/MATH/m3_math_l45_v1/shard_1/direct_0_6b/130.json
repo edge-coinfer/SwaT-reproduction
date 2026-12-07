@@ -1,0 +1,11 @@
+{
+  "prediction": "To solve the problem, we need to find how many pages have the same units digit when the page number is reversed from the original.\n\n- The original page numbers are 1 to 53.\n- The reversed page numbers are 53, 52, 51, ..., 1.\n\nWe need to find how many of these reversed page numbers have the same units digit as the original page numbers.\n\nLet's examine the units digits of the original and reversed page numbers:\n\n- Original page numbers: 1, 2, 3, ..., 53\n- Reversed page numbers: 53, 52, 51, ..., 1\n\nWe can now count how many numbers in the reversed list have the same units digit as the original numbers.\n\n- The units digit of the original page numbers ranges from 0 to 9.\n- The units digit of the reversed page numbers also ranges from 0 to 9.\n\nWe can now count how many numbers in the reversed list have the same units digit as the original numbers.\n\n- The units digit of the original page numbers is 1, 2, 3, ..., 9.\n- The units digit of the reversed page numbers is 3, 2, 1, 0, 9, 8, 7, 6, 5, 4.\n\nWe can now count how many numbers in the reversed list have the same units digit as the original numbers.\n\n- The units digit of the original page numbers is 1, 2, 3, ..., 9.\n- The units digit of the reversed page numbers is 3, 2, 1, 0, 9, 8, 7, 6, 5, 4.\n\nWe can now count how many numbers in the reversed list have the same units digit as the original numbers.\n\n- The units digit of the original page numbers is 1, 2, 3, ..., 9.\n- The units digit of the reversed page numbers is 3, 2, 1, 0, 9, 8, 7, 6, 5, 4.\n\nWe can now count how many numbers in the reversed list have the same units digit as the original numbers.\n\n- The units digit of the original page numbers is 1, 2, 3, ..., 9.\n- The units digit of the reversed page numbers is 3, 2, 1, 0, 9, 8, 7, 6, 5, 4.\n\nThe final answer is:\n\n#### 10",
+  "finish_reason": "eos",
+  "tokens": 540,
+  "extracted": 10,
+  "correct": false,
+  "gold": 11,
+  "index": 130,
+  "id": "MATH/train/prealgebra/329",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 870,
+  "record_id": "gsm8k:test:00870",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Madeline pays 60% of the cost, so Keenan pays 40% of the cost. In a four-week month, the total cost is $400. Therefore, Keenan pays 40% of $400, which is $160.",
+        "finish_reason": "eos",
+        "tokens": 60,
+        "metrics": {
+          "parsed_prediction": "160",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Let's solve the problem step by step:\n\n1. The total cost of groceries is $400 per month.\n2. In a four-week month, the total cost is $400.\n3. Madeline pays 60% of the cost.\n4. To find out how much Keenan pays per week, we first calculate the amount that Madeline pays in a four-week month:\n   - 60% of $400 = $240.\n5. Since the total cost is $400, Keenan must pay the remaining amount:\n   - $400 - $240 = $160.\n6. To find out how much Keenan pays per week, we divide the total amount he pays by the number of weeks in a month (4):\n   - $160 / 4 = $40.\n\nFinal answer: $40",
+        "finish_reason": "eos",
+        "tokens": 187,
+        "metrics": {
+          "parsed_prediction": "40",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

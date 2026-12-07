@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nSolve for $x$: $$2^x+6=3\\cdot2^x-26$$\n</TASK>\n\n<ANALYSIS>\nThis equation involves exponential terms with base 2. The goal is to isolate $2^x$ and solve for $x$. First, move all terms involving $2^x$ to one side and constant terms to the other side. Then, solve for $2^x$ and take the logarithm to solve for $x$. A useful consistency check is to substitute the solution back into the original equation to verify that both sides are equal.",
+  "finish_reason": "eos",
+  "tokens": 125,
+  "index": 129,
+  "id": "MATH/train/algebra/1512",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

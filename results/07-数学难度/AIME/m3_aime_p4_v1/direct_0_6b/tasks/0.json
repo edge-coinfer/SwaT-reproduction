@@ -1,0 +1,16 @@
+{
+  "id": "2022-I-1",
+  "index": 0,
+  "year": 2022,
+  "gold": 116,
+  "signature": "86193d06af4da7b85fb71f5c077580cf4ca88bc1448b3c2b4abc4fadc289d4e3",
+  "prompt_tokens": 140,
+  "prediction": "We are given that $ P(x) $ and $ Q(x) $ are quadratic polynomials with leading coefficients 2 and -2, respectively. The graphs of both polynomials pass through the points $ (16, 54) $ and $ (20, 53) $.\n\nLet’s denote:\n- $ P(x) = 2x^2 + ax + b $\n- $ Q(x) = -2x^2 + cx + d $\n\nWe are given:\n- $ P(16) = 54 $\n- $ Q(16) = 54 $\n- $ P(20) = 53 $\n- $ Q(20) = 53 $\n\nWe can use these to solve for $ a, b, c, d $, and then compute $ P(0) + Q(0) $.\n\n### Step 1: Use $ P(16) = 54 $\n$$\n2(16)^2 + a(16) + b = 54\n$$\n$$\n2(256) + 16a + b = 54\n$$\n$$\n512 + 16a + b = 54\n$$\n$$\n16a + b = -456 \\quad \\text{(Equation 1)}\n$$\n\n### Step 2: Use $ Q(16) = 54 $\n$$\n-2(16)^2 + c(16) + d = 54\n$$\n$$\n-2(256) + 16c + d = 54\n$$\n$$\n-512 + 16c + d = 54\n$$\n$$\n16c + d = 566 \\quad \\text{(Equation 2)}\n$$\n\n### Step 3: Use $ P(20) = 53 $\n$$\n2(20)^2 + a(20) + b = 53\n$$\n$$\n2(400) + 20a + b = 53\n$$\n$$\n800 + 20a + b = 53\n$$\n$$\n20a + b = -747 \\quad \\text{(Equation 3)}\n$$\n\n### Step 4: Use $ Q(20) = 53 $\n$$\n-2(20)^2 + c(20) + d = 53\n$$\n$$\n-2(400) + 20c + d = 53\n$$\n$$\n-800 + 20c + d = 53\n$$\n$$\n20c + d = 853 \\quad \\text{(Equation 4)}\n$$\n\nNow we have four equations:\n1. $ 16a + b = -456 $\n2. $ 16c + d = 566 $\n3. $ 20a + b = -747 $\n4. $ 20c + d = 853 $\n\nWe can solve these equations to find $ a, b, c, d $.\n\n### Step 5: Solve for $ a, b, c, d $\n\nFrom Equation 1 and 3:\n$$\n16a + b = -456 \\quad \\text{(1)}\n$$\n$$\n20a + b = -747 \\quad \\text{(3)}\n$$\n\nSubtract Equation 1 from Equation 3:\n$$\n(20a + b) - (16a + b) = -747 - (-456)\n$$\n$$\n4a = -291 \\Rightarrow a = -72.75\n$$\n\nNow substitute $ a = -72.75 $ into Equation 1:\n$$\n16(-72.75) + b = -456\n$$\n$$\n-1164 + b = -456 \\Rightarrow b = 708\n$$\n\nNow substitute $ a = -72.75 $ into Equation 3:\n$$\n20(-72.75) + b = -747\n$$\n$$\n-1455 + b = -747 \\Rightarrow b = 708\n$$\n\nNow we have $ a = -72.75 $, $ b = 708 $.\n\nNow solve for $ c $ and $ d $ using Equation 2 and 4.\n\nFrom Equation 2:\n$$\n16c + d = 566 \\quad \\text{(2)}\n$$\nFrom Equation 4:\n$$\n20c + d = 853 \\quad \\text{(4)}\n$$\n\nSubtract Equation 2 from Equation 4:\n$$\n(20c + d) - (16c + d) = 853 - 566\n$$\n$$\n4c = 287 \\Rightarrow c = 71.75\n$$\n\nNow substitute $ c = 71.75 $ into Equation 2:\n$$\n16(71.75) + d = 566\n$$\n$$\n1148 + d = 566 \\Rightarrow d = -582\n$$\n\n### Step 6: Compute $ P(0) + Q(0) $\n\n$$\nP(0) = 2(0)^2 + a(0) + b = b = 708\n$$\n$$\nQ(0) = -2(0)^2 + c(0) + d = d = -582\n$$\n$$\nP(0) + Q(0) = 708 - 582 = 126\n$$\n\n### Final Answer:\n#### 126",
+  "tokens": 1277,
+  "finish_reason": "eos",
+  "score": {
+    "extracted": 126,
+    "correct": false,
+    "strict_format": true
+  }
+}

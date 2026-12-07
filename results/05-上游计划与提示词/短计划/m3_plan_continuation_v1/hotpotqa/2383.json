@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 2383,
+  "record_id": "hotpotqa_bridge:validation:5ab8cd3d5542991b5579f009",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Peter Gifford played bass guitar, Chapman Stick and sang backing vocals for Australian rock band Midnight Oil.",
+        "finish_reason": "eos",
+        "tokens": 21,
+        "metrics": {
+          "parsed_prediction": "peter gifford played bass guitar chapman stick and sang backing vocals for australian rock band midnight oil",
+          "exact_match": 0.0,
+          "f1": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The name of Peter Gifford's rock band came to be chosen as \"Midnight Oil\"",
+        "finish_reason": "eos",
+        "tokens": 20,
+        "metrics": {
+          "parsed_prediction": "name of peter giffords rock band came to be chosen as midnight oil",
+          "exact_match": 0.0,
+          "f1": 0.2222222222222222
+        }
+      }
+    }
+  }
+}

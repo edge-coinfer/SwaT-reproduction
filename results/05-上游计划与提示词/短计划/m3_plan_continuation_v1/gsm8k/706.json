@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 706,
+  "record_id": "gsm8k:test:00706",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Let the total number of hours be $ x $. The total amount raised is $ 6300 $, and they have raised $ 2100 $ after 3 hours. The amount raised per hour is $ \\frac{6300 - 2100}{x - 3} $. Setting this equal to $ 100 $, we get:\n\n$$\n\\frac{4200}{x - 3} = 100\n$$\n\nSolving for $ x $:\n\n$$\nx - 3 = \\frac{4200}{100} = 42\n$$\n\n$$\nx = 45\n$$\n\nAnswer: 45",
+        "finish_reason": "eos",
+        "tokens": 151,
+        "metrics": {
+          "parsed_prediction": "45",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The local firefighters have raised $2100 after the first 3 hours. To reach their goal of $6300, they need to raise an additional $4200. Assuming an equal amount raised in every hour, they need to fundraise for 4200 / 2100 = 2 hours. \n\nAnswer: 2",
+        "finish_reason": "eos",
+        "tokens": 76,
+        "metrics": {
+          "parsed_prediction": "2",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

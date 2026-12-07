@@ -1,0 +1,11 @@
+{
+  "prediction": "To find the number of diagonals in a convex polygon with $ n $ sides, we use the formula:\n\n$$\n\\text{Number of diagonals} = \\frac{n(n - 3)}{2}\n$$\n\nFor a polygon with 20 sides:\n\n$$\n\\text{Number of diagonals} = \\frac{20(20 - 3)}{2} = \\frac{20 \\times 17}{2} = 170\n$$\n\n#### 170",
+  "finish_reason": "eos",
+  "tokens": 108,
+  "extracted": 170,
+  "correct": true,
+  "gold": 170,
+  "index": 82,
+  "id": "MATH/train/prealgebra/405",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

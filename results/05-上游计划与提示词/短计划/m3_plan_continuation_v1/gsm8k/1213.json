@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1213,
+  "record_id": "gsm8k:test:01213",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Stephen will pay $25 per month for 11 months, and the remaining amount, including the interest, will be paid on the twelfth month. \n\nThe total amount Stephen will pay in the twelfth month is $25. \n\nAnswer: 25",
+        "finish_reason": "eos",
+        "tokens": 55,
+        "metrics": {
+          "parsed_prediction": "25",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Stephen will pay $25 per month for 11 months, and the remaining amount, including the interest, will be paid on the twelfth month. The total amount he will pay in the twelfth month is $25.",
+        "finish_reason": "eos",
+        "tokens": 48,
+        "metrics": {
+          "parsed_prediction": "25",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

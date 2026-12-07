@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 917,
+  "record_id": "gsm8k:test:00917",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "3 + 5 + 6 = 14\nLola ate 2 pieces, so 14 - 2 = 12\nAnswer: 12",
+        "finish_reason": "eos",
+        "tokens": 36,
+        "metrics": {
+          "parsed_prediction": "12",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Kira bought 3 apples, 5 bananas, and 6 oranges. Total fruits = 3 + 5 + 6 = 14. Lola ate 2 pieces. 14 - 2 = 12. The answer is 12.",
+        "finish_reason": "eos",
+        "tokens": 56,
+        "metrics": {
+          "parsed_prediction": "12",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

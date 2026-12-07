@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 1794,
+  "record_id": "hotpotqa_bridge:validation:5ae5e762554299546bf82faf",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Saint Michael, Barbados",
+        "finish_reason": "eos",
+        "tokens": 5,
+        "metrics": {
+          "parsed_prediction": "saint michael barbados",
+          "exact_match": 0.0,
+          "f1": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Bridgetown, during 2003",
+        "finish_reason": "eos",
+        "tokens": 11,
+        "metrics": {
+          "parsed_prediction": "bridgetown during 2003",
+          "exact_match": 0.0,
+          "f1": 0.5
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 173,
+  "record_id": "gsm8k:test:00173",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Jessica's minimum payments are $300, $200, and $500. If she wants to pay 50% more than the minimum, the new payments would be:\n\n- Student loans: $300 * 1.5 = $450\n- Credit card: $200 * 1.5 = $300\n- Mortgage: $500 * 1.5 = $750\n\nTotal monthly payments: $450 + $300 + $750 = $1,450\n\nIn a year, there are 12 months, so total payments for the year would be:\n\n$1,450 * 12 = $17,400\n\nAnswer: 17400",
+        "finish_reason": "eos",
+        "tokens": 170,
+        "metrics": {
+          "parsed_prediction": "17400",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Jessica's monthly payments are calculated as follows:\n\n- Student loans: $300/month\n- Credit card: $200/month\n- Mortgage: $500/month\n\nTo find the total monthly payment, we add these amounts:\n\n$300 + $200 + $500 = $1000/month\n\nTo find the total payment in a year, we multiply by 12:\n\n$1000/month × 12 months = $12,000\n\nHowever, Jessica wants to pay 50% more than the minimum, so we calculate:\n\n$12,000 × 1.5 = $18,000\n\nThe final answer is 18000.",
+        "finish_reason": "eos",
+        "tokens": 159,
+        "metrics": {
+          "parsed_prediction": "18000",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

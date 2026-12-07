@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nThe expression $x^2 - 16x + 60$ can be written in the form $(x - a)(x - b)$, where $a$ and $b$ are both nonnegative integers and $a > b$. What is the value of $3b - a$?\n</TASK>\n\n<ANALYSIS>\nTo solve this problem, you need to factor the quadratic expression $x^2 - 16x + 60$ into the form $(x - a)(x - b)$. This involves finding two numbers $a$ and $b$ such that:\n\n1. $a + b = 16$ (since the coefficient of $x$ is -16, and the product of the constants in the factored form is 60).\n2. $ab = 60$ (since the constant term is 60).\n\nOnce you find $a$ and $b$, you can compute $3b - a$.\n\nA useful consistency check is to ensure that the sum and product of $a$ and $b$ match the coefficients of the original quadratic expression. Additionally, since $a > b$, you should select the larger number as $a$ and the smaller as $b$.",
+  "finish_reason": "eos",
+  "tokens": 261,
+  "index": 89,
+  "id": "MATH/train/algebra/158",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

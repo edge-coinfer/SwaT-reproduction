@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 649,
+  "record_id": "gsm8k:test:00649",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Start with 2000 likes.\n2. After 1 week, the number of likes is 2000 * 7 = 14000.\n3. After 3 weeks, the number of likes is 14000 * 7 = 98000.\n4. After 20000 more likes, the total is 98000 + 20000 = 118000.\n5. The final answer is 118000.",
+        "finish_reason": "eos",
+        "tokens": 119,
+        "metrics": {
+          "parsed_prediction": "118000",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Start with the initial number of likes: 2000.\n2. Multiply by 3 to get the number of likes after 3 weeks: 2000 * 3 = 6000.\n3. Add 20000 to the current number of likes: 6000 + 20000 = 26000.\n4. The final answer is 26000.\n\nAnswer: 26000",
+        "finish_reason": "eos",
+        "tokens": 105,
+        "metrics": {
+          "parsed_prediction": "26000",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

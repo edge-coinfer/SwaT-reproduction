@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 74,
+  "record_id": "gsm8k:test:00074",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "12 pots of marigolds: $2.74 * 12 = $32.88\n9 pots of petunias: $1.87 * 9 = $16.83\n17 pots of begonias: $2.12 * 17 = $35.84\n\nTotal: $32.88 + $16.83 + $35.84 = $85.55\n\nAnswer: 85.55",
+        "finish_reason": "eos",
+        "tokens": 111,
+        "metrics": {
+          "parsed_prediction": "85.55",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Calculate the total price of marigolds:  \n   $12 \\times 2.74 = 32.88$\n\n2. Calculate the total price of petunias:  \n   $9 \\times 1.87 = 16.83$\n\n3. Calculate the total price of begonias:  \n   $17 \\times 2.12 = 35.84$\n\n4. Add the total prices:  \n   $32.88 + 16.83 + 35.84 = 85.55$\n\n5. Round to the nearest dollar:  \n   $85.55 \\approx 86$\n\nAnswer: 86",
+        "finish_reason": "eos",
+        "tokens": 156,
+        "metrics": {
+          "parsed_prediction": "86",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

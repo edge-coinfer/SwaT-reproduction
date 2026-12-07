@@ -1,0 +1,93 @@
+{
+  "task_id": "HumanEval/42",
+  "conditions": {
+    "empty": {
+      "prediction": "```python\ndef incr_list(l: list):\n    \"\"\"Return list with elements incremented by 1.\"\"\"\n    return [x + 1 for x in l]\n```",
+      "answer_ids": [
+        73594,
+        12669,
+        198,
+        750,
+        66826,
+        2019,
+        2333,
+        25,
+        1140,
+        982,
+        262,
+        4210,
+        5598,
+        1140,
+        448,
+        5424,
+        87819,
+        553,
+        220,
+        16,
+        14442,
+        262,
+        470,
+        508,
+        87,
+        488,
+        220,
+        16,
+        369,
+        856,
+        304,
+        326,
+        921,
+        73594
+      ],
+      "finish_reason": "eos",
+      "execution": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "plan": {
+      "prediction": "```python\ndef prefix(l: list):\n    \"\"\"Return list with elements incremented by 1.\"\"\"\n    return [x + 1 for x in l]\n```",
+      "answer_ids": [
+        73594,
+        12669,
+        198,
+        750,
+        9252,
+        2333,
+        25,
+        1140,
+        982,
+        262,
+        4210,
+        5598,
+        1140,
+        448,
+        5424,
+        87819,
+        553,
+        220,
+        16,
+        14442,
+        262,
+        470,
+        508,
+        87,
+        488,
+        220,
+        16,
+        369,
+        856,
+        304,
+        326,
+        921,
+        73594
+      ],
+      "finish_reason": "eos",
+      "execution": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    }
+  }
+}

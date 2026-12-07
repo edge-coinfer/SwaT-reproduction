@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 571,
+  "record_id": "gsm8k:test:00571",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "200 + 3 * 20 + 4 * 12 = 200 + 60 + 48 = 208",
+        "finish_reason": "eos",
+        "tokens": 35,
+        "metrics": {
+          "parsed_prediction": "208",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The kitten has cost $200 + $20 * 3 + $12 * 4 = $200 + $60 + $48 = $288. \n\nAnswer: 288",
+        "finish_reason": "eos",
+        "tokens": 48,
+        "metrics": {
+          "parsed_prediction": "288",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

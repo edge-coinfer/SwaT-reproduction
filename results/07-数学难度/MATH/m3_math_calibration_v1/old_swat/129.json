@@ -1,0 +1,12 @@
+{
+  "prediction": "We are given:\n- $ f(x) = 3 - \\sqrt{x} $\n- $ g(x) = 5x + 2x^2 $\n\nWe are to find $ f(g(-5)) $.\n\n1. Calculate $ g(-5) $:\n   $$\n   g(-5) = 5(-5) + 2(-5)^2 = -25 + 2(25) = -25 + 50 = 25\n   $$\n\n2. Substitute $ g(-5) = 25 $ into $ f(x) $:\n   $$\n   f(25) = 3 - \\sqrt{25} = 3 - 5 = -2\n   $$\n\nFinal answer: $ -2 $",
+  "tokens": 163,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": -2,
+  "correct": true,
+  "gold": -2,
+  "index": 129,
+  "id": "MATH/train/algebra/920",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

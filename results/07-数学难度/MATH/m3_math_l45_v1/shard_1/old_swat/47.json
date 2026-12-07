@@ -1,0 +1,12 @@
+{
+  "prediction": "We solve the system of equations:\n\n1. $ xy = 6 - 2x - 3y $\n2. $ yz = 6 - 4y - 2z $\n3. $ xz = 30 - 4x - 3z $\n\nWe find that the positive solution of $ x $ is 10.",
+  "tokens": 73,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 3,
+  "index": 47,
+  "id": "MATH/train/algebra/810",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

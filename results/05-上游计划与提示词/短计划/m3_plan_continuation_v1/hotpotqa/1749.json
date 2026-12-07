@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 1749,
+  "record_id": "hotpotqa_bridge:validation:5a7412b655429979e28828a1",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Christy Walton Walton",
+        "finish_reason": "eos",
+        "tokens": 4,
+        "metrics": {
+          "parsed_prediction": "christy walton walton",
+          "exact_match": 0.0,
+          "f1": 0.4
+        }
+      },
+      "plan": {
+        "prediction": "Helen Walton",
+        "finish_reason": "eos",
+        "tokens": 3,
+        "metrics": {
+          "parsed_prediction": "helen walton",
+          "exact_match": 0.0,
+          "f1": 0.5
+        }
+      }
+    }
+  }
+}

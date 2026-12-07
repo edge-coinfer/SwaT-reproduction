@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 892,
+  "record_id": "gsm8k:test:00892",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Ellen eats two carrots, a salad, and a yogurt every day. The salad costs her $6, while the yogurt is half the price. The total cost for her goods is $11.\n\n1. The cost of the salad is $6.\n2. The cost of the yogurt is half of $6, which is $3.\n3. The cost of one carrot is $1 (since $6 + $3 = $9, and $9 - $2 = $1).\n\nEllen pays $1 for one carrot every day when in total she pays $11 for her goods.",
+        "finish_reason": "eos",
+        "tokens": 123,
+        "metrics": {
+          "parsed_prediction": "11",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Ellen eats two carrots, a salad, and a yogurt every day. The salad costs her $6, and the yogurt is half the price of the salad, so it costs $3. The total cost for her daily meals is $6 + $3 = $9. She pays $11 for her goods, so the cost of one carrot is $11 - $9 = $2. Therefore, Ellen pays $2 for one carrot every day.",
+        "finish_reason": "eos",
+        "tokens": 94,
+        "metrics": {
+          "parsed_prediction": "2",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

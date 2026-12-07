@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 333,
+  "record_id": "hotpotqa_bridge:validation:5a90605d5542995651fb514d",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Royce da 5'9\" (Bad) and Eminem (Evil)",
+        "finish_reason": "eos",
+        "tokens": 18,
+        "metrics": {
+          "parsed_prediction": "royce da 59 bad and eminem evil",
+          "exact_match": 1.0,
+          "f1": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Royce da 5'9\" and Eminem",
+        "finish_reason": "eos",
+        "tokens": 11,
+        "metrics": {
+          "parsed_prediction": "royce da 59 and eminem",
+          "exact_match": 0.0,
+          "f1": 0.8333333333333333
+        }
+      }
+    }
+  }
+}

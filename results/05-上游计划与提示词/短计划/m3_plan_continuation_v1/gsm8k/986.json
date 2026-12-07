@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 986,
+  "record_id": "gsm8k:test:00986",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Katherine has 5 hanging baskets to fill. In each basket she wants to add 3 petunias and 2 sweet potato vines. The petunias cost $3.00 apiece and the sweet potato vines cost $2.50 apiece. \n\nTo find the total cost, we first calculate the cost of petunias and sweet potato vines for all baskets:\n\n- Petunias: 3 petunias × $3.00 = $9.00\n- Sweet potato vines: 2 sweet potato vines × $2.50 = $5.00\n\nTotal cost = $9.00 + $5.00 = $14.00\n\nAnswer: 14",
+        "finish_reason": "eos",
+        "tokens": 152,
+        "metrics": {
+          "parsed_prediction": "14",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Katherine has 5 hanging baskets to fill. In each basket she wants to add 3 petunias and 2 sweet potato vines. The petunias cost $3.00 each and the sweet potato vines cost $2.50 each. \n\nTo find the total cost, we first calculate the cost of petunias and sweet potato vines per basket:\n\n- Petunias: 3 baskets × $3.00 = $9.00\n- Sweet potato vines: 2 baskets × $2.50 = $5.00\n\nTotal cost per basket: $9.00 + $5.00 = $14.00\n\nTotal cost for all 5 baskets: 5 baskets × $14.00 = $70.00\n\nAnswer: 70",
+        "finish_reason": "eos",
+        "tokens": 173,
+        "metrics": {
+          "parsed_prediction": "70",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nWhat is the greatest common multiple of 8 and 12 that is less than 90?\n</TASK>\n\n<ANALYSIS>\nTo solve this problem, we first need to find the least common multiple (LCM) of 8 and 12. The LCM of two numbers is the smallest number that is a multiple of both. Once we have the LCM, we can find all multiples of this LCM and identify the greatest one that is less than 90.\n\nA useful consistency check is to ensure that the number we find is divisible by both 8 and 12 and is less than 90. This helps verify that our solution meets the criteria of the problem.",
+  "finish_reason": "eos",
+  "tokens": 147,
+  "index": 44,
+  "id": "MATH/train/prealgebra/551",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

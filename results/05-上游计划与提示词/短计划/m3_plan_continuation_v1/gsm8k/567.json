@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 567,
+  "record_id": "gsm8k:test:00567",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The tooth fairy left Sharon $5.00 for the first tooth, $1.00 for each of the next three teeth, and half the amount of money per tooth as Sharon had received for each of the previous three teeth. \n\nCalculating the total amount:\n\n- First tooth: $5.00\n- Next three teeth: $1.00 × 3 = $3.00\n- Last two teeth: Half of $1.00 per tooth for each of the previous three teeth: $1.00 × 3 × 0.5 = $1.50\n\nTotal: $5.00 + $3.00 + $1.50 = $9.50\n\nAnswer: 9.50",
+        "finish_reason": "eos",
+        "tokens": 160,
+        "metrics": {
+          "parsed_prediction": "9.50",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The tooth fairy left Sharon $10.00 for the first tooth, $1.00 for each of the next three teeth, and half the amount of money per tooth as Sharon had received for each of the previous three teeth. \n\nCalculating the total:\n- First tooth: $5.00\n- Next three teeth: $1.00 × 3 = $3.00\n- Last two teeth: Half of $10.00 = $5.00 for each of the last two teeth, so $5.00 × 2 = $10.00\n\nTotal = $5.00 + $3.00 + $10.00 = $18.00\n\nAnswer: 18",
+        "finish_reason": "eos",
+        "tokens": 162,
+        "metrics": {
+          "parsed_prediction": "18",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

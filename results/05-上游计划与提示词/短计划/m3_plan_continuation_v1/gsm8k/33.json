@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 33,
+  "record_id": "gsm8k:test:00033",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Gretchen has 110 coins. There are 30 more gold coins than silver coins. Let the number of silver coins be $ x $. Then, the number of gold coins is $ x + 30 $. The total number of coins is $ x + (x + 30) = 110 $. Solving for $ x $, we get $ 2x + 30 = 110 $, so $ 2x = 80 $, and $ x = 40 $. Therefore, Gretchen has 70 gold coins.",
+        "finish_reason": "eos",
+        "tokens": 123,
+        "metrics": {
+          "parsed_prediction": "70",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Gretchen has 110 coins in total. There are 30 more gold coins than silver coins. Let the number of silver coins be $ x $. Then the number of gold coins is $ x + 30 $. The total number of coins is $ x + (x + 30) = 110 $. Solving for $ x $, we get $ 2x + 30 = 110 $, so $ 2x = 80 $, and $ x = 40 $. Therefore, Gretchen has 70 gold coins.",
+        "finish_reason": "eos",
+        "tokens": 124,
+        "metrics": {
+          "parsed_prediction": "70",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

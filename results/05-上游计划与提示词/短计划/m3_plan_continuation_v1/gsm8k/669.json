@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 669,
+  "record_id": "gsm8k:test:00669",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Svetlana needed 5 tablespoons of flour, 3 tablespoons of sugar, and 0.25 of a tablespoon of salt for each muffin. To make 16 muffins, she would need:\n\n5 tablespoons/muffin × 16 muffins = 80 tablespoons of flour  \n3 tablespoons/muffin × 16 muffins = 48 tablespoons of sugar  \n0.25 tablespoons/muffin × 16 muffins = 4 tablespoons of salt  \n\nTotal dry ingredients needed: 80 + 48 + 4 = 132 tablespoons\n\nAnswer: 132",
+        "finish_reason": "eos",
+        "tokens": 132,
+        "metrics": {
+          "parsed_prediction": "132",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Svetlana needs 5 tablespoons of flour, 3 tablespoons of sugar, and 0.25 tablespoons of salt for each muffin. For 16 muffins, the total amount of dry ingredients needed is:\n\n$$\n16 \\times (5 + 3 + 0.25) = 16 \\times 8.25 = 132\n$$\n\nTherefore, the answer is 132.",
+        "finish_reason": "eos",
+        "tokens": 94,
+        "metrics": {
+          "parsed_prediction": "132",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

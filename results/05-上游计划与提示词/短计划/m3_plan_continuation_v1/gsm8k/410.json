@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 410,
+  "record_id": "gsm8k:test:00410",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Sally's total expenditure is $10. She bought 2 pounds of taffy for $3 each, so 2 * $3 = $6. She also bought 1.50 for a mixed bag and 4 * $0.25 = $1. Total is $6 + $1.50 + $1 = $8.50. She has $10 - $8.50 = $1.50 left. \n\nAnswer: 1.5",
+        "finish_reason": "eos",
+        "tokens": 105,
+        "metrics": {
+          "parsed_prediction": "1.5",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Sally's total expenditure is:\n- Taffy: $3\n- Taffy 1/2 off: $1.50\n- Seashells: $1.50\n- Magnets: $0.25 each × 4 = $1.00\n\nTotal expenditure: $3 + $1.50 + $1.50 + $1.00 = $6.00\n\nSally's initial amount: $10\n\nMoney left: $10 - $6.00 = $4.00\n\nAnswer: 4",
+        "finish_reason": "eos",
+        "tokens": 125,
+        "metrics": {
+          "parsed_prediction": "4",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

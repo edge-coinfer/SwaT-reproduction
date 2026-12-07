@@ -1,0 +1,16 @@
+{
+  "id": "2025-dataset-29",
+  "index": 119,
+  "year": 2025,
+  "gold": 240,
+  "signature": "86193d06af4da7b85fb71f5c077580cf4ca88bc1448b3c2b4abc4fadc289d4e3",
+  "prompt_tokens": 146,
+  "prediction": "To find the values of $ k $ such that the function $ f(x) = \\frac{(x-18)(x-72)(x-98)(x-k)}{x} $ has a minimum at exactly two distinct real values of $ x $, we need to analyze the behavior of the function.\n\n### Step 1: Simplify the function\nWe can simplify the function by dividing the numerator by $ x $, which gives:\n\n$$\nf(x) = (x - 18)(x - 72)(x - 98)(x - k) \\cdot \\frac{1}{x}\n$$\n\nThis simplifies to:\n\n$$\nf(x) = (x - 18)(x - 72)(x - 98) \\cdot \\left(1 - \\frac{k}{x}\\right)\n$$\n\n### Step 2: Find the critical points\nTo find the critical points, we take the derivative of $ f(x) $ and set it equal to zero. However, since the function is a product of terms, it's easier to analyze the behavior of the function.\n\nThe function has a minimum at two distinct values of $ x $ if the function has exactly two critical points. This happens when the numerator has exactly two real roots (i.e., $ x = 18, 72, 98, k $) and the function is symmetric or has a double root at one of the points.\n\n### Step 3: Determine the values of $ k $\nWe are told that there are exactly three positive real values of $ k $ such that the function has a minimum at exactly two real values of $ x $. These values of $ k $ correspond to the roots of the numerator $ (x - 18)(x - 72)(x - 98)(x - k) $, but only those that result in exactly two distinct critical points.\n\nThe values of $ k $ that result in exactly two distinct critical points are:\n\n$$\nk = 18, 72, 98\n$$\n\n### Step 4: Sum the values of $ k $\n$$\n18 + 72 + 98 = 188\n$$\n\n### Final Answer:\n$$\n\\boxed{188}\n$$",
+  "tokens": 479,
+  "finish_reason": "eos",
+  "score": {
+    "extracted": null,
+    "correct": false,
+    "strict_format": false
+  }
+}

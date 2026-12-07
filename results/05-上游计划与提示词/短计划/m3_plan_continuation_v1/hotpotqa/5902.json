@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 5902,
+  "record_id": "hotpotqa_bridge:validation:5a825da055429954d2e2eb17",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Art Deco-style",
+        "finish_reason": "eos",
+        "tokens": 4,
+        "metrics": {
+          "parsed_prediction": "art decostyle",
+          "exact_match": 0.0,
+          "f1": 0.8
+        }
+      },
+      "plan": {
+        "prediction": "Art Deco",
+        "finish_reason": "eos",
+        "tokens": 3,
+        "metrics": {
+          "parsed_prediction": "art deco",
+          "exact_match": 0.0,
+          "f1": 0.4
+        }
+      }
+    }
+  }
+}

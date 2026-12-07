@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1067,
+  "record_id": "gsm8k:test:01067",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Anthony wants to send out 700 small coupons and twice as many big coupons. So, the number of big coupons is 2 * 700 = 1400.\n\nEach small coupon costs 5 cents to mail, so the total cost for small coupons is 700 * 5 = 3500 cents.\n\nEach big coupon costs 15 cents to mail, so the total cost for big coupons is 1400 * 15 = 21000 cents.\n\nAdding both costs together: 3500 + 21000 = 24500 cents.\n\nTo convert cents to dollars, divide by 100: 24500 / 100 = 245 dollars.\n\nAnswer: 245",
+        "finish_reason": "eos",
+        "tokens": 173,
+        "metrics": {
+          "parsed_prediction": "245",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Anthony wants to send out 700 small coupons and twice as many big coupons, which is 1400 coupons in total. Each small coupon costs 5 cents and each big coupon costs 15 cents. \n\nTo find the total cost:\n- Cost of small coupons: 700 * 5 = 3500 cents\n- Cost of big coupons: 1400 * 15 = 21000 cents\n\nTotal postage cost: 3500 + 21000 = 24500 cents\n\nConvert cents to dollars: 24500 cents = 245 dollars\n\nAnswer: 245",
+        "finish_reason": "eos",
+        "tokens": 148,
+        "metrics": {
+          "parsed_prediction": "245",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

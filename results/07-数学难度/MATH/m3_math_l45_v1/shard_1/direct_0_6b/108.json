@@ -1,0 +1,11 @@
+{
+  "prediction": "The greatest common factor (GCF) of 154 and 252 is 14.\n\n#### 14",
+  "finish_reason": "eos",
+  "tokens": 27,
+  "extracted": 14,
+  "correct": true,
+  "gold": 14,
+  "index": 108,
+  "id": "MATH/train/prealgebra/1113",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

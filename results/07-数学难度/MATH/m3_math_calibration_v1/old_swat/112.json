@@ -1,0 +1,12 @@
+{
+  "prediction": "The number of ways to choose a President and a Vice-President from a group of 5 people is 5 × 4 = 20.",
+  "tokens": 30,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 20,
+  "index": 112,
+  "id": "MATH/train/prealgebra/643",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

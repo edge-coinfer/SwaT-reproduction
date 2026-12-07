@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 953,
+  "record_id": "gsm8k:test:00953",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Kim usually sleeps at 10 p.m. and wakes up at 6 a.m. So, her usual sleep time is 10 p.m. - 6 a.m. = 4 hours = 240 minutes.\n2. She woke up 5 minutes earlier than usual to go to the bathroom. So, her actual sleep time is 240 - 5 = 235 minutes.\n3. She was sleepwalking from 2:15 to 2:38 am. So, her sleepwalking time is 2:38 am - 2:15 am = 23 minutes.\n4. Total time she slept on her bed is 235 + 23 = 258 minutes.\n\nAnswer: 258",
+        "finish_reason": "eos",
+        "tokens": 166,
+        "metrics": {
+          "parsed_prediction": "258",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Kim usually goes to sleep at 10 p.m. and wakes up at 6 a.m.  \n2. She woke up 5 minutes earlier than usual to go to the bathroom.  \n3. She was sleepwalking from 2:15 to 2:38 am.  \n4. The total time she spent sleeping is 2:38 am - 2:15 am = 23 minutes.  \n5. Add the 5 minutes earlier to the 23 minutes: 23 + 5 = 28 minutes.  \n\nAnswer: 28",
+        "finish_reason": "eos",
+        "tokens": 125,
+        "metrics": {
+          "parsed_prediction": "28",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

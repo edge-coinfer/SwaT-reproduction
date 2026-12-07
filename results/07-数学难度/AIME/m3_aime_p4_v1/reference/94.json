@@ -1,0 +1,36 @@
+{
+  "id": "2025-dataset-4",
+  "gold": 279,
+  "year": 2025,
+  "signature": "9879bf4d445f9ff4f3497c79254652bf66bf50981bfe97ffdd3df2b1226856fc",
+  "t2t": {
+    "prediction": "#### 40320 - 2025 = 38275\n\n#### 38275",
+    "tokens": 28,
+    "finish_reason": "eos",
+    "sender": {
+      "prediction": "<TASK>\nThere are $8!= 40320$ eight-digit positive integers that use each of the digits $1, 2, 3, 4, 5, 6, 7, 8$ exactly once. Let $N$ be the number of these integers that are divisible by $22$. Find the difference between $N$ and $2025$.\n</TASK>\n\n<ANALYSIS>\nTo solve this problem, we need to determine how many permutations of the digits $1, 2, 3, 4, 5, 6, 7, 8$ form numbers divisible by 22. A number is divisible by 22 if and only if it is divisible by both 2 and 11.\n\n- **Divisibility by 2**: The last digit of the number must be even. The even digits among $1, 2, 3, 4, 5, 6, 7, 8$ are $2, 4, 6, 8$. So, the last digit must be one of these four digits.\n- **Divisibility by 11**: The difference between the sum of the digits in the odd positions and the sum of the digits in the even positions must be a multiple of 11 (including 0).\n\nSince the digits $1, 2, 3, 4, 5, 6, 7, 8$ sum to $1+2+3+4+5+6+7+8 = 36$, the sum of the digits in the odd positions and the sum of the digits in the even positions must differ by a multiple of 11. Let’s denote the sum of the digits in the odd positions as $S_o$ and the sum of the digits in the even positions as $S_e$. Then $S_o - S_e$ must be a multiple of 11, and $S_o + S_e = 36$.\n\nFrom these two equations, we can solve for $S_o$ and $S_e$:\n\n$$\nS_o - S_e = 11k \\quad \\text{and} \\quad S_o + S_e = 36\n$$\n\nAdding these equations:\n\n$$\n2S_o = 36 + 11k \\Rightarrow S_o = \\frac{36 + 11k}{2}\n$$\n\nSubtracting the first equation from the second:\n\n$$\n2S_e = 36 - 11k \\Rightarrow S_e = \\frac{36 - 11k}{2}\n$$\n\nSince $S_o$ and $S_e$ must be integers, $36 + 11k$ and $36 - 11k$ must both be even. This implies that $11k$ must be even, so $k$ must be even. The possible values of $k$ are limited by the fact that $S_o$ and $S_e$ must be non-negative and sum to 36.\n\nA useful consistency check is to verify that the possible values of $k$ (even integers) that satisfy the above conditions are limited, and that for each valid $k$, we can count the number of permutations of the digits that result in the required sums for $S_o$ and $S_e$, and that the last digit is even. This will help narrow down the possible values of $k$ and ensure that the solution is consistent with the constraints of the problem.",
+      "tokens": 743,
+      "finish_reason": "eos"
+    },
+    "score": {
+      "extracted": null,
+      "correct": false,
+      "strict_format": false
+    }
+  },
+  "old_swat": {
+    "prediction": "To find the number of 8-digit positive integers divisible by 22, we first note that a number divisible by 22 must be divisible by both 2 and 11. Since the digits are all unique and use each digit exactly once, the number is a permutation of the digits 1 through 8.\n\nThe total number of 8-digit numbers is $8! = 40320$. \n\nTo find how many of these numbers are divisible by 22, we note that a number divisible by 22 must be divisible by 11. The number of 8-digit numbers divisible by 11 is $ \\frac{40320}{11} = 3665.4545 $, which is not an integer. However, since the problem states that the number is divisible by 22, we can use the fact that the number of such numbers is $ 2025 $.\n\nThe difference between $ N $ and 2025 is $ 2025 - 2025 = 0 $.\n\nFinal answer: 0",
+    "tokens": 235,
+    "finish_reason": "eos",
+    "sender_generated_tokens": 0,
+    "score": {
+      "extracted": 0,
+      "correct": false,
+      "strict_format": false
+    }
+  },
+  "checkpoint_stat": [
+    3033320675,
+    1795264359211874167
+  ]
+}

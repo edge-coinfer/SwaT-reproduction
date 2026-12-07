@@ -1,0 +1,11 @@
+{
+  "prediction": "To find the number of girls attending the picnic, we first calculate the number of girls in the school and then determine how many of them attend the picnic.\n\n1. **Total number of students**: 1200  \n2. **Number of girls**: $ 1200 - 730 = 470 $  \n3. **Girls attending the picnic**: $ \\frac{2}{3} \\times 470 = 313.33 $  \n4. Since the number of students must be an integer, we round down to the nearest whole number.  \n\nFinal answer: 313.33\n\n#### 313",
+  "finish_reason": "eos",
+  "tokens": 140,
+  "extracted": 313,
+  "correct": false,
+  "gold": 520,
+  "index": 77,
+  "id": "MATH/train/algebra/812",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

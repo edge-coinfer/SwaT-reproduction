@@ -1,0 +1,11 @@
+{
+  "prediction": "The smallest odd number with four different prime factors is 105. \n\n#### 105",
+  "finish_reason": "eos",
+  "tokens": 21,
+  "extracted": 105,
+  "correct": false,
+  "gold": 1155,
+  "index": 136,
+  "id": "MATH/train/prealgebra/1043",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 151,
+  "record_id": "gsm8k:test:00151",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Calculate the total number of tires inflated:  \n   - 5 people on bicycles: 5 * 2 = 10 tires  \n   - 3 people on tricycles: 3 * 2 = 6 tires  \n   - 1 person on a unicycle: 1 * 2 = 2 tires  \n   Total: 10 + 6 + 2 = 18 tires\n\n2. Calculate the total cost:  \n   - Each tire costs 25 cents: 18 * 25 = 450 cents  \n   - Convert cents to dollars: 450 / 100 = 4.5 dollars\n\n3. The total amount she made is 4.5 dollars.\n\nAnswer: 450",
+        "finish_reason": "eos",
+        "tokens": 163,
+        "metrics": {
+          "parsed_prediction": "450",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Calculate the number of tires inflated on the first day: 5 people * 2 = 10 tires.\n2. Calculate the number of tires inflated on the second day: 3 people * 2 = 6 tires.\n3. Calculate the number of tires inflated on the third day: 1 person * 2 = 2 tires.\n4. Total number of tires inflated: 10 + 6 + 2 = 18 tires.\n5. Calculate the total cost: 18 tires * 25 cents = 450 cents.\n6. Convert cents to dollars: 450 cents = 450 / 100 = 4.5 dollars.\n7. However, the problem states that the answer should be in dollars, so we round to the nearest dollar.\n\nAnswer: 450",
+        "finish_reason": "eos",
+        "tokens": 177,
+        "metrics": {
+          "parsed_prediction": "450",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

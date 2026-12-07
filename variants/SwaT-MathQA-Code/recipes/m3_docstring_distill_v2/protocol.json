@@ -1,0 +1,38 @@
+{
+  "contracts_sha": "58acb48ba9012c86ae331ca71c6d8fbba709bf8ab872dc683674281f2b5cff5c",
+  "parent": {
+    "file": "/mnt/hd2/lewis/SwaT-MathQA-Code/outputs/m3_native_kv_distill_v1/selected/renderer.pt",
+    "step": 720,
+    "sha256": "46989909f9a096c44592a2172628fe97806e474c651a165d67e22f4801e5feac",
+    "matched_renderer_tensors": 122,
+    "tested_loader": "multiagent.model.cache_renderer.load_renderer_checkpoint"
+  },
+  "steps": [
+    0,
+    180,
+    500,
+    950,
+    1600
+  ],
+  "seed": 202612021,
+  "runner_sha": "c30f1b7716798955d8482aff3680abf9c52a6b7a5f0495b40206985b2ee55169",
+  "teacher_runner_sha": "44c5c548743832890369e01f2b09867d9321af2687fb0a775b4a247319b375f3",
+  "preparation_sha": "b59fe0e07f35ac20f7c17f77eb099bee1968ebc0f04ee86b1eebb02008c28620",
+  "first_protocol": "d3e4432f2ce7139dedeeca04dd50fc26764884e01330a4c9d53a6e89d66ed0a3",
+  "objective": "native KL plus head-normalized attention output, KV and final hidden alignment. Full reference-body CE on gold format paths. Native, student and reference continuation histories.",
+  "learning_rate": 7e-06,
+  "attention_weight": 0.3,
+  "kv_weight": 0.3,
+  "hidden_weight": 0.05,
+  "gold_ce_weight": 0.25,
+  "attention_layers": [
+    3,
+    7,
+    11,
+    15,
+    19,
+    23,
+    27
+  ],
+  "selection": "Passed original withheld assertions on the 48 example-rich MBPP validation problems; tie-break by native trajectory KL, then earlier step."
+}

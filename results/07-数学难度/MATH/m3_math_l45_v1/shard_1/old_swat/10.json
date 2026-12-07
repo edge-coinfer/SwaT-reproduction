@@ -1,0 +1,12 @@
+{
+  "prediction": "12 men attended the party.\nEach man danced with exactly 3 women.\nSo, 12 men × 3 women = 36 women danced with men.\nEach woman danced with exactly 2 men.\nSo, 36 women × 2 men = 72 men danced with women.\nBut the problem states that each woman danced with exactly 2 men, so the number of women is 72.\n\nAnswer: 12",
+  "tokens": 92,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 12,
+  "correct": false,
+  "gold": 18,
+  "index": 10,
+  "id": "MATH/train/prealgebra/1003",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

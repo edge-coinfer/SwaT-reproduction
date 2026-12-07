@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 611,
+  "record_id": "gsm8k:test:00611",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "100000\n100000 * 5 = 500000\n500000 * 10 = 5000000\n5000000 * 50 = 25000000\n25000000 * 5 = 12500000\n12500000 * 50 = 62500000",
+        "finish_reason": "eos",
+        "tokens": 111,
+        "metrics": {
+          "parsed_prediction": "62500000",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The research took 10 years, which is 10 * 12 = 120 months.  The initial funding was $100,000, and every month after that, the funding increased by 50%.  The total cost is calculated as follows:\n\nInitial funding: $100,000\nMonthly increase: $100,000 * 50% = $50,000\nTotal months: 120\nTotal cost: $100,000 + $50,000 * 120 = $1,000,000\n\nAnswer: 1000000",
+        "finish_reason": "eos",
+        "tokens": 152,
+        "metrics": {
+          "parsed_prediction": "1000000",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

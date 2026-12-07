@@ -1,0 +1,12 @@
+{
+  "prediction": "To find the number of positive 3-digit numbers divisible by 7, we can follow these steps:\n\n1. The smallest 3-digit number is 100 and the largest is 999.\n2. We need to find how many numbers between 100 and 999 inclusive are divisible by 7.\n3. The first 3-digit number divisible by 7 is 105 (since 100 ÷ 7 ≈ 14.2857, so the next whole number is 15 × 7 = 105).\n4. The last 3-digit number divisible by 7 is 999 (since 999 ÷ 7 ≈ 142.714, so the next whole number is 143 × 7 = 991).\n5. The total number of such numbers is the number of terms in the arithmetic sequence starting at 105, ending at 991, with a common difference of 7.\n\nThe formula for the number of terms in an arithmetic sequence is:\n$$\n\\text{Number of terms} = \\frac{\\text{Last term} - \\text{First term}}{\\text{Common difference}} + 1\n$$\n$$\n\\text{Number of terms} = \\frac{991 - 105}{7} + 1 = \\frac{886}{7} + 1 = 126 + 1 = 127\n$$\n\nThus, the number of positive 3-digit numbers divisible by 7 is 127.",
+  "tokens": 347,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 127,
+  "correct": false,
+  "gold": 128,
+  "index": 34,
+  "id": "MATH/train/prealgebra/1190",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

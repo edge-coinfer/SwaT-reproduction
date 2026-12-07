@@ -1,0 +1,11 @@
+{
+  "prediction": "To find the area of Mateen's backyard, we need to determine the length of one side of the rectangle. We are told that walking the length 25 times equals 1 km, and walking the perimeter 10 times also equals 1 km.\n\nLet the length of the backyard be $ L $ meters. Then:\n\n$$\n25L = 1000 \\Rightarrow L = \\frac{1000}{25} = 40 \\text{ meters}\n$$\n\nThe area $ A $ of the rectangle is:\n\n$$\nA = L \\times L = 40 \\times 40 = 1600 \\text{ square meters}\n$$\n\nThe area of Mateen's backyard is:\n\n#### 1600",
+  "finish_reason": "eos",
+  "tokens": 160,
+  "extracted": 1600,
+  "correct": false,
+  "gold": 400,
+  "index": 112,
+  "id": "MATH/train/prealgebra/725",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

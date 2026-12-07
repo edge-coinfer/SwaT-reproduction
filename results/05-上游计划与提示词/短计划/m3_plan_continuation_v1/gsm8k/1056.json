@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1056,
+  "record_id": "gsm8k:test:01056",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Greg puts clean sheets on 4 twin beds and 1 king size bed every week.  His laundry machine will only allow him to wash 2 twin sets of sheets at a time and 1 king set of sheets at a time.  How many loads of laundry does he do in a year?\n\n1. Calculate the number of loads per week:\n   - Twin beds: 4 twin beds × 2 sets = 8 sets\n   - King size bed: 1 king size bed × 1 set = 1 set\n   - Total sets per week: 8 + 1 = 9 sets\n\n2. Calculate the number of loads per week:\n   - Twin sets: 8 sets × 2 loads = 16 loads\n   - King set: 1 set × 1 load = 1 load\n   - Total loads per week: 16 + 1 = 17 loads\n\n3. Calculate the number of loads per year:\n   - 17 loads per week × 52 weeks = 884 loads\n\nAnswer: 884",
+        "finish_reason": "eos",
+        "tokens": 226,
+        "metrics": {
+          "parsed_prediction": "884",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Greg has 4 twin beds and 1 king size bed.\n2. He washes 2 twin sets of sheets at a time and 1 king set of sheets at a time.\n3. Each twin set takes 1 load, and each king set takes 1 load.\n4. There are 52 weeks in a year.\n5. Total loads = (4 twin beds * 2 sets) + (1 king bed * 1 set) = 8 + 1 = 9 loads per week.\n6. Total loads in a year = 9 loads/week * 52 weeks = 468 loads.\n\nAnswer: 468",
+        "finish_reason": "eos",
+        "tokens": 139,
+        "metrics": {
+          "parsed_prediction": "468",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

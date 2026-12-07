@@ -1,0 +1,8 @@
+{
+  "prediction": "<Caroline can make eleven lassis out of two mangoes. How many lassis can she make out of twelve mangoes?</Caroline>\n\n<ANALYSIS>\nTo solve this problem, we can use a proportion to find out how many lassis Caroline can make with twelve mangoes. The key is to determine the rate at which Caroline makes lassis per mango and then apply that rate to twelve mangoes. A useful consistency check is to verify that the ratio of mangoes to lassis remains constant, ensuring that the relationship is directly proportional. For example, if two mangoes make eleven lassis, then one mango makes 11/2 lassis, and twelve mangoes would make 12 * (11/2) lassis. This check helps confirm that the calculation is consistent with the given rate.",
+  "finish_reason": "eos",
+  "tokens": 168,
+  "index": 116,
+  "id": "MATH/train/prealgebra/662",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

@@ -1,0 +1,12 @@
+{
+  "prediction": "-4 ≤ 2x+1 ≤ 6  \nSolving the inequality:  \n2x+1 ≥ -4 and 2x+1 ≤ 6  \nSubtract 1: 2x ≥ -5 and 2x ≤ 5  \nDivide by 2: x ≥ -2.5 and x ≤ 2.5  \nThe integers satisfying the inequality are: 0, 1, 2.  \nAnswer: 3",
+  "tokens": 95,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 3,
+  "correct": false,
+  "gold": 5,
+  "index": 108,
+  "id": "MATH/train/prealgebra/157",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

@@ -1,0 +1,49 @@
+{
+  "task_id": "HumanEval/2",
+  "protocol": "c1d28f198dff4a00360ebf4a6bf7ba7c6a6612a7d02dd222762210fb6ca44d09",
+  "selected_sha": "b014ee51e27e716c2e80255a03406f75ff804a28cd65258826aef40bc5c76ef6",
+  "student": {
+    "answer_ids": [
+      73594,
+      12669,
+      198,
+      750,
+      56772,
+      5500,
+      17918,
+      982,
+      262,
+      4210,
+      22043,
+      264,
+      6785,
+      19057,
+      16574,
+      1372,
+      11,
+      470,
+      279,
+      12122,
+      949,
+      14442,
+      262,
+      470,
+      1372,
+      481,
+      526,
+      17918,
+      340,
+      73594
+    ],
+    "prediction": "```python\ndef truncate_number(number):\n    \"\"\"Given a positive floating-point number, return the decimal part.\"\"\"\n    return number - int(number)\n```",
+    "finish_reason": "eos",
+    "execution": {
+      "pass@1": 1.0,
+      "status": "passed"
+    }
+  },
+  "original_pass": 0.0,
+  "native_pass": 1.0,
+  "round1_pass": 1.0,
+  "parent_replay": true
+}

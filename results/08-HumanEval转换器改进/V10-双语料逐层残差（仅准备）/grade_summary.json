@@ -1,0 +1,3825 @@
+{
+  "contracts": "b5993c197e2f09dad17e34d13f7143cab17ed92c34a30069b1c0b789acc919dc",
+  "summary": {
+    "strong": {
+      "train": 190,
+      "valid": 25
+    },
+    "native": {
+      "train": 69,
+      "valid": 10
+    }
+  },
+  "rows": {
+    "glaive/280739": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/273578": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/318384": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "glaive/297913": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/287289": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "glaive/379131": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "IndexError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "IndexError"
+      }
+    },
+    "glaive/274902": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "glaive/251155": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/251689": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "glaive/250981": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "glaive/323198": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "ValueError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/243226": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/267071": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/258431": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/233968": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "glaive/309945": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "NameError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/274780": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/394860": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "glaive/289506": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/306118": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "glaive/382126": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "glaive/311425": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/283507": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/254684": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/319932": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "glaive/391674": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/328207": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/368329": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/316635": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/293399": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/218824": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "SyntaxError"
+      }
+    },
+    "glaive/326759": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/357568": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/287664": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/368892": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "glaive/323355": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "glaive/289317": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "IndexError"
+      }
+    },
+    "glaive/290998": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/234265": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/253032": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/335746": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/310050": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/298496": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/346781": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "glaive/372574": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/242692": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/337311": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "glaive/239907": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "glaive/314106": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/359432": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/299149": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/309907": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/283142": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/221044": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/335225": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "ValueError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/386179": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "glaive/240776": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/252051": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/333250": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "glaive/287099": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/303938": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/324762": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/325171": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/391066": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/301525": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "IndexError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "IndexError"
+      }
+    },
+    "glaive/393140": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/384507": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "glaive/350021": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "glaive/309635": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/275187": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "SyntaxError"
+      }
+    },
+    "glaive/226152": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/378085": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "glaive/271301": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "glaive/306232": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/298100": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/317856": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "glaive/378315": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/366880": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/306022": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/216896": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/223765": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/351474": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/264044": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/277522": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/257901": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/329376": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/255117": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/215507": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "glaive/369493": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "glaive/315761": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/388379": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/288135": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/305499": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/367421": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "glaive/378756": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/245082": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "glaive/293017": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "IndexError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "IndexError"
+      }
+    },
+    "glaive/345550": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/271111": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/270418": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/356274": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "glaive/241551": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/331623": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/392970": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/295890": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "IndexError"
+      }
+    },
+    "glaive/361111": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/308508": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/367078": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/220130": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/323790": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/313662": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "glaive/318496": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/288005": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/291151": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/379572": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/321295": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/325974": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/315521": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/322705": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/310297": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "SyntaxError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/337658": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/339438": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "TypeError"
+      }
+    },
+    "glaive/272057": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/311373": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/235325": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "glaive/339006": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "IndexError"
+      }
+    },
+    "glaive/265271": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/288718": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/273362": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/332798": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/306298": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "glaive/248687": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "IndexError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/242537": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "ValueError"
+      }
+    },
+    "glaive/280522": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "glaive/241088": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "glaive/350269": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/332405": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/285060": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "IndexError"
+      }
+    },
+    "glaive/304032": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/235528": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AttributeError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/376546": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/377122": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/277010": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/321922": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/376783": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/339791": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/368161": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "SyntaxError"
+      }
+    },
+    "glaive/365301": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "glaive/219255": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "glaive/249794": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/286383": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/292651": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/395047": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "RecursionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/242352": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/244936": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/296484": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "glaive/298469": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/354599": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "ValueError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "ValueError"
+      }
+    },
+    "glaive/328181": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/367171": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/217371": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/261451": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/320134": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/369902": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "IndexError"
+      }
+    },
+    "glaive/312386": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/340557": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "glaive/269537": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/262658": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "glaive/256816": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/383606": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/380425": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/320971": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/332263": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/288016": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/285853": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "ValueError"
+      }
+    },
+    "glaive/263374": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/256408": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "glaive/373189": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/247280": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/375472": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "glaive/341330": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/273580": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/333867": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/224718": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/352343": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/316963": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "ValueError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "ValueError"
+      }
+    },
+    "glaive/277108": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "ValueError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/256774": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/242498": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "glaive/364977": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "glaive/331097": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/307033": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "glaive/336396": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/269326": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/266110": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/243311": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/252461": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "glaive/252038": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "ValueError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "ValueError"
+      }
+    },
+    "glaive/256177": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/270787": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "IndexError"
+      },
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "glaive/365288": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/298761": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/314150": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/314526": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/260811": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/376538": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "ValueError"
+      }
+    },
+    "glaive/392342": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/373195": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/369558": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/361598": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/364650": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "SyntaxError"
+      }
+    },
+    "glaive/258876": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "glaive/298942": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/325218": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "SyntaxError"
+      }
+    },
+    "glaive/298740": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/221450": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/363496": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "glaive/241233": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "glaive/257956": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/394349": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/236543": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "glaive/370168": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/287496": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/311252": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/226058": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/253139": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/297837": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "glaive/294345": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/334435": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/275003": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/238834": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "SyntaxError"
+      }
+    },
+    "glaive/214762": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/389975": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "ValueError"
+      }
+    },
+    "glaive/292640": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "IndexError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/252609": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/353975": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "glaive/394651": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "glaive/309205": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AttributeError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/292754": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/241576": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/395963": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/246706": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/371889": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/253999": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/352821": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "glaive/246038": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/274417": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/334089": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/282441": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/274196": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/306326": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/247618": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "glaive/379221": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/383417": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/259654": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/351715": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "ValueError"
+      }
+    },
+    "glaive/306799": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/338280": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/371841": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/380924": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/296687": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "IndexError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/304730": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "ValueError"
+      }
+    },
+    "glaive/357660": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "glaive/345772": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/343523": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "glaive/335011": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "IndexError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/329456": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "glaive/319643": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "glaive/258816": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "glaive/235367": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/268922": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "glaive/232436": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/270529": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/317483": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/248433": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "glaive/383352": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/376599": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/248731": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "glaive/253027": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "glaive/304485": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "glaive/395616": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "glaive/360434": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/343483": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/311261": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "glaive/236566": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/344748": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/373510": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/231826": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "glaive/387689": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/267311": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "glaive/263889": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/269873": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/366296": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/371789": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AttributeError"
+      }
+    },
+    "glaive/283826": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/304043": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/322723": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/272054": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/261655": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/247166": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/357425": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/351484": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "glaive/286716": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "glaive/242799": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "glaive/320007": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/303654": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/343606": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "glaive/350225": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/290810": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "glaive/317532": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/298805": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/379671": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/294807": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "IndexError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "IndexError"
+      }
+    },
+    "glaive/299904": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "glaive/267476": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/347518": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/316035": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "glaive/348786": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/274012": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/336414": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/268923": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "glaive/331579": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/388102": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/326002": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/227389": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/366818": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "glaive/241908": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "ValueError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/338143": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/281686": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/353280": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "glaive/278790": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/315720": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "glaive/253547": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/302973": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/221169": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "glaive/324988": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/305610": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/271992": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/347247": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/262940": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/263622": {
+      "strong": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "ValueError"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "glaive/363436": {
+      "strong": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "native": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    }
+  }
+}

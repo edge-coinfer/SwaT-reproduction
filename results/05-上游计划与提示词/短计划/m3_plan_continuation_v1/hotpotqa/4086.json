@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 4086,
+  "record_id": "hotpotqa_bridge:validation:5ade90aa554299728e26c733",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Heat Lightning is based on the play of the same name by Leon Abrams and George Abbott.",
+        "finish_reason": "eos",
+        "tokens": 18,
+        "metrics": {
+          "parsed_prediction": "heat lightning is based on play of same name by leon abrams and george abbott",
+          "exact_match": 0.0,
+          "f1": 0.09090909090909091
+        }
+      },
+      "plan": {
+        "prediction": "based on the play of the same name by Leon Abrams and George Abbott",
+        "finish_reason": "eos",
+        "tokens": 14,
+        "metrics": {
+          "parsed_prediction": "based on play of same name by leon abrams and george abbott",
+          "exact_match": 0.0,
+          "f1": 0.10526315789473685
+        }
+      }
+    }
+  }
+}

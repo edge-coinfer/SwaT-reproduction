@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 4187,
+  "record_id": "hotpotqa_bridge:validation:5a87279b5542991e771816f7",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Hillary Rodham",
+        "finish_reason": "eos",
+        "tokens": 3,
+        "metrics": {
+          "parsed_prediction": "hillary rodham",
+          "exact_match": 0.0,
+          "f1": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "What",
+        "finish_reason": "eos",
+        "tokens": 1,
+        "metrics": {
+          "parsed_prediction": "what",
+          "exact_match": 0.0,
+          "f1": 0.0
+        }
+      }
+    }
+  }
+}

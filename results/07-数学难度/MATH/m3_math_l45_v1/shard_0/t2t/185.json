@@ -1,0 +1,16 @@
+{
+  "prediction": "#### 2f(2) - f(8) = 2(2² + 2√2) - (8² + 2√8) = 2(4 + 2√2) - (64 + 8√2) = 8 + 4√2 - 64 - 8√2 = -56 - 4√2.",
+  "tokens": 82,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nConsider the function $f(x) = x^2 +2\\sqrt{x}$.  Evaluate $2f(2) - f(8)$.\n</TASK>\n\n<ANALYSIS>\nTo evaluate $2f(2) - f(8)$, first compute $f(2)$ and $f(8)$ using the given function $f(x) = x^2 + 2\\sqrt{x}$. Then multiply $f(2)$ by 2 and subtract $f(8)$ from the result. A useful consistency check is to ensure that the function is properly evaluated at each point and that the operations are performed in the correct order.",
+    "tokens": 138,
+    "finish_reason": "eos"
+  },
+  "extracted": null,
+  "correct": false,
+  "gold": -56,
+  "index": 185,
+  "id": "MATH/train/algebra/851",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

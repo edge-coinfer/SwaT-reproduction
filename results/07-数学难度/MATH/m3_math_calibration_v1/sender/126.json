@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nJimmy notices 7 oranges weigh the same as 5 apples.  If Jimmy has 28 oranges, how many apples would Jimmy need to equal the weight of his 28 oranges?\n</TASK>\n\n<ANALYSIS>\nWe are told that 7 oranges weigh the same as 5 apples. This gives us a ratio of oranges to apples: 7 oranges : 5 apples. To find how many apples would equal the weight of 28 oranges, we can set up a proportion based on this ratio. \n\nA useful consistency check is to verify that the ratio of oranges to apples remains constant. For example, if 7 oranges = 5 apples, then 14 oranges (which is 2 × 7) should weigh the same as 10 apples (which is 2 × 5). This helps ensure the proportion is correctly applied.",
+  "finish_reason": "eos",
+  "tokens": 180,
+  "index": 126,
+  "id": "MATH/train/prealgebra/327",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

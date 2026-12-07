@@ -1,0 +1,11 @@
+{
+  "prediction": "We are given the equation $x^2 - y^2 = 51$, and we are to find the number of pairs of positive integers $(x, y)$ that satisfy it.\n\n### Step 1: Factor the equation\nWe can factor the left-hand side using the difference of squares:\n$$\nx^2 - y^2 = (x - y)(x + y) = 51\n$$\n\n### Step 2: Find all factor pairs of 51\nWe need to find all pairs of integers $(a, b)$ such that:\n$$\na \\cdot b = 51\n$$\nwhere $a = x - y$ and $b = x + y$, and both $a$ and $b$ are positive integers.\n\nThe positive factor pairs of 51 are:\n- $1 \\cdot 51$\n- $3 \\cdot 17$\n\n### Step 3: Solve for $x$ and $y$\nFor each factor pair, we solve the system:\n$$\nx - y = a \\\\\nx + y = b\n$$\n\nAdding the two equations:\n$$\n2x = a + b \\Rightarrow x = \\frac{a + b}{2}\n$$\nSubtracting the two equations:\n$$\n2y = b - a \\Rightarrow y = \\frac{b - a}{2}\n$$\n\nWe now check if $x$ and $y$ are positive integers.\n\n#### Case 1: $a = 1$, $b = 51$\n$$\nx = \\frac{1 + 51}{2} = 26 \\\\\ny = \\frac{51 - 1}{2} = 25\n$$\nBoth $x$ and $y$ are positive integers.\n\n#### Case 2: $a = 3$, $b = 17$\n$$\nx = \\frac{3 + 17}{2} = 10 \\\\\ny = \\frac{17 - 3}{2} = 7\n$$\nBoth $x$ and $y$ are positive integers.\n\n### Step 4: Count the valid pairs\nThere are exactly **2** valid pairs of positive integers $(x, y)$ that satisfy the equation.\n\n#### Final Answer:\n$$\n\\boxed{2}\n$$",
+  "finish_reason": "eos",
+  "tokens": 482,
+  "extracted": 2,
+  "correct": true,
+  "gold": 2,
+  "index": 141,
+  "id": "MATH/train/algebra/1516",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

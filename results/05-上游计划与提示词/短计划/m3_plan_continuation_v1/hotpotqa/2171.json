@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 2171,
+  "record_id": "hotpotqa_bridge:validation:5ae4932855429970de88d9b8",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Panera Bread",
+        "finish_reason": "eos",
+        "tokens": 3,
+        "metrics": {
+          "parsed_prediction": "panera bread",
+          "exact_match": 0.0,
+          "f1": 0.8
+        }
+      },
+      "plan": {
+        "prediction": "Panera Bread",
+        "finish_reason": "eos",
+        "tokens": 3,
+        "metrics": {
+          "parsed_prediction": "panera bread",
+          "exact_match": 0.0,
+          "f1": 0.8
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 864,
+  "record_id": "gsm8k:test:00864",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Calculate the total number of burritos:  \n   $ 600 \\text{ burritos} $\n\n2. Calculate the number of burritos given to students:  \n   $ 50 \\text{ students} \\times 10 \\text{ burritos} = 500 \\text{ burritos} $\n\n3. Subtract the number of burritos given to students from the total:  \n   $ 600 - 500 = 100 \\text{ burritos} $\n\n4. Subtract the number of burritos eaten by Mr. George:  \n   $ 100 - 20 = 80 \\text{ burritos} $\n\n5. The total number of leftover burritos is:  \n   $ 80 \\text{ burritos} $\n\nAnswer: 80",
+        "finish_reason": "eos",
+        "tokens": 174,
+        "metrics": {
+          "parsed_prediction": "80",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The total number of burritos from the picnic is 600. Each student was given 10 burritos, and there are 50 students. So, the total number of burritos is 50 * 10 = 500. Mr. George ate 20 burritos, so the number of leftover burritos is 500 - 20 = 480. \n\nThe total number of leftover burritos from the picnic is 480.",
+        "finish_reason": "eos",
+        "tokens": 104,
+        "metrics": {
+          "parsed_prediction": "480",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

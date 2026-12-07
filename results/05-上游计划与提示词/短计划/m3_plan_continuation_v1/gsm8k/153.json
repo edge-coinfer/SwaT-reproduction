@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 153,
+  "record_id": "gsm8k:test:00153",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Dave ate 14 fries.\n2. The seagull ate half of the fries: 14 / 2 = 7 fries.\n3. Three pigeons ate 3 * 3 = 9 fries.\n4. The raccoon ate 2 / 3 of the remaining fries: 9 - 2/3 = 23/3 fries.\n5. Ants ate 3 fries each: 23/3 * 3 = 23 fries.\n6. The final fries left: 5.\n\nTotal fries: 14 + 7 + 9 + 23 + 3 + 5 = 59.\n\nAnswer: 59",
+        "finish_reason": "eos",
+        "tokens": 145,
+        "metrics": {
+          "parsed_prediction": "59",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Dave ate 14 fries.\n2. The seagull ate half of the fries that Dave ate: 14 / 2 = 7 fries.\n3. Three pigeons ate 3 * 3 = 9 fries.\n4. The raccoon ate 2 / 3 of the remaining fries: 9 * 2 / 3 = 6 fries.\n5. The ants ate 3 fries.\n6. The final fries left: 5.\n\nTotal fries in the pack: 14 + 7 + 9 + 6 + 3 + 5 = 46.\n\nAnswer: 46",
+        "finish_reason": "eos",
+        "tokens": 133,
+        "metrics": {
+          "parsed_prediction": "46",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

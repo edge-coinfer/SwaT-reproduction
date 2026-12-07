@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1034,
+  "record_id": "gsm8k:test:01034",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "200 - (3 * 16) - (3 * 6) = 200 - 48 - 18 = 134",
+        "finish_reason": "eos",
+        "tokens": 36,
+        "metrics": {
+          "parsed_prediction": "134",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Ted starts with $200. He buys 3 books for $16 each, which is $48, and 3 pencils for $6 each, which is $18. Adding these together: $48 + $18 = $66. Therefore, Ted spent a total of $66.",
+        "finish_reason": "eos",
+        "tokens": 67,
+        "metrics": {
+          "parsed_prediction": "66",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

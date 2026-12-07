@@ -1,0 +1,12 @@
+{
+  "prediction": "The smallest $ n $ for which the $ n $th term of the sequence is divisible by one million is $ 1000000 $.",
+  "tokens": 32,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 7,
+  "index": 43,
+  "id": "MATH/train/algebra/759",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

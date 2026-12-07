@@ -1,0 +1,47 @@
+{
+  "id": "2022-II-5",
+  "gold": 72,
+  "year": 2022,
+  "signature": "9879bf4d445f9ff4f3497c79254652bf66bf50981bfe97ffdd3df2b1226856fc",
+  "t2t": {
+    "prediction": "#### 120\n\nThe number of triangles formed is 120.",
+    "tokens": 17,
+    "finish_reason": "eos",
+    "sender": {
+      "prediction": "<TASK>\nTwenty distinct points are marked on a circle and labeled $1$ through $20$ in clockwise order. A line segment is drawn between every pair of points whose labels differ by a prime number. Find the number of triangles formed whose vertices are among the original $20$ points.\n</TASK>\n\n<ANALYSIS>\nTo solve this problem, we need to consider the structure of the graph formed by connecting points on the circle based on the prime number difference condition. \n\nFirst, identify all prime numbers less than 20, since the labels on the circle range from 1 to 20. The prime numbers less than 20 are: 2, 3, 5, 7, 11, 13, 17, 19.\n\nFor each pair of points with labels differing by one of these primes, a line segment is drawn. The goal is to count the number of triangles formed by these line segments.\n\nA triangle is formed by three points such that each pair of points is connected by a line segment. Therefore, we need to find all sets of three points where each pair of points has labels differing by a prime number.\n\nA useful consistency check is to consider small cases. For example, if we have only 4 points on a circle, and connect them based on prime differences, we can manually count the triangles to verify the logic. This helps ensure that the method of checking for prime differences between all pairs of points and counting valid triangles is correct.",
+      "tokens": 309,
+      "finish_reason": "eos"
+    },
+    "score": {
+      "extracted": null,
+      "correct": false,
+      "strict_format": false
+    }
+  },
+  "old_swat": {
+    "prediction": "The number of triangles formed is 120.",
+    "tokens": 11,
+    "finish_reason": "eos",
+    "sender_generated_tokens": 0,
+    "score": {
+      "extracted": null,
+      "correct": false,
+      "strict_format": false
+    }
+  },
+  "checkpoint_stat": [
+    3033320739,
+    1796028083007004456
+  ],
+  "aime_swat": {
+    "prediction": "The number of triangles formed is $ \\binom{20}{3} = 1330 $ .",
+    "tokens": 24,
+    "finish_reason": "eos",
+    "sender_generated_tokens": 0,
+    "score": {
+      "extracted": null,
+      "correct": false,
+      "strict_format": false
+    }
+  }
+}

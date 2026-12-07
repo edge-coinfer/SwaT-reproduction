@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 554,
+  "record_id": "gsm8k:test:00554",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Let the time for a cold day be $ x $ minutes. Then, the time for a hot day is $ 2x + 2 $ minutes. \n\nRay takes 3 miles on a hot day, which takes $ 2x + 2 $ minutes. \n\nThe difference in time between a hot day and a cold day is $ (2x + 2) - x = x + 2 $ minutes. \n\nWe are told that the difference is 12 minutes. \n\nSo, $ x + 2 = 12 $, which means $ x = 10 $. \n\nTherefore, the time for a hot day is $ 2(10) + 2 = 22 $ minutes, and the time for a cold day is $ 10 $ minutes. \n\nThe difference is $ 22 - 10 = 12 $ minutes. \n\nThe answer is 12.",
+        "finish_reason": "eos",
+        "tokens": 192,
+        "metrics": {
+          "parsed_prediction": "12",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Ray takes 2 minutes more than twice as long to swim a mile on a hot day.  \nSo, the time for a hot day is 16 + 2 = 18 minutes.  \nThe time for a cold day is 16 minutes.  \nThe difference is 18 - 16 = 2 minutes.  \n\nAnswer: 2",
+        "finish_reason": "eos",
+        "tokens": 75,
+        "metrics": {
+          "parsed_prediction": "2",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

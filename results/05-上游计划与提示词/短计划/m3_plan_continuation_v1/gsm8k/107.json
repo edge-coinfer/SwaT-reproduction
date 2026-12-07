@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 107,
+  "record_id": "gsm8k:test:00107",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. On Monday and Tuesday, he watched a 1-hour episode each night. So, 2 episodes * 1 hour = 2 hours.\n2. On Wednesday, he watched a 30-minute episode. So, 1 episode * 30 minutes = 30 minutes.\n3. On Thursday, he finished homework early and watched a 1-hour episode and a 30-minute show. So, 2 episodes * 1 hour + 1 episode * 30 minutes = 2 hours + 30 minutes = 2 hours 30 minutes.\n4. On Friday, he watched two 1-hour episodes. So, 2 episodes * 1 hour = 2 hours.\n5. Total TV watched: 2 hours (Monday & Tuesday) + 30 minutes (Wednesday) + 2 hours (Thursday) + 2 hours (Friday) = 7 hours.\n\nAnswer: 1",
+        "finish_reason": "eos",
+        "tokens": 193,
+        "metrics": {
+          "parsed_prediction": "1",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. On Monday and Tuesday, he watched a 1-hour episode each night.  \n2. On Wednesday, he watched a 30-minute episode.  \n3. On Thursday, he finished homework early and watched a 1-hour episode and a 30-minute show.  \n4. On Friday, he watched two 1-hour episodes.  \n\nTotal TV watched:  \n1 hour (Monday) + 1 hour (Tuesday) + 30 minutes (Wednesday) + 1 hour (Thursday) + 1 hour (Friday) = 7 hours.  \n\nNumber of 30-minute episodes on Wednesday: 1.  \n\nAnswer: 1",
+        "finish_reason": "eos",
+        "tokens": 135,
+        "metrics": {
+          "parsed_prediction": "1",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

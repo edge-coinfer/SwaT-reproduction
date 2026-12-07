@@ -1,0 +1,12 @@
+{
+  "parent_run": "m3_docstring_distill_v2",
+  "parent_sha": "38ec52d948034b1fedc77a098bbecd1ba01a0b42a60cec145340addba6561c83",
+  "selected_sha": "4b0d8b83a6a63eb1e6a7c62f63976a1fe6f08ff02b6ecef048d287417328ccd1",
+  "identical_renderer_tensors": 122,
+  "parent_tasks": 164,
+  "parent_passed": 64.0,
+  "parent_task_folder": "/mnt/hd2/lewis/SwaT-MathQA-Code/evaluations/m3_docstring_distill_v2/tasks",
+  "selected_step": 0,
+  "validation_controls": 70,
+  "scoring": "The selected parameter tensors and inference configuration match exactly. The reported number comes from the existing 164 parent executions."
+}

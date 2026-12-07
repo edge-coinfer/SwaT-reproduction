@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 204,
+  "record_id": "gsm8k:test:00204",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Janet had 22 green pens and 10 yellow pens. She bought 6 bags of blue pens and 2 bags of red pens. Each bag of blue has 9 pens and each bag of red has 6 pens. \n\nTotal pens from green: 22\nTotal pens from yellow: 10\nTotal pens from blue: 6 bags * 9 pens/bag = 54 pens\nTotal pens from red: 2 bags * 6 pens/bag = 12 pens\n\nTotal pens now: 22 + 10 + 54 + 12 = 98\n\nAnswer: 98",
+        "finish_reason": "eos",
+        "tokens": 137,
+        "metrics": {
+          "parsed_prediction": "98",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Janet had 22 green pens and 10 yellow pens. She bought 6 bags of blue pens and 2 bags of red pens. Each bag of blue has 9 pens and each bag of red has 6 pens. \n\nTotal pens from green and yellow:  \n22 + 10 = 32 pens.\n\nTotal pens from blue and red:  \n6 bags * 9 pens/bag = 54 pens  \n2 bags * 6 pens/bag = 12 pens  \nTotal: 54 + 12 = 66 pens.\n\nTotal pens Janet has now:  \n32 + 66 = 98 pens.\n\nAnswer: 98",
+        "finish_reason": "eos",
+        "tokens": 145,
+        "metrics": {
+          "parsed_prediction": "98",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

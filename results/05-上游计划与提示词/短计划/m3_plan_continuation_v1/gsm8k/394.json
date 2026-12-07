@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 394,
+  "record_id": "gsm8k:test:00394",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The number of books is 20 more than double the number of books in a shelving system with 6 rows and 6 columns. The number of books in a 6x6 grid is 6*6=36. Double that number is 72. Add 20 to get 92. The answer is 92.",
+        "finish_reason": "eos",
+        "tokens": 74,
+        "metrics": {
+          "parsed_prediction": "92",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The number of books is 20 more than double the number of books in a shelving system with 6 rows and 6 columns. The total number of books is 6 rows × 6 columns × 2 = 72. Adding 20 to this gives 72 + 20 = 92. \n\nAnswer: 92",
+        "finish_reason": "eos",
+        "tokens": 75,
+        "metrics": {
+          "parsed_prediction": "92",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

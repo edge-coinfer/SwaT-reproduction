@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1174,
+  "record_id": "gsm8k:test:01174",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Thomas withdraws $1000 in 20 dollar bills.  He loses 10 bills, so he has 900 bills left.  He uses half of the remaining bills to pay for a bill, so he has 450 bills left.  He triples his money, so he has 1350 dollars.  He converts all his bills to 5 dollar bills, so he has 270 bills.  The answer is 270.",
+        "finish_reason": "eos",
+        "tokens": 103,
+        "metrics": {
+          "parsed_prediction": "270",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Thomas starts with $1000 in 20 dollar bills. He loses 10 bills, so he has $990 remaining. He uses half of the remaining bills to pay for a bill, so he has $495 left. He triples his money, so he has $1485. He then converts all his bills to 5 dollar bills. Since he had $1485, he has 1485 / 5 = 297 bills. \n\nAnswer: 297",
+        "finish_reason": "eos",
+        "tokens": 112,
+        "metrics": {
+          "parsed_prediction": "297",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

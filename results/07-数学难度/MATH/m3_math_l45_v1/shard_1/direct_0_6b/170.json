@@ -1,0 +1,11 @@
+{
+  "prediction": "To find the number of positive 3-digit numbers that are multiples of 20 but not of 55, follow these steps:\n\n1. **Find the range of 3-digit numbers**:  \n   The smallest 3-digit number is 100, and the largest is 999.  \n   So, we are looking at the numbers from 100 to 999.\n\n2. **Count how many multiples of 20 are in this range**:  \n   The first 3-digit multiple of 20 is 100, and the last is 990.  \n   The number of multiples of 20 in this range is:  \n   $$\n   \\left\\lfloor \\frac{990}{20} \\right\\rfloor - \\left\\lfloor \\frac{99}{20} \\right\\rfloor = 49 - 4 = 45\n   $$\n\n3. **Subtract the numbers that are multiples of both 20 and 55**:  \n   The least common multiple (LCM) of 20 and 55 is 220.  \n   So, we need to find how many numbers in the range are multiples of 220.  \n   The first 3-digit multiple of 220 is 220, and the last is 990.  \n   The number of multiples of 220 in this range is:  \n   $$\n   \\left\\lfloor \\frac{990}{220} \\right\\rfloor - \\left\\lfloor \\frac{210}{220} \\right\\rfloor = 4 - 0 = 4\n   $$\n\n4. **Subtract the multiples of 220 from the total multiples of 20**:  \n   $$\n   45 - 4 = 41\n   $$\n\n**Final Answer:**  \n41 NUMBER",
+  "finish_reason": "eos",
+  "tokens": 421,
+  "extracted": null,
+  "correct": false,
+  "gold": 41,
+  "index": 170,
+  "id": "MATH/train/prealgebra/143",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

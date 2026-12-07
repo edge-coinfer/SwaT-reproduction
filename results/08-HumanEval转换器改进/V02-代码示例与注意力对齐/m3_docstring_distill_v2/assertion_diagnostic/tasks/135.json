@@ -1,0 +1,72 @@
+{
+  "task": "HumanEval/135",
+  "function": "can_arrange",
+  "assertions": 5,
+  "passed": 4,
+  "failed": 1,
+  "full_exception": "AssertionError",
+  "finish_reason": "eos",
+  "rows": [
+    {
+      "line": 4,
+      "condition": "assert candidate([1, 2, 4, 3, 5]) == 3",
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "converted": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    {
+      "line": 5,
+      "condition": "assert candidate([1, 2, 4, 5]) == -1",
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "converted": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    {
+      "line": 6,
+      "condition": "assert candidate([1, 4, 2, 5, 6, 7, 8, 9, 10]) == 2",
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "converted": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    {
+      "line": 7,
+      "condition": "assert candidate([4, 8, 5, 7, 3]) == 4",
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "converted": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    {
+      "line": 10,
+      "condition": "assert candidate([]) == -1",
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "converted": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    }
+  ]
+}

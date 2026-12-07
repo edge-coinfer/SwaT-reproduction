@@ -1,0 +1,11 @@
+{
+  "prediction": "After simplifying the polynomial:\n\n$$\n-3(x^4 - x^3 + x) + 7(x^4 + 2) - 4(2x^4 + 2x^2 + 1)\n$$\n\nFirst, distribute the coefficients:\n\n$$\n-3x^4 + 3x^3 - 3x + 7x^4 + 14 - 8x^4 - 8x^2 - 4\n$$\n\nCombine like terms:\n\n- $-3x^4 + 7x^4 - 8x^4 = -4x^4$\n- $3x^3$\n- $-3x$\n- $-8x^2$\n- $14 - 4 = 10$\n\nSo the simplified polynomial is:\n\n$$\n-4x^4 + 3x^3 - 8x^2 - 3x + 10\n$$\n\nThe leading coefficient is $-4$.\n\n#### -4",
+  "finish_reason": "eos",
+  "tokens": 212,
+  "extracted": -4,
+  "correct": true,
+  "gold": -4,
+  "index": 71,
+  "id": "MATH/train/algebra/832",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 506,
+  "record_id": "gsm8k:test:00506",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "# Calculate the total cost of snowshoes\n# Each dog has 4 legs, so 6 dogs * 4 legs = 24 legs\n# Each pair of snowshoes costs $12.00\n# 24 legs / 2 = 12 pairs\n# 12 pairs * $12.00 = $144\n\n# Calculate the total cost\ntotal_cost = (6 * 4) // 2 * 12\n\n# Output the result\nprint(total_cost)",
+        "finish_reason": "eos",
+        "tokens": 111,
+        "metrics": {
+          "parsed_prediction": "12",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Mario needs to buy snowshoes for 6 sled dogs, each with 4 legs, so he needs 6 × 4 = 24 legs. Each pair of snowshoes costs $12.00, so 24 legs × $12.00 = $288.00. \n\nAnswer: 288",
+        "finish_reason": "eos",
+        "tokens": 75,
+        "metrics": {
+          "parsed_prediction": "288",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

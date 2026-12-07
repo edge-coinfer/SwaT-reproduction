@@ -1,0 +1,11 @@
+{
+  "prediction": "Let $ t $ be the time in hours. Adam travels east at 8 mph, so his distance is $ 8t $. Simon travels south at 6 mph, so his distance is $ 6t $. The distance between them is the hypotenuse of a right triangle with legs $ 8t $ and $ 6t $, so:\n\n$$\n\\sqrt{(8t)^2 + (6t)^2} = 60\n$$\n\n$$\n\\sqrt{64t^2 + 36t^2} = 60\n$$\n\n$$\n\\sqrt{100t^2} = 60\n$$\n\n$$\n10t = 60\n$$\n\n$$\nt = 6\n$$\n\nAfter 6 hours, they are 60 miles apart.\n\n#### 60",
+  "finish_reason": "eos",
+  "tokens": 178,
+  "extracted": 60,
+  "correct": false,
+  "gold": 6,
+  "index": 14,
+  "id": "MATH/train/prealgebra/232",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

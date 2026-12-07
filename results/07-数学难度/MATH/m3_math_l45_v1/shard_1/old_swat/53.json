@@ -1,0 +1,12 @@
+{
+  "prediction": "The maximum number of square feet that can be enclosed by the fencing is 126.",
+  "tokens": 19,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 1260,
+  "index": 53,
+  "id": "MATH/train/algebra/1532",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

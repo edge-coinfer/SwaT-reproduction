@@ -1,0 +1,188 @@
+{
+  "dataset": "humaneval",
+  "index": 140,
+  "record_id": "humaneval:test:HumanEval/140",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "empty": {
+      "empty": {
+        "prediction": "    return text.replace(' ', '_').replace(' ', '-')\n",
+        "answer_ids": [
+          262,
+          470,
+          1467,
+          6980,
+          492,
+          6614,
+          9235,
+          1823,
+          8156,
+          492,
+          6614,
+          7788,
+          1305
+        ],
+        "tokens": 13,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "plan": {
+        "prediction": "    spaces = \" \"\n    result = \"\"\n    for char in text:\n        if char == spaces:\n            result += spaces\n        else:\n            result += char\n    return result\n",
+        "answer_ids": [
+          262,
+          12621,
+          284,
+          330,
+          6228,
+          262,
+          1102,
+          284,
+          8389,
+          262,
+          369,
+          1161,
+          304,
+          1467,
+          510,
+          286,
+          421,
+          1161,
+          621,
+          12621,
+          510,
+          310,
+          1102,
+          1421,
+          12621,
+          198,
+          286,
+          770,
+          510,
+          310,
+          1102,
+          1421,
+          1161,
+          198,
+          262,
+          470,
+          1102,
+          198
+        ],
+        "tokens": 38,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    "plan": {
+      "empty": {
+        "prediction": "    return text.replace(\" \", \"_\").replace(\"  \", \"-\")\n",
+        "answer_ids": [
+          262,
+          470,
+          1467,
+          6980,
+          445,
+          3670,
+          9000,
+          1827,
+          8156,
+          445,
+          220,
+          3670,
+          6523,
+          1138
+        ],
+        "tokens": 14,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "plan": {
+        "prediction": "    text = text.replace(\" \", \"_\")\n    text = text.replace(\"  \", \"-\")\n    return text\n",
+        "answer_ids": [
+          262,
+          1467,
+          284,
+          1467,
+          6980,
+          445,
+          3670,
+          9000,
+          1138,
+          262,
+          1467,
+          284,
+          1467,
+          6980,
+          445,
+          220,
+          3670,
+          6523,
+          1138,
+          262,
+          470,
+          1467,
+          198
+        ],
+        "tokens": 23,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    "original": {
+      "empty": {
+        "prediction": "def fix_spaces(text):\n    return ''.join([c for c in text if c != ' ']) if len(text) > 2 else text\n    return fix_spaces(text)",
+        "finish_reason": "eos",
+        "tokens": 37,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "plan": {
+        "prediction": "def fix_spaces(text):\n    text = text.replace(\" \", \"_\")\n    text = text.replace(\"  \", \"-\")\n    return text",
+        "finish_reason": "eos",
+        "tokens": 27,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    }
+  }
+}

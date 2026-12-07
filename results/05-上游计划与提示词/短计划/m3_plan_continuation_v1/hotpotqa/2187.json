@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 2187,
+  "record_id": "hotpotqa_bridge:validation:5ab9d6ef5542994dbf01985b",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Australia",
+        "finish_reason": "eos",
+        "tokens": 1,
+        "metrics": {
+          "parsed_prediction": "australia",
+          "exact_match": 0.0,
+          "f1": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Australia",
+        "finish_reason": "eos",
+        "tokens": 1,
+        "metrics": {
+          "parsed_prediction": "australia",
+          "exact_match": 0.0,
+          "f1": 0.0
+        }
+      }
+    }
+  }
+}

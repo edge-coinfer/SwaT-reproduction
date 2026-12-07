@@ -1,0 +1,11 @@
+{
+  "prediction": "To find the number of positive integers less than 101 that are multiples of either 5 or 7, but not both, we can use the principle of inclusion-exclusion.\n\n1. **Find the number of multiples of 5 less than 101**:\n   - The multiples of 5 less than 101 are: 5, 10, 15, ..., 95.\n   - The number of terms is $ \\left\\lfloor \\frac{95}{5} \\right\\rfloor = 19 $.\n\n2. **Find the number of multiples of 7 less than 101**:\n   - The multiples of 7 less than 101 are: 7, 14, 21, ..., 98.\n   - The number of terms is $ \\left\\lfloor \\frac{98}{7} \\right\\rfloor = 14 $.\n\n3. **Find the number of multiples of both 5 and 7 (i.e., multiples of 35)**:\n   - The multiples of 35 less than 101 are: 35, 70.\n   - The number of terms is $ \\left\\lfloor \\frac{98}{35} \\right\\rfloor = 2 $.\n\n4. **Apply the inclusion-exclusion principle**:\n   - Total = (multiples of 5) + (multiples of 7) - (multiples of both 5 and 7)\n   - Total = 19 + 14 - 2 = 31.\n\n5. **Final answer**:\n   - The number of positive integers less than 101 that are multiples of either 5 or 7, but not both, is **31**.\n\n#### NUMBER, 31",
+  "finish_reason": "eos",
+  "tokens": 392,
+  "extracted": null,
+  "correct": false,
+  "gold": 30,
+  "index": 126,
+  "id": "MATH/train/prealgebra/365",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

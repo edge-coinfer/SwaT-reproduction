@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nOne caterer charges a basic fee of $\\$100$ plus $\\$15$ per person. A second caterer charges a basic fee of $\\$200$ plus $\\$12$ per person. What is the least number of people for which the second caterer is cheaper?\n</TASK>\n\n<ANALYSIS>\nTo determine the least number of people for which the second caterer is cheaper, we need to compare the total cost of both caterers. Let $ x $ be the number of people. The total cost for the first caterer is $ 100 + 15x $, and the total cost for the second caterer is $ 200 + 12x $. We want to find the smallest integer $ x $ such that $ 200 + 12x < 100 + 15x $. Simplifying this inequality will help us find the solution. A useful consistency check is to test small integer values of $ x $ to ensure the inequality holds.",
+  "finish_reason": "eos",
+  "tokens": 218,
+  "index": 64,
+  "id": "MATH/train/prealgebra/806",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

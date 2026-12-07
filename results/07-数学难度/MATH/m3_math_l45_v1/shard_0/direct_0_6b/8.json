@@ -1,0 +1,11 @@
+{
+  "prediction": "The area of a square can be found using the formula:\n\n$$\n\\text{Area} = \\text{side}^2\n$$\n\nSince the diagonal of the square is $10\\sqrt{2}$ centimeters, we can use the relationship between the diagonal and the side length of a square:\n\n$$\n\\text{Diagonal} = \\text{side} \\times \\sqrt{2}\n$$\n\nLet the side length be $s$. Then:\n\n$$\n10\\sqrt{2} = s \\times \\sqrt{2}\n$$\n\nDividing both sides by $\\sqrt{2}$:\n\n$$\ns = 10\n$$\n\nNow, the area of the square is:\n\n$$\n\\text{Area} = s^2 = 10^2 = 100\n$$\n\nThe number of square centimeters in the area of the square is:\n\n$$\n\\boxed{100}\n$$",
+  "finish_reason": "eos",
+  "tokens": 196,
+  "extracted": 100,
+  "correct": true,
+  "gold": 100,
+  "index": 8,
+  "id": "MATH/train/prealgebra/821",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

@@ -1,0 +1,111 @@
+{
+  "task_id": "HumanEval/13",
+  "manifest": "ed5f43e8ce76b307c19eab9e205781dcc4e6222d5f5ed835114cd4d4305e1760",
+  "source_ids_digest": "3f089e9c4aa6944fa929374c6fa828fa36fb09fa6db4c972ac41157864699429",
+  "groups": {
+    "prefill_prefill_trained": {
+      "answer_ids": [
+        262,
+        421,
+        264,
+        621,
+        220,
+        15,
+        510,
+        286,
+        470,
+        293,
+        198,
+        262,
+        470,
+        12196,
+        21107,
+        16237,
+        15841,
+        1883,
+        1018,
+        264,
+        11,
+        264,
+        340
+      ],
+      "prediction": "    if a == 0:\n        return b\n    return greatest_common_divisor(b % a, a)\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 29818880,
+      "transferred_tokens": 260,
+      "execution": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "decode_prefill_trained": {
+      "answer_ids": [
+        262,
+        1393,
+        293,
+        961,
+        220,
+        15,
+        510,
+        286,
+        264,
+        11,
+        293,
+        284,
+        293,
+        11,
+        264,
+        1018,
+        293,
+        198,
+        262,
+        470,
+        264,
+        198
+      ],
+      "prediction": "    while b != 0:\n        a, b = b, a % b\n    return a\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 76382208,
+      "transferred_tokens": 666,
+      "execution": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "decode_decode_trained": {
+      "answer_ids": [
+        262,
+        421,
+        264,
+        621,
+        220,
+        15,
+        510,
+        286,
+        470,
+        293,
+        198,
+        262,
+        470,
+        12196,
+        21107,
+        16237,
+        15841,
+        1883,
+        1018,
+        264,
+        11,
+        264,
+        340
+      ],
+      "prediction": "    if a == 0:\n        return b\n    return greatest_common_divisor(b % a, a)\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 76382208,
+      "transferred_tokens": 666,
+      "execution": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 5648,
+  "record_id": "hotpotqa_bridge:validation:5a84d71c5542997b5ce3ff75",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Stephen of England",
+        "finish_reason": "eos",
+        "tokens": 3,
+        "metrics": {
+          "parsed_prediction": "stephen of england",
+          "exact_match": 0.0,
+          "f1": 0.6666666666666666
+        }
+      },
+      "plan": {
+        "prediction": "Stephen of England",
+        "finish_reason": "eos",
+        "tokens": 3,
+        "metrics": {
+          "parsed_prediction": "stephen of england",
+          "exact_match": 0.0,
+          "f1": 0.6666666666666666
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "prediction": "We are given the equation:\n\n$$\n1^{x+2} + 2^{x+1} + 3^{x-1} + 4^x = 1170\n$$\n\nSince $x$ is a positive integer, we will test values of $x$ to find the correct one.\n\n- Try $x = 3$:\n  $$\n  1^{5} + 2^4 + 3^2 + 4^3 = 1 + 16 + 9 + 64 = 89 \\neq 1170\n  $$\n\n- Try $x = 4$:\n  $$\n  1^6 + 2^5 + 3^3 + 4^4 = 1 + 32 + 27 + 256 = 316 \\neq 1170\n  $$\n\n- Try $x = 5$:\n  $$\n  1^7 + 2^6 + 3^4 + 4^5 = 1 + 64 + 81 + 1024 = 1170\n  $$\n\nThus, the value of $x$ is:\n\n$$\n\\boxed{5}\n$$",
+  "finish_reason": "eos",
+  "tokens": 272,
+  "extracted": 5,
+  "correct": true,
+  "gold": 5,
+  "index": 33,
+  "id": "MATH/train/algebra/1524",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 96,
+  "record_id": "gsm8k:test:00096",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Harry slept 9 hours. James slept 2/3 of what Harry slept, so 2/3 of 9 is 6. The difference between Harry and James is 9 - 6 = 3. Therefore, the answer is 3.",
+        "finish_reason": "eos",
+        "tokens": 53,
+        "metrics": {
+          "parsed_prediction": "3",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Harry slept 9 hours last night. James slept only 2/3 of what Harry slept, so he slept $ \\frac{2}{3} \\times 9 = 6 $ hours. The difference between Harry's and James's sleep is $ 9 - 6 = 3 $ hours. \n\nAnswer: 3",
+        "finish_reason": "eos",
+        "tokens": 68,
+        "metrics": {
+          "parsed_prediction": "3",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

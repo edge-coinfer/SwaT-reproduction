@@ -1,0 +1,12 @@
+{
+  "prediction": "Jamie has 13.20 in total, and the coins are the same number of nickels, dimes, and quarters. Let x be the number of nickels, y be the number of dimes, and z be the number of quarters. Then:\n\n$$\n5x + 10y + 25z = 13.20\n$$\n\nSince the total value is $13.20, and the coins are the same number of each, we can assume that x = y = z. Then:\n\n$$\n5x + 10x + 25x = 13.20\n$$\n$$\n40x = 13.20\n$$\n$$\nx = 0.33\n$$\n\nSince the number of coins must be whole numbers, this suggests that the answer is 1.",
+  "tokens": 183,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 1,
+  "correct": false,
+  "gold": 33,
+  "index": 136,
+  "id": "MATH/train/prealgebra/872",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

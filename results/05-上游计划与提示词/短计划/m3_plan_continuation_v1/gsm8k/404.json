@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 404,
+  "record_id": "gsm8k:test:00404",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The zebras have a total of 17 stripes + 36 stripes + 36 stripes = 89 stripes. The average number of stripes per zebra is 89 divided by 3, which is 29.666... So, the answer is 29.67.",
+        "finish_reason": "eos",
+        "tokens": 66,
+        "metrics": {
+          "parsed_prediction": "29.67",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The zebras have stripes as follows:\n- 2 zebras with 17 stripes each: $2 \\times 17 = 34$\n- 1 zebra with 36 stripes: $36$\n- 1 zebra with half that many stripes: $36 / 2 = 18$\n\nAdding these together: $34 + 36 + 18 = 98$\n\nThe average number of stripes per zebra is $98 / 3 = 32.67$\n\nSince the task asks for an average, and the answer is a whole number, we round to the nearest whole number: $32$\n\nAnswer: 32",
+        "finish_reason": "eos",
+        "tokens": 145,
+        "metrics": {
+          "parsed_prediction": "32",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

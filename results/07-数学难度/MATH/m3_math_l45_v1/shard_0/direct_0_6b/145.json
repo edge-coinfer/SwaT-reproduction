@@ -1,0 +1,11 @@
+{
+  "prediction": "To find the total interest earned by Bao, we use the formula for compound interest:\n\n$$\nA = P \\left(1 + \\frac{r}{n}\\right)^{nt}\n$$\n\nWhere:\n- $ A $ is the amount of money accumulated after $ t $ years, including interest.\n- $ P $ is the principal amount ($1,000).\n- $ r $ is the annual interest rate (10% or 0.10).\n- $ n $ is the number of times interest is compounded per year (1, since it's compounded annually).\n- $ t $ is the time the money is invested for (3 years).\n\nPlugging in the values:\n\n$$\nA = 1000 \\left(1 + 0.10\\right)^3 = 1000 \\times 1.331 = 1331\n$$\n\nThe total amount after 3 years is $1,331. The total interest earned is:\n\n$$\n1331 - 1000 = 331\n$$\n\nThus, the total interest earned 3 years later is:\n\n$$\n\\boxed{331}\n$$",
+  "finish_reason": "eos",
+  "tokens": 252,
+  "extracted": 331,
+  "correct": true,
+  "gold": 331,
+  "index": 145,
+  "id": "MATH/train/algebra/1547",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

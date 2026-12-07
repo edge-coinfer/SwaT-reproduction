@@ -1,0 +1,11 @@
+{
+  "prediction": "To find the minimum number of buses needed to transport 411 students, where each bus can hold a maximum of 38 students, we divide the total number of students by the capacity of each bus:\n\n$$\n\\frac{411}{38} \\approx 10.75\n$$\n\nSince we cannot have a fraction of a bus, we round up to the next whole number. Therefore, the minimum number of buses required is:\n\n#### 11",
+  "finish_reason": "eos",
+  "tokens": 99,
+  "extracted": 11,
+  "correct": true,
+  "gold": 11,
+  "index": 90,
+  "id": "MATH/train/prealgebra/196",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

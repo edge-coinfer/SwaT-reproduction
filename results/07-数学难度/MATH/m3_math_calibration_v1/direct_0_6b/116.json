@@ -1,0 +1,11 @@
+{
+  "prediction": "Caroline can make 11 lassis from 2 mangoes.  \nTo find out how many lassis she can make from 12 mangoes, we divide 12 by 2:  \n$$ \\frac{12}{2} = 6 $$  \nSo, Caroline can make 6 lassis from 12 mangoes.  \n\n#### 6",
+  "finish_reason": "eos",
+  "tokens": 77,
+  "extracted": 6,
+  "correct": false,
+  "gold": 66,
+  "index": 116,
+  "id": "MATH/train/prealgebra/662",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

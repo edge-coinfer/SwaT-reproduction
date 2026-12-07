@@ -1,0 +1,11 @@
+{
+  "prediction": "The word \"basic\" has 5 letters. To find the number of distinct arrangements, we use the formula for permutations of distinct objects:\n\n$$\n5! = 5 \\times 4 \\times 3 \\times 2 \\times 1 = 120\n$$\n\n#### NUMBER, 120",
+  "finish_reason": "eos",
+  "tokens": 66,
+  "extracted": null,
+  "correct": false,
+  "gold": 120,
+  "index": 56,
+  "id": "MATH/train/prealgebra/687",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

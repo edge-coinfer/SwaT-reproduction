@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 907,
+  "record_id": "gsm8k:test:00907",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Joseph currently has 9 + 2 = 11 books.",
+        "finish_reason": "eos",
+        "tokens": 14,
+        "metrics": {
+          "parsed_prediction": "11",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Joseph had 9 books and Sarah had 9 books. Joseph had twice the number of Sarah’s books, so he had 18 books. He lost 2 of them, so he currently has 18 - 2 = 16 books. \n\nAnswer: 16",
+        "finish_reason": "eos",
+        "tokens": 59,
+        "metrics": {
+          "parsed_prediction": "16",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

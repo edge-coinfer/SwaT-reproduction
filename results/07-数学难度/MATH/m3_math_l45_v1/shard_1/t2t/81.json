@@ -1,0 +1,16 @@
+{
+  "prediction": "#### -81\n\nThe $n$-coordinate of the vertex of the parabola is $-81$.",
+  "tokens": 25,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nThe vertex of the parabola described by the equation $y=-3x^2-30x-81$ is $(m,n)$. What is $n$?\n</TASK>\n\n<ANALYSIS>\nTo find the $n$-coordinate of the vertex of a parabola given by a quadratic equation in the form $y = ax^2 + bx + c$, you can use the vertex formula. The $x$-coordinate of the vertex is given by $-\\frac{b}{2a}$, and the $y$-coordinate (which is $n$ in this case) can be found by substituting this value back into the original equation. \n\nA useful consistency check is to ensure that the parabola opens downward (since the coefficient of $x^2$ is negative), which means the vertex is the maximum point of the parabola. This helps confirm that the calculated $n$-value is indeed the highest point on the parabola.",
+    "tokens": 208,
+    "finish_reason": "eos"
+  },
+  "extracted": null,
+  "correct": false,
+  "gold": -6,
+  "index": 81,
+  "id": "MATH/train/algebra/1501",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

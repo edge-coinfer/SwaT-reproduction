@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 178,
+  "record_id": "gsm8k:test:00178",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Bo has 40 crabs.  \nMonic has 4 fewer crabs than Bo, so Monic has 40 - 4 = 36 crabs.  \nRani has 10 more crabs than Monic, so Rani has 36 + 10 = 46 crabs.  \nTotal crabs = 40 + 36 + 46 = 122.  \n\nAnswer: 122",
+        "finish_reason": "eos",
+        "tokens": 98,
+        "metrics": {
+          "parsed_prediction": "122",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Bo has 40 crabs.  \nMonic has 4 fewer crabs than Bo, so Monic has 40 - 4 = 36 crabs.  \nRani has 10 more crabs than Monic, so Rani has 36 + 10 = 46 crabs.  \n\nTotal crabs = 40 + 36 + 46 = 122.  \n\nAnswer: 122",
+        "finish_reason": "eos",
+        "tokens": 98,
+        "metrics": {
+          "parsed_prediction": "122",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

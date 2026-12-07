@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 364,
+  "record_id": "gsm8k:test:00364",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "43 girls and 5 boys were absent on Friday. 43 girls - 5 absent girls = 38 girls at school. 96 - 38 = 58 boys at school. 58 boys - 4 absent boys = 54 boys at school. 54 boys are at school on Friday.",
+        "finish_reason": "eos",
+        "tokens": 71,
+        "metrics": {
+          "parsed_prediction": "54",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The total number of fourth-grade students at Small Tree  School is 96. 43 of them are girls, so the number of boys is 96 - 43 = 53. On Friday, 5 fourth-grade girls and 4 boys were absent. Therefore, the number of fourth-grade boys at Small Tree  School on Friday is 53 - 4 = 49. \n\nAnswer: 49",
+        "finish_reason": "eos",
+        "tokens": 91,
+        "metrics": {
+          "parsed_prediction": "49",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

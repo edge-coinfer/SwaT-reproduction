@@ -1,0 +1,223 @@
+{
+  "dataset": "humaneval",
+  "index": 74,
+  "record_id": "humaneval:test:HumanEval/74",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "empty": {
+      "empty": {
+        "prediction": "    return [lst1[i] for i in range(len(lst1)) if len(lst1[i]) < len(lst2[i])][0]\n",
+        "answer_ids": [
+          262,
+          470,
+          508,
+          36687,
+          16,
+          989,
+          60,
+          369,
+          600,
+          304,
+          2088,
+          6901,
+          46046,
+          16,
+          593,
+          421,
+          2422,
+          46046,
+          16,
+          989,
+          2467,
+          366,
+          2422,
+          46046,
+          17,
+          989,
+          2467,
+          1457,
+          15,
+          921
+        ],
+        "tokens": 30,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "IndexError"
+        }
+      },
+      "plan": {
+        "prediction": "    if len(lst1) > len(lst2):\n        return lst1\n    else:\n        return lst2\n",
+        "answer_ids": [
+          262,
+          421,
+          2422,
+          46046,
+          16,
+          8,
+          861,
+          2422,
+          46046,
+          17,
+          982,
+          286,
+          470,
+          18845,
+          16,
+          198,
+          262,
+          770,
+          510,
+          286,
+          470,
+          18845,
+          17,
+          198
+        ],
+        "tokens": 24,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    "plan": {
+      "empty": {
+        "prediction": "    return [lst1[i] for i in range(len(lst1)) if len(lst2) > len(lst1) and len(lst1) > len(lst2) or len(lst1) == len(lst2)]\n",
+        "answer_ids": [
+          262,
+          470,
+          508,
+          36687,
+          16,
+          989,
+          60,
+          369,
+          600,
+          304,
+          2088,
+          6901,
+          46046,
+          16,
+          593,
+          421,
+          2422,
+          46046,
+          17,
+          8,
+          861,
+          2422,
+          46046,
+          16,
+          8,
+          323,
+          2422,
+          46046,
+          16,
+          8,
+          861,
+          2422,
+          46046,
+          17,
+          8,
+          476,
+          2422,
+          46046,
+          16,
+          8,
+          621,
+          2422,
+          46046,
+          17,
+          5563
+        ],
+        "tokens": 45,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "plan": {
+        "prediction": "    if len(lst1) > len(lst2):\n        return lst1\n    else:\n        return lst2\n",
+        "answer_ids": [
+          262,
+          421,
+          2422,
+          46046,
+          16,
+          8,
+          861,
+          2422,
+          46046,
+          17,
+          982,
+          286,
+          470,
+          18845,
+          16,
+          198,
+          262,
+          770,
+          510,
+          286,
+          470,
+          18845,
+          17,
+          198
+        ],
+        "tokens": 24,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    "original": {
+      "empty": {
+        "prediction": "if len(list1) > len(list2):\n        return list1\n    else:\n        return list2",
+        "finish_reason": "eos",
+        "tokens": 23,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "IndentationError"
+        }
+      },
+      "plan": {
+        "prediction": "def total_match(lst1, lst2):\n    if len(lst1) > len(lst2):\n        return lst1\n    elif len(lst2) > len(lst1):\n        return lst2\n    else:\n        return lst1 if lst1[0] < lst2[0] else lst2",
+        "finish_reason": "eos",
+        "tokens": 63,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "IndexError"
+        }
+      }
+    }
+  }
+}

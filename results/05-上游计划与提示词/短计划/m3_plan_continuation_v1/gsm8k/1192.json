@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1192,
+  "record_id": "gsm8k:test:01192",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Calculate Jen's daily rate: $1.5 per hour.\n2. Calculate her total daily earnings: 7.5 hours/day * $1.5/hour = $11.25/day.\n3. Calculate her total weekly earnings: $11.25/day * 6 days/week = $67.50/week.\n4. Calculate her total monthly earnings: $67.50/week * 4 weeks/week = $270.\n5. Since she did not incur any absences, her total earnings are $270.\n\nAnswer: 270",
+        "finish_reason": "eos",
+        "tokens": 130,
+        "metrics": {
+          "parsed_prediction": "270",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Jen works 7.5 hours a day for 6 days a week, so she works 7.5 * 6 = 45 hours per week. Her hourly rate is $1.5, so her weekly earnings are 45 * 1.5 = $67.50. Since she did not incur any absences and there are exactly 4 weeks in April, she receives $67.50 * 4 = $270.00. \n\nAnswer: 270",
+        "finish_reason": "eos",
+        "tokens": 110,
+        "metrics": {
+          "parsed_prediction": "270",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

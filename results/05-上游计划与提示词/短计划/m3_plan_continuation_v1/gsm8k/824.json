@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 824,
+  "record_id": "gsm8k:test:00824",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "11 * 8 = 88\n6 * 6 = 36\n88 - 36 = 52\n\nAnswer: 52",
+        "finish_reason": "eos",
+        "tokens": 35,
+        "metrics": {
+          "parsed_prediction": "52",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Each package of cat food contains 11 tins, and each package of dog food contains 6 tins. Kimberly bought 8 packages of cat food and 6 packages of dog food. \n\nTo find how many more tins of cat food Kimberly bought than dog food, we calculate:\n\n- Tins of cat food: $8 \\times 11 = 88$\n- Tins of dog food: $6 \\times 6 = 36$\n\nThe difference is $88 - 36 = 52$.\n\nAnswer: 52",
+        "finish_reason": "eos",
+        "tokens": 118,
+        "metrics": {
+          "parsed_prediction": "52",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

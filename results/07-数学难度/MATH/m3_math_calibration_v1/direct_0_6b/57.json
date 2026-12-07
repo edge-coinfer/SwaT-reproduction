@@ -1,0 +1,11 @@
+{
+  "prediction": "$$\n\\left| \\, |{ -|{-1 + 1}| - 1 }| + 1 \\right| = \\left| \\, |{ -|{-1 + 1}| - 1 }| + 1 \\right| = \\left| \\, |{ -0 - 1 }| + 1 \\right| = \\left| \\, |{-1}| + 1 \\right| = \\left| \\, 1 + 1 \\right| = 2\n$$\n\n#### 2",
+  "finish_reason": "eos",
+  "tokens": 115,
+  "extracted": 2,
+  "correct": true,
+  "gold": 2,
+  "index": 57,
+  "id": "MATH/train/algebra/561",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

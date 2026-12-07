@@ -1,0 +1,16 @@
+{
+  "prediction": "#### 100\n\nThe value of the expression when $ x = 5 $ is 100.",
+  "tokens": 24,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nCompute $\\frac{x^8+12x^4+36}{x^4+6}$ when $x=5$.\n</TASK>\n\n<ANALYSIS>\nTo solve this, first substitute $x = 5$ into the expression. Then simplify the numerator and the denominator separately. Notice that the numerator might be factorable, which could simplify the fraction before substituting the value of $x$. A useful consistency check is to verify that the numerator is divisible by the denominator when $x = 5$, which would confirm that the fraction simplifies to a polynomial. This can be done by factoring or polynomial division.",
+    "tokens": 133,
+    "finish_reason": "eos"
+  },
+  "extracted": null,
+  "correct": false,
+  "gold": 631,
+  "index": 119,
+  "id": "MATH/train/algebra/81",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

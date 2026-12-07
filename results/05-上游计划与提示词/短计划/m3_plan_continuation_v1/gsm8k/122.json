@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 122,
+  "record_id": "gsm8k:test:00122",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Sadie slept 8 hours on Monday.\n2. For the next two days, she slept 2 hours less each, so 8 - 2 = 6 hours each day.\n3. The rest of the week she slept 1 hour more than those two days, so 6 + 1 = 7 hours.\n4. Total hours = 8 + 6 + 6 + 7 = 27.\n\nAnswer: 27",
+        "finish_reason": "eos",
+        "tokens": 95,
+        "metrics": {
+          "parsed_prediction": "27",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Start with the given information: Sadie slept 8 hours on Monday.\n2. For the next two days, she slept 2 hours less each day. So, she slept 8 - 2 = 6 hours on each of those two days.\n3. The rest of the week she slept 1 hour more than those two days. So, she slept 6 + 1 = 7 hours on the remaining days.\n4. Add up all the hours: 8 + 6 + 6 + 7 = 27 hours.\n\nAnswer: 27",
+        "finish_reason": "eos",
+        "tokens": 120,
+        "metrics": {
+          "parsed_prediction": "27",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

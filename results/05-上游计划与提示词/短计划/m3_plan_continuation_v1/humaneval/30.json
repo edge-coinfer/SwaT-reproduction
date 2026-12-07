@@ -1,0 +1,154 @@
+{
+  "dataset": "humaneval",
+  "index": 30,
+  "record_id": "humaneval:test:HumanEval/30",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "empty": {
+      "empty": {
+        "prediction": "    return [x for x in l if x >= 0]\n",
+        "answer_ids": [
+          262,
+          470,
+          508,
+          87,
+          369,
+          856,
+          304,
+          326,
+          421,
+          856,
+          2604,
+          220,
+          15,
+          921
+        ],
+        "tokens": 14,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "plan": {
+        "prediction": "    return [x for x in l if x >= 0]\n",
+        "answer_ids": [
+          262,
+          470,
+          508,
+          87,
+          369,
+          856,
+          304,
+          326,
+          421,
+          856,
+          2604,
+          220,
+          15,
+          921
+        ],
+        "tokens": 14,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    "plan": {
+      "empty": {
+        "prediction": "    return [x for x in l if x > 0]\n",
+        "answer_ids": [
+          262,
+          470,
+          508,
+          87,
+          369,
+          856,
+          304,
+          326,
+          421,
+          856,
+          861,
+          220,
+          15,
+          921
+        ],
+        "tokens": 14,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 1.0
+        },
+        "execution": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      },
+      "plan": {
+        "prediction": "    return [num for num in l if num > 0]\n",
+        "answer_ids": [
+          262,
+          470,
+          508,
+          2413,
+          369,
+          1629,
+          304,
+          326,
+          421,
+          1629,
+          861,
+          220,
+          15,
+          921
+        ],
+        "tokens": 14,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 1.0
+        },
+        "execution": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    "original": {
+      "empty": {
+        "prediction": "return [x for x in l if x >= 0]",
+        "finish_reason": "eos",
+        "tokens": 14,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "SyntaxError"
+        }
+      },
+      "plan": {
+        "prediction": "return [x for x in l if x >= 0 and x > 0]",
+        "finish_reason": "eos",
+        "tokens": 19,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "SyntaxError"
+        }
+      }
+    }
+  }
+}

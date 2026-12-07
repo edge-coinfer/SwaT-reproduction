@@ -1,0 +1,12 @@
+{
+  "prediction": "To solve the problem, we need to find how many four-digit numbers $ N $ have the property that the three-digit number obtained by removing the leftmost digit is one ninth of $ N $.\n\nLet the four-digit number be $ N = 1000a + 100b + 10c + d $, where $ a, b, c, d $ are digits. Removing the leftmost digit gives the three-digit number $ 100b + 10c + d $, and this is one ninth of $ N $:\n\n$$\n100b + 10c + d = \\frac{1}{9}(1000a + 100b + 10c + d)\n$$\n\nMultiplying both sides by 9:\n\n$$\n9(100b + 10c + d) = 1000a + 100b + 10c + d\n$$\n\n$$\n900b + 90c + 9d = 1000a + 100b + 10c + d\n$$\n\nSubtracting $ 100b + 10c + d $ from both sides:\n\n$$\n800b + 80c + 8d = 1000a\n$$\n\nDividing both sides by 8:\n\n$$\n100b + 10c + d = 125a\n$$\n\nNow, since $ N = 1000a + 100b + 10c + d $, and $ 100b + 10c + d = 125a $, we can substitute:\n\n$$\nN = 1000a + 125a = 1125a\n$$\n\nWe need to find how many four-digit numbers $ N $ satisfy this condition. Since $ N $ is a four-digit number, $ 1000 \\leq N \\leq 9999 $, so:\n\n$$\n1000 \\leq 1125a \\leq 9999\n$$\n\nDividing by 1125:\n\n$$\n\\frac{1000}{1125} \\leq a \\leq \\frac{9999}{1125}\n$$\n\n$$\n\\frac{8}{9} \\leq a \\leq 9\n$$\n\nSince $ a $ must be an integer, the possible values of $ a $ are 1, 2, 3, 4, 5, 6, 7, 8, 9.\n\nThus, there are 9 four-digit numbers $ N $ that satisfy the condition.",
+  "tokens": 602,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 7,
+  "index": 163,
+  "id": "MATH/train/algebra/914",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

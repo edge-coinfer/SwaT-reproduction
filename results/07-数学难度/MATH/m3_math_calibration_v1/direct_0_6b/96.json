@@ -1,0 +1,11 @@
+{
+  "prediction": "The average age of the three Wilson children is 7 years. The two younger children are 4 and 7 years old. To find the age of the oldest child, we add the ages of the two younger children and subtract from the total age:\n\n$$\n7 + 4 + 7 = 18\n$$\n\nThe oldest child is 18 years old.\n\n#### 18",
+  "finish_reason": "eos",
+  "tokens": 81,
+  "extracted": 18,
+  "correct": false,
+  "gold": 10,
+  "index": 96,
+  "id": "MATH/train/prealgebra/471",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

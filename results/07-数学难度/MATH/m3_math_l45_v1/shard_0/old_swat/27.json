@@ -1,0 +1,12 @@
+{
+  "prediction": "The quadratic equation $x^2 - mx + 24 = 0$ has integer roots. The roots are $x_1$ and $x_2$, and the product of the roots is 24. Therefore, the possible values of $m$ are 6, 8, 12, and 24.",
+  "tokens": 71,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 8,
+  "index": 27,
+  "id": "MATH/train/algebra/915",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

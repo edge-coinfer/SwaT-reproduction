@@ -1,0 +1,11 @@
+{
+  "prediction": "The sum of all the odd integers between 300 and 500 can be calculated using the formula for the sum of an arithmetic series:\n\n$$\nS = \\frac{n}{2} \\times (a_1 + a_n)\n$$\n\nWhere:\n- $ n $ is the number of terms,\n- $ a_1 $ is the first term,\n- $ a_n $ is the last term.\n\nFirst, determine the number of terms:\n- The first odd integer greater than or equal to 300 is 301.\n- The last odd integer less than or equal to 500 is 499.\n- The number of terms is $ \\frac{499 - 301}{2} + 1 = 150 $.\n\nNow, calculate the sum:\n$$\nS = \\frac{150}{2} \\times (301 + 499) = 75 \\times 800 = 60,000\n$$\n\nThe sum of all the odd integers between 300 and 500 is:\n\n#### 60000",
+  "finish_reason": "eos",
+  "tokens": 243,
+  "extracted": 60000,
+  "correct": false,
+  "gold": 40000,
+  "index": 35,
+  "id": "MATH/train/algebra/717",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

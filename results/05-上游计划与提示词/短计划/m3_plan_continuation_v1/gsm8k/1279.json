@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1279,
+  "record_id": "gsm8k:test:01279",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "12 * 6 + 12 * 5 + 12 * 4 = 12 * (6 + 5 + 4) = 12 * 15 = 180",
+        "finish_reason": "eos",
+        "tokens": 46,
+        "metrics": {
+          "parsed_prediction": "180",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The dinner plates cost $6.00 each and the salad plates cost $5.00. The salad plates cost $4.00. The dinner plates cost $6.00 each and the salad plates cost $5.00. The dinner plates cost $6.00 each and the salad plates cost $5.00. The dinner plates cost $6.00 each and the salad plates cost $5.00. The dinner plates cost $6.00 each and the salad plates cost $5.00. The dinner plates cost $6.00 each and the salad plates cost $5.00. The dinner plates cost $6.00 each and the salad plates cost $5.00. The dinner plates cost $6.00 each and the salad plates cost $5.00. The dinner plates cost $6.00 each and the salad plates cost $5.00. The dinner plates cost $6.00 each and the salad plates cost $5.00. The dinner plates cost $6.00 each and the salad plates cost $5.00. The dinner plates cost $6.00 each and the salad plates cost $5.00. The dinner plates cost $6.00 each and the salad plates cost $5.00. The dinner plates cost $6.00 each and the salad plates cost $5.00. The dinner plates cost $6.00 each and the salad plates cost $5.00. The dinner plates cost $6.00 each and the salad plates cost $5.00. The dinner plates cost $6.00 each and the salad plates cost $5.00. The dinner plates cost $6.00 each and the salad plates cost $5.00. The dinner plates cost $6.00 each and the salad plates cost $5.00. The dinner plates cost $6.00 each and the salad plates cost $5.00. The dinner plates cost $6.00 each and the salad plates cost $5.00. The dinner plates cost $6.00 each and the salad plates cost $5.00. The dinner plates cost $6.00 each and the salad plates cost $5.00. The dinner plates cost $6.00 each and the salad plates cost $5.0",
+        "finish_reason": "cutoff",
+        "tokens": 512,
+        "metrics": {
+          "parsed_prediction": "5.0",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 3997,
+  "record_id": "hotpotqa_bridge:validation:5ae0e8c35542997b2ef7d064",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "the footwear is distinguished by its air-cushioned sole (dubbed \"Bouncing Soles\")",
+        "finish_reason": "eos",
+        "tokens": 21,
+        "metrics": {
+          "parsed_prediction": "footwear is distinguished by its aircushioned sole dubbed bouncing soles",
+          "exact_match": 0.0,
+          "f1": 0.5217391304347826
+        }
+      },
+      "plan": {
+        "prediction": "the footwear is distinguished by its air-cushioned sole (dubbed \"Bouncing Soles\")",
+        "finish_reason": "eos",
+        "tokens": 21,
+        "metrics": {
+          "parsed_prediction": "footwear is distinguished by its aircushioned sole dubbed bouncing soles",
+          "exact_match": 0.0,
+          "f1": 0.5217391304347826
+        }
+      }
+    }
+  }
+}

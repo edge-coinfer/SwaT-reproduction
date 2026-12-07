@@ -1,0 +1,11 @@
+{
+  "prediction": "The pattern shows that $9^2 = 81$ (0 zeros), $99^2 = 9801$ (1 zero), and $999^2 = 998,\\!001$ (2 zeros). Following this pattern, $99,\\!999,\\!999^2$ will contain 3 zeros.\n\nFinal answer: 3 NUMBER, where the number is 3. \n\n#### 3",
+  "finish_reason": "eos",
+  "tokens": 99,
+  "extracted": 3,
+  "correct": false,
+  "gold": 7,
+  "index": 93,
+  "id": "MATH/train/algebra/1316",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

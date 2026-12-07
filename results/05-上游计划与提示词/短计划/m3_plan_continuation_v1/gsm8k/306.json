@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 306,
+  "record_id": "gsm8k:test:00306",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The bakery produces 60 loaves of bread each day. Two-thirds of the loaves are sold in the morning, and half of what is left is sold equally in the afternoon and evening. \n\n1. Total loaves produced: 60\n2. Morning sales: (2/3) * 60 = 40 loaves\n3. Remaining loaves after morning sales: 60 - 40 = 20\n4. Half of the remaining loaves is sold in the afternoon and evening: 20 / 2 = 10 loaves\n\nAnswer: 10",
+        "finish_reason": "eos",
+        "tokens": 128,
+        "metrics": {
+          "parsed_prediction": "10",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The bakery produces 60 loaves of bread each day. Two-thirds of the loaves are sold in the morning, and half of what is left is sold equally in the afternoon and evening. \n\n1. Total loaves produced: 60\n2. Morning sales: $ \\frac{2}{3} \\times 60 = 40 $\n3. Afternoon and evening sales: $ \\frac{1}{2} \\times (60 - 40) = 10 $\n\nThe number of loaves sold in the afternoon is 10.\n\nAnswer: 10",
+        "finish_reason": "eos",
+        "tokens": 125,
+        "metrics": {
+          "parsed_prediction": "10",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 532,
+  "record_id": "gsm8k:test:00532",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Jame will turn 27 in 5 years, so his current age is 27 - 5 = 22 years.  \nIn 8 years, his cousin will be 5 years younger than twice his age.  \nSo, his cousin's age now is 2 * 22 - 5 = 44 - 5 = 39 years.  \nThe difference between their ages now is 39 - 22 = 17 years.  \n\nAnswer: 17",
+        "finish_reason": "eos",
+        "tokens": 106,
+        "metrics": {
+          "parsed_prediction": "17",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Jame will turn 27 in 5 years, so his current age is 27 - 5 = 22 years.  \nIn 8 years, his cousin will be 5 years younger than twice his age.  \nSo, in 8 years, his cousin's age will be 2 * 22 - 5 = 44 - 5 = 39 years.  \nThe difference between their current ages is 22 - 39 = -17 years.  \nTherefore, the answer is 17 years.",
+        "finish_reason": "eos",
+        "tokens": 116,
+        "metrics": {
+          "parsed_prediction": "17",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

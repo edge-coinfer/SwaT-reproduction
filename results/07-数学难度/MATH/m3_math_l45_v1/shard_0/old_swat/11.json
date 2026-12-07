@@ -1,0 +1,12 @@
+{
+  "prediction": "The expansion of $999,\\!999^2$ is $999,\\!998,\\!000,\\!001$. The number of zeros in this expansion is 1.",
+  "tokens": 47,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 11,
+  "index": 11,
+  "id": "MATH/train/algebra/665",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

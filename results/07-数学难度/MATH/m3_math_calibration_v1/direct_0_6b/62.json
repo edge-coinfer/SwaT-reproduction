@@ -1,0 +1,11 @@
+{
+  "prediction": "We are given:\n- Total number of students = 40\n- Students who liked apple pie = 18\n- Students who liked chocolate cake = 15\n- Students who liked neither = 12\n\nTo find the number of students who liked both apple pie and chocolate cake, we can use the principle of inclusion-exclusion:\n\n$$\n\\text{Students who liked both} = \\text{Students who liked apple pie} + \\text{Students who liked chocolate cake} - \\text{Students who liked either}\n$$\n\nFirst, calculate the total number of students who liked at least one of the two items:\n\n$$\n\\text{Students who liked at least one} = 40 - 12 = 28\n$$\n\nNow, apply the inclusion-exclusion principle:\n\n$$\n\\text{Students who liked both} = 18 + 15 - 28 = 5\n$$\n\nThe number of students who liked both apple pie and chocolate cake is:\n\n$$\n\\boxed{5}\n$$",
+  "finish_reason": "eos",
+  "tokens": 216,
+  "extracted": 5,
+  "correct": true,
+  "gold": 5,
+  "index": 62,
+  "id": "MATH/train/prealgebra/432",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

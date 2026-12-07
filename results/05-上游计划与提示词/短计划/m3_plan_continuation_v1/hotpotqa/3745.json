@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 3745,
+  "record_id": "hotpotqa_bridge:validation:5ae267a35542992decbdccee",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Attorney General and Lord Chancellor",
+        "finish_reason": "eos",
+        "tokens": 6,
+        "metrics": {
+          "parsed_prediction": "attorney general and lord chancellor",
+          "exact_match": 0.0,
+          "f1": 0.7692307692307693
+        }
+      },
+      "plan": {
+        "prediction": "Attorney General and Lord Chancellor of England",
+        "finish_reason": "eos",
+        "tokens": 8,
+        "metrics": {
+          "parsed_prediction": "attorney general and lord chancellor of england",
+          "exact_match": 0.0,
+          "f1": 0.9333333333333333
+        }
+      }
+    }
+  }
+}

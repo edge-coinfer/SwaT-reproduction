@@ -1,0 +1,11 @@
+{
+  "prediction": "The greatest number of points of intersection that can occur when 2 different circles and 2 different straight lines are drawn on the same piece of paper is 10. \n\n#### 10",
+  "finish_reason": "eos",
+  "tokens": 39,
+  "extracted": 10,
+  "correct": false,
+  "gold": 11,
+  "index": 90,
+  "id": "MATH/train/prealgebra/231",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

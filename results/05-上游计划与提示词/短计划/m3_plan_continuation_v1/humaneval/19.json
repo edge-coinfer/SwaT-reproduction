@@ -1,0 +1,183 @@
+{
+  "dataset": "humaneval",
+  "index": 19,
+  "record_id": "humaneval:test:HumanEval/19",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "empty": {
+      "empty": {
+        "prediction": "    return sorted(numbers.split())\n",
+        "answer_ids": [
+          262,
+          470,
+          10615,
+          47207,
+          5289,
+          2398
+        ],
+        "tokens": 6,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "plan": {
+        "prediction": "    numbers = sorted(numbers)\n    return str(numbers)\n",
+        "answer_ids": [
+          262,
+          5109,
+          284,
+          10615,
+          47207,
+          340,
+          262,
+          470,
+          607,
+          47207,
+          340
+        ],
+        "tokens": 11,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    "plan": {
+      "empty": {
+        "prediction": "    numbers = [word for word in numbers.split() if word in 'zero one two three four five six seven eight nine']\n    numbers.sort()\n    return ''.join(sorted(numbers))\n",
+        "answer_ids": [
+          262,
+          5109,
+          284,
+          508,
+          1158,
+          369,
+          3409,
+          304,
+          5109,
+          5289,
+          368,
+          421,
+          3409,
+          304,
+          364,
+          14154,
+          825,
+          1378,
+          2326,
+          3040,
+          4236,
+          4743,
+          8094,
+          8063,
+          11627,
+          4432,
+          262,
+          5109,
+          10614,
+          741,
+          262,
+          470,
+          42863,
+          5987,
+          44386,
+          47207,
+          1171
+        ],
+        "tokens": 37,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "plan": {
+        "prediction": "    numbers = [int(word) for word in numbers.split()]\n    numbers.sort()\n    return ''.join(str(num) for num in numbers)\n",
+        "answer_ids": [
+          262,
+          5109,
+          284,
+          508,
+          396,
+          17008,
+          8,
+          369,
+          3409,
+          304,
+          5109,
+          5289,
+          27766,
+          262,
+          5109,
+          10614,
+          741,
+          262,
+          470,
+          42863,
+          5987,
+          4199,
+          8068,
+          8,
+          369,
+          1629,
+          304,
+          5109,
+          340
+        ],
+        "tokens": 29,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "ValueError"
+        }
+      }
+    },
+    "original": {
+      "empty": {
+        "prediction": "return sorted(numbers)",
+        "finish_reason": "eos",
+        "tokens": 5,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "SyntaxError"
+        }
+      },
+      "plan": {
+        "prediction": "return sorted(numbers)\n    \nif __name__ == '__main__':\n    numbers = input(\"Enter a string of numbers: \")\n    print(sort_numbers(numbers))",
+        "finish_reason": "eos",
+        "tokens": 32,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "SyntaxError"
+        }
+      }
+    }
+  }
+}

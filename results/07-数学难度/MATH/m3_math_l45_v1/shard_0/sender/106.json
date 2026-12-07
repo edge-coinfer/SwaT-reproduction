@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nMy three friends and I have dinner together every weekend. Each weekend, two of us cook and the other two clean up afterwards. How many different ways are there for us to choose who cooks and who cleans?\n</TASK>\n\n<ANALYSIS>\nThe task involves selecting 2 people out of 4 to cook, and the remaining 2 will automatically clean. This is a combination problem where we need to choose 2 people from 4 without regard to order. The number of ways to do this is given by the combination formula C(n, k) = n! / (k!(n-k)!), where n is the total number of people (4) and k is the number of people to choose (2). The consistency check is that the number of ways to choose who cooks should be the same as the number of ways to choose who cleans, since choosing 2 to cook is equivalent to choosing 2 to clean. This confirms that the calculation is symmetric and valid.\n</ANALYSIS>",
+  "finish_reason": "eos",
+  "tokens": 206,
+  "index": 106,
+  "id": "MATH/train/prealgebra/670",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

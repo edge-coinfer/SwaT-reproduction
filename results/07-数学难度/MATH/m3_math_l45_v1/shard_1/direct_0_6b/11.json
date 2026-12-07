@@ -1,0 +1,11 @@
+{
+  "prediction": "The given equation is:\n\n$$\n5 = \\frac{x^3 - 2x^2 - 8x}{x + 2}\n$$\n\nWe first simplify the equation by multiplying both sides by $ x + 2 $:\n\n$$\n5(x + 2) = x^3 - 2x^2 - 8x\n$$\n\n$$\n5x + 10 = x^3 - 2x^2 - 8x\n$$\n\n$$\nx^3 - 2x^2 - 8x - 5x - 10 = 0\n$$\n\n$$\nx^3 - 2x^2 - 13x - 10 = 0\n$$\n\nNow, we solve the cubic equation $ x^3 - 2x^2 - 13x - 10 = 0 $. We can use the Rational Root Theorem to test for rational roots. The possible rational roots are factors of 10 over factors of 1, so possible roots are $ \\pm1, \\pm2, \\pm5, \\pm10 $.\n\nTesting $ x = 2 $:\n\n$$\n2^3 - 2(2^2) - 13(2) - 10 = 8 - 8 - 26 - 10 = -34 \\neq 0\n$$\n\nTesting $ x = -2 $:\n\n$$\n(-2)^3 - 2(-2)^2 - 13(-2) - 10 = -8 - 8 + 26 - 10 = 0\n$$\n\nSo, $ x = -2 $ is a root. We factor the cubic polynomial as:\n\n$$\n(x + 2)(x^2 - 4x - 5) = 0\n$$\n\nNow solve the quadratic equation $ x^2 - 4x - 5 = 0 $:\n\n$$\nx = \\frac{4 \\pm \\sqrt{16 + 20}}{2} = \\frac{4 \\pm \\sqrt{36}}{2} = \\frac{4 \\pm 6}{2}\n$$\n\n$$\nx = 5 \\quad \\text{or} \\quad x = -1\n$$\n\nThe solutions are $ x = -2, 5, -1 $.\n\nThe sum of the $ x $-values is:\n\n$$\n-2 + 5 + (-1) = 2\n$$\n\n#### 2",
+  "finish_reason": "eos",
+  "tokens": 533,
+  "extracted": 2,
+  "correct": false,
+  "gold": 4,
+  "index": 11,
+  "id": "MATH/train/algebra/1273",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

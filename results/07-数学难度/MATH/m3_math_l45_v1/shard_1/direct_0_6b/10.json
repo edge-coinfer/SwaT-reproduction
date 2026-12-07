@@ -1,0 +1,11 @@
+{
+  "prediction": "Let $ m $ be the number of men and $ w $ be the number of women. We are given:\n\n- Each man danced with exactly 3 women: $ 3m = 3w $.\n- Each woman danced with exactly 2 men: $ 2w = 2m $.\n- There are 12 men: $ m = 12 $.\n\nFrom the second equation:  \n$ 2w = 2m \\Rightarrow w = m $.\n\nSubstituting $ m = 12 $ into $ w = m $:  \n$ w = 12 $.\n\nThus, the number of women is $ \\boxed{12} $.",
+  "finish_reason": "eos",
+  "tokens": 141,
+  "extracted": 12,
+  "correct": false,
+  "gold": 18,
+  "index": 10,
+  "id": "MATH/train/prealgebra/1003",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

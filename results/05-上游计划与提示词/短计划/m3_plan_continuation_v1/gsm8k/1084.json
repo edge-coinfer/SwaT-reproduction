@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1084,
+  "record_id": "gsm8k:test:01084",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Sam and Harry have 100 feet of fence between them. Harry gets 60 feet more than Sam, so Sam gets 60 feet less than Harry. The total fence is 100 feet, so Sam gets 60 feet, and Harry gets 100 - 60 = 40 feet. The remaining fence is 100 - 60 - 40 = 0 feet.",
+        "finish_reason": "eos",
+        "tokens": 91,
+        "metrics": {
+          "parsed_prediction": "0",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Sam and Harry have 100 feet of fence between them. Harry gets 60 feet more than Sam, so Sam gets 60 feet less than Harry. The total fence is 100 feet, so Sam gets 100 - 60 = 40 feet. The answer is 40.",
+        "finish_reason": "eos",
+        "tokens": 69,
+        "metrics": {
+          "parsed_prediction": "40",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

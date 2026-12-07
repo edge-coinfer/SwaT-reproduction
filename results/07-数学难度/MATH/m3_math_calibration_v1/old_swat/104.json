@@ -1,0 +1,12 @@
+{
+  "prediction": "The number of drama club students who take neither mathematics nor physics is 14.",
+  "tokens": 17,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 17,
+  "index": 104,
+  "id": "MATH/train/prealgebra/1150",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

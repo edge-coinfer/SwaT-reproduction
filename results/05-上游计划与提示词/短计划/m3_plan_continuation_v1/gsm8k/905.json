@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 905,
+  "record_id": "gsm8k:test:00905",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Harold sleeps for 10 hours a night. He works 2 hours less than he sleeps, so he works 8 hours a night. He walks his dog for an hour each day. The total time he spends in the day is 10 + 8 + 1 = 19 hours. The free time he has left is 24 - 19 = 5 hours.",
+        "finish_reason": "eos",
+        "tokens": 83,
+        "metrics": {
+          "parsed_prediction": "5",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Harold sleeps for 10 hours a night. He works 2 hours less than he sleeps, so he works 8 hours a night. He walks his dog for 1 hour each day. \n\nTotal time spent: 10 (sleep) + 8 (work) + 1 (walk) = 19 hours. \n\nFree time left: 24 - 19 = 5 hours. \n\nAnswer: 5",
+        "finish_reason": "eos",
+        "tokens": 92,
+        "metrics": {
+          "parsed_prediction": "5",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

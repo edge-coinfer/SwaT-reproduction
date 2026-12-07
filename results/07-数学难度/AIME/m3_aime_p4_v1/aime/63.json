@@ -1,0 +1,47 @@
+{
+  "id": "2024-I-12",
+  "gold": 385,
+  "year": 2024,
+  "signature": "9879bf4d445f9ff4f3497c79254652bf66bf50981bfe97ffdd3df2b1226856fc",
+  "t2t": {
+    "prediction": "#### 0\n\n#### 0",
+    "tokens": 7,
+    "finish_reason": "eos",
+    "sender": {
+      "prediction": "< TASK >\nDefine $f(x)=|| x|-\\tfrac{1}{2}|$ and $g(x)=|| x|-\\tfrac{1}{4}|$. Find the number of intersections of the graphs of \n$$y=4 g(f(\\sin (2 \\pi x))) \\quad\\text{ and }\\quad x=4 g(f(\\cos (3 \\pi y))).$$\n</ TASK >\n\n< ANALYSIS >\nTo solve this problem, we need to analyze the functions $f(x)$ and $g(x)$, and then understand the behavior of the composite functions $4 g(f(\\sin (2 \\pi x)))$ and $4 g(f(\\cos (3 \\pi y)))$.\n\nFirst, note that both $f(x)$ and $g(x)$ are even functions, meaning they are symmetric about the y-axis. This is because they involve absolute values, which make the functions symmetric.\n\nNext, consider the functions $f(\\sin(2\\pi x))$ and $f(\\cos(3\\pi y))$. Since $\\sin(2\\pi x)$ and $\\cos(3\\pi y)$ are periodic functions, the compositions $f(\\sin(2\\pi x))$ and $f(\\cos(3\\pi y))$ will also be periodic. The function $g$ is applied to these compositions, and then multiplied by 4.\n\nThe key to solving this problem is to understand the periodicity and symmetry of the functions involved. The function $y = 4 g(f(\\sin(2\\pi x)))$ is a function of $x$, and the function $x = 4 g(f(\\cos(3\\pi y)))$ is a function of $y$. To find the number of intersections, we need to find the number of points $(x, y)$ that satisfy both equations simultaneously.\n\nA useful consistency check is to consider the periodicity of the functions. The function $\\sin(2\\pi x)$ has a period of 1, and $\\cos(3\\pi y)$ has a period of $2/3$. Therefore, the functions $y = 4 g(f(\\sin(2\\pi x)))$ and $x = 4 g(f(\\cos(3\\pi y)))$ will repeat their behavior every 1 unit in $x$ and $2/3$ units in $y$, respectively.\n\nThis periodicity suggests that the number of intersections will be consistent within each period, and we can focus on finding the number of intersections within a single period and then multiplying by the number of periods that fit into the domain of interest.\n\nA method hint is to analyze the behavior of the functions $f$ and $g$ over the interval $[-1, 1]$, since the inputs to $f$ and $g$ are the outputs of $\\sin$ and $\\cos$ functions, which range between -1 and 1. By understanding the shape of $f(x)$ and $g(x)$, we can determine how the composite functions behave and how many times they intersect.",
+      "tokens": 633,
+      "finish_reason": "eos"
+    },
+    "score": {
+      "extracted": 0,
+      "correct": false,
+      "strict_format": true
+    }
+  },
+  "old_swat": {
+    "prediction": "We define $ f(x) = \\frac{1}{2} |x| $, and $ g(x) = \\frac{1}{4} |x| $.  \nThe graphs of $ y = 4 g(f(\\sin (2 \\pi x))) $ and $ x = 4 g(f(\\cos (3 \\pi y))) $ intersect at 12 points.",
+    "tokens": 80,
+    "finish_reason": "eos",
+    "sender_generated_tokens": 0,
+    "score": {
+      "extracted": null,
+      "correct": false,
+      "strict_format": false
+    }
+  },
+  "checkpoint_stat": [
+    3033320739,
+    1796028083007004456
+  ],
+  "aime_swat": {
+    "prediction": "We can use the property of the absolute value to simplify the expressions. The number of intersections is the number of solutions to the equation $4 \\cdot \\left| \\frac{1}{2} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left| \\frac{1}{4} \\cdot \\left",
+    "tokens": 2048,
+    "finish_reason": "cutoff",
+    "sender_generated_tokens": 0,
+    "score": {
+      "extracted": null,
+      "correct": false,
+      "strict_format": false
+    }
+  }
+}

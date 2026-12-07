@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1240,
+  "record_id": "gsm8k:test:01240",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The middle shelf can hold 10 books. The bottom shelf can hold twice as many as a middle shelf, so it can hold 20 books. The top shelf can hold 5 fewer books than the bottom shelf, so it can hold 15 books. \n\nTotal books: 110\n\nNumber of bookcases needed: 110 / 15 = 7\n\nAnswer: 7",
+        "finish_reason": "eos",
+        "tokens": 86,
+        "metrics": {
+          "parsed_prediction": "7",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. The bottom shelf can hold 10 books.\n2. The middle shelf can hold 10 books.\n3. The top shelf can hold 10 + 5 = 15 books.\n4. The total number of books is 110.\n5. The bottom shelf holds 10 books, so the number of bookcases needed is 110 / 15 = 7.\n\nAnswer: 7",
+        "finish_reason": "eos",
+        "tokens": 91,
+        "metrics": {
+          "parsed_prediction": "7",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

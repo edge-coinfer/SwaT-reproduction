@@ -1,0 +1,11 @@
+{
+  "prediction": "Let's solve the equation step by step:\n\nWe are given:\n$$\n2x + 10 = \\frac{1}{2}(5x + 30)\n$$\n\nMultiply both sides by 2 to eliminate the fraction:\n$$\n2(2x + 10) = 5x + 30\n$$\n\nSimplify the left side:\n$$\n4x + 20 = 5x + 30\n$$\n\nSubtract $4x$ from both sides:\n$$\n20 = x + 30\n$$\n\nSubtract 30 from both sides:\n$$\nx = -10\n$$\n\nThe value of $x$ is:\n$$\n\\boxed{-10}\n$$",
+  "finish_reason": "eos",
+  "tokens": 155,
+  "extracted": -10,
+  "correct": true,
+  "gold": -10,
+  "index": 24,
+  "id": "MATH/train/prealgebra/528",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

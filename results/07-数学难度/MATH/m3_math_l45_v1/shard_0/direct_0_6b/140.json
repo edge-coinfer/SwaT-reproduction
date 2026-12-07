@@ -1,0 +1,11 @@
+{
+  "prediction": "To find $ F $ when $ C = 20 $, we start with the formula:\n\n$$\nC = \\frac{5}{9}(F - 32)\n$$\n\nSubstitute $ C = 20 $:\n\n$$\n20 = \\frac{5}{9}(F - 32)\n$$\n\nMultiply both sides by 9 to eliminate the fraction:\n\n$$\n180 = 5(F - 32)\n$$\n\nDivide both sides by 5:\n\n$$\n36 = F - 32\n$$\n\nAdd 32 to both sides:\n\n$$\nF = 68\n$$\n\n#### 68",
+  "finish_reason": "eos",
+  "tokens": 139,
+  "extracted": 68,
+  "correct": true,
+  "gold": 68,
+  "index": 140,
+  "id": "MATH/train/prealgebra/750",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

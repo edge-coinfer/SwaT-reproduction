@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 69,
+  "record_id": "gsm8k:test:00069",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1",
+        "finish_reason": "eos",
+        "tokens": 1,
+        "metrics": {
+          "parsed_prediction": "1",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Bailey starts with a certain amount of money.\n2. She receives a weekly allowance of $5 for 8 weeks.\n3. The total amount she receives is $5 * 8 = $40.\n4. At the end of 8 weeks, she has $100.\n5. To find out how much she started with, subtract the total amount she received from the final amount: $100 - $40 = $60.\n6. Therefore, Bailey started with $60.\n\nAnswer: 60",
+        "finish_reason": "eos",
+        "tokens": 112,
+        "metrics": {
+          "parsed_prediction": "60",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

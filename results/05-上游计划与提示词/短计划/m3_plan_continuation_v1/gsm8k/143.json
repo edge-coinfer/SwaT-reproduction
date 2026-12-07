@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 143,
+  "record_id": "gsm8k:test:00143",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "# Calculate the total cost\ntotal_cost = 2 + 3 + 3 + 3 + 4 = 15\n\n# Apply 10% tax\ntax = total_cost * 0.10\ntotal_cost_with_tax = total_cost + tax\n\n# Output the result\nprint(total_cost_with_tax)",
+        "finish_reason": "eos",
+        "tokens": 68,
+        "metrics": {
+          "parsed_prediction": "0.10",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "John's total cost is calculated as follows:\n\n- Milk: 2 dollars\n- Eggs: 3 dollars\n- Light bulbs: 3 dollars\n- Cups: 3 dollars\n- Roach traps: 4 dollars\n\nTotal cost without tax: 2 + 3 + 3 + 3 + 4 = 15 dollars\n\nTax rate: 10% on non-food items\n\nTax amount: 15 * 0.10 = 1.5 dollars\n\nTotal cost with tax: 15 + 1.5 = 16.5 dollars\n\nAnswer: 16.5",
+        "finish_reason": "eos",
+        "tokens": 131,
+        "metrics": {
+          "parsed_prediction": "16.5",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

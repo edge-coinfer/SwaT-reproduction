@@ -1,0 +1,12 @@
+{
+  "prediction": "The square of an integer is 182 greater than the integer itself. Let the integer be $ x $. Then, we have:\n\n$$\nx^2 = x + 182\n$$\n\nSolving this quadratic equation:\n\n$$\nx^2 - x - 182 = 0\n$$\n\nUsing the quadratic formula:\n\n$$\nx = \\frac{1 \\pm \\sqrt{1 + 4 \\cdot 182}}{2} = \\frac{1 \\pm \\sqrt{729}}{2} = \\frac{1 \\pm 27}{2}\n$$\n\nThe two solutions are:\n\n$$\nx = \\frac{1 + 27}{2} = 14 \\quad \\text{and} \\quad x = \\frac{1 - 27}{2} = -13\n$$\n\nThe sum of all integers for which this is true is:\n\n$$\n14 + (-13) = 1\n$$\n\nFinal answer: 1",
+  "tokens": 216,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 1,
+  "correct": true,
+  "gold": 1,
+  "index": 17,
+  "id": "MATH/train/algebra/39",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

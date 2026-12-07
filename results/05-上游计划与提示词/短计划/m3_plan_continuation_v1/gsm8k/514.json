@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 514,
+  "record_id": "gsm8k:test:00514",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The house cost $120,000. If the house cost three times as much as the lot, then the lot cost $120,000 / 3 = $40,000. Therefore, the house cost $120,000 - $40,000 = $80,000. \n\nThe answer is 80000.",
+        "finish_reason": "eos",
+        "tokens": 89,
+        "metrics": {
+          "parsed_prediction": "80000",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The house cost $120,000. If the house cost three times as much as the lot, then the lot cost $120,000 / 3 = $40,000. Therefore, the house cost $120,000 - $40,000 = $80,000. \n\nThe answer is 80000.",
+        "finish_reason": "eos",
+        "tokens": 89,
+        "metrics": {
+          "parsed_prediction": "80000",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

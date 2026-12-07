@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1009,
+  "record_id": "gsm8k:test:01009",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Half of the students are over 16 years old: 3000 / 2 = 1500 students.\n\nOne-fourth of the students over 16 are male: 1500 / 4 = 375 students.\n\nThe remaining half of the students are under 16 years old: 1500 students.\n\nOne-half of the students under 16 are male: 1500 / 2 = 750 students.\n\nTotal number of female students: 375 + 750 = 1125.\n\nAnswer: 1125",
+        "finish_reason": "eos",
+        "tokens": 133,
+        "metrics": {
+          "parsed_prediction": "1125",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The school currently enrolls 3000 students. Half of these are over 16 years old, so 1500 students are over 16. One-fourth of these are male, so 375 students are male. The remaining half (1500 - 375 = 1125) are under 16. One-half of these are male, so 562 students are male. The total number of female students is 1500 (over 16) - 375 (male) = 1125, and 1125 (under 16) - 562 (male) = 563. The total number of female students is 1125 + 563 = 1688. \n\nAnswer: 1688",
+        "finish_reason": "eos",
+        "tokens": 186,
+        "metrics": {
+          "parsed_prediction": "1688",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

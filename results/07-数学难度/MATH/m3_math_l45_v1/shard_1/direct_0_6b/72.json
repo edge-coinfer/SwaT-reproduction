@@ -1,0 +1,11 @@
+{
+  "prediction": "The diagonals of a rhombus are 10 inches and 24 inches. The perimeter of a rhombus is $4 \\times \\text{side length}$. To find the side length, we can use the formula for the diagonals of a rhombus:\n\n$$\n\\text{Diagonal}_1 = \\frac{1}{2} \\times \\text{perimeter} \\times \\sin(\\theta)\n$$\n\n$$\n\\text{Diagonal}_2 = \\frac{1}{2} \\times \\text{perimeter} \\times \\cos(\\theta)\n$$\n\nSince the diagonals are 10 and 24 inches, we can use the relationship between the diagonals and the side length:\n\n$$\n\\text{Side length} = \\frac{\\text{Diagonal}_1 + \\text{Diagonal}_2}{2} = \\frac{10 + 24}{2} = 17 \\text{ inches}\n$$\n\n$$\n\\text{Perimeter} = 4 \\times 17 = 68 \\text{ inches}\n$$\n\nThe perimeter of the rhombus is $\\boxed{68}$.",
+  "finish_reason": "eos",
+  "tokens": 250,
+  "extracted": 68,
+  "correct": false,
+  "gold": 52,
+  "index": 72,
+  "id": "MATH/train/prealgebra/953",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

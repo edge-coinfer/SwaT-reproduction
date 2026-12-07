@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 4763,
+  "record_id": "hotpotqa_bridge:validation:5abbeb7d554299114383a09b",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Oak Ridge National Laboratory",
+        "finish_reason": "eos",
+        "tokens": 4,
+        "metrics": {
+          "parsed_prediction": "oak ridge national laboratory",
+          "exact_match": 0.0,
+          "f1": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Oak Ridge National Laboratory",
+        "finish_reason": "eos",
+        "tokens": 4,
+        "metrics": {
+          "parsed_prediction": "oak ridge national laboratory",
+          "exact_match": 0.0,
+          "f1": 0.0
+        }
+      }
+    }
+  }
+}

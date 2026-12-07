@@ -1,0 +1,16 @@
+{
+  "prediction": "#### 15\n\nThe simplified expression is $ \\dfrac{5\\sqrt{5} + 7\\sqrt{7}}{1} $, so $ a = 5 $, $ b = 7 $, and $ c = 1 $. Therefore, $ a + b + c = 5 + 7 + 1 = 13 $. \n\n#### 13",
+  "tokens": 82,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nIf we write $\\sqrt{5}+\\frac{1}{\\sqrt{5}} + \\sqrt{7} + \\frac{1}{\\sqrt{7}}$ in the form $\\dfrac{a\\sqrt{5} + b\\sqrt{7}}{c}$ such that $a$, $b$, and $c$ are positive integers and $c$ is as small as possible, then what is $a+b+c$?\n</TASK>\n\n<ANALYSIS>\nTo solve this, first combine the terms involving $\\sqrt{5}$ and $\\sqrt{7}$ separately. For each pair, such as $\\sqrt{5} + \\frac{1}{\\sqrt{5}}$, find a common denominator and simplify. Then, combine the results for $\\sqrt{5}$ and $\\sqrt{7}$ into a single fraction. Ensure that the denominator $c$ is the least common multiple of the denominators from each part, and simplify the expression to the form $\\dfrac{a\\sqrt{5} + b\\sqrt{7}}{c}$. Check that $a$, $b$, and $c$ are positive integers and that $c$ is minimized.\n\nA useful consistency check is to verify that the simplified expression matches the original sum numerically, ensuring that the algebraic manipulation was done correctly.",
+    "tokens": 277,
+    "finish_reason": "eos"
+  },
+  "extracted": 13,
+  "correct": false,
+  "gold": 117,
+  "index": 149,
+  "id": "MATH/train/algebra/820",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

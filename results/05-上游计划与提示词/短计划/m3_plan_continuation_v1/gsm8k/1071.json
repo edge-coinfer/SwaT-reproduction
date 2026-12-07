@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1071,
+  "record_id": "gsm8k:test:01071",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The total cost of the party is calculated as follows:\n\n- The base fee is $125 for a party of 20.\n- Kayla invited 25 classmates, 7 dance class girls, and 13 family members, totaling 25 + 7 + 13 = 45 guests.\n- However, 4 people couldn't come, so we subtract 4 from the total guests: 45 - 4 = 41 guests.\n- The additional fee is $6 for each guest, so the total additional cost is 41 * 6 = $246.\n- Adding the base fee of $125 to the additional cost: 125 + 246 = $371.\n\nThe total cost of the party is $371.",
+        "finish_reason": "eos",
+        "tokens": 170,
+        "metrics": {
+          "parsed_prediction": "371",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The total cost of the party is calculated as follows:\n\n- The base fee is $125 for a party of 20.\n- Kayla invited 25 classmates, 7 dance class girls, and 13 family members, totaling 45 guests.\n- The additional guests are 4, so the total number of guests is 45 + 4 = 49.\n\n- The cost per guest is $6, so the total cost is $125 + (49 - 20) * $6 = $125 + $282 = $407.\n\nThe party will cost $407.\n\nAnswer: 407",
+        "finish_reason": "eos",
+        "tokens": 143,
+        "metrics": {
+          "parsed_prediction": "407",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

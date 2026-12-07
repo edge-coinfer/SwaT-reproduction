@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 3726,
+  "record_id": "hotpotqa_bridge:validation:5a7a5ccf55429941d65f25d7",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Paul John Manafort Jr.",
+        "finish_reason": "eos",
+        "tokens": 5,
+        "metrics": {
+          "parsed_prediction": "paul john manafort jr",
+          "exact_match": 0.0,
+          "f1": 0.25
+        }
+      },
+      "plan": {
+        "prediction": "Paul John Manafort Jr.",
+        "finish_reason": "eos",
+        "tokens": 5,
+        "metrics": {
+          "parsed_prediction": "paul john manafort jr",
+          "exact_match": 0.0,
+          "f1": 0.25
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "prediction": "The integers between 1 and 200 that are multiples of both 3 and 5 but not of 4 or 7 are: 15, 30, 45, 60, 75, 90, 105, 120, 135, 150, 165, 180.",
+  "tokens": 84,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 9,
+  "index": 120,
+  "id": "MATH/train/prealgebra/261",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

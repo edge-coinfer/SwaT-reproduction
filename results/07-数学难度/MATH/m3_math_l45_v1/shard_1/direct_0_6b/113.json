@@ -1,0 +1,11 @@
+{
+  "prediction": "Let $ b $ and $ c $ be real numbers. The polynomial $ x^2 + bx + c $ has exactly one real root, which means it has a repeated root. This implies that the discriminant of the quadratic equation is zero. The discriminant of the quadratic $ x^2 + bx + c $ is $ b^2 - 4c $. Setting this equal to zero gives:\n\n$$\nb^2 - 4c = 0 \\quad \\Rightarrow \\quad c = \\frac{b^2}{4}\n$$\n\nWe are also given that $ b = c + 1 $. Substituting $ c = \\frac{b^2}{4} $ into this equation:\n\n$$\nb = \\frac{b^2}{4} + 1\n$$\n\nMultiply both sides by 4:\n\n$$\n4b = b^2 + 4\n$$\n\nRearrange the equation:\n\n$$\nb^2 - 4b + 4 = 0\n$$\n\nThis factors as:\n\n$$\n(b - 2)^2 = 0\n$$\n\nSo, $ b = 2 $. Substituting back into $ c = \\frac{b^2}{4} $:\n\n$$\nc = \\frac{2^2}{4} = \\frac{4}{4} = 1\n$$\n\nThe product of all possible values of $ c $ is:\n\n$$\n\\boxed{1}\n$$",
+  "finish_reason": "eos",
+  "tokens": 302,
+  "extracted": 1,
+  "correct": true,
+  "gold": 1,
+  "index": 113,
+  "id": "MATH/train/algebra/563",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

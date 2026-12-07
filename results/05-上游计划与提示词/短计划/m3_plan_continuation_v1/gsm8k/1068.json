@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1068,
+  "record_id": "gsm8k:test:01068",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "4",
+        "finish_reason": "eos",
+        "tokens": 1,
+        "metrics": {
+          "parsed_prediction": "4",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. A meatball sub contains 4 meatballs.\n2. Sidney ordered 3 less than ten meatball sub sandwiches. So, Sidney ordered 7 meatball sub sandwiches.\n3. Mark ate 4 of Sidney's meatball sub sandwiches. So, Sidney ordered 3 more sub sandwiches.\n4. Sidney ordered another 3 sub sandwiches. So, Sidney ordered 10 meatball sub sandwiches.\n5. The total number of meatballs in the sub sandwiches is 10 * 4 = 40.\n6. Mark ate 4 of Sidney's meatball sub sandwiches, which is 4 * 4 = 16 meatballs.\n7. The remaining number of meatballs is 40 - 16 = 24.\n\nAnswer: 24",
+        "finish_reason": "eos",
+        "tokens": 161,
+        "metrics": {
+          "parsed_prediction": "24",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

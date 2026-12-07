@@ -1,0 +1,11 @@
+{
+  "prediction": "Let the two perfect squares be $ a^2 $ and $ b^2 $, where $ a > b $. The difference between them is:\n\n$$\na^2 - b^2 = 133\n$$\n\nWe can factor the left-hand side:\n\n$$\n(a - b)(a + b) = 133\n$$\n\nWe need to find two integers $ a - b $ and $ a + b $ such that their product is 133. The factors of 133 are:\n\n- $ 1 \\times 133 $\n- $ 7 \\times 19 $\n\nWe can try these factor pairs:\n\n1. $ a - b = 1 $, $ a + b = 133 $\n   - Adding the equations: $ 2a = 134 \\Rightarrow a = 67 $\n   - Subtracting the equations: $ 2b = 132 \\Rightarrow b = 66 $\n\n2. $ a - b = 7 $, $ a + b = 19 $\n   - Adding the equations: $ 2a = 26 \\Rightarrow a = 13 $\n   - Subtracting the equations: $ 2b = 12 \\Rightarrow b = 6 $\n\nNow, calculate the sum of the squares:\n\n- For $ a = 67 $, $ b = 66 $: $ 67^2 + 66^2 = 4489 + 4356 = 8845 $\n- For $ a = 13 $, $ b = 6 $: $ 13^2 + 6^2 = 169 + 36 = 205 $\n\nThe smallest possible sum is:\n\n#### 205",
+  "finish_reason": "eos",
+  "tokens": 381,
+  "extracted": 205,
+  "correct": true,
+  "gold": 205,
+  "index": 147,
+  "id": "MATH/train/algebra/267",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

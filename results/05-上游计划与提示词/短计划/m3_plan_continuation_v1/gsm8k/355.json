@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 355,
+  "record_id": "gsm8k:test:00355",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The shortest tree has a height of 6 feet. The second tree has a height of 6 + 5 = 11 feet. The tallest tree has a height of 6 + 11 = 17 feet. The tallest tree is 17 feet tall.",
+        "finish_reason": "eos",
+        "tokens": 58,
+        "metrics": {
+          "parsed_prediction": "17",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The shortest tree has a height of 6 feet. The second tree has a height of 6 + 5 = 11 feet. The tallest tree has a height of 11 + 6 = 17 feet. \n\nThe tallest tree is 17 feet tall. \n\nAnswer: 17",
+        "finish_reason": "eos",
+        "tokens": 65,
+        "metrics": {
+          "parsed_prediction": "17",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

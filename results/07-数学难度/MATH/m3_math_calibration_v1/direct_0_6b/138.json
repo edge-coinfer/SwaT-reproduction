@@ -1,0 +1,11 @@
+{
+  "prediction": "Let $ y $ be the original value. When the value of $ y $ is doubled, it becomes $ 2y $. Then, this increased value is divided by 5, resulting in $ \\frac{2y}{5} $. According to the problem, this equals 10:\n\n$$\n\\frac{2y}{5} = 10\n$$\n\nSolving for $ y $:\n\n$$\n2y = 50 \\quad \\Rightarrow \\quad y = 25\n$$\n\n#### 25",
+  "finish_reason": "eos",
+  "tokens": 110,
+  "extracted": 25,
+  "correct": true,
+  "gold": 25,
+  "index": 138,
+  "id": "MATH/train/prealgebra/986",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

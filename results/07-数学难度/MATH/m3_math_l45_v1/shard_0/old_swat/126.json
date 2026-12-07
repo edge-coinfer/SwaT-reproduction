@@ -1,0 +1,12 @@
+{
+  "prediction": "To find the number of positive integers less than 101 that are multiples of either 5 or 7, but not both at once, we can follow these steps:\n\n1. **Find the multiples of 5 less than 101**:  \n   $5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55, 60, 65, 70, 75, 80, 85, 90, 95$\n\n2. **Find the multiples of 7 less than 101**:  \n   $7, 14, 21, 28, 35, 42, 49, 56, 63, 70, 77, 84, 91$\n\n3. **Find the intersection of the two sets (multiples of both 5 and 7)**:  \n   $35, 70$\n\n4. **Subtract the intersection from the total** to get the numbers that are multiples of either 5 or 7, but not both:  \n   $101 - 35 - 70 = 46$\n\n5. **Check if the numbers are positive integers**:  \n   All numbers are positive integers.\n\n**Answer**: 46",
+  "tokens": 304,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 46,
+  "correct": false,
+  "gold": 30,
+  "index": 126,
+  "id": "MATH/train/prealgebra/365",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

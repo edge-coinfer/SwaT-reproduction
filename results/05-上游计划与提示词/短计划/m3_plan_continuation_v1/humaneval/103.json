@@ -1,0 +1,252 @@
+{
+  "dataset": "humaneval",
+  "index": 103,
+  "record_id": "humaneval:test:HumanEval/103",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "empty": {
+      "empty": {
+        "prediction": "    sum = 0\n    for i in range(n, m + 1):\n        sum += i\n    return round(sum / m)\n",
+        "answer_ids": [
+          262,
+          2629,
+          284,
+          220,
+          15,
+          198,
+          262,
+          369,
+          600,
+          304,
+          2088,
+          1445,
+          11,
+          296,
+          488,
+          220,
+          16,
+          982,
+          286,
+          2629,
+          1421,
+          600,
+          198,
+          262,
+          470,
+          4778,
+          19713,
+          608,
+          296,
+          340
+        ],
+        "tokens": 30,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "plan": {
+        "prediction": "    sum = 0\n    for i in range(n, m + 1):\n        sum += i\n    return round(sum / (m - n + 1))\n",
+        "answer_ids": [
+          262,
+          2629,
+          284,
+          220,
+          15,
+          198,
+          262,
+          369,
+          600,
+          304,
+          2088,
+          1445,
+          11,
+          296,
+          488,
+          220,
+          16,
+          982,
+          286,
+          2629,
+          1421,
+          600,
+          198,
+          262,
+          470,
+          4778,
+          19713,
+          608,
+          320,
+          76,
+          481,
+          308,
+          488,
+          220,
+          16,
+          1171
+        ],
+        "tokens": 36,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    "plan": {
+      "empty": {
+        "prediction": "    sum = 0\n    for i in range(n, m + 1):\n        sum += i\n    return round(sum / len(range(n, m + 1))) if n <= m else -1\n",
+        "answer_ids": [
+          262,
+          2629,
+          284,
+          220,
+          15,
+          198,
+          262,
+          369,
+          600,
+          304,
+          2088,
+          1445,
+          11,
+          296,
+          488,
+          220,
+          16,
+          982,
+          286,
+          2629,
+          1421,
+          600,
+          198,
+          262,
+          470,
+          4778,
+          19713,
+          608,
+          2422,
+          22345,
+          1445,
+          11,
+          296,
+          488,
+          220,
+          16,
+          7705,
+          421,
+          308,
+          2651,
+          296,
+          770,
+          481,
+          16,
+          198
+        ],
+        "tokens": 45,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "plan": {
+        "prediction": "    sum = 0\n    for i in range(n, m + 1):\n        sum += i\n    avg = sum / (m - n + 1)\n    return round(avg)\n",
+        "answer_ids": [
+          262,
+          2629,
+          284,
+          220,
+          15,
+          198,
+          262,
+          369,
+          600,
+          304,
+          2088,
+          1445,
+          11,
+          296,
+          488,
+          220,
+          16,
+          982,
+          286,
+          2629,
+          1421,
+          600,
+          198,
+          262,
+          19712,
+          284,
+          2629,
+          608,
+          320,
+          76,
+          481,
+          308,
+          488,
+          220,
+          16,
+          340,
+          262,
+          470,
+          4778,
+          78016,
+          340
+        ],
+        "tokens": 41,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    "original": {
+      "empty": {
+        "prediction": "avg = round((n + m) / 2)\n    return bin(avg)",
+        "finish_reason": "eos",
+        "tokens": 18,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "IndentationError"
+        }
+      },
+      "plan": {
+        "prediction": "def rounded_avg(n, m):\n    sum = 0\n    for i in range(n, m + 1):\n        sum += i\n    return round(sum / (m - n + 1))",
+        "finish_reason": "eos",
+        "tokens": 43,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    }
+  }
+}

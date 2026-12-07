@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 3191,
+  "record_id": "hotpotqa_bridge:validation:5ab41b8c5542996a3a969f40",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "liberty as its main idea, promoting free expression, freedom of choice, and \"lais-faire\" capitalism, while also critical of authority.",
+        "finish_reason": "eos",
+        "tokens": 30,
+        "metrics": {
+          "parsed_prediction": "liberty as its main idea promoting free expression freedom of choice and laisfaire capitalism while also critical of authority",
+          "exact_match": 0.0,
+          "f1": 0.17391304347826086
+        }
+      },
+      "plan": {
+        "prediction": "liberty and free expression",
+        "finish_reason": "eos",
+        "tokens": 5,
+        "metrics": {
+          "parsed_prediction": "liberty and free expression",
+          "exact_match": 0.0,
+          "f1": 0.25
+        }
+      }
+    }
+  }
+}

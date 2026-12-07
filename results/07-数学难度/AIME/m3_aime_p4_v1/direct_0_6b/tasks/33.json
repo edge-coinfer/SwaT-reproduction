@@ -1,0 +1,16 @@
+{
+  "id": "2023-I-12",
+  "index": 33,
+  "year": 2023,
+  "gold": 75,
+  "signature": "86193d06af4da7b85fb71f5c077580cf4ca88bc1448b3c2b4abc4fadc289d4e3",
+  "prompt_tokens": 190,
+  "prediction": "Let $\\triangle ABC$ be an equilateral triangle with side length $55$. Points $D$, $E$, and $F$ lie on $\\overline{BC}$, $\\overline{CA}$, and $\\overline{AB}$, respectively, with $BD = 7$, $CE = 30$, and $AF = 40$. Point $P$ inside $\\triangle ABC$ has the property that $\\angle AEP = \\angle BFP = \\angle CDP$. We are to find $\\tan^2(\\angle AEP)$.\n\nSince $\\triangle ABC$ is equilateral, all angles are $60^\\circ$. Let $\\angle AEP = \\angle BFP = \\angle CDP = \\theta$. Then, $\\tan(\\theta) = \\tan(\\angle AEP)$.\n\nWe are to find $\\tan^2(\\theta)$. Let’s denote $\\tan(\\theta) = t$. Then, $\\tan^2(\\theta) = t^2$.\n\nTo find $\\tan(\\theta)$, we can use the given information about the triangle and the points $D$, $E$, and $F$. However, without additional geometric or trigonometric relationships, we cannot directly compute $\\tan(\\theta)$. Therefore, the problem as stated does not provide enough information to determine $\\tan^2(\\angle AEP)$.\n\n#### 0.0000",
+  "tokens": 291,
+  "finish_reason": "eos",
+  "score": {
+    "extracted": 0,
+    "correct": false,
+    "strict_format": false
+  }
+}

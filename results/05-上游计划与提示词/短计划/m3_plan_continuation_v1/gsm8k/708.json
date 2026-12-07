@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 708,
+  "record_id": "gsm8k:test:00708",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Alex charges $12 per day for 2 weeks. 2 weeks is 14 days. 14 days * $12 = $168.",
+        "finish_reason": "eos",
+        "tokens": 35,
+        "metrics": {
+          "parsed_prediction": "168",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Alex charges $12 per day for 2 weeks of tutoring.  \n2 weeks = 14 days.  \n14 days × $12 = $168.  \n\nAnswer: 168",
+        "finish_reason": "eos",
+        "tokens": 44,
+        "metrics": {
+          "parsed_prediction": "168",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

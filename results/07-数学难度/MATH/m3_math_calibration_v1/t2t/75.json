@@ -1,0 +1,16 @@
+{
+  "prediction": "#### 15\n\nThe total capacity of the tank is 15 liters.",
+  "tokens": 17,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nA cylindrical water tank is $\\frac{1}{5}$ full. If three liters were added, the tank would be $\\frac{1}{4}$ full. How many liters does the tank hold when it is full?\n</TASK>\n\n<ANALYSIS>\nThe problem involves setting up an equation based on the fractions of the tank's capacity. Let the total capacity of the tank be $ x $ liters. Initially, the tank is $\\frac{1}{5}x$ liters full. After adding 3 liters, it becomes $\\frac{1}{4}x$ liters full. The difference between these two amounts is 3 liters. This relationship can be expressed as:\n\n$$\n\\frac{1}{4}x - \\frac{1}{5}x = 3\n$$\n\nA useful consistency check is to verify that the difference between $\\frac{1}{4}$ and $\\frac{1}{5}$ of the tank's capacity equals 3 liters, which should hold true if the equation is solved correctly.",
+    "tokens": 213,
+    "finish_reason": "eos"
+  },
+  "extracted": null,
+  "correct": false,
+  "gold": 60,
+  "index": 75,
+  "id": "MATH/train/algebra/1205",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

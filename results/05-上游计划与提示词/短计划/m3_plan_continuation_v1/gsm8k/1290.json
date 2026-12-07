@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1290,
+  "record_id": "gsm8k:test:01290",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "A small sunflower has 3 dozen seeds, which is 3 × 12 = 36 seeds. A large sunflower has 50% more seeds than a small sunflower, so it has 36 × 1.5 = 54 seeds. Together, they have 36 + 54 = 90 seeds. \n\nAnswer: 90",
+        "finish_reason": "eos",
+        "tokens": 81,
+        "metrics": {
+          "parsed_prediction": "90",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "A small sunflower has 3 dozen seeds, which is 3 × 12 = 36 seeds. A large sunflower has 50% more seeds than a small sunflower, so it has 36 × 1.5 = 54 seeds. Together, they have 36 + 54 = 90 seeds. \n\nAnswer: 90",
+        "finish_reason": "eos",
+        "tokens": 81,
+        "metrics": {
+          "parsed_prediction": "90",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

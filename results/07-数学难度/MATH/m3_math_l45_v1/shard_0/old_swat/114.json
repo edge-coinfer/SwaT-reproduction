@@ -1,0 +1,12 @@
+{
+  "prediction": "The president cannot be on the committee, so the president is chosen from the remaining 7 people. The 2-person committee is chosen from the remaining 6 people. The number of ways to choose the committee is $ \\binom{6}{2} = 15 $, and the number of ways to choose the president is $ 7 $. Therefore, the total number of ways is $ 15 \\times 7 = 105 $.",
+  "tokens": 94,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 168,
+  "index": 114,
+  "id": "MATH/train/prealgebra/558",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

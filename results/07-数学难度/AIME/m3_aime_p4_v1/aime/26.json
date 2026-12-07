@@ -1,0 +1,47 @@
+{
+  "id": "2022-II-6",
+  "gold": 841,
+  "year": 2022,
+  "signature": "9879bf4d445f9ff4f3497c79254652bf66bf50981bfe97ffdd3df2b1226856fc",
+  "t2t": {
+    "prediction": "#### 100\n\nThe greatest value that $x_{76} - x_{16}$ can achieve is $\\frac{1}{2}$, where $m = 1$ and $n = 2$. Therefore, $m + n = 3$.",
+    "tokens": 57,
+    "finish_reason": "eos",
+    "sender": {
+      "prediction": "<TASK>\nLet $x_1\\leq x_2\\leq \\cdots\\leq x_{100}$ be real numbers such that $|x_1| + |x_2| + \\cdots + |x_{100}| = 1$ and $x_1 + x_2 + \\cdots + x_{100} = 0$. Among all such $100$-tuples of numbers, the greatest value that $x_{76} - x_{16}$ can achieve is $\\tfrac mn$, where $m$ and $n$ are relatively prime positive integers. Find $m+n$.\n</TASK>\n\n<ANALYSIS>\nTo maximize $x_{76} - x_{16}$, we need to consider how the constraints on the sum and the absolute sum can be used to manipulate the values of the numbers.\n\nSince the numbers are ordered $x_1 \\leq x_2 \\leq \\cdots \\leq x_{100}$, and their total sum is zero, there must be both positive and negative values among them. The absolute sum being 1 means that the total \"magnitude\" of the numbers is 1.\n\nTo maximize $x_{76} - x_{16}$, we want $x_{76}$ to be as large as possible and $x_{16}$ to be as small as possible, while still satisfying the constraints.\n\nA useful consistency check is to consider that the sum of the absolute values is 1, and the sum of the numbers is 0. This implies that the positive numbers must balance the negative numbers in such a way that their total sum is zero, but their total absolute value is 1. This suggests that the numbers are distributed in a way that some are positive and some are negative, with the positive ones contributing more to the absolute sum than the negative ones.\n\nTo achieve the maximum $x_{76} - x_{16}$, we can consider setting the first 15 numbers to be as negative as possible (to minimize $x_{16}$) and the last 25 numbers (from $x_{76}$ to $x_{100}$) to be as positive as possible (to maximize $x_{76}$), while ensuring that the total sum is zero and the total absolute sum is 1. This setup would allow us to maximize the difference between $x_{76}$ and $x_{16}$ under the given constraints.",
+      "tokens": 531,
+      "finish_reason": "eos"
+    },
+    "score": {
+      "extracted": null,
+      "correct": false,
+      "strict_format": false
+    }
+  },
+  "old_swat": {
+    "prediction": "The greatest value that $x_{76} - x_{16}$ can achieve is $\\frac{1}{2}$, where $m = 1$ and $n = 2$.",
+    "tokens": 41,
+    "finish_reason": "eos",
+    "sender_generated_tokens": 0,
+    "score": {
+      "extracted": null,
+      "correct": false,
+      "strict_format": false
+    }
+  },
+  "checkpoint_stat": [
+    3033320739,
+    1796028083007004456
+  ],
+  "aime_swat": {
+    "prediction": "Let $x_1 = a$ , $x_2 = b$ , $x_3 = c$ , $x_4 = d$ , $x_5 = e$ , $x_6 = f$ , $x_7 = g$ , $x_8 = h$ , $x_9 = i$ , $x_{10} = j$ . Then, we have $a + b + c + d + e + f + g + h + i + j = 0$ and $a + b + c + d + e + f + g + h + i + j = 0$ . Subtracting the two equations gives $a + b + c + d + e + f + g + h + i + j = 0$ . Then, we have $a + b + c + d + e + f + g + h + i + j = 0$ . Subtracting the two equations gives $a + b + c + d + e + f + g + h + i + j = 0$ . Subtracting the two equations gives $a + b + c + d + e + f + g + h + i + j = 0$ . Subtracting the two equations gives $a + b + c + d + e + f + g + h + i + j = 0$ . Subtracting the two equations gives $a + b + c + d + e + f + g + h + i + j = 0$ . Subtracting the two equations gives $a + b + c + d + e + f + g + h + i + j = 0$ . Subtracting the two equations gives $a + b + c + d + e + f + g + h + i + j = 0$ . Subtracting the two equations gives $a + b + c + d + e + f + g + h + i + j = 0$ . Subtracting the two equations gives $a + b + c + d + e + f + g + h + i + j = 0$ . Subtracting the two equations gives $a + b + c + d + e + f + g + h + i + j = 0$ . Subtracting the two equations gives $a + b + c + d + e + f + g + h + i + j = 0$ . Subtracting the two equations gives $a + b + c + d + e + f + g + h + i + j = 0$ . Subtracting the two equations gives $a + b + c + d + e + f + g + h + i + j = 0$ . Subtracting the two equations gives $a + b + c + d + e + f + g + h + i + j = 0$ . Subtracting the two equations gives $a + b + c + d + e + f + g + h + i + j = 0$ . Subtracting the two equations gives $a + b + c + d + e + f + g + h + i + j = 0$ . Subtracting the two equations gives $a + b + c + d + e + f + g + h + i + j = 0$ . Subtracting the two equations gives $a + b + c + d + e + f + g + h + i + j = 0$ . Subtracting the two equations gives $a + b + c + d + e + f + g + h + i + j = 0$ . Subtracting the two equations gives $a + b + c + d + e + f + g + h + i + j = 0$ . Subtracting the two equations gives $a + b + c + d + e + f + g + h + i + j = 0$ . Subtracting the two equations gives $a + b + c + d + e + f + g + h + i + j = 0$ . Subtracting the two equations gives $a + b + c + d + e + f + g + h + i + j = 0$ . Subtracting the two equations gives $a + b + c + d + e + f + g + h + i + j = 0$ . Subtracting the two equations gives $a + b + c + d + e + f + g + h + i + j = 0$ . Subtracting the two equations gives $a + b + c + d + e + f + g + h + i + j = 0$ . Subtracting the two equations gives $a + b + c + d + e + f + g + h + i + j = 0$ . Subtracting the two equations gives $a + b + c + d + e + f + g + h + i + j = 0$ . Subtracting the two equations gives $a + b + c + d + e + f + g + h + i + j = 0$ . Subtracting the two equations gives $a + b + c + d + e + f + g + h + i + j = 0$ . Subtracting the two equations gives $a + b + c + d + e + f + g + h + i + j = 0$ . Subtracting the two equations gives $a + b + c + d + e + f + g + h + i + j = 0$ . Subtracting the two equations gives $a + b + c + d + e + f + g + h + i + j = 0$ . Subtracting the two equations gives $a + b + c + d + e + f + g + h + i + j = 0$ . Subtracting the two equations gives $a + b + c + d + e + f + g + h + i + j = 0$ . Subtracting the two equations gives $a + b + c + d + e + f + g + h + i + j = 0$ . Subtracting the two equations gives $a + b + c + d + e + f + g + h + i + j = 0$ . Subtracting the two equations gives $a + b + c + d + e + f + g + h + i + j = 0$ . Subtracting the two equations gives $a + b + c + d + e + f + g + h + i + j = 0$ . Subtracting the two equations gives $a + b + c + d + e + f + g + h + i + j = 0$ . Subtracting the two equations gives $a + b + c + d + e + f + g + h + i + j = 0$ . Subtracting the two equations gives $a + b + c + d + e + f + g + h + i + j = 0$ . Subtracting the two equations gives $a + b + c + d + e + f + g + h + i + j = 0$ . Subtracting the two equations gives $a + b + c + d + e + f + g + h + i + j = 0$ . Subtracting the two equations gives $a + b + c + d + e + f + g + h + i + j = 0$ . Subtracting the two equations gives $a + b + c + d + e + f + g + h + i + j = 0$ . Subtracting the two equations gives $a + b + c + d + e + f + g + h + i + j = 0$ . Subtracting the two equations gives $a + b + c + d + e + f + g + h + i + j = 0$ . Subtracting the two equations gives $a + b + c + d + e + f + g + h + i + j = 0$ . Subtracting the two equations gives $a + b + c + d + e + f + g + h + i + j = 0$ . Subtracting the two equations gives $a + b + c + d + e + f + g + h + i + j = 0$ . Subtracting the two equations gives $a + b + c + d + e + f + g + h + i + j = 0$ . Subtracting the two equations gives $a + b + c + d + e + f + g + h + i + j = 0$ . Subtracting the two equations gives $a + b + c + d + e + f + g + h + i + j = 0$ . Subtracting the two equations gives $a + b + c + d + e + f + g + h + i + j = 0$ . Subtracting the two equations gives $a + b + c + d + e + f + g + h + i + j = 0$ . Subtracting the two equations gives $a + b + c + d + e + f + g + h + i + j = 0$ . Subtracting the two equations gives $a + b + c + d + e + f + g + h + i + j = 0$ . Subtracting the two equations gives $a + b + c + d + e + f + g + h + i + j = 0$ . Subtracting the two equations gives $a + b + c + d + e + f + g + h + i + j = 0$ . Subtracting the two equations gives $a + b + c + d + e + f + g + h",
+    "tokens": 2048,
+    "finish_reason": "cutoff",
+    "sender_generated_tokens": 0,
+    "score": {
+      "extracted": null,
+      "correct": false,
+      "strict_format": false
+    }
+  }
+}

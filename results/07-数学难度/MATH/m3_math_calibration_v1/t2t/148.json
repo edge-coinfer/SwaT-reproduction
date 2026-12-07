@@ -1,0 +1,16 @@
+{
+  "prediction": "#### 700\n\nThe minimum whole number of pizzas John must deliver is 700.",
+  "tokens": 21,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nJohn recently bought a used car for $5000 for his pizza delivery job. He gets $10 for each pizza he delivers, but he has to spend $3 on gas for each pizza he delivers. What is the minimum whole number of pizzas John must deliver in order to earn back the money he spent on the car he bought?\n</TASK>\n\n<ANALYSIS>\nTo solve this problem, we need to determine the net profit John makes per pizza and then find out how many pizzas he needs to deliver to cover the $5000 cost of the car. \n\nThe net profit per pizza is calculated by subtracting the gas cost from the delivery fee: $10 - $3 = $7 per pizza. \n\nThe key is to find the smallest whole number of pizzas that will result in a total profit of at least $5000. This can be done by dividing the total cost of the car by the net profit per pizza and rounding up to the nearest whole number. \n\nA useful consistency check is to verify that the net profit per pizza is indeed $7 and that the total profit from delivering a certain number of pizzas is at least $5000. This ensures that the calculation is correct and that the answer is the minimum number of pizzas required.",
+    "tokens": 265,
+    "finish_reason": "eos"
+  },
+  "extracted": null,
+  "correct": false,
+  "gold": 715,
+  "index": 148,
+  "id": "MATH/train/prealgebra/312",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

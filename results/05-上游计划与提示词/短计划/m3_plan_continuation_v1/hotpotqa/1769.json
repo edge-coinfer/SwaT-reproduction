@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 1769,
+  "record_id": "hotpotqa_bridge:validation:5ab950bd55429970cfb8ea4c",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "boiled with double cream",
+        "finish_reason": "eos",
+        "tokens": 5,
+        "metrics": {
+          "parsed_prediction": "boiled with double cream",
+          "exact_match": 0.0,
+          "f1": 0.4
+        }
+      },
+      "plan": {
+        "prediction": "with rice flour, and occasionally of wheat and \"Ragi\" flour",
+        "finish_reason": "eos",
+        "tokens": 14,
+        "metrics": {
+          "parsed_prediction": "with rice flour and occasionally of wheat and ragi flour",
+          "exact_match": 0.0,
+          "f1": 0.0
+        }
+      }
+    }
+  }
+}

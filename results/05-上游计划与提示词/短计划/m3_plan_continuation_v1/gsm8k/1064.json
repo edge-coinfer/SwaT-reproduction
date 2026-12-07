@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1064,
+  "record_id": "gsm8k:test:01064",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The Science Center hosted field trips Monday through Friday last week. On Monday, 32 classes visited. Twice as many visited on Tuesday, so 32 * 2 = 64 classes. Three times as many visited on Wednesday, so 64 * 3 = 192 classes. Another 30 classes visited on Thursday and 25 on Friday. Adding these together: 32 + 64 + 192 + 30 + 25 = 303. The answer is 303.",
+        "finish_reason": "eos",
+        "tokens": 116,
+        "metrics": {
+          "parsed_prediction": "303",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The Science Center hosted field trips Monday through Friday last week. On Monday, 32 classes visited. Twice as many visited on Tuesday, so 32 × 2 = 64 classes. Three times as many visited on Wednesday, so 64 × 3 = 192 classes. Another 30 classes visited on Thursday and 25 on Friday. Adding these together: 32 + 64 + 192 + 30 + 25 = 303. The total number of classes visited is 303.",
+        "finish_reason": "eos",
+        "tokens": 120,
+        "metrics": {
+          "parsed_prediction": "303",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

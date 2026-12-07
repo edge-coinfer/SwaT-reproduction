@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 801,
+  "record_id": "gsm8k:test:00801",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The school has 40 classes with an average of 25 students and 3 teachers per class. The total number of students is 40 * 25 = 1000. The total number of teachers is 40 * 3 = 120. Each student plants 1 tree and each teacher plants 2 trees, so the total number of trees planted is 1000 + 120 * 2 = 2400. \n\nThe answer is 2400.",
+        "finish_reason": "eos",
+        "tokens": 112,
+        "metrics": {
+          "parsed_prediction": "2400",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The school has 40 classes, each with an average of 25 students and 3 teachers. The total number of students is $40 \\times 25 = 1000$ and the total number of teachers is $40 \\times 3 = 120$. Each student plants 1 tree and each teacher plants 2 trees, so the total number of trees planted is $1000 + 120 \\times 2 = 2400$. \n\nThe answer is 2400.",
+        "finish_reason": "eos",
+        "tokens": 116,
+        "metrics": {
+          "parsed_prediction": "2400",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

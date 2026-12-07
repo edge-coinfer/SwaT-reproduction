@@ -1,0 +1,36 @@
+{
+  "id": "2022-I-11",
+  "gold": 150,
+  "year": 2022,
+  "signature": "9879bf4d445f9ff4f3497c79254652bf66bf50981bfe97ffdd3df2b1226856fc",
+  "t2t": {
+    "prediction": "#### 105\n\nThe area of $ABCD$ can be expressed in the form $m\\sqrt{n}$, where $m$ and $n$ are positive integers, and $n$ is not divisible by the square of any prime. The final answer is 105.",
+    "tokens": 61,
+    "finish_reason": "eos",
+    "sender": {
+      "prediction": "< TASK >\nLet $ABCD$ be a parallelogram with $\\angle BAD < 90^\\circ.$ A circle tangent to sides $\\overline{DA},$ $\\overline{AB},$ and $\\overline{BC}$ intersects diagonal $\\overline{AC}$ at points $P$ and $Q$ with $AP < AQ,$ as shown. Suppose that $AP=3,$ $PQ=9,$ and $QC=16.$ Then the area of $ABCD$ can be expressed in the form $m\\sqrt{n},$ where $m$ and $n$ are positive integers, and $n$ is not divisible by the square of any prime. Find $m+n.$\n</ TASK >\n\n< ANALYSIS >\nThis problem involves a geometric configuration with a parallelogram and a circle tangent to three of its sides. The key is to use the given segment lengths along the diagonal $AC$ to find relationships between the sides and angles of the parallelogram.\n\nThe circle tangent to $\\overline{DA},$ $\\overline{AB},$ and $\\overline{BC}$ suggests that it is an **excircle** or **mixtilinear incircle** of some triangle, but since it is tangent to three sides of a parallelogram, it is more likely a **circle tangent to two adjacent sides and the opposite side**.\n\nThe diagonal $AC$ is divided into three segments: $AP = 3$, $PQ = 9$, and $QC = 16$, so the total length of $AC$ is $3 + 9 + 16 = 28$.\n\nA useful consistency check is to consider the **power of a point** with respect to the circle. Since points $P$ and $Q$ lie on the diagonal $AC$ and on the circle, the power of point $A$ with respect to the circle can be expressed in terms of the segments $AP$ and $AQ$. Similarly, the power of point $C$ can be expressed in terms of $CQ$ and $CP$.\n\nThis can help relate the lengths of the segments to the radius and position of the circle, and ultimately to the dimensions of the parallelogram. The area of the parallelogram can then be found using the base and height, or using the formula $AB \\cdot AD \\cdot \\sin(\\angle BAD)$, where $\\angle BAD$ is less than $90^\\circ$.",
+      "tokens": 510,
+      "finish_reason": "eos"
+    },
+    "score": {
+      "extracted": null,
+      "correct": false,
+      "strict_format": false
+    }
+  },
+  "old_swat": {
+    "prediction": "The area of $ABCD$ is $12$.\n\nAnswer: 12",
+    "tokens": 18,
+    "finish_reason": "eos",
+    "sender_generated_tokens": 0,
+    "score": {
+      "extracted": 12,
+      "correct": false,
+      "strict_format": false
+    }
+  },
+  "checkpoint_stat": [
+    3033320675,
+    1795264359211874167
+  ]
+}

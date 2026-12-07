@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 395,
+  "record_id": "gsm8k:test:00395",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Calculate the total number of cards Erica has:\n   - Pre-made cards: 2 boxes × 15 cards = 30 cards\n   - Her dad brought her 24 cards\n   - She passed out 5 cards to her family\n   - She received 17 cards from family and friends\n   - Total cards: 30 + 24 + 5 + 17 = 76\n\n2. Subtract the number of cards she passed out to her classmates and family:\n   - 24 + 5 = 29\n   - Total cards now: 76 - 29 = 47\n\nAnswer: 47",
+        "finish_reason": "eos",
+        "tokens": 143,
+        "metrics": {
+          "parsed_prediction": "47",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Erica had 20 Valentine's cards.\n2. Her dad brought her 2 boxes of pre-made cards, each with 15 cards, so 2 × 15 = 30 cards.\n3. She passed out 24 cards to her classmates.\n4. She received 5 cards from her family.\n5. She received 17 cards from family and friends.\n6. Total cards: 20 + 30 = 50. Then subtract 24, 5, and 17: 50 - 24 - 5 - 17 = 8.\n\nAnswer: 8",
+        "finish_reason": "eos",
+        "tokens": 135,
+        "metrics": {
+          "parsed_prediction": "8",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

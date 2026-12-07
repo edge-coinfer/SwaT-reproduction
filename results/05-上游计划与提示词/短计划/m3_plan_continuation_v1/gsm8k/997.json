@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 997,
+  "record_id": "gsm8k:test:00997",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Walter collects $500 from his neighbors.\n2. He collects $1500 from a fund.\n3. His lawyer offers to donate three times as much as everyone else. So, the total amount he is donating is 3 * (500 + 1500) = 3 * 2000 = 6000.\n4. His friend gives him $200 as well.\n5. So, the total amount he is contributing is 6000 + 200 = 6200.\n\nAnswer: 6200",
+        "finish_reason": "eos",
+        "tokens": 127,
+        "metrics": {
+          "parsed_prediction": "6200",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Walter collects $500 from his neighbors.\n2. He collects $1500 from a fund he set up online.\n3. His lawyer offers to donate three times as much as everyone else.\n4. The total amount collected so far is $500 + $1500 = $2000.\n5. The lawyer's contribution is 3 times the total amount collected, which is $2000 * 3 = $6000.\n\nAnswer: 6000",
+        "finish_reason": "eos",
+        "tokens": 109,
+        "metrics": {
+          "parsed_prediction": "6000",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

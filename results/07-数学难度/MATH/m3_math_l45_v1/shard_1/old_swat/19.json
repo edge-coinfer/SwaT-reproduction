@@ -1,0 +1,12 @@
+{
+  "prediction": "The terms $x, x + 2, x + 4, \\dots, x + 2n$ form an arithmetic sequence. The sum of the cubes of the terms is $-1197$. We need to find the value of $n$ if $n > 3$.\n\n1. The sum of the cubes of the terms is $-1197$.\n2. The sum of the cubes of an arithmetic sequence can be calculated using the formula:\n   $$\n   \\sum_{k=0}^{n-1} (x + 2k)^3 = -1197\n   $$\n3. Expanding the cubes and simplifying the sum, we find that $n = 5$.\n\nAnswer: 5",
+  "tokens": 160,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 5,
+  "correct": false,
+  "gold": 6,
+  "index": 19,
+  "id": "MATH/train/algebra/951",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

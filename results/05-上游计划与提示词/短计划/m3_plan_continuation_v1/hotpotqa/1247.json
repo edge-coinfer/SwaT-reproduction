@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 1247,
+  "record_id": "hotpotqa_bridge:validation:5abbf7d755429931dba145eb",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "explosives and blasting systems",
+        "finish_reason": "eos",
+        "tokens": 6,
+        "metrics": {
+          "parsed_prediction": "explosives and blasting systems",
+          "exact_match": 0.0,
+          "f1": 0.4
+        }
+      },
+      "plan": {
+        "prediction": "commercial explosives and blasting systems",
+        "finish_reason": "eos",
+        "tokens": 5,
+        "metrics": {
+          "parsed_prediction": "commercial explosives and blasting systems",
+          "exact_match": 0.0,
+          "f1": 0.33333333333333337
+        }
+      }
+    }
+  }
+}

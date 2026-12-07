@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 5430,
+  "record_id": "hotpotqa_bridge:validation:5a79a26d554299029c4b5f63",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Timothy McVeigh",
+        "finish_reason": "eos",
+        "tokens": 5,
+        "metrics": {
+          "parsed_prediction": "timothy mcveigh",
+          "exact_match": 0.0,
+          "f1": 0.8
+        }
+      },
+      "plan": {
+        "prediction": "Timothy McVeigh",
+        "finish_reason": "eos",
+        "tokens": 5,
+        "metrics": {
+          "parsed_prediction": "timothy mcveigh",
+          "exact_match": 0.0,
+          "f1": 0.8
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 854,
+  "record_id": "gsm8k:test:00854",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "12 + 3*12 + 2*12 = 60",
+        "finish_reason": "eos",
+        "tokens": 18,
+        "metrics": {
+          "parsed_prediction": "60",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. The first year they build 12 homes.\n2. The next year they build 3 times that many, so 12 * 3 = 36 homes.\n3. The third year they count how many homes they have built and double the amount, so 12 + 36 = 48 homes, then double to 96 homes.\n\nThe town will have built 96 homes over the next three years.",
+        "finish_reason": "eos",
+        "tokens": 93,
+        "metrics": {
+          "parsed_prediction": "96",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

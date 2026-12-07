@@ -1,0 +1,11 @@
+{
+  "prediction": "The graph of the equation $x + 2y + 3 = 0$ is perpendicular to the graph of the equation $ax + 2y + 3 = 0$. For two lines to be perpendicular, their slopes must be negative reciprocals of each other.\n\n1. The slope of the first line $x + 2y + 3 = 0$ is $-\\frac{1}{2}$.\n2. The slope of the second line $ax + 2y + 3 = 0$ is $-\\frac{a}{2}$.\n3. For the lines to be perpendicular, the product of their slopes must be $-1$:\n   $$\n   \\left(-\\frac{1}{2}\\right) \\cdot \\left(-\\frac{a}{2}\\right) = -1\n   $$\n   $$\n   \\frac{a}{4} = -1\n   $$\n   $$\n   a = -4\n   $$\n\nThe value of $a$ is $\\boxed{-4}$.",
+  "finish_reason": "eos",
+  "tokens": 221,
+  "extracted": -4,
+  "correct": true,
+  "gold": -4,
+  "index": 115,
+  "id": "MATH/train/algebra/838",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

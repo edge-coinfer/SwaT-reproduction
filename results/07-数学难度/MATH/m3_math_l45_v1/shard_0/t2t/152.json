@@ -1,0 +1,16 @@
+{
+  "prediction": "#### 12² + 5² = 144 + 25 = 169\n\n#### 13.5",
+  "tokens": 30,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nWhile walking on a plane surface, a traveler first headed 18 miles north, then 11 miles west, then 6 miles south and finally 6 miles east. How many miles from the starting point was the traveler after these four legs of the journey?\n</TASK>\n\n<ANALYSIS>\nThe traveler's movement can be broken down into north-south and east-west components. The north-south movement is 18 miles north minus 6 miles south, resulting in a net movement of 12 miles north. The east-west movement is 11 miles west minus 6 miles east, resulting in a net movement of 5 miles west. The traveler's final position can be represented as a right triangle with legs of 12 miles and 5 miles. The distance from the starting point is the hypotenuse of this triangle. A useful consistency check is to ensure that the net movements in each direction are correctly calculated and that the Pythagorean theorem is applied appropriately.",
+    "tokens": 205,
+    "finish_reason": "eos"
+  },
+  "extracted": null,
+  "correct": false,
+  "gold": 13,
+  "index": 152,
+  "id": "MATH/train/prealgebra/896",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

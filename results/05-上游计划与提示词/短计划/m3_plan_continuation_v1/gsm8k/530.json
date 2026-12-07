@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 530,
+  "record_id": "gsm8k:test:00530",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Josh has spent 4 hours working out every week except on some occasions. At one point, he spent 5 hours each for two consecutive weeks. Another time, he spent 6 hours in one week. \n\nTo find the total number of hours he has spent working out across the 8 weeks, we need to calculate the total hours he spent working out in each week and then add them up.\n\n1. He spent 4 hours every week except on some occasions.\n2. At one point, he spent 5 hours each for two consecutive weeks.\n3. Another time, he spent 6 hours in one week.\n\nLet's calculate the total hours:\n\n- For 8 weeks, he spent 4 hours each week, except on some occasions.\n- At one point, he spent 5 hours each for two consecutive weeks.\n- Another time, he spent 6 hours in one week.\n\nTotal hours = (8 weeks * 4 hours/week) + (5 hours/week * 2 weeks) + (6 hours/week * 1 week)\n\nTotal hours = 32 + 10 + 6 = 48\n\nThe total number of hours he has spent working out across the 8 weeks is 48.",
+        "finish_reason": "eos",
+        "tokens": 254,
+        "metrics": {
+          "parsed_prediction": "48",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Josh has spent 4 hours working out every week except on some occasions. At one point, he spent 5 hours each for two consecutive weeks. Another time, he spent 6 hours in one week. \n\nTo find the total number of hours he has spent working out across the 8 weeks:\n\n- He spent 4 hours each week except on some occasions.\n- At one point, he spent 5 hours each for two consecutive weeks.\n- Another time, he spent 6 hours in one week.\n\nTotal hours = (8 weeks × 4 hours/week) + (5 hours/week × 2 weeks) + (6 hours/week × 1 week)\n\nTotal hours = 32 + 10 + 6 = 48\n\nAnswer: 48",
+        "finish_reason": "eos",
+        "tokens": 161,
+        "metrics": {
+          "parsed_prediction": "48",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

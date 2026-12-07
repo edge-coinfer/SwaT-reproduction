@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "created_at": "2026-11-18",
+  "snapshot_date": "2026-12-07",
   "precision_policy": "Exact inference tensors; no dtype conversion",
   "entries": [
     {
@@ -67,6 +67,69 @@
       "load_api": "multiagent.model.cache_renderer.load_renderer_checkpoint"
     },
     {
+      "id": "original-stage1_M1_renderer",
+      "kind": "renderer",
+      "path": "weights/original-stage1/M1/renderer.pt",
+      "sender": "Qwen3-0.6B",
+      "receiver": "Qwen3-1.7B",
+      "parameters": 237035968,
+      "tensor_bytes": 948143872,
+      "dtypes_by_bytes": {
+        "torch.float32": 948143872
+      },
+      "file_bytes": 948189067,
+      "sha256": "4accd5d102bd97f381073d72221d1d0ecc94f89be0889ce94d3c164d1e871c74",
+      "source_path": "/mnt/hd2/lewis/SwaTReproduction/outputs/subproblem4_original_recipe/m1_qwen3_0.6b_to_qwen3_1.7b/stage1/exit-checkpoint-5000/renderer.pt",
+      "source_file_bytes": 2844576675,
+      "dropped_training_only_keys": [
+        "optimizer_state_dict",
+        "scheduler_state_dict"
+      ],
+      "load_api": "multiagent.model.cache_renderer.load_renderer_checkpoint"
+    },
+    {
+      "id": "original-stage1_M2_renderer",
+      "kind": "renderer",
+      "path": "weights/original-stage1/M2/renderer.pt",
+      "sender": "Qwen3-0.6B",
+      "receiver": "Qwen3-4B",
+      "parameters": 287908416,
+      "tensor_bytes": 1151633664,
+      "dtypes_by_bytes": {
+        "torch.float32": 1151633664
+      },
+      "file_bytes": 1151690575,
+      "sha256": "b89772ea1732723d400bd11f7910e0acfb1da20da609715055aa3abc6af18716",
+      "source_path": "/mnt/hd2/lewis/SwaTReproduction/outputs/subproblem4_original_recipe/m2_qwen3_0.6b_to_qwen3_4b/stage1/exit-checkpoint-5000/renderer.pt",
+      "source_file_bytes": 3455085851,
+      "dropped_training_only_keys": [
+        "optimizer_state_dict",
+        "scheduler_state_dict"
+      ],
+      "load_api": "multiagent.model.cache_renderer.load_renderer_checkpoint"
+    },
+    {
+      "id": "original-stage1_M3_renderer",
+      "kind": "renderer",
+      "path": "weights/original-stage1/M3/renderer.pt",
+      "sender": "Qwen3-4B",
+      "receiver": "Qwen3-0.6B",
+      "parameters": 252764608,
+      "tensor_bytes": 1011058432,
+      "dtypes_by_bytes": {
+        "torch.float32": 1011058432
+      },
+      "file_bytes": 1011103627,
+      "sha256": "5e562542179d58fa6ecd3a5283ac45dcb0783f4fe1d8a2b7b4888cd534863660",
+      "source_path": "/mnt/hd2/lewis/SwaTReproduction/outputs/subproblem4_original_recipe/m3_qwen3_4b_to_qwen3_0.6b/stage1/exit-checkpoint-5000/renderer.pt",
+      "source_file_bytes": 3033320355,
+      "dropped_training_only_keys": [
+        "optimizer_state_dict",
+        "scheduler_state_dict"
+      ],
+      "load_api": "multiagent.model.cache_renderer.load_renderer_checkpoint"
+    },
+    {
       "id": "am-query-transfer_M1_query_transfer",
       "kind": "query_transfer",
       "path": "weights/am-query-transfer/M1/query_transfer.pt",
@@ -104,6 +167,29 @@
       "sha256": "e095868dfaafbed7b579748da8163ef72fab472c6d9eb57b1b625395cf480cf7",
       "source_path": "/mnt/hd2/lewis/SwaTReproduction/outputs/subproblem4_original_recipe/am_query_transfer_original_recipe_v1/M2/exit-checkpoint-2000/query_transfer.pt",
       "source_file_bytes": 3645770808,
+      "dropped_training_only_keys": [
+        "optimizer_state_dict",
+        "losses",
+        "torch_rng_state",
+        "python_random_state"
+      ],
+      "load_api": "multiagent.model.query_transfer.load_query_transfer"
+    },
+    {
+      "id": "am-query-transfer_M3_query_transfer",
+      "kind": "query_transfer",
+      "path": "weights/am-query-transfer/M3/query_transfer.pt",
+      "sender": "Qwen3-4B",
+      "receiver": "Qwen3-0.6B",
+      "parameters": 117956608,
+      "tensor_bytes": 471826432,
+      "dtypes_by_bytes": {
+        "torch.float32": 471826432
+      },
+      "file_bytes": 472457491,
+      "sha256": "43924e327d83145c5296359308862f7a0d1cd70f3a5de6faa86306093190b6e9",
+      "source_path": "/mnt/hd2/lewis/SwaTReproduction/outputs/subproblem4_original_recipe/am_query_transfer_original_recipe_v1/M3/exit-checkpoint-2000/query_transfer.pt",
+      "source_file_bytes": 1417967943,
       "dropped_training_only_keys": [
         "optimizer_state_dict",
         "losses",
@@ -174,8 +260,453 @@
         "scheduler_state_dict"
       ],
       "load_api": "multiagent.model.cache_renderer.load_renderer_checkpoint"
+    },
+    {
+      "id": "mathqa-code_M1_renderer",
+      "kind": "renderer",
+      "path": "weights/mathqa-code/M1/renderer.pt",
+      "sender": "Qwen3-0.6B",
+      "receiver": "Qwen3-1.7B",
+      "parameters": 237035968,
+      "tensor_bytes": 948143872,
+      "dtypes_by_bytes": {
+        "torch.float32": 948143872
+      },
+      "file_bytes": 948189451,
+      "sha256": "347e7b3471fb7bf92f10fa664c582fd4b87a0efd1d92a312c43c30d1198bf160",
+      "source_path": "/mnt/hd2/lewis/SwaT-MathQA-Code/outputs/m1_qwen3_0.6b_to_qwen3_1.7b/stage2_balanced_mqc/exit-checkpoint-24000/renderer.pt",
+      "source_file_bytes": 2844577059,
+      "dropped_training_only_keys": [
+        "optimizer_state_dict",
+        "scheduler_state_dict"
+      ],
+      "load_api": "multiagent.model.cache_renderer.load_renderer_checkpoint"
+    },
+    {
+      "id": "mathqa-code_M2_renderer",
+      "kind": "renderer",
+      "path": "weights/mathqa-code/M2/renderer.pt",
+      "sender": "Qwen3-0.6B",
+      "receiver": "Qwen3-4B",
+      "parameters": 287908416,
+      "tensor_bytes": 1151633664,
+      "dtypes_by_bytes": {
+        "torch.float32": 1151633664
+      },
+      "file_bytes": 1151690895,
+      "sha256": "38935817acb87be2ff58df1f29e62e8d44523b83bebe4c2883b05183ed51286e",
+      "source_path": "/mnt/hd2/lewis/SwaT-MathQA-Code/outputs/m2_qwen3_0.6b_to_qwen3_4b/stage2_balanced_mqc/exit-checkpoint-24000/renderer.pt",
+      "source_file_bytes": 3455086171,
+      "dropped_training_only_keys": [
+        "optimizer_state_dict",
+        "scheduler_state_dict"
+      ],
+      "load_api": "multiagent.model.cache_renderer.load_renderer_checkpoint"
+    },
+    {
+      "id": "mathqa-code_M3_renderer",
+      "kind": "renderer",
+      "path": "weights/mathqa-code/M3/renderer.pt",
+      "sender": "Qwen3-4B",
+      "receiver": "Qwen3-0.6B",
+      "parameters": 252764608,
+      "tensor_bytes": 1011058432,
+      "dtypes_by_bytes": {
+        "torch.float32": 1011058432
+      },
+      "file_bytes": 1011104011,
+      "sha256": "faed1a6e7772208915c1bdfc197f9036efd3b8898ea645dc0e23843deae93b47",
+      "source_path": "/mnt/hd2/lewis/SwaT-MathQA-Code/outputs/m3_qwen3_4b_to_qwen3_0.6b/stage2_balanced_mqc/exit-checkpoint-24000/renderer.pt",
+      "source_file_bytes": 3033320675,
+      "dropped_training_only_keys": [
+        "optimizer_state_dict",
+        "scheduler_state_dict"
+      ],
+      "load_api": "multiagent.model.cache_renderer.load_renderer_checkpoint"
+    },
+    {
+      "id": "plan_empty_renderer",
+      "kind": "renderer",
+      "path": "weights/plan/empty/renderer.pt",
+      "sender": "Qwen3-4B",
+      "receiver": "Qwen3-0.6B",
+      "parameters": 252764608,
+      "tensor_bytes": 1011058432,
+      "dtypes_by_bytes": {
+        "torch.float32": 1011058432
+      },
+      "file_bytes": 1011104139,
+      "sha256": "129d0b6925455a352fd8cff5ace217781257e129224e312438fc8a7f1be76d9c",
+      "source_path": "/mnt/hd2/lewis/SwaT-MathQA-Code/outputs/m3_plan_continuation_v1/checkpoint-1350/empty/renderer.pt",
+      "source_file_bytes": 3033320867,
+      "dropped_training_only_keys": [
+        "optimizer_state_dict",
+        "scheduler_state_dict"
+      ],
+      "load_api": "multiagent.model.cache_renderer.load_renderer_checkpoint"
+    },
+    {
+      "id": "plan_plan_renderer",
+      "kind": "renderer",
+      "path": "weights/plan/plan/renderer.pt",
+      "sender": "Qwen3-4B",
+      "receiver": "Qwen3-0.6B",
+      "parameters": 252764608,
+      "tensor_bytes": 1011058432,
+      "dtypes_by_bytes": {
+        "torch.float32": 1011058432
+      },
+      "file_bytes": 1011104139,
+      "sha256": "adef05ef01dc997b8677854535780b2ff908ea532f9feb85c5c5ae4dc03f3616",
+      "source_path": "/mnt/hd2/lewis/SwaT-MathQA-Code/outputs/m3_plan_continuation_v1/checkpoint-1350/plan/renderer.pt",
+      "source_file_bytes": 3033320867,
+      "dropped_training_only_keys": [
+        "optimizer_state_dict",
+        "scheduler_state_dict"
+      ],
+      "load_api": "multiagent.model.cache_renderer.load_renderer_checkpoint"
+    },
+    {
+      "id": "aligned_prefill_renderer",
+      "kind": "renderer",
+      "path": "weights/aligned/prefill/renderer.pt",
+      "sender": "Qwen3-4B",
+      "receiver": "Qwen3-0.6B",
+      "parameters": 252764608,
+      "tensor_bytes": 1011058432,
+      "dtypes_by_bytes": {
+        "torch.float32": 1011058432
+      },
+      "file_bytes": 1011104203,
+      "sha256": "73f8b3809d8423a2a4a785f78fa38c70f291a67ddd6af58177d9eb3f80a8cb9b",
+      "source_path": "/mnt/hd2/lewis/SwaT-MathQA-Code/outputs/m3_t2t_prompt_continuation_v1/checkpoint-1350/prefill/renderer.pt",
+      "source_file_bytes": 3033320995,
+      "dropped_training_only_keys": [
+        "optimizer_state_dict",
+        "scheduler_state_dict"
+      ],
+      "load_api": "multiagent.model.cache_renderer.load_renderer_checkpoint"
+    },
+    {
+      "id": "aligned_decode_renderer",
+      "kind": "renderer",
+      "path": "weights/aligned/decode/renderer.pt",
+      "sender": "Qwen3-4B",
+      "receiver": "Qwen3-0.6B",
+      "parameters": 252764608,
+      "tensor_bytes": 1011058432,
+      "dtypes_by_bytes": {
+        "torch.float32": 1011058432
+      },
+      "file_bytes": 1011104203,
+      "sha256": "f5d981ec957777dfb8716dd43ab6b247dd8426fb5986288f550408ed7887e541",
+      "source_path": "/mnt/hd2/lewis/SwaT-MathQA-Code/outputs/m3_t2t_prompt_continuation_v1/checkpoint-1350/decode/renderer.pt",
+      "source_file_bytes": 3033320995,
+      "dropped_training_only_keys": [
+        "optimizer_state_dict",
+        "scheduler_state_dict"
+      ],
+      "load_api": "multiagent.model.cache_renderer.load_renderer_checkpoint"
+    },
+    {
+      "id": "aime_competition_renderer",
+      "kind": "renderer",
+      "path": "weights/aime/competition/renderer.pt",
+      "sender": "Qwen3-4B",
+      "receiver": "Qwen3-0.6B",
+      "parameters": 252764608,
+      "tensor_bytes": 1011058432,
+      "dtypes_by_bytes": {
+        "torch.float32": 1011058432
+      },
+      "file_bytes": 1011104011,
+      "sha256": "360fdf60f4d7b39f6870aad78801d40dcce079b8d2cdc1f66d0b27e1301820c6",
+      "source_path": "/mnt/hd2/lewis/SwaT-MathQA-Code/outputs/m3_aime_p4_v1/exit-checkpoint-24000/renderer.pt",
+      "source_file_bytes": 3033320739,
+      "dropped_training_only_keys": [
+        "optimizer_state_dict",
+        "scheduler_state_dict"
+      ],
+      "load_api": "multiagent.model.cache_renderer.load_renderer_checkpoint"
+    },
+    {
+      "id": "human-eval_v1_renderer",
+      "kind": "renderer",
+      "path": "weights/human-eval/v1/renderer.pt",
+      "sender": "Qwen3-4B",
+      "receiver": "Qwen3-0.6B",
+      "parameters": 252764608,
+      "tensor_bytes": 1011058432,
+      "dtypes_by_bytes": {
+        "torch.float32": 1011058432
+      },
+      "file_bytes": 1011103947,
+      "sha256": "46989909f9a096c44592a2172628fe97806e474c651a165d67e22f4801e5feac",
+      "source_path": "/mnt/hd2/lewis/SwaT-MathQA-Code/outputs/m3_native_kv_distill_v1/selected/renderer.pt",
+      "source_file_bytes": 1011103947,
+      "dropped_training_only_keys": [],
+      "load_api": "multiagent.model.cache_renderer.load_renderer_checkpoint"
+    },
+    {
+      "id": "human-eval_v2_renderer",
+      "kind": "renderer",
+      "path": "weights/human-eval/v2/renderer.pt",
+      "sender": "Qwen3-4B",
+      "receiver": "Qwen3-0.6B",
+      "parameters": 252764608,
+      "tensor_bytes": 1011058432,
+      "dtypes_by_bytes": {
+        "torch.float32": 1011058432
+      },
+      "file_bytes": 1011103947,
+      "sha256": "38ec52d948034b1fedc77a098bbecd1ba01a0b42a60cec145340addba6561c83",
+      "source_path": "/mnt/hd2/lewis/SwaT-MathQA-Code/outputs/m3_docstring_distill_v2/selected/renderer.pt",
+      "source_file_bytes": 1011103947,
+      "dropped_training_only_keys": [],
+      "load_api": "multiagent.model.cache_renderer.load_renderer_checkpoint"
+    },
+    {
+      "id": "human-eval_v3_renderer",
+      "kind": "renderer",
+      "path": "weights/human-eval/v3/renderer.pt",
+      "sender": "Qwen3-4B",
+      "receiver": "Qwen3-0.6B",
+      "parameters": 384946113,
+      "tensor_bytes": 1275421444,
+      "dtypes_by_bytes": {
+        "torch.bfloat16": 264363008,
+        "torch.float32": 1011058436
+      },
+      "file_bytes": 1275465717,
+      "sha256": "67ef7c5e737cfd0fd9fb4d977d09b5d63f9c93752f13a5032d02de5996ddd492",
+      "source_path": "/mnt/hd2/lewis/SwaT-MathQA-Code/outputs/m3_layer_state_v3/selected/renderer.pt",
+      "source_file_bytes": 1275465717,
+      "dropped_training_only_keys": [],
+      "load_api": "multiagent.model.cache_renderer.load_renderer_checkpoint"
+    },
+    {
+      "id": "human-eval_v4_renderer",
+      "kind": "renderer",
+      "path": "weights/human-eval/v4/renderer.pt",
+      "sender": "Qwen3-4B",
+      "receiver": "Qwen3-0.6B",
+      "parameters": 384946113,
+      "tensor_bytes": 1275421444,
+      "dtypes_by_bytes": {
+        "torch.bfloat16": 264363008,
+        "torch.float32": 1011058436
+      },
+      "file_bytes": 1275465717,
+      "sha256": "b014ee51e27e716c2e80255a03406f75ff804a28cd65258826aef40bc5c76ef6",
+      "source_path": "/mnt/hd2/lewis/SwaT-MathQA-Code/outputs/m3_layer_state_distill_v4/selected/renderer.pt",
+      "source_file_bytes": 1275465717,
+      "dropped_training_only_keys": [],
+      "load_api": "multiagent.model.cache_renderer.load_renderer_checkpoint"
+    },
+    {
+      "id": "human-eval_v5_renderer",
+      "kind": "renderer",
+      "path": "weights/human-eval/v5/renderer.pt",
+      "sender": "Qwen3-4B",
+      "receiver": "Qwen3-0.6B",
+      "parameters": 252764608,
+      "tensor_bytes": 1011058432,
+      "dtypes_by_bytes": {
+        "torch.float32": 1011058432
+      },
+      "file_bytes": 1011104843,
+      "sha256": "1e96e35cb1650d4ba405fc63a95a6ae6ce9f2fd16807b0dca3ec1ba2682c22f0",
+      "source_path": "/mnt/hd2/lewis/SwaT-MathQA-Code/outputs/m3_execution_feedback_v5/selected/renderer.pt",
+      "source_file_bytes": 1011104843,
+      "dropped_training_only_keys": [],
+      "load_api": "multiagent.model.cache_renderer.load_renderer_checkpoint"
+    },
+    {
+      "id": "human-eval_v6_renderer",
+      "kind": "renderer",
+      "path": "weights/human-eval/v6/renderer.pt",
+      "sender": "Qwen3-4B",
+      "receiver": "Qwen3-0.6B",
+      "parameters": 252764608,
+      "tensor_bytes": 1011058432,
+      "dtypes_by_bytes": {
+        "torch.float32": 1011058432
+      },
+      "file_bytes": 1011104843,
+      "sha256": "ee06bd8d5ec51eb567e36f28abbe507c3ccf82097b9d79745458f24d3d48bd90",
+      "source_path": "/mnt/hd2/lewis/SwaT-MathQA-Code/outputs/m3_paired_rule_distill_v6/selected/renderer.pt",
+      "source_file_bytes": 1011104843,
+      "dropped_training_only_keys": [],
+      "load_api": "multiagent.model.cache_renderer.load_renderer_checkpoint"
+    },
+    {
+      "id": "human-eval_v7_renderer",
+      "kind": "renderer",
+      "path": "weights/human-eval/v7/renderer.pt",
+      "sender": "Qwen3-4B",
+      "receiver": "Qwen3-0.6B",
+      "parameters": 252764608,
+      "tensor_bytes": 1011058432,
+      "dtypes_by_bytes": {
+        "torch.float32": 1011058432
+      },
+      "file_bytes": 1011104843,
+      "sha256": "4b0d8b83a6a63eb1e6a7c62f63976a1fe6f08ff02b6ecef048d287417328ccd1",
+      "source_path": "/mnt/hd2/lewis/SwaT-MathQA-Code/outputs/m3_mutation_distill_v7/selected/renderer.pt",
+      "source_file_bytes": 1011104843,
+      "dropped_training_only_keys": [],
+      "load_api": "multiagent.model.cache_renderer.load_renderer_checkpoint"
+    },
+    {
+      "id": "human-eval_v8_renderer",
+      "kind": "renderer",
+      "path": "weights/human-eval/v8/renderer.pt",
+      "sender": "Qwen3-4B",
+      "receiver": "Qwen3-0.6B",
+      "parameters": 253139910,
+      "tensor_bytes": 1012559640,
+      "dtypes_by_bytes": {
+        "torch.float32": 1012559640
+      },
+      "file_bytes": 1012609916,
+      "sha256": "e3af1dc03cb4f74afdc9ff5101f7b806461d6ee319f76be722ec852e341872c1",
+      "source_path": "/mnt/hd2/lewis/SwaT-MathQA-Code/outputs/m3_prefix_scale_v8/selected/renderer.pt",
+      "source_file_bytes": 1012609916,
+      "dropped_training_only_keys": [],
+      "load_api": "multiagent.model.cache_renderer.load_renderer_checkpoint"
+    },
+    {
+      "id": "human-eval_v9_renderer",
+      "kind": "renderer",
+      "path": "weights/human-eval/v9/renderer.pt",
+      "sender": "Qwen3-4B",
+      "receiver": "Qwen3-0.6B",
+      "parameters": 252764608,
+      "tensor_bytes": 1011058432,
+      "dtypes_by_bytes": {
+        "torch.float32": 1011058432
+      },
+      "file_bytes": 1011104843,
+      "sha256": "281fd80071d74e7e5747a1263b1b28b04e0eb762ab4611291dfb3693c9c45455",
+      "source_path": "/mnt/hd2/lewis/SwaT-MathQA-Code/outputs/m3_strong_code_teacher_v9/selected/renderer.pt",
+      "source_file_bytes": 1011104843,
+      "dropped_training_only_keys": [],
+      "load_api": "multiagent.model.cache_renderer.load_renderer_checkpoint"
+    },
+    {
+      "id": "v3_state_maps",
+      "kind": "training_component",
+      "path": "weights/human-eval/v3/state_maps.pt",
+      "sender": "Qwen3-4B",
+      "receiver": "Qwen3-0.6B",
+      "parameters": 73428992,
+      "tensor_bytes": 146857984,
+      "dtypes_by_bytes": {
+        "torch.bfloat16": 146857984
+      },
+      "file_bytes": 146860029,
+      "sha256": "a0eb404e70b3636764b2dd39f83036f03b6be05bda07908de93162eb843cc19d",
+      "source_path": "/mnt/hd2/lewis/SwaT-MathQA-Code/outputs/m3_layer_state_v3/state_maps.pt",
+      "source_file_bytes": 146860029,
+      "dropped_training_only_keys": [],
+      "load_api": "torch.load(weights_only=True, map_location='cpu')"
+    },
+    {
+      "id": "v4_selected_maps",
+      "kind": "training_component",
+      "path": "weights/human-eval/v4/selected_maps.pt",
+      "sender": "Qwen3-4B",
+      "receiver": "Qwen3-0.6B",
+      "parameters": 73428992,
+      "tensor_bytes": 293715968,
+      "dtypes_by_bytes": {
+        "torch.float32": 293715968
+      },
+      "file_bytes": 293718037,
+      "sha256": "074051d7ad21828727ac344aafc42236729348d59a90a91ffc0f69f859158d42",
+      "source_path": "/mnt/hd2/lewis/SwaT-MathQA-Code/outputs/m3_layer_state_distill_v4/selected_maps.pt",
+      "source_file_bytes": 293718037,
+      "dropped_training_only_keys": [],
+      "load_api": "torch.load(weights_only=True, map_location='cpu')"
+    },
+    {
+      "id": "v4_last-step",
+      "kind": "training_component",
+      "path": "weights/human-eval/v4/last-step.pt",
+      "sender": "Qwen3-4B",
+      "receiver": "Qwen3-0.6B",
+      "parameters": 73428992,
+      "tensor_bytes": 293715968,
+      "dtypes_by_bytes": {
+        "torch.float32": 293715968
+      },
+      "file_bytes": 293717965,
+      "sha256": "2a10d24f7c85e057444c11c6a128134662b98a6c7542cb02f960059940b8096a",
+      "source_path": "/mnt/hd2/lewis/SwaT-MathQA-Code/outputs/m3_layer_state_distill_v4/resume.pt",
+      "source_file_bytes": 881151855,
+      "dropped_training_only_keys": [
+        "opt"
+      ],
+      "load_api": "torch.load(weights_only=True, map_location='cpu')"
+    },
+    {
+      "id": "v6_last-step",
+      "kind": "training_component",
+      "path": "weights/human-eval/v6/last-step.pt",
+      "sender": "Qwen3-4B",
+      "receiver": "Qwen3-0.6B",
+      "parameters": 252764608,
+      "tensor_bytes": 1011058432,
+      "dtypes_by_bytes": {
+        "torch.float32": 1011058432
+      },
+      "file_bytes": 1011101131,
+      "sha256": "a8f960a35f03e3e78b99665374e47931cc15632d01b0336d724ba27bf4857126",
+      "source_path": "/mnt/hd2/lewis/SwaT-MathQA-Code/outputs/m3_paired_rule_distill_v6/resume.pt",
+      "source_file_bytes": 3033321299,
+      "dropped_training_only_keys": [
+        "opt"
+      ],
+      "load_api": "torch.load(weights_only=True, map_location='cpu')"
+    },
+    {
+      "id": "v7_last-step",
+      "kind": "training_component",
+      "path": "weights/human-eval/v7/last-step.pt",
+      "sender": "Qwen3-4B",
+      "receiver": "Qwen3-0.6B",
+      "parameters": 252764608,
+      "tensor_bytes": 1011058432,
+      "dtypes_by_bytes": {
+        "torch.float32": 1011058432
+      },
+      "file_bytes": 1011101131,
+      "sha256": "86c0f042a47820c289ec1f5229cec501cbaa384d9ba8b539c356f9087035e459",
+      "source_path": "/mnt/hd2/lewis/SwaT-MathQA-Code/outputs/m3_mutation_distill_v7/resume.pt",
+      "source_file_bytes": 3033321683,
+      "dropped_training_only_keys": [
+        "opt"
+      ],
+      "load_api": "torch.load(weights_only=True, map_location='cpu')"
+    },
+    {
+      "id": "v8_scale_fit",
+      "kind": "training_component",
+      "path": "weights/human-eval/v8/scale_fit.pt",
+      "sender": "Qwen3-4B",
+      "receiver": "Qwen3-0.6B",
+      "parameters": 375298,
+      "tensor_bytes": 1501192,
+      "dtypes_by_bytes": {
+        "torch.float32": 1501192
+      },
+      "file_bytes": 1503745,
+      "sha256": "da8713035133e7108b83310a634dcca2dd6ce7273c1077e3a8a420d3229264db",
+      "source_path": "/mnt/hd2/lewis/SwaT-MathQA-Code/outputs/m3_prefix_scale_v8/scale_fit.pt",
+      "source_file_bytes": 1503745,
+      "dropped_training_only_keys": [],
+      "load_api": "torch.load(weights_only=True, map_location='cpu')"
     }
   ],
-  "total_file_bytes": 7909318256,
-  "note": "AM M3 is absent because its query-transfer training was not complete at export time."
+  "total_file_bytes": 32047434722
 }

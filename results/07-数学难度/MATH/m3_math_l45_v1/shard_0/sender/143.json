@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nIf $\\Phi$ and $\\varphi$ are the two distinct solutions to the equation $x^2=x+1$, then what is the value of $(\\Phi-\\varphi)^2$?\n</TASK>\n\n<ANALYSIS>\nTo solve this problem, start by finding the roots of the quadratic equation $x^2 = x + 1$. This can be done by rewriting the equation in standard form: $x^2 - x - 1 = 0$. The roots of this equation can be found using the quadratic formula: $x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$, where $a = 1$, $b = -1$, and $c = -1$.\n\nOnce the roots $\\Phi$ and $\\varphi$ are found, compute the difference $\\Phi - \\varphi$ and then square it. A useful consistency check is to recognize that for a quadratic equation $ax^2 + bx + c = 0$, the difference of the roots can be expressed in terms of the discriminant: $(\\Phi - \\varphi)^2 = (\\sqrt{D})^2 = D$, where $D = b^2 - 4ac$. This provides a shortcut to find $(\\Phi - \\varphi)^2$ without explicitly solving for the roots.",
+  "finish_reason": "eos",
+  "tokens": 283,
+  "index": 143,
+  "id": "MATH/train/algebra/662",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

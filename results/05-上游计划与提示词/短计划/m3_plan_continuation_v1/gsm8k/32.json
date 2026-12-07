@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 32,
+  "record_id": "gsm8k:test:00032",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Each dog takes 0.5 hours to walk and take care of their business.  \n2. John takes care of 10 dogs.  \n3. Total hours per day: 10 dogs × 0.5 hours = 5 hours.  \n4. Total hours per week: 5 hours × 7 days = 35 hours.  \n\nAnswer: 35",
+        "finish_reason": "eos",
+        "tokens": 81,
+        "metrics": {
+          "parsed_prediction": "35",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "1. John takes care of 10 dogs.\n2. Each dog takes 0.5 hours a day to walk and take care of their business.\n3. To find the total hours he spends taking care of dogs in a week, we calculate the total hours per dog: 0.5 hours/day * 7 days/week = 3.5 hours/day.\n4. Multiply by the number of dogs: 10 dogs * 3.5 hours/day = 35 hours/day.\n5. Multiply by 7 days/week: 35 hours/day * 7 days/week = 245 hours/week.\n\nAnswer: 245",
+        "finish_reason": "eos",
+        "tokens": 140,
+        "metrics": {
+          "parsed_prediction": "245",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "prediction": "To find the next day when all four tutors will be working together again, we need to find the least common multiple (LCM) of their working intervals: 3, 4, 6, and 7.\n\n- LCM of 3 and 4 is 12.\n- LCM of 12 and 6 is 12.\n- LCM of 12 and 7 is 84.\n\nSo, the next day they will all be working together is **84** school days from today.\n\n#### 84",
+  "finish_reason": "eos",
+  "tokens": 114,
+  "extracted": 84,
+  "correct": true,
+  "gold": 84,
+  "index": 40,
+  "id": "MATH/train/prealgebra/138",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

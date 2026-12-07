@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 188,
+  "record_id": "gsm8k:test:00188",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The trader buys $20 per bag at a rate of $20 per bag. The cost to transport each bag is $2. The trader made a total profit of $400 after selling all the bags at a rate of $30 each. \n\nTo find the number of bags sold, we can use the following calculation:\n\nTotal profit = (Number of bags sold × $30) - (Number of bags sold × $20) = $400\n\nSolving for the number of bags sold:\n\n$400 = (Number of bags sold × $30) - (Number of bags sold × $20)\n\n$400 = $30 × Number of bags sold - $20 × Number of bags sold\n\n$400 = $10 × Number of bags sold\n\nNumber of bags sold = $400 / $10 = 40\n\nThe trader sold 40 bags. \n\nAnswer: 40",
+        "finish_reason": "eos",
+        "tokens": 203,
+        "metrics": {
+          "parsed_prediction": "40",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The trader sells $30 each, and the total profit is $400. The number of bags sold is calculated as follows:\n\n1. Total profit = $400\n2. Total revenue = $30 × number of bags\n3. Total cost = $2 × number of bags\n4. Profit = Total revenue - Total cost\n\nLet $x$ be the number of bags sold:\n\n$$\n30x - 2x = 400\n$$\n\n$$\n28x = 400\n$$\n\n$$\nx = \\frac{400}{28} = 14\n$$\n\nAnswer: 14",
+        "finish_reason": "eos",
+        "tokens": 140,
+        "metrics": {
+          "parsed_prediction": "14",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

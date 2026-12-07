@@ -1,0 +1,132 @@
+{
+  "dataset": "humaneval",
+  "index": 49,
+  "record_id": "humaneval:test:HumanEval/49",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "empty": {
+      "empty": {
+        "prediction": "    return pow(n, p)\n",
+        "answer_ids": [
+          262,
+          470,
+          6875,
+          1445,
+          11,
+          281,
+          340
+        ],
+        "tokens": 7,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "plan": {
+        "prediction": "    return pow(n, p)\n",
+        "answer_ids": [
+          262,
+          470,
+          6875,
+          1445,
+          11,
+          281,
+          340
+        ],
+        "tokens": 7,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    "plan": {
+      "empty": {
+        "prediction": "    return pow(2, n, p)\n",
+        "answer_ids": [
+          262,
+          470,
+          6875,
+          7,
+          17,
+          11,
+          308,
+          11,
+          281,
+          340
+        ],
+        "tokens": 10,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 1.0
+        },
+        "execution": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      },
+      "plan": {
+        "prediction": "    return pow(2, n, p)\n",
+        "answer_ids": [
+          262,
+          470,
+          6875,
+          7,
+          17,
+          11,
+          308,
+          11,
+          281,
+          340
+        ],
+        "tokens": 10,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 1.0
+        },
+        "execution": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    "original": {
+      "empty": {
+        "prediction": "return pow(n, p, p)",
+        "finish_reason": "eos",
+        "tokens": 9,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "SyntaxError"
+        }
+      },
+      "plan": {
+        "prediction": "return pow(n, p, p)",
+        "finish_reason": "eos",
+        "tokens": 9,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "SyntaxError"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 147,
+  "record_id": "gsm8k:test:00147",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Debra sees 30 bees leave the hive in the first 6 hours. Then she sees 1/2 that many bees return in the next 6 hours, which is 15 bees. She sees two times as many bees as she saw first leave the hive fly from the hive and leave in the next 6 hours, which is 30 bees. Then every bee that left before that hadn't already returned to the hive in the next 6 hours. So, the total number of bees that Debra saw return to the hive in the last 6 hours is 20.",
+        "finish_reason": "eos",
+        "tokens": 123,
+        "metrics": {
+          "parsed_prediction": "20",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Debra sees 30 bees leave the hive in the first 6 hours. Then she sees 1/2 that many bees return in the next 6 hours, which is 15 bees. She sees two times as many bees as she saw first leave the hive return to the hive in the next 6 hours, which is 30 bees. Then every bee that left before that hadn't already returned, so the total number of bees that returned to the hive in the last 6 hours is 30. \n\nAnswer: 30",
+        "finish_reason": "eos",
+        "tokens": 114,
+        "metrics": {
+          "parsed_prediction": "30",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

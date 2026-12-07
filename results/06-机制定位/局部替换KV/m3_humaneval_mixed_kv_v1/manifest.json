@@ -1,0 +1,42 @@
+{
+  "regions": "dc5f4470b952def042a0adab97b62c39ca4c3a8cb86fd94d3d9922cc30ee5eb8",
+  "runner": "9a18a2017f32c8db4adc02d297d064255606e0b635568541ec551f67a3ea6e9a",
+  "preparation": "2190d34d76f0e22a251efe7bfb11d321e591d0b293efb079b61a854b7b69fb50",
+  "upstream": "d4aaa48ad300c6f4115c6b439c32544fe1d12f2f924f4865b2c1fdfc5148f9e8",
+  "old_selection": {
+    "validation_score": 0.6720637097023427,
+    "step": 1350,
+    "checkpoints": {
+      "empty": "/mnt/hd2/lewis/SwaT-MathQA-Code/outputs/m3_plan_continuation_v1/checkpoint-1350/empty/renderer.pt",
+      "plan": "/mnt/hd2/lewis/SwaT-MathQA-Code/outputs/m3_plan_continuation_v1/checkpoint-1350/plan/renderer.pt"
+    },
+    "criterion": "minimum mean held-out NLL across both renderers and both inputs"
+  },
+  "aligned_selection": {
+    "step": 1350,
+    "validation_score": 0.6944337557069957,
+    "training_manifest": "f9d8def46e01b1c372e12759ddf5e1862b19a58e200ec2e36d7678218ab874df",
+    "checkpoints": {
+      "prefill": "/mnt/hd2/lewis/SwaT-MathQA-Code/outputs/m3_t2t_prompt_continuation_v1/checkpoint-1350/prefill/renderer.pt",
+      "decode": "/mnt/hd2/lewis/SwaT-MathQA-Code/outputs/m3_t2t_prompt_continuation_v1/checkpoint-1350/decode/renderer.pt"
+    }
+  },
+  "tests": {
+    "58": "assert candidate([3, 2, 3, 1], [3, 1, 3]) == [1, 3]",
+    "74": "assert candidate(['abcd'], ['ab', 'cd']) == ['abcd']",
+    "78": "assert candidate('BDAC') == 2",
+    "79": "value = candidate(6)\n    assert isinstance(value, str) and value.startswith('db') and value.endswith('db')",
+    "107": "assert candidate(10) == (4, 5)",
+    "122": "assert candidate([100, 12, 8, 70], 3) == 20",
+    "147": "assert candidate(5) == 1",
+    "0": "assert candidate([0.0, 3.0, 0.1], 0.2) is True",
+    "2": "assert candidate(3.25) == 0.25",
+    "7": "assert candidate(['a', 'ab', 'bc'], 'b') == ['ab', 'bc']",
+    "8": "assert candidate([]) == (0, 1)",
+    "11": "assert candidate('001', '011') == '010'",
+    "13": "assert candidate(18, 12) == 6",
+    "16": "assert candidate('aAbB') == 2",
+    "18": "assert candidate('aaaa', 'aa') == 3"
+  },
+  "method": "all receiver layers, both K/V; bidirectional target, equal-length fixed shared template, disjoint same-turn when available; 512 greedy"
+}

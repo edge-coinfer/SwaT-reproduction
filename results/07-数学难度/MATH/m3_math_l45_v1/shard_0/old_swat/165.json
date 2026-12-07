@@ -1,0 +1,12 @@
+{
+  "prediction": "To find the value of $ x $ such that $ f(x) = 2x - 5 $ is equal to $ f^{-1}(x) $, we start by finding the inverse function of $ f(x) $.\n\nGiven $ f(x) = 2x - 5 $, we solve for $ x $ in terms of $ y $:\n\n$$\ny = 2x - 5\n$$\n$$\n2x = y + 5\n$$\n$$\nx = \\frac{y + 5}{2}\n$$\n\nSo, the inverse function is $ f^{-1}(x) = \\frac{x + 5}{2} $.\n\nNow, we set $ f(x) = f^{-1}(x) $:\n\n$$\n2x - 5 = \\frac{x + 5}{2}\n$$\n\nMultiply both sides by 2 to eliminate the denominator:\n\n$$\n4x - 10 = x + 5\n$$\n\nSubtract $ x $ from both sides:\n\n$$\n3x - 10 = 5\n$$\n\nAdd 10 to both sides:\n\n$$\n3x = 15\n$$\n\nDivide by 3:\n\n$$\nx = 5\n$$\n\nThus, the value of $ x $ is $ 5 $.",
+  "tokens": 274,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 5,
+  "correct": true,
+  "gold": 5,
+  "index": 165,
+  "id": "MATH/train/algebra/286",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 1010,
+  "record_id": "hotpotqa_bridge:validation:5abed6905542990832d3a0ed",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Sam the Sham",
+        "finish_reason": "eos",
+        "tokens": 3,
+        "metrics": {
+          "parsed_prediction": "sam sham",
+          "exact_match": 0.0,
+          "f1": 0.4
+        }
+      },
+      "plan": {
+        "prediction": "Sam the Sham",
+        "finish_reason": "eos",
+        "tokens": 3,
+        "metrics": {
+          "parsed_prediction": "sam sham",
+          "exact_match": 0.0,
+          "f1": 0.4
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "prediction": "To find the total number of people John surveyed, we start with the information given:\n\n- $86.8\\%$ of the people thought rats carried diseases.\n- $45.7\\%$ of those who thought rats carried diseases said rats frequently carried rabies.\n- $21$ people were mistaken, meaning $45.7\\%$ of the total surveyed population is $21$.\n\nLet $x$ be the total number of people surveyed.\n\n$$\n0.457x = 21\n$$\n\n$$\nx = \\frac{21}{0.457} \\approx 46.2\n$$\n\nSince the number of people must be a whole number, we round to the nearest whole number:\n\n$$\n\\boxed{46}\n$$\n\n#### 46",
+  "finish_reason": "eos",
+  "tokens": 172,
+  "extracted": 46,
+  "correct": false,
+  "gold": 53,
+  "index": 18,
+  "id": "MATH/train/prealgebra/97",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

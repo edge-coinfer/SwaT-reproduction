@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1177,
+  "record_id": "gsm8k:test:01177",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The problem states that the class has 12 boys and 12 girls. One-third of the girls are on varsity, and one-fourth of the boys are on varsity. \n\n- Number of girls on varsity: $ \\frac{1}{3} \\times 12 = 4 $\n- Number of boys on varsity: $ \\frac{1}{4} \\times 12 = 3 $\n\nTotal number of students on varsity: $ 4 + 3 = 7 $\n\nTotal number of students not on varsity: $ 12 + 12 - 7 = 17 $\n\nAnswer: 17",
+        "finish_reason": "eos",
+        "tokens": 138,
+        "metrics": {
+          "parsed_prediction": "17",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The class has 12 boys and 12 girls. One-third of the girls are on varsity, which is $ \\frac{1}{3} \\times 12 = 4 $, and one-fourth of the boys are on varsity, which is $ \\frac{1}{4} \\times 12 = 3 $. The total number of students on varsity is $ 4 + 3 = 7 $. The total number of students is $ 12 + 12 = 24 $. The number of students not on varsity is $ 24 - 7 = 17 $. \n\nAnswer: 17",
+        "finish_reason": "eos",
+        "tokens": 139,
+        "metrics": {
+          "parsed_prediction": "17",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

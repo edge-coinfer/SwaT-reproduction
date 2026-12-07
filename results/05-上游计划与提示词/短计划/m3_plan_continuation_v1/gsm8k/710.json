@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 710,
+  "record_id": "gsm8k:test:00710",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Marcus ordered 5 croissants at $3.00 each, 4 cinnamon rolls at $2.50 each, 3 mini quiches for $4.00 each, and 13 blueberry muffins at $1.00 each. \n\nTotal cost = (5 * 3) + (4 * 2.50) + (3 * 4) + (13 * 1.00) = 15 + 10 + 12 + 13 = 50\n\nAt check out, Marcus shows his loyalty card that gives him 10% off of his purchase. \n\nTotal cost with 10% off = 50 * 0.90 = 45\n\nAnswer: 45",
+        "finish_reason": "eos",
+        "tokens": 166,
+        "metrics": {
+          "parsed_prediction": "45",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Marcus ordered 5 croissants at $3.00 each, 4 cinnamon rolls at $2.50 each, 3 mini quiches for $4.00 each, and 13 blueberry muffins at $1.00 each. \n\nCalculating the total cost:\n- Croissants: 5 * $3.00 = $15.00\n- Cinnamon rolls: 4 * $2.50 = $10.00\n- Mini quiches: 3 * $4.00 = $12.00\n- Blueberry muffins: 13 * $1.00 = $13.00\n\nTotal cost: $15.00 + $10.00 + $12.00 + $13.00 = $50.00\n\nAt check out, Marcus shows his loyalty card that gives him 10% off. \n\nCalculating the discount: 10% of $50.00 = $5.00\n\nTotal after discount: $50.00 - $5.00 = $45.00\n\nAnswer: 45",
+        "finish_reason": "eos",
+        "tokens": 260,
+        "metrics": {
+          "parsed_prediction": "45",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

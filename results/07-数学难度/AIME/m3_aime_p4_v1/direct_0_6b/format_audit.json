@@ -1,0 +1,32 @@
+{
+  "rule": "Remove trailing standalone display-math delimiters ($$, backslash-close-bracket or backslash-close-paren) and blank lines, then call the frozen primary scorer.",
+  "methods": {
+    "direct_0_6b": {
+      "official": 1,
+      "after_removing_closing_math_delimiters": 2,
+      "recovered": [
+        "2024-I-2"
+      ]
+    },
+    "direct_4b": {
+      "official": 17,
+      "after_removing_closing_math_delimiters": 17,
+      "recovered": []
+    },
+    "t2t": {
+      "official": 3,
+      "after_removing_closing_math_delimiters": 3,
+      "recovered": []
+    },
+    "old_swat": {
+      "official": 0,
+      "after_removing_closing_math_delimiters": 0,
+      "recovered": []
+    },
+    "aime_swat": {
+      "official": 0,
+      "after_removing_closing_math_delimiters": 0,
+      "recovered": []
+    }
+  }
+}

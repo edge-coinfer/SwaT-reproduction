@@ -1,0 +1,116 @@
+{
+  "task_id": "HumanEval/65",
+  "manifest": "ed5f43e8ce76b307c19eab9e205781dcc4e6222d5f5ed835114cd4d4305e1760",
+  "source_ids_digest": "16fb93608f3aad0c26a0c8078042d7edd73479442a99da31c9fb34fcecc6c767",
+  "groups": {
+    "prefill_prefill_trained": {
+      "answer_ids": [
+        262,
+        18509,
+        284,
+        1140,
+        4199,
+        2075,
+        1171,
+        262,
+        369,
+        600,
+        304,
+        2088,
+        6901,
+        98366,
+        9957,
+        286,
+        18509,
+        989,
+        1125,
+        18509,
+        24693,
+        98366,
+        8,
+        481,
+        220,
+        16,
+        481,
+        600,
+        60,
+        284,
+        18509,
+        24693,
+        98366,
+        8,
+        481,
+        220,
+        16,
+        481,
+        600,
+        1125,
+        18509,
+        989,
+        921,
+        262,
+        470,
+        42863,
+        5987,
+        98366,
+        340
+      ],
+      "prediction": "    digits = list(str(x))\n    for i in range(len(digits)):\n        digits[i], digits[len(digits) - 1 - i] = digits[len(digits) - 1 - i], digits[i]\n    return ''.join(digits)\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 31424512,
+      "transferred_tokens": 274,
+      "execution": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "decode_prefill_trained": {
+      "answer_ids": [
+        262,
+        470,
+        607,
+        2075,
+        8,
+        488,
+        6407,
+        198
+      ],
+      "prediction": "    return str(x) + shift\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 89227264,
+      "transferred_tokens": 778,
+      "execution": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "TypeError"
+      }
+    },
+    "decode_decode_trained": {
+      "answer_ids": [
+        262,
+        470,
+        607,
+        2075,
+        8,
+        488,
+        607,
+        2075,
+        8,
+        488,
+        607,
+        2075,
+        340
+      ],
+      "prediction": "    return str(x) + str(x) + str(x)\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 89227264,
+      "transferred_tokens": 778,
+      "execution": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    }
+  }
+}

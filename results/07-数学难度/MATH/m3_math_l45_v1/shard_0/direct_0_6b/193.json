@@ -1,0 +1,11 @@
+{
+  "prediction": "We are given the equations:\n\n$$\nx + y = 9 \\quad \\text{(1)}\n$$\n$$\nxy = 10 \\quad \\text{(2)}\n$$\n\nWe are asked to find the value of $x^3 + y^3$.\n\nWe use the identity:\n\n$$\nx^3 + y^3 = (x + y)^3 - 3xy(x + y)\n$$\n\nSubstituting the given values:\n\n$$\nx^3 + y^3 = (9)^3 - 3(10)(9) = 729 - 270 = 459\n$$\n\n#### 459",
+  "finish_reason": "eos",
+  "tokens": 141,
+  "extracted": 459,
+  "correct": true,
+  "gold": 459,
+  "index": 193,
+  "id": "MATH/train/algebra/998",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

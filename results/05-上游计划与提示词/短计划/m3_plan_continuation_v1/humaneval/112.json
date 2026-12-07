@@ -1,0 +1,237 @@
+{
+  "dataset": "humaneval",
+  "index": 112,
+  "record_id": "humaneval:test:HumanEval/112",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "empty": {
+      "empty": {
+        "prediction": "    res = [x for x in s if x != c]\n    if res == res[::-1]:\n        return (res, True)\n    else:\n        return (res, False)\n",
+        "answer_ids": [
+          262,
+          592,
+          284,
+          508,
+          87,
+          369,
+          856,
+          304,
+          274,
+          421,
+          856,
+          961,
+          272,
+          921,
+          262,
+          421,
+          592,
+          621,
+          592,
+          62154,
+          16,
+          10343,
+          286,
+          470,
+          320,
+          416,
+          11,
+          3007,
+          340,
+          262,
+          770,
+          510,
+          286,
+          470,
+          320,
+          416,
+          11,
+          3557,
+          340
+        ],
+        "tokens": 39,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "plan": {
+        "prediction": "    res = ''\n    for i in range(len(s)):\n        if s[i] != c:\n            res += s[i]\n    return res\n",
+        "answer_ids": [
+          262,
+          592,
+          284,
+          11776,
+          262,
+          369,
+          600,
+          304,
+          2088,
+          6901,
+          1141,
+          9957,
+          286,
+          421,
+          274,
+          989,
+          60,
+          961,
+          272,
+          510,
+          310,
+          592,
+          1421,
+          274,
+          989,
+          921,
+          262,
+          470,
+          592,
+          198
+        ],
+        "tokens": 30,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    "plan": {
+      "empty": {
+        "prediction": "    s = [char for char in s if char not in c]\n    return (s, (s == s[::-1]))\n",
+        "answer_ids": [
+          262,
+          274,
+          284,
+          508,
+          1762,
+          369,
+          1161,
+          304,
+          274,
+          421,
+          1161,
+          537,
+          304,
+          272,
+          921,
+          262,
+          470,
+          320,
+          82,
+          11,
+          320,
+          82,
+          621,
+          274,
+          62154,
+          16,
+          9365,
+          198
+        ],
+        "tokens": 28,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "plan": {
+        "prediction": "    res = [x for x in s if x not in c]\n    if res == res[::-1]:\n        return (res, True)\n    else:\n        return (res, False)\n",
+        "answer_ids": [
+          262,
+          592,
+          284,
+          508,
+          87,
+          369,
+          856,
+          304,
+          274,
+          421,
+          856,
+          537,
+          304,
+          272,
+          921,
+          262,
+          421,
+          592,
+          621,
+          592,
+          62154,
+          16,
+          10343,
+          286,
+          470,
+          320,
+          416,
+          11,
+          3007,
+          340,
+          262,
+          770,
+          510,
+          286,
+          470,
+          320,
+          416,
+          11,
+          3557,
+          340
+        ],
+        "tokens": 40,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    "original": {
+      "empty": {
+        "prediction": "s = s.replace(c, '')\n    if s == s[::-1]:\n        return (s, True)\n    else:\n        return (s, False)",
+        "finish_reason": "eos",
+        "tokens": 33,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "IndentationError"
+        }
+      },
+      "plan": {
+        "prediction": "def reverse_delete(s, c):\n    res = list(s)\n    for i in range(len(res)):\n        if res[i] == c:\n            res[i] = ''\n    return ''.join(res)\n    return (res, check_palindrome(res))",
+        "finish_reason": "eos",
+        "tokens": 51,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    }
+  }
+}

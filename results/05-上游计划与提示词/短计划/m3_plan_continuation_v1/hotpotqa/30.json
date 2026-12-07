@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 30,
+  "record_id": "hotpotqa_bridge:validation:5ab2d3df554299194fa9352c",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Ethiopia sovereignty and freedom from colonization",
+        "finish_reason": "eos",
+        "tokens": 8,
+        "metrics": {
+          "parsed_prediction": "ethiopia sovereignty and freedom from colonization",
+          "exact_match": 0.0,
+          "f1": 0.2857142857142857
+        }
+      },
+      "plan": {
+        "prediction": "Ethiopia's sovereignty and freedom from colonization.",
+        "finish_reason": "eos",
+        "tokens": 10,
+        "metrics": {
+          "parsed_prediction": "ethiopias sovereignty and freedom from colonization",
+          "exact_match": 0.0,
+          "f1": 0.2857142857142857
+        }
+      }
+    }
+  }
+}

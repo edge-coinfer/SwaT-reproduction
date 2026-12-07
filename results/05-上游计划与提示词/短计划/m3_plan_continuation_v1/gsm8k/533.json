@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 533,
+  "record_id": "gsm8k:test:00533",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The computer cost $1,100. He paid $400 less for the printer, so the printer cost $1,100 - $400 = $700. The total cost of the computer, printer, and monitors is $2,400. The monitor cost is $2,400 - $1,100 - $700 = $600. \n\nThe answer is 600.",
+        "finish_reason": "eos",
+        "tokens": 98,
+        "metrics": {
+          "parsed_prediction": "600",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "We are given that the computer cost $1,100, and the printer cost $400 less than the computer. So, the printer cost $1,100 - $400 = $700.\n\nThe total cost of the computer, 2 monitors, and a printer is $2,400. So, the cost of one monitor is $2,400 - $1,100 - $700 = $500.\n\nTherefore, the answer is $500.",
+        "finish_reason": "eos",
+        "tokens": 113,
+        "metrics": {
+          "parsed_prediction": "500",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

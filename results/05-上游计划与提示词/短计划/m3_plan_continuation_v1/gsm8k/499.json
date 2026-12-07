@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 499,
+  "record_id": "gsm8k:test:00499",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The first venue charges $200 for a flat fee regardless of the number of guests. The second venue charges $25 per person plus $5 for food, totaling $30 per person. To find the number of guests needed for the two venues to be equal in cost, we set up the equation:\n\n$200 = $30 * number of guests\n\nSolving for the number of guests:\n\n$200 = $30 * number of guests  \n=> number of guests = $200 / $30 = 6.666...\n\nSince the number of guests must be a whole number, we round down to 6 guests. However, the problem states that the answer should be 6.666... which is not a whole number. Therefore, the correct answer is 6 guests.\n\nAnswer: 6",
+        "finish_reason": "eos",
+        "tokens": 176,
+        "metrics": {
+          "parsed_prediction": "6",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The first venue charges $200 for a flat fee regardless of the number of guests. The second venue charges $25 per person, and food is already included in the price. The first venue does not include food, so the cost per person is $5. To find the number of guests necessary for the two venues to be equal in cost, we set up the equation:\n\n$$\n200 = 25 + 5 \\times \\text{number of guests}\n$$\n\nSolving for the number of guests:\n\n$$\n200 = 25 + 5 \\times \\text{number of guests}\n$$\n$$\n175 = 5 \\times \\text{number of guests}\n$$\n$$\n\\text{number of guests} = 35\n$$\n\nAnswer: 35",
+        "finish_reason": "eos",
+        "tokens": 172,
+        "metrics": {
+          "parsed_prediction": "35",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

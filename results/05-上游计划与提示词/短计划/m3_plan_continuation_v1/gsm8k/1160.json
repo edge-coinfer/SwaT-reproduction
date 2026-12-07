@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1160,
+  "record_id": "gsm8k:test:01160",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The IRS received 5168 tax reports in total. On Monday and Tuesday, they received 1907 reports, and on Thursday and Friday, they received 2136 reports. To find the number of reports received on Wednesday, we subtract the reports received on Monday and Tuesday from the total reports and then subtract the reports received on Thursday and Friday from the result.\n\n5168 - 1907 - 2136 = 1125\n\nThe IRS received 1125 reports on Wednesday.",
+        "finish_reason": "eos",
+        "tokens": 114,
+        "metrics": {
+          "parsed_prediction": "1125",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The IRS received 5168 tax reports in total. On Monday and Tuesday, they received 1907 reports, and on Thursday and Friday, they received 2136 reports. To find the number of reports received on Wednesday, subtract the total reports received on Monday and Tuesday from the total reports received in the week. \n\n5168 - 1907 = 3261  \n3261 - 2136 = 1125  \n\nThe IRS received 1125 reports on Wednesday.  \n\nAnswer: 1125",
+        "finish_reason": "eos",
+        "tokens": 125,
+        "metrics": {
+          "parsed_prediction": "1125",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

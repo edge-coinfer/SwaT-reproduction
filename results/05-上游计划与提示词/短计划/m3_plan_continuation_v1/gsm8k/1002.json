@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1002,
+  "record_id": "gsm8k:test:01002",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "We are told that Lisa and Peter sold 64 chocolate bars together. Lisa sold 3 and a half boxes, and Peter sold 4 and a half boxes. We are to find out how many chocolate bars are in a box.\n\nFirst, we convert the mixed numbers to improper fractions:\n\n- Lisa sold 3 and a half boxes: $3 + \\frac{1}{2} = \\frac{7}{2}$\n- Peter sold 4 and a half boxes: $4 + \\frac{1}{2} = \\frac{9}{2}$\n\nNext, we add the number of boxes they sold together:\n\n$$\n\\frac{7}{2} + \\frac{9}{2} = \\frac{16}{2} = 8\n$$\n\nSince they sold 64 chocolate bars together, we divide the total number of chocolate bars by the number of boxes sold:\n\n$$\n64 \\div 8 = 8\n$$\n\nTherefore, the number of chocolate bars in a box is 8.",
+        "finish_reason": "eos",
+        "tokens": 214,
+        "metrics": {
+          "parsed_prediction": "8",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "We are told that Lisa and Peter sold 64 chocolate bars together. Lisa sold 3 and a half boxes, and Peter sold 4 and a half boxes. To find the number of chocolate bars in a box, we can calculate the total number of chocolate bars sold and divide by the total number of boxes sold.\n\nLisa sold 3 and a half boxes, which is 3.5 boxes, and Peter sold 4 and a half boxes, which is 4.5 boxes. The total number of boxes sold is 3.5 + 4.5 = 8 boxes.\n\nThe total number of chocolate bars sold is 64. To find the number of chocolate bars in a box, we divide the total number of chocolate bars by the total number of boxes:\n\n64 / 8 = 8.\n\nTherefore, the number of chocolate bars in a box is 8.",
+        "finish_reason": "eos",
+        "tokens": 182,
+        "metrics": {
+          "parsed_prediction": "8",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

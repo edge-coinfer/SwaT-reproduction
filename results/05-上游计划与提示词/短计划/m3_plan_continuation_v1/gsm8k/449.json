@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 449,
+  "record_id": "gsm8k:test:00449",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Beatrice bought 6 packets with 8 pieces each and 4 packets with 16 pieces each. The total number of colors is calculated as follows:\n\n- For the 6 packets with 8 pieces each: $6 \\times 8 = 48$ pieces\n- For the 4 packets with 16 pieces each: $4 \\times 16 = 64$ pieces\n\nAdding these together: $48 + 64 = 112$ colors.\n\nAnswer: 112",
+        "finish_reason": "eos",
+        "tokens": 109,
+        "metrics": {
+          "parsed_prediction": "112",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Beatrice bought 6 packets with 8 pieces each and 4 packets with 16 pieces each. The total number of colors is calculated as follows:\n\n- For the 6 packets with 8 pieces each: $6 \\times 8 = 48$ pieces\n- For the 4 packets with 16 pieces each: $4 \\times 16 = 64$ pieces\n\nAdding these together: $48 + 64 = 112$ colors.\n\nAnswer: 112",
+        "finish_reason": "eos",
+        "tokens": 109,
+        "metrics": {
+          "parsed_prediction": "112",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

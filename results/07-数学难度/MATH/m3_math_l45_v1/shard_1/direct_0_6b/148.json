@@ -1,0 +1,11 @@
+{
+  "prediction": "The average of the five numbers is 54, so the sum of the five numbers is $5 \\times 54 = 270$.\n\nThe average of the first two numbers is 48, so the sum of the first two numbers is $2 \\times 48 = 96$.\n\nThe sum of the last three numbers is $270 - 96 = 174$.\n\nThe average of the last three numbers is $\\frac{174}{3} = 58$.\n\n#### 58",
+  "finish_reason": "eos",
+  "tokens": 117,
+  "extracted": 58,
+  "correct": true,
+  "gold": 58,
+  "index": 148,
+  "id": "MATH/train/prealgebra/236",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

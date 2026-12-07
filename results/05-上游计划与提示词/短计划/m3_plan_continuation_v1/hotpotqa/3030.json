@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 3030,
+  "record_id": "hotpotqa_bridge:validation:5a8297c055429954d2e2eb71",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Nickelodeon Animation Studio",
+        "finish_reason": "eos",
+        "tokens": 6,
+        "metrics": {
+          "parsed_prediction": "nickelodeon animation studio",
+          "exact_match": 0.0,
+          "f1": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Nickelodeon Animation Studio",
+        "finish_reason": "eos",
+        "tokens": 6,
+        "metrics": {
+          "parsed_prediction": "nickelodeon animation studio",
+          "exact_match": 0.0,
+          "f1": 0.0
+        }
+      }
+    }
+  }
+}

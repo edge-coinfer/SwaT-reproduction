@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 830,
+  "record_id": "gsm8k:test:00830",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "# Calculate the total time spent on TikTok\ntotal_time = 18 * 4 * 4 + 2 * 4 * 6 + 15 * 4 * 6\nprint(total_time)",
+        "finish_reason": "eos",
+        "tokens": 46,
+        "metrics": {
+          "parsed_prediction": "6",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Britany spends 18 videos per week, 2 hours per video, and 15 minutes per day for makeup. In a month with 4 weeks, she spends 18 * 2 * 4 = 144 hours on TikTok.",
+        "finish_reason": "eos",
+        "tokens": 55,
+        "metrics": {
+          "parsed_prediction": "144",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

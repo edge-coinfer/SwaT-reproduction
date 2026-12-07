@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nThe bottoms of two vertical poles are 12 feet apart and are on a region of flat ground. One pole is 6 feet tall and the other is 15 feet tall. How long, in feet, is a wire stretched from the top of one pole to the top of the other pole?\n</TASK>\n\n<ANALYSIS>\nThis problem involves finding the length of a wire stretched between the tops of two vertical poles. The poles are 12 feet apart horizontally, and their heights are 6 feet and 15 feet. The wire forms the hypotenuse of a right triangle, where the base is the horizontal distance between the poles (12 feet), and the height is the difference in the heights of the poles (15 - 6 = 9 feet). To find the length of the wire, we can use the Pythagorean theorem.\n\nA useful consistency check is to ensure that the horizontal distance and the vertical difference are positive values, which they are in this case. This confirms that the right triangle is valid and the Pythagorean theorem can be applied.",
+  "finish_reason": "eos",
+  "tokens": 225,
+  "index": 164,
+  "id": "MATH/train/prealgebra/861",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

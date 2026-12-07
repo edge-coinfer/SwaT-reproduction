@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 4589,
+  "record_id": "hotpotqa_bridge:validation:5a8430335542996488c2e500",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Adolfo Valencia Valencia Mosquera",
+        "finish_reason": "eos",
+        "tokens": 8,
+        "metrics": {
+          "parsed_prediction": "adolfo valencia valencia mosquera",
+          "exact_match": 0.0,
+          "f1": 0.75
+        }
+      },
+      "plan": {
+        "prediction": "Adolfo Valencia",
+        "finish_reason": "eos",
+        "tokens": 4,
+        "metrics": {
+          "parsed_prediction": "adolfo valencia",
+          "exact_match": 0.0,
+          "f1": 0.6666666666666666
+        }
+      }
+    }
+  }
+}

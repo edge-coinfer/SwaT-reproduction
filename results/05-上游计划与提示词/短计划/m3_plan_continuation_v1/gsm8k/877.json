@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 877,
+  "record_id": "gsm8k:test:00877",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Isaias has 300 chickens on his farm and plans to sell 3/5 of them. \n\n3/5 of 300 is 180 chickens. \n\nIsaias sells each chicken for $50, so the total money he gets from selling the chickens is 180 * 50 = $9000. \n\nIsaias has a profit of $2000, so he must have spent $2000 less than $9000. \n\nIsaias bought the chicken for $2000 less than $9000, so he bought the chicken for $7000. \n\nAnswer: 7000",
+        "finish_reason": "eos",
+        "tokens": 150,
+        "metrics": {
+          "parsed_prediction": "7000",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Isaias has 300 chickens on his farm. He plans to sell 3/5 of them, which is 180 chickens. He sells each chicken for $50, so the total money he gets from selling the chickens is 180 * 50 = $9000. However, the problem states that Isaias has to sell the chickens for a profit of $2000. Therefore, the amount he spent on the chickens is $2000. \n\nThe answer is $2000.",
+        "finish_reason": "eos",
+        "tokens": 117,
+        "metrics": {
+          "parsed_prediction": "2000",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

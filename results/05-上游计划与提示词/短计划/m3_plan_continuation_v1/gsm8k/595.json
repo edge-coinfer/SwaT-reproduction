@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 595,
+  "record_id": "gsm8k:test:00595",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Let $ x $ be Jerry's current age. According to the problem, he is twice as old as he was 5 years ago. So, we can write the equation:\n\n$$\nx = 2(x - 5)\n$$\n\nSolving for $ x $:\n\n$$\nx = 2x - 10 \\\\\nx - 2x = -10 \\\\\n- x = -10 \\\\\nx = 10\n$$\n\nJerry will be 10 + 3 = 13 years old in 3 years. \n\nAnswer: 13",
+        "finish_reason": "eos",
+        "tokens": 119,
+        "metrics": {
+          "parsed_prediction": "13",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Let $ x $ be Jerry's current age. According to the problem, he is twice as old as he was 5 years ago. So, we can write the equation:\n\n$$\nx = 2(x - 5)\n$$\n\nSolving for $ x $:\n\n$$\nx = 2x - 10 \\\\\nx - 2x = -10 \\\\\n- x = -10 \\\\\nx = 10\n$$\n\nJerry will be 10 + 3 = 13 years old in 3 years. \n\nAnswer: 13",
+        "finish_reason": "eos",
+        "tokens": 119,
+        "metrics": {
+          "parsed_prediction": "13",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

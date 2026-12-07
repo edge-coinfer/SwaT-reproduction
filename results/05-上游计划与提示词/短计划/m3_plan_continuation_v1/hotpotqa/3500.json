@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 3500,
+  "record_id": "hotpotqa_bridge:validation:5a84b9c95542997b5ce3ff35",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Cyaxares was the third and most capable king of Media, according to Herodotus, with a far greater military reputation than his father Deioces.",
+        "finish_reason": "eos",
+        "tokens": 33,
+        "metrics": {
+          "parsed_prediction": "cyaxares was third and most capable king of media according to herodotus with far greater military reputation than his father deioces",
+          "exact_match": 0.0,
+          "f1": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Cyaxares was the third and most capable king of Media, according to Herodotus, with a far greater military reputation than his father Deioces.",
+        "finish_reason": "eos",
+        "tokens": 33,
+        "metrics": {
+          "parsed_prediction": "cyaxares was third and most capable king of media according to herodotus with far greater military reputation than his father deioces",
+          "exact_match": 0.0,
+          "f1": 0.0
+        }
+      }
+    }
+  }
+}

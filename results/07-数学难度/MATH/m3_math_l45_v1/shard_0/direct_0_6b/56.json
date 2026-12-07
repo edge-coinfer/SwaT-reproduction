@@ -1,0 +1,11 @@
+{
+  "prediction": "To determine the number of different combinations of people Tim could involve in the prank, we need to consider the number of choices he has at each day and then sum them up.\n\n- On Monday, Tim convinces **1 person**.\n- On Tuesday, he can get either **Ambie or John** to do it, so **2 choices**.\n- On Wednesday, he can't convince any of the first three people, but he can convince **5 others**, so **5 choices**.\n- On Thursday, none of the first three and the five others will do it, but there are **4 others** who are willing, so **4 choices**.\n- On Friday, Tim does it himself, so **1 choice**.\n\nAdding these together:\n\n$$\n1 + 2 + 5 + 4 + 1 = 13\n$$\n\n#### NUMBER, the final answer is: 13.",
+  "finish_reason": "eos",
+  "tokens": 187,
+  "extracted": 13,
+  "correct": false,
+  "gold": 40,
+  "index": 56,
+  "id": "MATH/train/prealgebra/898",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 4232,
+  "record_id": "hotpotqa_bridge:validation:5a790364554299029c4b5ee6",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "citing his age",
+        "finish_reason": "eos",
+        "tokens": 4,
+        "metrics": {
+          "parsed_prediction": "citing his age",
+          "exact_match": 0.0,
+          "f1": 0.8
+        }
+      },
+      "plan": {
+        "prediction": "citing his age",
+        "finish_reason": "eos",
+        "tokens": 4,
+        "metrics": {
+          "parsed_prediction": "citing his age",
+          "exact_match": 0.0,
+          "f1": 0.8
+        }
+      }
+    }
+  }
+}

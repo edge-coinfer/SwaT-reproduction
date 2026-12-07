@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 2160,
+  "record_id": "hotpotqa_bridge:validation:5ac11037554299294b21907a",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Stalybridge Celtic Football Club",
+        "finish_reason": "eos",
+        "tokens": 6,
+        "metrics": {
+          "parsed_prediction": "stalybridge celtic football club",
+          "exact_match": 1.0,
+          "f1": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Stalybridge Celtic",
+        "finish_reason": "eos",
+        "tokens": 4,
+        "metrics": {
+          "parsed_prediction": "stalybridge celtic",
+          "exact_match": 0.0,
+          "f1": 0.6666666666666666
+        }
+      }
+    }
+  }
+}

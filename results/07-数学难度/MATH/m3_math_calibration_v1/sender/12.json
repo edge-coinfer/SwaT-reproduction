@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nWhat is $\\frac56$ of 30?\n</TASK>\n\n<ANALYSIS>\nTo find $\\frac{5}{6}$ of 30, you can multiply 30 by $\\frac{5}{6}$. A useful consistency check is to verify that the result should be less than 30, since $\\frac{5}{6}$ is less than 1. Additionally, you can check that the result should be divisible by 5, as 30 is divisible by 6 and the fraction simplifies to a multiple of 5.",
+  "finish_reason": "eos",
+  "tokens": 120,
+  "index": 12,
+  "id": "MATH/train/prealgebra/408",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

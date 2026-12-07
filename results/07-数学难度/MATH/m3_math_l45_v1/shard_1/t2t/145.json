@@ -1,0 +1,16 @@
+{
+  "prediction": "#### 12\n\nThe product of the slopes is $-1$. For the first line, the slope is $-2/1 = -2$. For the second line, the slope is $-a/3$. Setting the product of the slopes equal to $-1$:\n\n$$\n(-2) \\cdot \\left(-\\frac{a}{3}\\right) = -1\n$$\n\n$$\n\\frac{2a}{3} = -1\n$$\n\n$$\n2a = -3\n$$\n\n$$\na = -\\frac{3}{2}\n$$\n\n#### -15",
+  "tokens": 128,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nThe graphs of $2y + x + 3 = 0$  and $3y + ax + 2 = 0$ are perpendicular. Solve for $a.$\n</TASK>\n\n<ANALYSIS>\nTo determine the value of $a$ such that the two lines are perpendicular, first find the slopes of each line. For a line in the form $Ax + By + C = 0$, the slope is $-A/B$. \n\nFor the first line $2y + x + 3 = 0$, rewrite it in slope-intercept form $y = mx + b$ to find the slope. Similarly, for the second line $3y + ax + 2 = 0$, find its slope. \n\nTwo lines are perpendicular if the product of their slopes is $-1$. Use this condition to set up an equation and solve for $a$.\n\nUseful consistency check: After finding $a$, substitute it back into both equations and verify that the product of the slopes is indeed $-1$. This ensures that the lines are perpendicular.",
+    "tokens": 224,
+    "finish_reason": "eos"
+  },
+  "extracted": -15,
+  "correct": false,
+  "gold": -6,
+  "index": 145,
+  "id": "MATH/train/algebra/1042",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

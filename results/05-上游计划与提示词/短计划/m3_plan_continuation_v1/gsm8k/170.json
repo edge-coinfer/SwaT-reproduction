@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 170,
+  "record_id": "gsm8k:test:00170",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The marching band is ordering new uniforms. Each uniform comes with a hat that costs $25, a jacket that costs three times as much as the hat, and a pants that costs the average of the hat and jacket. \n\n- The hat costs $25.\n- The jacket costs $25 × 3 = $75.\n- The pants cost the average of the hat and jacket: ($25 + $75) / 2 = $50.\n\nAdding these together: $25 + $75 + $50 = $150.\n\nEach uniform costs $150.",
+        "finish_reason": "eos",
+        "tokens": 126,
+        "metrics": {
+          "parsed_prediction": "150",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The marching band is ordering new uniforms. Each uniform comes with a hat, jacket, and pants. The hat costs $25, the jacket costs three times as much as the hat, and the pants cost the average of the hat and jacket. \n\n- Hat cost: $25\n- Jacket cost: $25 × 3 = $75\n- Pants cost: (25 + 75) / 2 = $50\n\nTotal cost: $25 + $75 + $50 = $150\n\nAnswer: 150",
+        "finish_reason": "eos",
+        "tokens": 120,
+        "metrics": {
+          "parsed_prediction": "150",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

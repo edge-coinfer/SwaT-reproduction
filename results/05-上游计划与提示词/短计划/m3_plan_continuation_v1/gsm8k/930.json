@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 930,
+  "record_id": "gsm8k:test:00930",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The total number of toys Sophie has is 31 + 8 + 9 + 62 = 110. She recently bought a tube of bouncy balls bringing her total number of toys up to 62. Therefore, the number of bouncy balls in the tube is 110 - 62 = 48. \n\nAnswer: 48",
+        "finish_reason": "eos",
+        "tokens": 79,
+        "metrics": {
+          "parsed_prediction": "48",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The total number of toys Sophie has is 62. The bag of building blocks has 31 and the bin of stuffed animals has 8, so 31 + 8 = 39. The tower of stacking rings has 9, so 39 + 9 = 48. The total number of toys is 62, so the number of bouncy balls is 62 - 48 = 14. \n\nAnswer: 14",
+        "finish_reason": "eos",
+        "tokens": 100,
+        "metrics": {
+          "parsed_prediction": "14",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

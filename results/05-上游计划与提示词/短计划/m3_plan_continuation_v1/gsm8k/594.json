@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 594,
+  "record_id": "gsm8k:test:00594",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. The weight of mushrooms is 100 grams, and it has 3 grams of protein.\n2. John eats 200 grams of mushrooms every day.\n3. To find the grams of protein he gets per day, multiply the grams of protein per mushroom by the number of mushrooms he eats each day: 3 grams * 200 grams = 600 grams.\n4. To find the grams of protein he gets per week, multiply the grams of protein per day by the number of days in a week: 600 grams * 7 days = 4200 grams.\n5. The answer is 4200 grams.",
+        "finish_reason": "eos",
+        "tokens": 140,
+        "metrics": {
+          "parsed_prediction": "4200",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. The weight of a cup of mushrooms is 100 grams.\n2. The amount of protein in a cup is 3 grams.\n3. John eats 200 grams of mushrooms every day.\n4. To find the amount of protein he gets per day, multiply the daily mushroom weight by the protein content per gram: 200 grams * 3 grams/gram = 600 grams of protein per day.\n5. To find the amount of protein he gets per week, multiply the daily protein by the number of days in a week: 600 grams/day * 7 days/week = 4200 grams of protein per week.\n\nAnswer: 4200",
+        "finish_reason": "eos",
+        "tokens": 148,
+        "metrics": {
+          "parsed_prediction": "4200",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

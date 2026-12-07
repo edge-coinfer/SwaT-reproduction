@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 932,
+  "record_id": "gsm8k:test:00932",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Maria invited 4 of her friends over for a water balloon fight in the backyard. At the start of the game, Maria gave each of her friends 2 water balloons. She had one water balloon for herself. Then her mom came out and gave each person 3 more balloons. \n\nTotal balloons = (4 friends * 2 balloons) + 1 balloon + (4 friends * 3 balloons) = 8 + 1 + 12 = 21 balloons.\n\nAnswer: 21",
+        "finish_reason": "eos",
+        "tokens": 103,
+        "metrics": {
+          "parsed_prediction": "21",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Maria invited 4 of her friends, so there are 4 + 1 = 5 people in total. Each person received 2 balloons initially, so 5 × 2 = 10 balloons. Then her mom gave each person 3 more balloons, so 5 × 3 = 15 balloons. The total number of balloons is 10 + 15 = 25. \n\nAnswer: 25",
+        "finish_reason": "eos",
+        "tokens": 90,
+        "metrics": {
+          "parsed_prediction": "25",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

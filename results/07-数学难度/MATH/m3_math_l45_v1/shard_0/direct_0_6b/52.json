@@ -1,0 +1,11 @@
+{
+  "prediction": "Let the length of the rectangle be $4x$ and the width be $3x$, since the ratio of length to width is 4:3.\n\nThe perimeter of a rectangle is given by:\n$$\n2 \\times (\\text{length} + \\text{width}) = 56\n$$\n\nSubstitute the expressions for length and width:\n$$\n2 \\times (4x + 3x) = 56\n$$\n$$\n2 \\times 7x = 56\n$$\n$$\n14x = 56\n$$\n$$\nx = 4\n$$\n\nNow, the length is $4x = 4 \\times 4 = 16$ meters.\n\nThe diagonal of a rectangle can be found using the Pythagorean theorem:\n$$\n\\text{Diagonal} = \\sqrt{(\\text{length})^2 + (\\text{width})^2}\n$$\n$$\n\\text{Diagonal} = \\sqrt{16^2 + 3^2} = \\sqrt{256 + 9} = \\sqrt{265}\n$$\n\nThe length of the diagonal is:\n$$\n\\sqrt{265} \\approx 16.28 \\text{ meters}\n$$\n\n#### 16.28",
+  "finish_reason": "eos",
+  "tokens": 277,
+  "extracted": null,
+  "correct": false,
+  "gold": 20,
+  "index": 52,
+  "id": "MATH/train/prealgebra/14",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

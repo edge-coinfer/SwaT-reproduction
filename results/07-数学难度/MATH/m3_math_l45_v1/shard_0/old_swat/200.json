@@ -1,0 +1,12 @@
+{
+  "prediction": "We are given that $2^x$ is the greatest power of 2 that is a factor of 144, and $3^y$ is the greatest power of 3 that is a factor of 144. \n\nWe know that $144 = 2^4 \\cdot 3^2$. Therefore, the greatest power of 2 that is a factor of 144 is $2^4$, and the greatest power of 3 that is a factor of 144 is $3^2$. \n\nNow, we are to evaluate the expression $\\left(\\frac{1}{5}\\right)^{y - x}$.\n\nWe have:\n- $2^x = 2^4 \\Rightarrow x = 4$\n- $3^y = 3^2 \\Rightarrow y = 2$\n\nSubstituting into the expression:\n$$\n\\left(\\frac{1}{5}\\right)^{2 - 4} = \\left(\\frac{1}{5}\\right)^{-2} = \\left(\\frac{5}{1}\\right)^2 = 25\n$$\n\nThe final answer is: 25.",
+  "tokens": 247,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 25,
+  "correct": true,
+  "gold": 25,
+  "index": 200,
+  "id": "MATH/train/prealgebra/650",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

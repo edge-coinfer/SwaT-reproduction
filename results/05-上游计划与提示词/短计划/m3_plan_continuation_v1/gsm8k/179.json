@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 179,
+  "record_id": "gsm8k:test:00179",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Lloyd earns $10 per hour. He tutored 5 hours for the first week and 8 hours for the second week. Total hours tutored = 5 + 8 = 13 hours. Total earnings = 13 hours * $10/hour = $130.",
+        "finish_reason": "eos",
+        "tokens": 63,
+        "metrics": {
+          "parsed_prediction": "130",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Lloyd earns $10 per hour. He tutored 5 hours for the first week and 8 hours for the second week. \n\nFor the first week: $10 * 5 = $50  \nFor the second week: $10 * 8 = $80  \n\nTotal earnings: $50 + $80 = $130  \n\nAnswer: 130",
+        "finish_reason": "eos",
+        "tokens": 83,
+        "metrics": {
+          "parsed_prediction": "130",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

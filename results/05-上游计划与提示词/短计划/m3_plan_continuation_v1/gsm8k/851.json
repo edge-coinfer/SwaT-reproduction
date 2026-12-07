@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 851,
+  "record_id": "gsm8k:test:00851",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "James spends $2640 on shoes each year.  He buys 2 pairs of shoes a month, so he spends $2640 / 12 = $220 per pair.  Therefore, the average amount he pays for each pair of shoes is $220.",
+        "finish_reason": "eos",
+        "tokens": 62,
+        "metrics": {
+          "parsed_prediction": "220",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "James spends $2640 on shoes each year. He buys 2 pairs of shoes a month, so he spends $2640 / 12 = $220 per month. To find the average cost per pair, divide by 2: $220 / 2 = $110. \n\nAnswer: 110",
+        "finish_reason": "eos",
+        "tokens": 75,
+        "metrics": {
+          "parsed_prediction": "110",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

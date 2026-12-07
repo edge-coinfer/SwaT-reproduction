@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 566,
+  "record_id": "gsm8k:test:00566",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Shiloh is 44 years old today. In 7 years, he will be 44 + 7 = 51 years old. His nephew is three times as old as he is today, so 51 / 3 = 17. Therefore, his nephew is 17 years old today.",
+        "finish_reason": "eos",
+        "tokens": 68,
+        "metrics": {
+          "parsed_prediction": "17",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Shiloh is 44 years old today. In 7 years, he will be 44 + 7 = 51 years old. In 3 years, he will be 51 + 3 = 54 years old. Therefore, his nephew is 54 - 3 = 51 years old.",
+        "finish_reason": "eos",
+        "tokens": 71,
+        "metrics": {
+          "parsed_prediction": "51",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

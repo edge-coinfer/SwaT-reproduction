@@ -1,0 +1,11 @@
+{
+  "prediction": "We are given two points $ A = (t-4, -1) $ and $ B = (-2, t+3) $. The midpoint of $ \\overline{AB} $ is:\n\n$$\n\\text{Midpoint} = \\left( \\frac{t-4 + (-2)}{2}, \\frac{-1 + (t+3)}{2} \\right) = \\left( \\frac{t-6}{2}, \\frac{t+2}{2} \\right)\n$$\n\nWe are told that the square of the distance between the midpoint and an endpoint of $ \\overline{AB} $ is equal to $ \\frac{t^2}{2} $. Let's compute the distance squared between the midpoint and point $ A $:\n\n$$\n\\text{Distance}^2 = \\left( \\frac{t-6}{2} - (t-4) \\right)^2 + \\left( \\frac{t+2}{2} - (-1) \\right)^2\n$$\n\nSimplify the expressions:\n\n$$\n\\frac{t-6}{2} - (t-4) = \\frac{t-6 - 2t + 8}{2} = \\frac{-t + 2}{2}\n$$\n\n$$\n\\frac{t+2}{2} - (-1) = \\frac{t+2 + 2}{2} = \\frac{t+4}{2}\n$$\n\nNow compute the square of the distance:\n\n$$\n\\left( \\frac{-t + 2}{2} \\right)^2 + \\left( \\frac{t+4}{2} \\right)^2 = \\frac{t^2 - 4t + 4 + t^2 + 8t + 16}{4} = \\frac{2t^2 + 4t + 20}{4}\n$$\n\nWe are told this is equal to $ \\frac{t^2}{2} $, so:\n\n$$\n\\frac{2t^2 + 4t + 20}{4} = \\frac{t^2}{2}\n$$\n\nMultiply both sides by 4:\n\n$$\n2t^2 + 4t + 20 = 2t^2\n$$\n\nSubtract $ 2t^2 $ from both sides:\n\n$$\n4t + 20 = 0\n$$\n\n$$\nt = -5\n$$\n\n### Final Answer:\n$$\n\\boxed{-5}\n$$",
+  "finish_reason": "eos",
+  "tokens": 536,
+  "extracted": -5,
+  "correct": true,
+  "gold": -5,
+  "index": 183,
+  "id": "MATH/train/algebra/322",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

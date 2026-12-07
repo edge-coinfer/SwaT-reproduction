@@ -1,0 +1,12 @@
+{
+  "prediction": "Dave's average speed for the entire ride is 10 miles per hour for the first 30 miles and 30 miles per hour for the second 10 miles. To find the average speed, we calculate the total distance and divide by the total time. The total distance is 30 + 10 = 40 miles. The total time is 30 + 10 = 40 hours. The average speed is 40 miles / 40 hours = 1 mile per hour. \n\nAnswer: 1",
+  "tokens": 114,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 1,
+  "correct": false,
+  "gold": 12,
+  "index": 177,
+  "id": "MATH/train/algebra/1133",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

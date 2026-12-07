@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nThe table shown is partially filled in with the results of a survey done by the radio station KMAT. How many of the females surveyed listen to this station?\n\n\\begin{tabular}{| l | c | r |}\n\\hline\n& listen & don't listen \\\\\n\\hline\nmales & 62 & \\\\ \\hline\nfemales & & 102 \\\\ \\hline\ntotal & 130 & 150 \\\\\n\\hline\n\\end{tabular}\n</TASK>\n\n<ANALYSIS>\nTo determine how many females listen to the station, we can use the total number of people who listen (130) and subtract the number of males who listen (62). This will give us the number of females who listen. \n\nA useful consistency check is to ensure that the total number of people who listen (130) matches the sum of males and females who listen. Similarly, the total number of people who don't listen (150) should match the sum of males and females who don't listen. This helps verify that the numbers in the table are consistent and correctly calculated.",
+  "finish_reason": "eos",
+  "tokens": 242,
+  "index": 42,
+  "id": "MATH/train/prealgebra/32",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

@@ -1,0 +1,262 @@
+{
+  "dataset": "humaneval",
+  "index": 33,
+  "record_id": "humaneval:test:HumanEval/33",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "empty": {
+      "empty": {
+        "prediction": "    res = []\n    for i in range(len(l)):\n        if i % 3 != 0:\n            res.append(l[i])\n        else:\n            res.append(l[i])\n    return res\n",
+        "answer_ids": [
+          262,
+          592,
+          284,
+          4167,
+          262,
+          369,
+          600,
+          304,
+          2088,
+          6901,
+          2333,
+          9957,
+          286,
+          421,
+          600,
+          1018,
+          220,
+          18,
+          961,
+          220,
+          15,
+          510,
+          310,
+          592,
+          2057,
+          2333,
+          989,
+          2546,
+          286,
+          770,
+          510,
+          310,
+          592,
+          2057,
+          2333,
+          989,
+          2546,
+          262,
+          470,
+          592,
+          198
+        ],
+        "tokens": 41,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "plan": {
+        "prediction": "    res = []\n    for i in range(len(l)):\n        if i % 3 != 0:\n            res.append(l[i])\n        else:\n            res.append(l[i])\n    return res\n",
+        "answer_ids": [
+          262,
+          592,
+          284,
+          4167,
+          262,
+          369,
+          600,
+          304,
+          2088,
+          6901,
+          2333,
+          9957,
+          286,
+          421,
+          600,
+          1018,
+          220,
+          18,
+          961,
+          220,
+          15,
+          510,
+          310,
+          592,
+          2057,
+          2333,
+          989,
+          2546,
+          286,
+          770,
+          510,
+          310,
+          592,
+          2057,
+          2333,
+          989,
+          2546,
+          262,
+          470,
+          592,
+          198
+        ],
+        "tokens": 41,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    "plan": {
+      "empty": {
+        "prediction": "    res = []\n    for i in range(0, len(l)):\n        if i % 3 == 0:\n            res.append(l[i])\n    res.sort()\n    return res\n",
+        "answer_ids": [
+          262,
+          592,
+          284,
+          4167,
+          262,
+          369,
+          600,
+          304,
+          2088,
+          7,
+          15,
+          11,
+          2422,
+          2333,
+          9957,
+          286,
+          421,
+          600,
+          1018,
+          220,
+          18,
+          621,
+          220,
+          15,
+          510,
+          310,
+          592,
+          2057,
+          2333,
+          989,
+          2546,
+          262,
+          592,
+          10614,
+          741,
+          262,
+          470,
+          592,
+          198
+        ],
+        "tokens": 39,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "plan": {
+        "prediction": "    res = []\n    for i in range(len(l)):\n        if i % 3 != 0:\n            res.append(l[i])\n        else:\n            res.append(l[i])\n    return res\n",
+        "answer_ids": [
+          262,
+          592,
+          284,
+          4167,
+          262,
+          369,
+          600,
+          304,
+          2088,
+          6901,
+          2333,
+          9957,
+          286,
+          421,
+          600,
+          1018,
+          220,
+          18,
+          961,
+          220,
+          15,
+          510,
+          310,
+          592,
+          2057,
+          2333,
+          989,
+          2546,
+          286,
+          770,
+          510,
+          310,
+          592,
+          2057,
+          2333,
+          989,
+          2546,
+          262,
+          470,
+          592,
+          198
+        ],
+        "tokens": 41,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    "original": {
+      "empty": {
+        "prediction": "res = []\n    for i in range(0, len(l)):\n        if i % 3 != 0:\n            res.append(l[i])\n        else:\n            res.append(l[i])\n    return res",
+        "finish_reason": "eos",
+        "tokens": 44,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "IndentationError"
+        }
+      },
+      "plan": {
+        "prediction": "def sort_third(l: list):\n    res = []\n    for i in range(0, len(l) - 1):\n        if i % 3 != 0:\n            res.append(l[i])\n        else:\n            res.append(l[i])\n    return res",
+        "finish_reason": "eos",
+        "tokens": 54,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    }
+  }
+}

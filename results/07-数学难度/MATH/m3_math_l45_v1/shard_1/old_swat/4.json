@@ -1,0 +1,12 @@
+{
+  "prediction": "Gage skated 1 hour 15 minutes (90 minutes) each day for 5 days, and 1 hour 30 minutes (90 minutes) each day for 3 days. The total skating time is $90 \\times 5 + 90 \\times 3 = 450$ minutes. To average 85 minutes per day, he needs to skate for $450 / 85 = 5.26$ minutes per day. Since he skated 1 hour 15 minutes (90 minutes) each day for 5 days, he would need to skate 90 minutes for the 6th day to average 85 minutes per day. \n\nAnswer: 15",
+  "tokens": 157,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 15,
+  "correct": false,
+  "gold": 120,
+  "index": 4,
+  "id": "MATH/train/prealgebra/213",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

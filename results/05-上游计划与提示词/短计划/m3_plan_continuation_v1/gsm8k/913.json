@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 913,
+  "record_id": "gsm8k:test:00913",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "We are told that Benny threw 2 pieces of bologna at each red balloon and 3 pieces at each yellow balloon. If he threw 58 pieces of bologna at a bundle of red and yellow balloons, and twenty of the balloons were red, then how many of the balloons in the bundle were yellow?\n\nWe are told that Benny threw 2 pieces of bologna at each red balloon and 3 pieces at each yellow balloon. If he threw 58 pieces of bologna at a bundle of red and yellow balloons, and twenty of the balloons were red, then how many of the balloons in the bundle were yellow?\n\nWe are told that Benny threw 2 pieces of bologna at each red balloon and 3 pieces at each yellow balloon. If he threw 58 pieces of bologna at a bundle of red and yellow balloons, and twenty of the balloons were red, then how many of the balloons in the bundle were yellow?\n\nWe are told that Benny threw 2 pieces of bologna at each red balloon and 3 pieces at each yellow balloon. If he threw 58 pieces of bologna at a bundle of red and yellow balloons, and twenty of the balloons were red, then how many of the balloons in the bundle were yellow?\n\nWe are told that Benny threw 2 pieces of bologna at each red balloon and 3 pieces at each yellow balloon. If he threw 58 pieces of bologna at a bundle of red and yellow balloons, and twenty of the balloons were red, then how many of the balloons in the bundle were yellow?\n\nWe are told that Benny threw 2 pieces of bologna at each red balloon and 3 pieces at each yellow balloon. If he threw 58 pieces of bologna at a bundle of red and yellow balloons, and twenty of the balloons were red, then how many of the balloons in the bundle were yellow?\n\nWe are told that Benny threw 2 pieces of bologna at each red balloon and 3 pieces at each yellow balloon. If he threw 58 pieces of bologna at a bundle of red and yellow balloons, and twenty of the balloons were red, then how many of the balloons in the bundle were yellow?\n\nWe are told that Benny threw 2 pieces of bologna at each red balloon and 3 pieces at each yellow balloon. If he threw 58 pieces of bologna at a bundle of red and yellow balloons, and twenty of the balloons were red, then how many of the balloons in the bundle were yellow?",
+        "finish_reason": "cutoff",
+        "tokens": 512,
+        "metrics": {
+          "parsed_prediction": "58",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Benny threw 2 pieces of bologna at each red balloon and 3 pieces at each yellow balloon.\n2. The total number of pieces of bologna thrown is 58.\n3. The number of red balloons is 20.\n4. The number of yellow balloons is calculated as (58 - 2 * 20) / 3 = 12.\n\nAnswer: 12",
+        "finish_reason": "eos",
+        "tokens": 85,
+        "metrics": {
+          "parsed_prediction": "12",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

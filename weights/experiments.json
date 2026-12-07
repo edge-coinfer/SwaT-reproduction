@@ -1,0 +1,179 @@
+{
+  "original": {
+    "title": "原始 SwaT，两阶段完整 KV",
+    "models": {
+      "M1": "weights/original/M1/renderer.pt",
+      "M2": "weights/original/M2/renderer.pt",
+      "M3": "weights/original/M3/renderer.pt",
+      "M1-stage1": "weights/original-stage1/M1/renderer.pt",
+      "M2-stage1": "weights/original-stage1/M2/renderer.pt",
+      "M3-stage1": "weights/original-stage1/M3/renderer.pt"
+    },
+    "note": "M1、M2、M3 各含第一阶段 5,000 步初始化和正式评估使用的第二阶段 24,000 步转换器。"
+  },
+  "am": {
+    "title": "AM 中档、极低档及参考 query 上限",
+    "models": {
+      "M1": "weights/original/M1/renderer.pt",
+      "M2": "weights/original/M2/renderer.pt",
+      "M3": "weights/original/M3/renderer.pt",
+      "M1-query": "weights/am-query-transfer/M1/query_transfer.pt",
+      "M2-query": "weights/am-query-transfer/M2/query_transfer.pt",
+      "M3-query": "weights/am-query-transfer/M3/query_transfer.pt"
+    },
+    "note": "三组 renderer 配各自 2,000 步 query transfer。中档比例 1/4，极低档 1/32；历史参考 query 上限为 512，中档另有 10,000 的复测。M2 使用预计算的头预算。"
+  },
+  "code": {
+    "title": "SwaT-Code 纯代码续训",
+    "models": {
+      "M1": "weights/swat-code/M1/renderer.pt",
+      "M2": "weights/swat-code/M2/renderer.pt",
+      "M3": "weights/swat-code/M3/renderer.pt"
+    },
+    "note": "从原第二阶段续训 4,000 步。正式全任务集与早期 HumanEval 小组测评分别保存。"
+  },
+  "balanced": {
+    "title": "SwaT-MathQA-Code 混合训练",
+    "models": {
+      "M1": "weights/mathqa-code/M1/renderer.pt",
+      "M2": "weights/mathqa-code/M2/renderer.pt",
+      "M3": "weights/mathqa-code/M3/renderer.pt"
+    },
+    "note": "从原第一阶段初始化，按数学、QA、代码 1:1:1 重训第二阶段 24,000 步。"
+  },
+  "plan": {
+    "title": "短计划及对应续训",
+    "models": {
+      "original": "weights/mathqa-code/M3/renderer.pt",
+      "empty": "weights/plan/empty/renderer.pt",
+      "plan": "weights/plan/plan/renderer.pt"
+    },
+    "note": "原 24,000 步和独立验证选中的空计划、本题计划两支 1,350 步权重。记录含空计划、本题计划、等长中性文本及原生参照。"
+  },
+  "aligned": {
+    "title": "提示对齐与两支补训",
+    "models": {
+      "original": "weights/mathqa-code/M3/renderer.pt",
+      "old_plan": "weights/plan/plan/renderer.pt",
+      "prefill": "weights/aligned/prefill/renderer.pt",
+      "decode": "weights/aligned/decode/renderer.pt"
+    },
+    "note": "统一提示词，比较 prefill 与完整 decode。两支补训验证均选中 1,350 步。"
+  },
+  "mixed": {
+    "title": "双向局部替换、分层和 K/V 干预",
+    "models": {
+      "aligned": "weights/aligned/prefill/renderer.pt",
+      "short": "weights/plan/plan/renderer.pt"
+    },
+    "note": "保留每种替换的生成代码、执行状态和第 79 题额外探针。默认重放对齐提示下的一题所有局部替换。"
+  },
+  "constraint": {
+    "title": "八对规则反事实实验",
+    "models": {
+      "aligned": "weights/aligned/prefill/renderer.pt"
+    },
+    "note": "含八对改写、固定及自由分析、正反方向供体和对照。"
+  },
+  "aime": {
+    "title": "AIME 混合训练与基座对照",
+    "models": {
+      "original": "weights/mathqa-code/M3/renderer.pt",
+      "competition": "weights/aime/competition/renderer.pt"
+    },
+    "note": "同时保存加竞赛题前后转换器和 T2T、4B/0.6B 直接回答结果。"
+  },
+  "math": {
+    "title": "MATH L1–L5 难度校准",
+    "models": {
+      "original": "weights/mathqa-code/M3/renderer.pt"
+    },
+    "note": "使用混合训练的原 24,000 步转换器。L1–L3 共 150 题，L4–L5 共 400 题。"
+  },
+  "v1": {
+    "title": "原生行为蒸馏",
+    "models": {
+      "selected": "weights/human-eval/v1/renderer.pt"
+    },
+    "note": "同前缀 M3/P4 通过 54/164。"
+  },
+  "v2": {
+    "title": "代码示例与注意力对齐",
+    "models": {
+      "selected": "weights/human-eval/v2/renderer.pt"
+    },
+    "note": "同前缀 M3/P4 通过 64/164。"
+  },
+  "v3": {
+    "title": "逐层状态估计",
+    "models": {
+      "selected": "weights/human-eval/v3/renderer.pt"
+    },
+    "note": "同前缀 M3/P4 通过 55/164。",
+    "components": [
+      "weights/human-eval/v3/state_maps.pt"
+    ]
+  },
+  "v4": {
+    "title": "逐层状态补训",
+    "models": {
+      "selected": "weights/human-eval/v4/renderer.pt"
+    },
+    "note": "同前缀 M3/P4 通过 50/164。验证选中拟合后、梯度更新前的状态。",
+    "components": [
+      "weights/human-eval/v4/selected_maps.pt",
+      "weights/human-eval/v4/last-step.pt"
+    ]
+  },
+  "v5": {
+    "title": "执行反馈",
+    "models": {
+      "selected": "weights/human-eval/v5/renderer.pt"
+    },
+    "note": "同前缀 M3/P4 通过 62/164。"
+  },
+  "v6": {
+    "title": "成对约束",
+    "models": {
+      "selected": "weights/human-eval/v6/renderer.pt"
+    },
+    "note": "同前缀 M3/P4 通过 62/164。选回执行反馈父版本，独立重新生成 164 题。",
+    "components": [
+      "weights/human-eval/v6/last-step.pt"
+    ]
+  },
+  "v7": {
+    "title": "单处代码错误",
+    "models": {
+      "selected": "weights/human-eval/v7/renderer.pt"
+    },
+    "note": "同前缀 M3/P4 通过 64/164。选回与 V2 参数逐项相同的权重，64 题沿用该父版本完整记录。",
+    "components": [
+      "weights/human-eval/v7/last-step.pt"
+    ]
+  },
+  "v8": {
+    "title": "前缀幅值校准",
+    "models": {
+      "selected": "weights/human-eval/v8/renderer.pt"
+    },
+    "note": "同前缀 M3/P4 通过 63/164。",
+    "components": [
+      "weights/human-eval/v8/scale_fit.pt"
+    ]
+  },
+  "v9": {
+    "title": "4B教师程序蒸馏",
+    "models": {
+      "selected": "weights/human-eval/v9/renderer.pt"
+    },
+    "note": "同前缀 M3/P4 通过 70/164。"
+  },
+  "v10": {
+    "title": "双语料逐层残差，仅完成数据准备",
+    "models": {
+      "parent": "weights/human-eval/v2/renderer.pt"
+    },
+    "note": "V9 已达标后停止。此处权重是初始化父模型，结果是数据及教师核验；尚无 V10 补训权重或 HumanEval 分数。"
+  }
+}

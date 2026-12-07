@@ -1,0 +1,12 @@
+{
+  "prediction": "The sum of the digits of a three-digit number is equal to 5.  \nWe need to find how many such three-digit numbers exist.  \nLet the number be $ \\overline{ABD $, where $ A, B, D $ are digits.  \nThe sum of the digits is $ A + B + D = 5 $.  \nWe need to find all possible combinations of digits $ A, B, D $ such that their sum is 5.  \nAfter checking all possible combinations, we find that there are 12 such three-digit numbers.  \nThus, the answer is 12.",
+  "tokens": 126,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 12,
+  "correct": false,
+  "gold": 15,
+  "index": 174,
+  "id": "MATH/train/prealgebra/1171",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

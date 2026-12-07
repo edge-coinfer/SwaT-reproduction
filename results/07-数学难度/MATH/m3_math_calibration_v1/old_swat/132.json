@@ -1,0 +1,12 @@
+{
+  "prediction": "3×9 + 4×10 + 11×3 + 3×8 = 27 + 40 + 33 + 24 = 124",
+  "tokens": 41,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 124,
+  "index": 132,
+  "id": "MATH/train/prealgebra/44",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

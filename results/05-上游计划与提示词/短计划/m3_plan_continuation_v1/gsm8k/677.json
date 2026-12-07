@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 677,
+  "record_id": "gsm8k:test:00677",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "20 + 44 = 64\n64 + 3 = 67\n67 + 3 = 70\n70 + 3 = 73\n73 + 3 = 76\n76 + 3 = 79\n79 + 3 = 82\n82 + 3 = 85\n85 + 3 = 88\n88 + 3 = 91\n91 + 3 = 94\n94 + 3 = 97\n97 + 3 = 100\n\nAnswer: 100",
+        "finish_reason": "eos",
+        "tokens": 138,
+        "metrics": {
+          "parsed_prediction": "100",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The sisters have 20 and 44 signatures in their books. They need to reach 100 signatures between them. The difference is 100 - 20 - 44 = 36. So, they need to collect 36 signatures. \n\nAnswer: 36",
+        "finish_reason": "eos",
+        "tokens": 64,
+        "metrics": {
+          "parsed_prediction": "36",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

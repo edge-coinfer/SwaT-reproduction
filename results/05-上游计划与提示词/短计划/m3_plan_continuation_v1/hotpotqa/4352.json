@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 4352,
+  "record_id": "hotpotqa_bridge:validation:5adc93a4554299438c868e01",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Samuel Francis DuPont",
+        "finish_reason": "eos",
+        "tokens": 5,
+        "metrics": {
+          "parsed_prediction": "samuel francis dupont",
+          "exact_match": 0.0,
+          "f1": 0.5714285714285715
+        }
+      },
+      "plan": {
+        "prediction": "Samuel Francis Du Pont",
+        "finish_reason": "eos",
+        "tokens": 5,
+        "metrics": {
+          "parsed_prediction": "samuel francis du pont",
+          "exact_match": 1.0,
+          "f1": 1.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "prediction": "We are given the equation $x \\cdot (x + y) = x^2 + 8$. Let's solve for $xy$.\n\n1. Expand the left-hand side:\n   $$\n   x(x + y) = x^2 + xy\n   $$\n\n2. Set this equal to the right-hand side:\n   $$\n   x^2 + xy = x^2 + 8\n   $$\n\n3. Subtract $x^2$ from both sides:\n   $$\n   xy = 8\n   $$\n\nThus, the value of $xy$ is $8$.",
+  "tokens": 124,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 8,
+  "correct": true,
+  "gold": 8,
+  "index": 61,
+  "id": "MATH/train/algebra/1365",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

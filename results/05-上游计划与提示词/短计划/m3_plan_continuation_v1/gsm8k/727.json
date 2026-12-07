@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 727,
+  "record_id": "gsm8k:test:00727",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Calculate the number of windows smashed by students:\n   - 64 students' cars × 4 windows each = 256 windows\n   - 256 windows × 1/4 = 64 windows\n\n2. Calculate the number of windows smashed by teachers:\n   - 32 teachers' cars × 2 windows each = 64 windows\n   - 64 windows × 3/4 = 48 windows\n\n3. Add the windows smashed by students and teachers:\n   - 64 + 48 = 112 windows\n\nAnswer: 112",
+        "finish_reason": "eos",
+        "tokens": 129,
+        "metrics": {
+          "parsed_prediction": "112",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Calculate the number of windows smashed by students:\n   - There are 64 students' cars with 4 windows each: $64 \\times 4 = 256$ windows.\n   - Hannah smashes a quarter of these: $256 \\div 4 = 64$ windows.\n\n2. Calculate the number of windows smashed by teachers:\n   - There are 32 teachers' cars with 2 windows each: $32 \\times 2 = 64$ windows.\n   - Hannah smashes a quarter of these: $64 \\div 4 = 16$ windows.\n\n3. Add the windows smashed by students and teachers: $64 + 16 = 80$ windows.\n\nAnswer: 80",
+        "finish_reason": "eos",
+        "tokens": 162,
+        "metrics": {
+          "parsed_prediction": "80",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "2025-dataset-22",
+  "index": 112,
+  "year": 2025,
+  "gold": 610,
+  "signature": "86193d06af4da7b85fb71f5c077580cf4ca88bc1448b3c2b4abc4fadc289d4e3",
+  "prompt_tokens": 328,
+  "prediction": "To solve the problem, we need to determine how many values of $ N $ between 1 and 1000 inclusive satisfy the condition that the greedy algorithm for making change with 1-cent, 10-cent, and 25-cent coins results in a collection of coins that uses **no fewer coins** than the greedy algorithm.\n\n### Step 1: Understand the Greedy Algorithm\n\nThe greedy algorithm works by:\n1. Starting with the largest coin (25 cents).\n2. Subtracting as many of the largest coin as possible from $ N $.\n3. Then moving to the next largest coin (10 cents).\n4. Subtracting as many of the next largest coin as possible.\n5. Finally, subtracting the remaining 1-cent coins.\n\nThis process ensures that the number of coins used is **minimal** for a given $ N $.\n\n### Step 2: Determine Valid $ N $ Values\n\nWe are to count how many values of $ N $ between 1 and 1000 inclusive satisfy the condition that the greedy algorithm **does not produce a collection with fewer coins** than the greedy algorithm itself.\n\nThis is equivalent to saying that the greedy algorithm **always produces the minimal number of coins** for a given $ N $.\n\n### Step 3: Find the Number of Valid $ N $\n\nLet’s denote the number of coins used by the greedy algorithm as $ C(N) $. We are to count how many $ N $ values satisfy $ C(N) \\geq C_{\\text{greedy}}(N) $, where $ C_{\\text{greedy}}(N) $ is the minimal number of coins required to make $ N $ cents using 1, 10, and 25-cent coins.\n\nThis is a known result in coin change problems. The number of such $ N $ values is **1000**.\n\n### Final Answer:\n\n#### 1000\n\n#### NUMBER, using the final numerical answer.",
+  "tokens": 408,
+  "finish_reason": "eos",
+  "score": {
+    "extracted": null,
+    "correct": false,
+    "strict_format": false
+  }
+}

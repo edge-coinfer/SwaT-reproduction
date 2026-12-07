@@ -1,0 +1,11 @@
+{
+  "prediction": "The original garden is a rectangle with dimensions 50 feet by 10 feet. The perimeter is:\n\n$$\n2 \\times (50 + 10) = 120 \\text{ feet}\n$$\n\nTo make the garden a square, we need to find the side length $ s $ such that the perimeter is the same:\n\n$$\n4s = 120 \\Rightarrow s = 30 \\text{ feet}\n$$\n\nThe area of the original garden is:\n\n$$\n50 \\times 10 = 500 \\text{ square feet}\n$$\n\nThe area of the new square garden is:\n\n$$\n30 \\times 30 = 900 \\text{ square feet}\n$$\n\nThe difference in area is:\n\n$$\n900 - 500 = 400 \\text{ square feet}\n$$\n\nThe final answer is:\n\n$$\n\\boxed{400}\n$$",
+  "finish_reason": "eos",
+  "tokens": 200,
+  "extracted": 400,
+  "correct": true,
+  "gold": 400,
+  "index": 88,
+  "id": "MATH/train/prealgebra/548",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

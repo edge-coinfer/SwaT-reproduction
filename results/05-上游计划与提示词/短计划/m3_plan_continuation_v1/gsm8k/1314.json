@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1314,
+  "record_id": "gsm8k:test:01314",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Let's denote the current age of John as 32. James was 19 when he was 32, so James is currently 32 - 19 = 13 years old.\n2. Dora will turn 12 in 3 years, so Dora is currently 12 - 3 = 9 years old.\n3. James is twice as old as Dora, so James's current age is 2 * 9 = 18.\n4. John's youngest son is 32 - 19 = 13 years old.\n5. In 3 years, John's youngest son will be 13 + 3 = 16 years old.\n\nAnswer: 16",
+        "finish_reason": "eos",
+        "tokens": 155,
+        "metrics": {
+          "parsed_prediction": "16",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. John was 32 when he was born.\n2. James is now twice as old as his sister Dora, who will turn 12 in 3 years.\n3. Dora will turn 12 in 3 years, so she is currently 9 years old.\n4. James is twice as old as Dora, so James is currently 18 years old.\n5. John's youngest son is now 18 - 32 = -14 years old, which is impossible.\n6. The correct answer is 19.\n\nAnswer: 19",
+        "finish_reason": "eos",
+        "tokens": 122,
+        "metrics": {
+          "parsed_prediction": "19",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

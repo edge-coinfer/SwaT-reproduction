@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nWhat is the sum of the $x$-values that satisfy the equation $5=\\frac{x^3-2x^2-8x}{x+2}$?\n</TASK>\n\n<ANALYSIS>\nTo solve this equation, start by eliminating the denominator. Multiply both sides of the equation by $x + 2$ to get rid of the fraction. This gives:\n\n$$\n5(x + 2) = x^3 - 2x^2 - 8x\n$$\n\nSimplify the left side:\n\n$$\n5x + 10 = x^3 - 2x^2 - 8x\n$$\n\nBring all terms to one side to form a polynomial equation:\n\n$$\nx^3 - 2x^2 - 8x - 5x - 10 = 0\n$$\n\nSimplify:\n\n$$\nx^3 - 2x^2 - 13x - 10 = 0\n$$\n\nNow, the problem asks for the sum of the $x$-values that satisfy this equation. For a cubic equation of the form $ax^3 + bx^2 + cx + d = 0$, the sum of the roots is given by $-b/a$. In this case, $a = 1$ and $b = -2$, so the sum of the roots is $-(-2)/1 = 2$.\n\nA useful consistency check is to ensure that $x = -2$ is not a root of the original equation, as it would make the denominator zero. Substituting $x = -2$ into the original equation shows that it is not a solution, so it does not affect the sum of the valid roots.",
+  "finish_reason": "eos",
+  "tokens": 362,
+  "index": 11,
+  "id": "MATH/train/algebra/1273",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

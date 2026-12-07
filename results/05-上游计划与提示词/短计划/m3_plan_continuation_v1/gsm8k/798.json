@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 798,
+  "record_id": "gsm8k:test:00798",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Billy's starting salary is $10 per hour. After 2 months, he was given a raise of $0.50 per hour, so his salary is $10.50 per hour. On his first anniversary, he was given a raise of $1.00 per hour, so his salary is $11.50 per hour. Sally's starting salary is $0.50 more than Billy's, so her salary is $11.50 + $0.50 = $12.00 per hour. If both work 20 hours, Billy earns $11.50 * 20 = $230 and Sally earns $12.00 * 20 = $240. The difference is $240 - $230 = $10. \n\nAnswer: 10",
+        "finish_reason": "eos",
+        "tokens": 183,
+        "metrics": {
+          "parsed_prediction": "10",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Billy's starting salary is $10 per hour. After a raise of $0.50 per hour, his salary becomes $10.50 per hour. On his first anniversary, he receives a raise of $1.00 per hour, making his salary $11.50 per hour. Sally's starting salary is $0.50 more than Billy's, so her salary is $11.50 + $0.50 = $12.00 per hour.\n\nBilly and Sally both work 20 hours. Billy earns $11.50 * 20 = $230. Sally earns $12.00 * 20 = $240. The difference is $240 - $230 = $10.\n\nAnswer: 10",
+        "finish_reason": "eos",
+        "tokens": 174,
+        "metrics": {
+          "parsed_prediction": "10",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

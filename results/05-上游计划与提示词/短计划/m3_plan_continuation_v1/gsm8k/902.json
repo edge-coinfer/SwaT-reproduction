@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 902,
+  "record_id": "gsm8k:test:00902",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1.50 * 5 + 0.5 * 1 = 8.00",
+        "finish_reason": "eos",
+        "tokens": 21,
+        "metrics": {
+          "parsed_prediction": "8.00",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Calculate the cost of notebooks: $1.50 each, and William bought 5 notebooks. So, 5 * $1.50 = $7.50.\n2. Calculate the cost of the ballpen: $0.5 each, and William bought 1 ballpen. So, 1 * $0.50 = $0.50.\n3. Add the costs of notebooks and ballpen: $7.50 + $0.50 = $8.00.\n\nAnswer: 8",
+        "finish_reason": "eos",
+        "tokens": 113,
+        "metrics": {
+          "parsed_prediction": "8",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

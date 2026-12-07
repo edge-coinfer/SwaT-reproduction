@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 172,
+  "record_id": "gsm8k:test:00172",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Sally Two is 8 years old. Granny Red is two times as old as Sally Four, so Granny Red is 8 * 2 = 16 years old. Sally Four is the same age as Sally Thirty-two, so Sally Four is 8 years old. Granny Red is two times as old as Sally Four, so Granny Red is 16 years old. The total age of the four birds is 8 + 16 + 8 + 16 = 56.",
+        "finish_reason": "eos",
+        "tokens": 103,
+        "metrics": {
+          "parsed_prediction": "56",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Start with the given information:\n   - Sally Four is 8 years old.\n   - Sally Thirty-two is 8 years old.\n   - Sally Thirty-two is the same age as Sally Four.\n   - Granny Red is two times as old as Sally Four.\n   - Granny Red is three years older than Sally Two.\n\n2. Calculate Granny Red's age:\n   - Granny Red is two times as old as Sally Four: 2 * 8 = 16.\n\n3. Calculate Sally Two's age:\n   - Sally Two is three years older than Sally Four: 8 + 3 = 11.\n\n4. Calculate the total age of the four birds:\n   - Sally Four: 8\n   - Sally Two: 11\n   - Granny Red: 16\n   - Sally Thirty-two: 8\n   - Total age: 8 + 11 + 16 + 8 = 43\n\nAnswer: 43",
+        "finish_reason": "eos",
+        "tokens": 202,
+        "metrics": {
+          "parsed_prediction": "43",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

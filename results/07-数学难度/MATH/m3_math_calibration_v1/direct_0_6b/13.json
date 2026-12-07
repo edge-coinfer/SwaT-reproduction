@@ -1,0 +1,11 @@
+{
+  "prediction": "To find the average number of words per hour, divide the total number of words by the total number of hours:\n\n$$\n\\frac{40,\\!000 \\text{ words}}{80 \\text{ hours}} = 500 \\text{ words per hour}\n$$\n\n#### 500",
+  "finish_reason": "eos",
+  "tokens": 67,
+  "extracted": 500,
+  "correct": true,
+  "gold": 500,
+  "index": 13,
+  "id": "MATH/train/algebra/1094",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

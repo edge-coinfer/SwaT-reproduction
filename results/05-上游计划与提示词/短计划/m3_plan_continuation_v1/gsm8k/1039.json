@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1039,
+  "record_id": "gsm8k:test:01039",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The bed measures 6 feet long by 8 feet wide. The comforter needs two pieces of fabric that are 2 feet longer and 2 feet wider than the bed. So, each piece is 6 + 2 = 8 feet long and 8 + 2 = 10 feet wide. The area of each piece is 8 * 10 = 80 square feet. Since there are two pieces, the total area is 80 * 2 = 160 square feet. Therefore, Jim needs to buy 160 square feet of fabric.",
+        "finish_reason": "eos",
+        "tokens": 122,
+        "metrics": {
+          "parsed_prediction": "160",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The bed measures 6 feet long by 8 feet wide. The comforter needs two pieces of fabric that are 2 feet longer and 2 feet wider than the bed. \n\n- The length of each fabric piece is 6 + 2 = 8 feet.\n- The width of each fabric piece is 8 + 2 = 10 feet.\n\nThe area of one fabric piece is 8 feet × 10 feet = 80 square feet.\n\nSince there are two pieces of fabric, the total area needed is 80 square feet × 2 = 160 square feet.\n\nAnswer: 160",
+        "finish_reason": "eos",
+        "tokens": 131,
+        "metrics": {
+          "parsed_prediction": "160",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 314,
+  "record_id": "gsm8k:test:00314",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. The football team has 105 members.\n2. There are twice as many players on the offense as there is on the defense. Let the number of defense players be $ x $. Then, the number of offense players is $ 2x $.\n3. There is half the number of players on the defense as there is on the special teams. Let the number of defense players be $ x $. Then, the number of special teams players is $ \\frac{x}{2} $.\n4. The total number of players is $ x + 2x + \\frac{x}{2} = 105 $.\n5. Solving the equation: $ x + 2x + \\frac{x}{2} = 105 $.\n6. Combine like terms: $ \\frac{3x}{2} = 105 $.\n7. Multiply both sides by 2: $ 3x = 210 $.\n8. Divide both sides by 3: $ x = 70 $.\n\nThe number of players on the defense is 70.",
+        "finish_reason": "eos",
+        "tokens": 228,
+        "metrics": {
+          "parsed_prediction": "70",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The football team has 105 members. There are twice as many players on the offense as there is on the defense. There is half the number of players on the defense as there is on the special teams. \n\nLet the number of players on the defense be $ x $. Then, the number of players on the offense is $ 2x $, and the number of players on the special teams is $ x / 2 $.\n\nAdding these together: $ x + 2x + x/2 = 105 $.\n\nSolving for $ x $: $ 3.5x = 105 $, so $ x = 30 $.\n\nThe number of players on the defense is 30. \n\nAnswer: 30",
+        "finish_reason": "eos",
+        "tokens": 158,
+        "metrics": {
+          "parsed_prediction": "30",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

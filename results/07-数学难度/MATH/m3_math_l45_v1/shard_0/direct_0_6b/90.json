@@ -1,0 +1,11 @@
+{
+  "prediction": "To find out how many recipes of cookies they should make for the smaller party, we first calculate the total number of cookies needed for the original party and then adjust for the 25% attendance decrease.\n\n- The original number of students is 108.\n- Each student eats 2 cookies, so the total number of cookies for the original party is:\n  $$\n  108 \\times 2 = 216 \\text{ cookies}\n  $$\n\n- The concert attendance is 25% less, so the number of cookies needed for the smaller party is:\n  $$\n  216 \\times (1 - 0.25) = 216 \\times 0.75 = 162 \\text{ cookies}\n  $$\n\n- Each recipe makes 15 cookies, so the number of recipes needed is:\n  $$\n  \\frac{162}{15} = 10.8\n  $$\n\nSince they can't make a fraction of a recipe, they need to round up to the next whole number. Therefore, they should make **11 recipes**.\n\n#### 11",
+  "finish_reason": "eos",
+  "tokens": 243,
+  "extracted": 11,
+  "correct": true,
+  "gold": 11,
+  "index": 90,
+  "id": "MATH/train/prealgebra/516",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

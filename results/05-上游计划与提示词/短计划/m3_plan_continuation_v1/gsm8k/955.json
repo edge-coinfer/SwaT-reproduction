@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 955,
+  "record_id": "gsm8k:test:00955",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The hospital has a capacity of 1000 beds with 1/5 occupied. After 2 weeks, 50 patients are admitted each day. \n\n1. Calculate the number of beds occupied: \n   $$\n   \\frac{1}{5} \\times 1000 = 200 \\text{ beds}\n   $$\n\n2. Calculate the number of beds unoccupied after 2 weeks: \n   $$\n   1000 - 200 = 800 \\text{ beds}\n   $$\n\n3. Calculate the number of unoccupied beds after 2 weeks: \n   $$\n   800 \\times 50 = 40000 \\text{ unoccupied beds}\n   $$\n\n4. Subtract the number of beds occupied from the total beds: \n   $$\n   40000 - 200 = 39800 \\text{ unoccupied beds}\n   $$\n\n5. Subtract the number of beds occupied from the total beds: \n   $$\n   39800 - 200 = 39600 \\text{ unoccupied beds}\n   $$\n\nAfter 2 weeks, the hospital has 39600 unoccupied beds.",
+        "finish_reason": "eos",
+        "tokens": 272,
+        "metrics": {
+          "parsed_prediction": "39600",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The hospital has a capacity of 1000 beds with 1/5 occupied. After 2 weeks, 50 patients are admitted each day. \n\n1. Calculate the number of days in 2 weeks: 2 weeks × 7 days/week = 14 days.\n2. Calculate the number of beds occupied: 1000 beds × (1/5) = 200 beds.\n3. Calculate the total number of beds occupied after 14 days: 200 beds × 14 days = 2800 beds.\n4. Subtract the number of unoccupied beds from the total capacity: 1000 beds - 2800 beds = 200 beds.\n\nAnswer: 200",
+        "finish_reason": "eos",
+        "tokens": 162,
+        "metrics": {
+          "parsed_prediction": "200",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

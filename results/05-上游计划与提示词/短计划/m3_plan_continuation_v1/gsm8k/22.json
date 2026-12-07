@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 22,
+  "record_id": "gsm8k:test:00022",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Billy sold 8 customers on Tuesday. His first 3 customers bought 1 DVD each, so he sold 3 DVDs. His next 2 customers bought 2 DVDs each, so he sold 4 DVDs. His last 3 customers didn't buy any DVDs. Total DVDs sold: 3 + 4 = 7. \n\nAnswer: 7",
+        "finish_reason": "eos",
+        "tokens": 73,
+        "metrics": {
+          "parsed_prediction": "7",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Billy sold a total of 8 customers on Tuesday. His first 3 customers bought 1 DVD each, so he sold 3 DVDs. His next 2 customers bought 2 DVDs each, so he sold 4 DVDs. His last 3 customers didn't buy any DVDs. Adding these together: 3 + 4 + 0 = 7 DVDs. \n\nAnswer: 7",
+        "finish_reason": "eos",
+        "tokens": 80,
+        "metrics": {
+          "parsed_prediction": "7",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

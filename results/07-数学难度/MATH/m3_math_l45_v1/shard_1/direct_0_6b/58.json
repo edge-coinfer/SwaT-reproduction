@@ -1,0 +1,11 @@
+{
+  "prediction": "Each woman shook hands once with each of the other players except her partner. Since there are 3 teams of 2 women, there are 3 * 2 = 6 women in total. Each woman shakes hands with 4 other players (6 - 1 = 5, but excluding her partner, so 5 - 1 = 4). Therefore, each woman shakes hands with 4 people.\n\nThere are 6 women, so the total number of handshakes is 6 * 4 = 24.\n\n#### 24",
+  "finish_reason": "eos",
+  "tokens": 113,
+  "extracted": 24,
+  "correct": false,
+  "gold": 12,
+  "index": 58,
+  "id": "MATH/train/prealgebra/817",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

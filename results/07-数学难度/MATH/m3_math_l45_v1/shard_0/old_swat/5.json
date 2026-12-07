@@ -1,0 +1,12 @@
+{
+  "prediction": "The slope of the line containing the midpoint of the segment with endpoints at (0, 0) and (2, 3) is 3/2. The slope of the line containing the midpoint of the segment with endpoints at (5, 0) and (6, 3) is 3/1. The slope of the line containing both midpoints is 3/2. Therefore, the answer is 3/2.",
+  "tokens": 91,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 0,
+  "index": 5,
+  "id": "MATH/train/algebra/709",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

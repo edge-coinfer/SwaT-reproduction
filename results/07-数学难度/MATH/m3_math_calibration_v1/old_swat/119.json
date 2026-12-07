@@ -1,0 +1,12 @@
+{
+  "prediction": "Compute $\\frac{x^8+12x^4+36}{x^4+6}$ when $x=5$:\n\n$$\n\\frac{5^8+12\\cdot5^4+36}{5^4+6} = \\frac{390625 + 12\\cdot625 + 36}{625 + 6} = \\frac{390625 + 7500 + 36}{631} = \\frac{398161}{631} = 631\n$$\n\nFinal answer: 631",
+  "tokens": 141,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 631,
+  "correct": true,
+  "gold": 631,
+  "index": 119,
+  "id": "MATH/train/algebra/81",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

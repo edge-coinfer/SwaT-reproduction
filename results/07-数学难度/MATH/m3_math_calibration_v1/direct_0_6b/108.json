@@ -1,0 +1,11 @@
+{
+  "prediction": "$88 \\div 4 \\div 2 = 22 \\div 2 = 11$.\n\n#### 11",
+  "finish_reason": "eos",
+  "tokens": 29,
+  "extracted": 11,
+  "correct": true,
+  "gold": 11,
+  "index": 108,
+  "id": "MATH/train/prealgebra/945",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

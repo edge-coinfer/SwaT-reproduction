@@ -1,0 +1,11 @@
+{
+  "prediction": "After her sixth attempt, Sarah's median time was 92 seconds. Since the median is the middle value when the data is sorted, we need to sort the previous five times (86, 94, 97, 88, 96) and then determine the sixth time that brings the median to 92.\n\nSorted times: 86, 88, 94, 96, 97  \nMedian is the average of the third and fourth values:  \n(88 + 94) / 2 = 91  \nTo bring the median to 92, Sarah must have a time that makes the average of the third and fourth values equal to 92. The missing time is 92 - 91 = 1 second.  \n\nThus, Sarah's time for her sixth attempt is 92 seconds.  \n\n#### 92",
+  "finish_reason": "eos",
+  "tokens": 189,
+  "extracted": 92,
+  "correct": false,
+  "gold": 90,
+  "index": 156,
+  "id": "MATH/train/prealgebra/772",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1307,
+  "record_id": "gsm8k:test:01307",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Each table has 4 legs and each leg needs 2 screws. So, each table requires 4 * 2 = 8 screws. James has 40 screws. 40 - 8 = 32. 32 is the number of screws he will have left over.",
+        "finish_reason": "eos",
+        "tokens": 61,
+        "metrics": {
+          "parsed_prediction": "32",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Each table has 4 legs and 2 screws per leg, so each table requires 4 × 2 = 8 screws. James has 40 screws, so 40 - 8 × 4 = 8. \n\nAnswer: 8",
+        "finish_reason": "eos",
+        "tokens": 53,
+        "metrics": {
+          "parsed_prediction": "8",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "2022-II-7",
+  "index": 27,
+  "year": 2022,
+  "gold": 192,
+  "signature": "86193d06af4da7b85fb71f5c077580cf4ca88bc1448b3c2b4abc4fadc289d4e3",
+  "prompt_tokens": 113,
+  "prediction": "The area of the triangular region bounded by the three common tangent lines of two externally tangent circles is $ \\frac{1}{2} \\times \\text{base} \\times \\text{height} $.\n\n1. The two circles have radii $6$ and $24$, and they are externally tangent. The distance between their centers is $6 + 24 = 30$.\n\n2. The triangle formed by the two tangent lines and the line connecting the centers is an equilateral triangle with side length $30$.\n\n3. The area of an equilateral triangle with side length $a$ is $ \\frac{\\sqrt{3}}{4} a^2 $.\n\nSo, the area is:\n$$\n\\frac{\\sqrt{3}}{4} \\times 30^2 = \\frac{\\sqrt{3}}{4} \\times 900 = 225\\sqrt{3}\n$$\n\n#### $225\\sqrt{3}$",
+  "tokens": 208,
+  "finish_reason": "eos",
+  "score": {
+    "extracted": null,
+    "correct": false,
+    "strict_format": false
+  }
+}

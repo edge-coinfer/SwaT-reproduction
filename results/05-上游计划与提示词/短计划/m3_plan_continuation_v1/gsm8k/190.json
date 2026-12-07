@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 190,
+  "record_id": "gsm8k:test:00190",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. John collects peaches for 3 hours.\n2. He can collect 2 peaches per minute.\n3. Convert 3 hours to minutes: 3 * 60 = 180 minutes.\n4. Multiply the number of minutes by the rate: 180 * 2 = 360.\n5. The answer is 360.",
+        "finish_reason": "eos",
+        "tokens": 79,
+        "metrics": {
+          "parsed_prediction": "360",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "1. John collects peaches for 3 hours.\n2. He can collect 2 peaches per minute.\n3. Convert 3 hours to minutes: 3 × 60 = 180 minutes.\n4. Multiply the number of peaches per minute by the total minutes: 2 × 180 = 360.\n5. The answer is 360.",
+        "finish_reason": "eos",
+        "tokens": 83,
+        "metrics": {
+          "parsed_prediction": "360",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

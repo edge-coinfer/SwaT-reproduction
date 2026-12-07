@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1224,
+  "record_id": "gsm8k:test:01224",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Let’s solve the problem step by step:\n\n1. On Monday, it rained 2 inches.\n2. On Tuesday, it is expected to rain 1 more inch than twice of Monday’s total.\n3. Twice of Monday’s total is $ 2 \\times 2 = 4 $ inches.\n4. Adding 1 inch to that gives $ 4 + 1 = 5 $ inches.\n5. Therefore, the total inches of rain on Tuesday is 5.\n\nFinal answer: 5",
+        "finish_reason": "eos",
+        "tokens": 104,
+        "metrics": {
+          "parsed_prediction": "5",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The problem states that it rained 2 inches on Monday and is expected to rain 1 more inch than twice of Monday’s total on Tuesday. \n\nFirst, calculate twice the total rain on Monday:  \n$ 2 \\times 2 = 4 $ inches.\n\nThen, add 1 inch to this result:  \n$ 4 + 1 = 5 $ inches.\n\nThe answer is 5 inches.",
+        "finish_reason": "eos",
+        "tokens": 85,
+        "metrics": {
+          "parsed_prediction": "5",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

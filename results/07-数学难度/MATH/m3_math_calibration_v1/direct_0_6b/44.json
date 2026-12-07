@@ -1,0 +1,11 @@
+{
+  "prediction": "The greatest common multiple of 8 and 12 that is less than 90 is 72.\n\n#### 72",
+  "finish_reason": "eos",
+  "tokens": 27,
+  "extracted": 72,
+  "correct": true,
+  "gold": 72,
+  "index": 44,
+  "id": "MATH/train/prealgebra/551",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

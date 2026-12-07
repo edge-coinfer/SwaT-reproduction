@@ -1,0 +1,11 @@
+{
+  "prediction": "To find the value of $ x $ such that $ f(x) = f^{-1}(x) $, we start by noting that $ f(x) = 2x - 5 $ and $ f^{-1}(x) $ is the inverse function of $ f $.\n\n1. Find the inverse function $ f^{-1}(x) $:\n   $$\n   f(x) = 2x - 5\n   $$\n   Solve for $ x $ in terms of $ y $:\n   $$\n   y = 2x - 5 \\Rightarrow 2x = y + 5 \\Rightarrow x = \\frac{y + 5}{2}\n   $$\n   So, the inverse function is:\n   $$\n   f^{-1}(x) = \\frac{x + 5}{2}\n   $$\n\n2. Set $ f(x) = f^{-1}(x) $:\n   $$\n   2x - 5 = \\frac{x + 5}{2}\n   $$\n\n3. Solve the equation:\n   $$\n   2x - 5 = \\frac{x + 5}{2}\n   $$\n   Multiply both sides by 2 to eliminate the denominator:\n   $$\n   4x - 10 = x + 5\n   $$\n   Subtract $ x $ from both sides:\n   $$\n   3x - 10 = 5\n   $$\n   Add 10 to both sides:\n   $$\n   3x = 15\n   $$\n   Divide by 3:\n   $$\n   x = 5\n   $$\n\n#### 5,000\n\nThe value of $ x $ is $ 5 $.",
+  "finish_reason": "eos",
+  "tokens": 362,
+  "extracted": null,
+  "correct": false,
+  "gold": 5,
+  "index": 165,
+  "id": "MATH/train/algebra/286",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

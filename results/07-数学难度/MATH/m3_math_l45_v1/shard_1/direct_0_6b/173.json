@@ -1,0 +1,11 @@
+{
+  "prediction": "The series is $-1 + 2 - 4 + 8 - \\cdots + 512$. This is a geometric series with the first term $a = -1$ and common ratio $r = -2$.\n\nThe formula for the sum of the first $n$ terms of a geometric series is:\n\n$$\nS_n = a \\cdot \\frac{1 - r^n}{1 - r}\n$$\n\nWe need to find the sum of the series up to the term $512$. Let's determine how many terms are in the series.\n\nThe terms are: $-1, 2, -4, 8, \\ldots, 512$\n\nWe can observe that each term is multiplied by $-2$ to get the next term. Let's find the number of terms:\n\n- Term 1: $-1$\n- Term 2: $-1 \\cdot (-2) = 2$\n- Term 3: $2 \\cdot (-2) = -4$\n- Term 4: $-4 \\cdot (-2) = 8$\n- ...\n- Term $n$: $(-1) \\cdot (-2)^{n-1} = 512$\n\nWe need to find $n$ such that $(-1) \\cdot (-2)^{n-1} = 512$.\n\nLet's solve for $n$:\n\n$$\n(-1) \\cdot (-2)^{n-1} = 512\n$$\n\n$$\n(-2)^{n-1} = 512\n$$\n\n$$\n(-2)^{n-1} = 2^9\n$$\n\nSince $(-2)^{n-1} = 2^9$, we have:\n\n$$\nn - 1 = 9 \\Rightarrow n = 10\n$$\n\nSo, there are 10 terms in the series.\n\nNow, compute the sum:\n\n$$\nS_{10} = -1 + 2 - 4 + 8 - \\cdots + 512\n$$\n\nUsing the geometric series formula:\n\n$$\nS_{10} = -1 \\cdot \\frac{1 - (-2)^{10}}{1 - (-2)} = -1 \\cdot \\frac{1 - 1024}{3} = -1 \\cdot \\frac{-1023}{3} = 341\n$$\n\nThe final answer is:\n\n#### 341",
+  "finish_reason": "eos",
+  "tokens": 529,
+  "extracted": 341,
+  "correct": true,
+  "gold": 341,
+  "index": 173,
+  "id": "MATH/train/algebra/1454",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

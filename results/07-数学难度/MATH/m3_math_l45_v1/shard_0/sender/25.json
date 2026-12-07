@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nThe ratio of $x+2$ to $2x+2$ is equal to the ratio of $4x+3$ to $7x+3$.  What is the product of all real x which satisfy this statement?\n</TASK>\n\n<ANALYSIS>\nThis is a proportion problem.  We can set up the equation:\n\n$$\n\\frac{x+2}{2x+2} = \\frac{4x+3}{7x+3}\n$$\n\nCross-multiplying gives:\n\n$$\n(x+2)(7x+3) = (4x+3)(2x+2)\n$$\n\nExpanding both sides and simplifying will lead to a quadratic equation.  The product of the roots of a quadratic equation $ax^2 + bx + c = 0$ is $c/a$.  Therefore, we can find the product of all real solutions without finding the solutions explicitly.\n\nA useful consistency check is to ensure that the denominators $2x+2$ and $7x+3$ are not zero for the values of $x$ that satisfy the equation.  This will help ensure that we are not dividing by zero in our calculations.\n</ANALYSIS>",
+  "finish_reason": "eos",
+  "tokens": 252,
+  "index": 25,
+  "id": "MATH/train/algebra/693",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

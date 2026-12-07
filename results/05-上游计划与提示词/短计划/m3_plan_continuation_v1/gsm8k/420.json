@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 420,
+  "record_id": "gsm8k:test:00420",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The first bank gave him $4000, and the second company gave him twice as much, which is $8000. Adding these together, he has $4000 + $8000 = $12,000. Initially, he had $5000 in capital. Subtracting $5000 from $12,000 gives him $7000 in capital now. \n\nAnswer: 7000",
+        "finish_reason": "eos",
+        "tokens": 101,
+        "metrics": {
+          "parsed_prediction": "7000",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The first bank gave him $4000, and the second company gave him twice as much, which is $8000. Adding these together, he has $4000 + $8000 = $12,000. Initially, he had $5000 in capital. Subtracting $5000 from $12,000 gives $7000. \n\nFinal answer: 7000",
+        "finish_reason": "eos",
+        "tokens": 98,
+        "metrics": {
+          "parsed_prediction": "7000",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1199,
+  "record_id": "gsm8k:test:01199",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Fred and the others shared the remaining root beer equally. The total amount of root beer is 24 gallons on the first day, minus 4 gallons stolen on the evening, minus 7 gallons spilled on the second day, minus 5 gallons taken on the third day, and then 3 gallons spilled on the fourth day. The total is 24 - 4 - 7 - 5 - 3 = 9 gallons. 9 gallons divided by 3 people equals 3 gallons per person. 3 gallons per person is the answer.",
+        "finish_reason": "eos",
+        "tokens": 114,
+        "metrics": {
+          "parsed_prediction": "3",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The total amount of root beer Fred had was 24 gallons on the first day, then 4 gallons later, then 7 gallons on the second day, then 5 gallons on the third day, and 3 gallons on the fourth day. The total is 24 + 4 + 7 + 5 + 3 = 43 gallons. The party had 3 people, so each person would get 43 / 3 = 14.33 gallons. Since the answer must be an integer, the correct answer is 14.",
+        "finish_reason": "eos",
+        "tokens": 118,
+        "metrics": {
+          "parsed_prediction": "14",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

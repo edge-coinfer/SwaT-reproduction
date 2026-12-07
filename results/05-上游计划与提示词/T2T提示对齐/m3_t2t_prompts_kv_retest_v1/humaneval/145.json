@@ -1,0 +1,100 @@
+{
+  "task_id": "HumanEval/145",
+  "manifest": "ed5f43e8ce76b307c19eab9e205781dcc4e6222d5f5ed835114cd4d4305e1760",
+  "source_ids_digest": "be2c23e5c7de30e1521a9aa67b4ffb3610e101171bd5669c770afd0fbeb39494",
+  "groups": {
+    "prefill_prefill_trained": {
+      "answer_ids": [
+        262,
+        1973,
+        284,
+        508,
+        396,
+        2075,
+        8,
+        369,
+        856,
+        304,
+        10307,
+        921,
+        262,
+        1973,
+        10614,
+        741,
+        262,
+        470,
+        1973,
+        198
+      ],
+      "prediction": "    order = [int(x) for x in nums]\n    order.sort()\n    return order\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 35438592,
+      "transferred_tokens": 309,
+      "execution": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "decode_prefill_trained": {
+      "answer_ids": [
+        262,
+        470,
+        10615,
+        21096,
+        11,
+        1376,
+        27504,
+        856,
+        25,
+        320,
+        1242,
+        30523,
+        2075,
+        5731,
+        856,
+        5154,
+        21096,
+        5929
+      ],
+      "prediction": "    return sorted(nums, key=lambda x: (sum(abs(x)), x.index(nums)))\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 88195072,
+      "transferred_tokens": 769,
+      "execution": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "TypeError"
+      }
+    },
+    "decode_decode_trained": {
+      "answer_ids": [
+        262,
+        1973,
+        284,
+        10615,
+        21096,
+        11,
+        1376,
+        27504,
+        856,
+        25,
+        856,
+        340,
+        262,
+        470,
+        1973,
+        198
+      ],
+      "prediction": "    order = sorted(nums, key=lambda x: x)\n    return order\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 88195072,
+      "transferred_tokens": 769,
+      "execution": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    }
+  }
+}

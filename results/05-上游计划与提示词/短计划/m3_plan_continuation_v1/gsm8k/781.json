@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 781,
+  "record_id": "gsm8k:test:00781",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The total cost of the pizzas is 64 dollars. Two of the pizzas cost 30 dollars each, so the total cost of those two pizzas is 30 + 30 = 60 dollars. The remaining two pizzas must cost 64 - 60 = 4 dollars each. Therefore, each of the other two pizzas cost 4 dollars. \n\nThe answer is 4.",
+        "finish_reason": "eos",
+        "tokens": 84,
+        "metrics": {
+          "parsed_prediction": "4",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The total cost of the pizzas is 64 dollars. Two of the pizzas cost 30 dollars each, so the total cost of those two pizzas is 30 + 30 = 60 dollars. The remaining two pizzas must cost the remaining amount, which is 64 - 60 = 4 dollars. Since they cost the same amount, each of the other two pizzas costs 4 dollars. \n\nAnswer: 4",
+        "finish_reason": "eos",
+        "tokens": 92,
+        "metrics": {
+          "parsed_prediction": "4",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

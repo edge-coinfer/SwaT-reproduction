@@ -1,0 +1,16 @@
+{
+  "prediction": "#### 120\n\nThe rationalized form of the expression is $1 + \\sqrt{3}$. Therefore, $ABC = 1 \\times 1 \\times 3 = 120$.",
+  "tokens": 44,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nRationalize the denominator of $\\frac{1+\\sqrt{3}}{1-\\sqrt{3}}$. When you write your answer in the form $A+B\\sqrt{C}$, where $A$, $B$, and $C$ are integers, what is $ABC$?\n</TASK>\n\n<ANALYSIS>\nTo rationalize the denominator of the expression $\\frac{1+\\sqrt{3}}{1-\\sqrt{3}}$, you can multiply both the numerator and the denominator by the conjugate of the denominator, which is $1+\\sqrt{3}$. This will eliminate the square root in the denominator. After simplifying, the expression will be in the form $A + B\\sqrt{C}$, and you can then compute the product $ABC$.\n\nA useful consistency check is to ensure that the final expression has no square roots in the denominator and that the coefficients $A$, $B$, and $C$ are integers. This confirms that the rationalization was performed correctly.",
+    "tokens": 210,
+    "finish_reason": "eos"
+  },
+  "extracted": null,
+  "correct": false,
+  "gold": 6,
+  "index": 97,
+  "id": "MATH/train/algebra/672",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

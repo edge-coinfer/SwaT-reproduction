@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 825,
+  "record_id": "gsm8k:test:00825",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Becca has 12 more than Smendrick, and Smendrick has 3 times the amount of cards that PJ has.  The total number of cards is 341.  Let's solve the problem:\n\nLet Smendrick's cards be x.  Then, Becca has 12 more than Smendrick, so Becca has x + 12.  Smendrick has 3 times the amount of cards that PJ has, so Smendrick has 3 * PJ's cards.  The total number of cards is 341, so:\n\nx + 12 + 3x + 3 * PJ's cards = 341\n\nLet's solve for x:\n\nx + 12 + 3x + 3 * PJ's cards = 341\n\nLet's solve for x:\n\nx + 12 + 3x + 3 * PJ's cards = 341\n\nLet's solve for x:\n\nx + 12 + 3x + 3 * PJ's cards = 341\n\nLet's solve for x:\n\nx + 12 + 3x + 3 * PJ's cards = 341\n\nLet's solve for x:\n\nx + 12 + 3x + 3 * PJ's cards = 341\n\nLet's solve for x:\n\nx + 12 + 3x + 3 * PJ's cards = 341\n\nLet's solve for x:\n\nx + 12 + 3x + 3 * PJ's cards = 341\n\nLet's solve for x:\n\nx + 12 + 3x + 3 * PJ's cards = 341\n\nLet's solve for x:\n\nx + 12 + 3x + 3 * PJ's cards = 341\n\nLet's solve for x:\n\nx + 12 + 3x + 3 * PJ's cards = 341\n\nLet's solve for x:\n\nx + 12 + 3x + 3 * PJ's cards = 341\n\nLet's solve for x:\n\nx + 12 + 3x + 3 * PJ's cards = 341\n\nLet's solve for x:\n\nx + 12 + 3x + 3 * PJ's cards = 341\n\nLet's solve",
+        "finish_reason": "cutoff",
+        "tokens": 512,
+        "metrics": {
+          "parsed_prediction": "341",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Let's solve the problem step by step:\n\n1. Let Smendrick's cards be $ x $.\n2. Becca has 12 more than Smendrick, so Becca has $ x + 12 $.\n3. Smendrick has 3 times the amount of cards that PJ has, so PJ has $ \\frac{x}{3} $.\n4. The total number of cards is 341, so:\n   $$\n   x + (x + 12) + \\frac{x}{3} = 341\n   $$\n5. Multiply all terms by 3 to eliminate the fraction:\n   $$\n   3x + 3(x + 12) + x = 1023\n   $$\n6. Simplify:\n   $$\n   3x + 3x + 36 + x = 1023\n   $$\n   $$\n   7x + 36 = 1023\n   $$\n7. Subtract 36 from both sides:\n   $$\n   7x = 987\n   $$\n8. Divide by 7:\n   $$\n   x = 141\n   $$\n9. Becca has $ x + 12 = 141 + 12 = 153 $ cards.\n\nAnswer: 153",
+        "finish_reason": "eos",
+        "tokens": 296,
+        "metrics": {
+          "parsed_prediction": "153",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

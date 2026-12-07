@@ -1,0 +1,16 @@
+{
+  "id": "2023-I-11",
+  "index": 32,
+  "year": 2023,
+  "gold": 235,
+  "signature": "3fb232d76af2d499162e361ab8f14750e6ba11f246189d5a0b2e8cb08fdd1eb7",
+  "prompt_tokens": 150,
+  "prediction": "To find the number of subsets of $\\{1,2,3,\\ldots,10\\}$ that contain **exactly one pair of consecutive integers**, we proceed as follows:\n\n---\n\n### Step 1: Understand the problem\n\nWe are to count subsets of the set $\\{1,2,3,\\ldots,10\\}$ that contain **exactly one pair of consecutive integers**. That is, the subset must have **one pair of consecutive numbers** (e.g., $\\{1,2\\}$) and **no other consecutive pairs**.\n\n---\n\n### Step 2: Strategy\n\nWe can approach this by:\n\n1. **Choosing the consecutive pair** (e.g., $\\{1,2\\}$, $\\{2,3\\}$, ..., $\\{9,10\\}$).\n2. **Choosing the remaining elements** from the remaining numbers, ensuring that **no other consecutive pairs** are formed.\n\n---\n\n### Step 3: Count the number of ways to choose the consecutive pair\n\nThere are 9 possible consecutive pairs in the set $\\{1,2,\\ldots,10\\}$:\n\n$$\n\\{1,2\\}, \\{2,3\\}, \\{3,4\\}, \\ldots, \\{9,10\\}\n$$\n\nSo, there are **9 choices** for the consecutive pair.\n\n---\n\n### Step 4: Count the number of ways to choose the remaining elements\n\nOnce we have chosen a consecutive pair, say $\\{i, i+1\\}$, we must choose the **remaining elements** from the set $\\{1,2,\\ldots,10\\} \\setminus \\{i, i+1\\}$, but we must ensure that **no other consecutive pairs** are formed.\n\nThis is equivalent to choosing a subset of the remaining 8 elements such that **no two elements are consecutive**.\n\nThis is a classic **non-consecutive subset selection** problem.\n\nLet’s denote the number of ways to choose a subset of size $k$ from $n$ elements such that no two elements are consecutive as $C(n - k + 1, k)$.\n\nIn our case, the remaining 8 elements are $\\{1,2,\\ldots,10\\} \\setminus \\{i, i+1\\}$, and we can choose **any number of elements** (including zero) from this set, as long as **no two are consecutive**.\n\nSo, the number of such subsets is:\n\n$$\n\\sum_{k=0}^{4} \\binom{8 - k + 1}{k} = \\sum_{k=0}^{4} \\binom{9 - k}{k}\n$$\n\nWe compute this sum:\n\n- $k = 0$: $\\binom{9}{0} = 1$\n- $k = 1$: $\\binom{8}{1} = 8$\n- $k = 2$: $\\binom{7}{2} = 21$\n- $k = 3$: $\\binom{6}{3} = 20$\n- $k = 4$: $\\binom{5}{4} = 5$\n\nSo the total is:\n\n$$\n1 + 8 + 21 + 20 + 5 = 55\n$$\n\nThus, for each of the 9 consecutive pairs, there are **55** subsets that can be formed from the remaining elements such that no other consecutive pairs are formed.\n\n---\n\n### Step 5: Final calculation\n\n$$\n\\text{Total number of subsets} = 9 \\times 55 = 495\n$$\n\n---\n\n### Final Answer:\n\n#### 495",
+  "tokens": 780,
+  "finish_reason": "eos",
+  "score": {
+    "extracted": 495,
+    "correct": false,
+    "strict_format": true
+  }
+}

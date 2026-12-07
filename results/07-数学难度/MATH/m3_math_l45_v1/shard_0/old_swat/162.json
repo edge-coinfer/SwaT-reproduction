@@ -1,0 +1,12 @@
+{
+  "prediction": "The polygon has seven sides and one right angle. The number of diagonals in a polygon with $ n $ sides is given by the formula $ \\frac{n(n-3)}{2} $. For a polygon with 7 sides, the number of diagonals is $ \\frac{7(7-3)}{2} = 14 $. Therefore, the answer is 14.",
+  "tokens": 81,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 14,
+  "correct": true,
+  "gold": 14,
+  "index": 162,
+  "id": "MATH/train/prealgebra/935",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

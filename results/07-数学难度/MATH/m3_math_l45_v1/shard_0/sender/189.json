@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nThe lines $y=5x+3$, $y=-2x-25$ and $y=3x+k$ intersect at the same point. What is the value of $k$?\n</TASK>\n\n<ANALYSIS>\nTo solve this problem, first find the point of intersection of the first two lines, $y=5x+3$ and $y=-2x-25$. Set the equations equal to each other and solve for $x$. Once you have the $x$-coordinate, substitute it back into either equation to find the $y$-coordinate of the intersection point. This point must also lie on the third line $y=3x+k$, so substitute the $x$ and $y$ values into this equation to find $k$. A useful consistency check is to verify that the same $x$ and $y$ values satisfy all three equations.",
+  "finish_reason": "eos",
+  "tokens": 188,
+  "index": 189,
+  "id": "MATH/train/algebra/1115",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

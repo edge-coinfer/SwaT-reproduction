@@ -1,0 +1,11 @@
+{
+  "prediction": "To write the quadratic $-6x^2 + 36x + 216$ in the form $a(x + b)^2 + c$, we first complete the square.\n\n1. Factor out the coefficient of $x^2$ from the first two terms:\n   $$\n   -6x^2 + 36x = -6(x^2 - 6x)\n   $$\n\n2. Complete the square inside the parentheses:\n   $$\n   x^2 - 6x = (x - 3)^2 - 9\n   $$\n\n3. Substitute back into the expression:\n   $$\n   -6[(x - 3)^2 - 9] + 216 = -6(x - 3)^2 + 54 + 216 = -6(x - 3)^2 + 270\n   $$\n\nNow, the quadratic is in the form $a(x + b)^2 + c$ with $a = -6$, $b = 3$, and $c = 270$. Therefore, $a + b + c = -6 + 3 + 270 = 267$.\n\nFinal answer: 267.",
+  "finish_reason": "eos",
+  "tokens": 261,
+  "extracted": 267,
+  "correct": false,
+  "gold": 261,
+  "index": 123,
+  "id": "MATH/train/algebra/1720",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

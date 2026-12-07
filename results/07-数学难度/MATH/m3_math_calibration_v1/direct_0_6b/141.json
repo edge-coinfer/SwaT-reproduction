@@ -1,0 +1,11 @@
+{
+  "prediction": "$$\n\\log_2\\frac{1}{16} = \\log_2 1 - \\log_2 16 = 0 - 4 = -4\n$$\n\n#### -4",
+  "finish_reason": "eos",
+  "tokens": 44,
+  "extracted": -4,
+  "correct": true,
+  "gold": -4,
+  "index": 141,
+  "id": "MATH/train/algebra/466",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "2024-I-4",
+  "index": 69,
+  "year": 2024,
+  "gold": 116,
+  "signature": "86193d06af4da7b85fb71f5c077580cf4ca88bc1448b3c2b4abc4fadc289d4e3",
+  "prompt_tokens": 200,
+  "prediction": "We are given that Jen picks 4 distinct numbers from the set $ S = \\{1, 2, 3, \\ldots, 10 \\} $, and she wins a prize if at least two of her numbers are among the randomly chosen numbers, and wins the grand prize if all four of her numbers are among the randomly chosen numbers.\n\nWe are to find the probability that she wins the grand prize **given** that she won a prize, and express it as $ \\frac{m}{n} $, then find $ m + n $.\n\n---\n\n### Step 1: Total number of ways to choose 4 numbers from 10\n\n$$\n\\binom{10}{4} = 210\n$$\n\n---\n\n### Step 2: Number of favorable outcomes for winning the grand prize\n\nTo win the grand prize, all 4 of her numbers must be among the randomly chosen numbers. So, the number of favorable outcomes is the number of ways to choose 4 numbers from 10, which is:\n\n$$\n\\binom{10}{4} = 210\n$$\n\n---\n\n### Step 3: Number of favorable outcomes for winning the grand prize **given** that she won a prize\n\nWe are told that she **won a prize**, which means that at least two of her numbers were among the randomly chosen numbers. So, we need to find the number of ways that she **won a prize** and then find the number of ways that she **won the grand prize** under that condition.\n\nLet’s denote:\n\n- $ A $: the event that she **won the grand prize**.\n- $ B $: the event that she **won a prize**.\n\nWe are to find $ P(A \\mid B) $, the probability that she **won the grand prize** given that she **won a prize**.\n\nWe are told:\n\n- $ P(A \\mid B) = \\frac{m}{n} $\n- $ m $ and $ n $ are **relatively prime**.\n\nWe are to find $ m + n $.\n\n---\n\n### Step 4: Use conditional probability formula\n\n$$\nP(A \\mid B) = \\frac{P(A \\cap B)}{P(B)}\n$$\n\nWe already know:\n\n- $ P(A \\cap B) = \\binom{10}{4} = 210 $\n- $ P(B) = \\frac{210}{210} = 1 $\n\nSo,\n\n$$\nP(A \\mid B) = \\frac{210}{210} = 1\n$$\n\nThis means that **if she won a prize**, she **must have won the grand prize**.\n\n---\n\n### Final Answer:\n\n$$\n\\boxed{210}\n$$",
+  "tokens": 582,
+  "finish_reason": "eos",
+  "score": {
+    "extracted": null,
+    "correct": false,
+    "strict_format": false
+  }
+}

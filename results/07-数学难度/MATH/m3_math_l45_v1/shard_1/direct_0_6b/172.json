@@ -1,0 +1,11 @@
+{
+  "prediction": "The area of a rhombus can be calculated using the formula:\n\n$$\n\\text{Area} = \\frac{1}{2} \\times d_1 \\times d_2\n$$\n\nwhere $d_1$ and $d_2$ are the lengths of the diagonals.\n\nGiven:\n- $d_1 = 24$ units\n- $d_2 = 10$ units\n\n$$\n\\text{Area} = \\frac{1}{2} \\times 24 \\times 10 = 120\n$$\n\nThe area of the rhombus is $120$ square units.\n\n#### 120",
+  "finish_reason": "eos",
+  "tokens": 142,
+  "extracted": 120,
+  "correct": true,
+  "gold": 120,
+  "index": 172,
+  "id": "MATH/train/prealgebra/120",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1310,
+  "record_id": "gsm8k:test:01310",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Vanessa ran 4 miles, and Aaron completed his part of the race in 16 minutes. Since Vanessa ran twice as far as Aaron, and Aaron ran twice as fast as Vanessa, the time taken by Vanessa to complete her part is half of the time taken by Aaron. Therefore, 16 minutes divided by 2 is 8 minutes. \n\nAnswer: 8",
+        "finish_reason": "eos",
+        "tokens": 77,
+        "metrics": {
+          "parsed_prediction": "8",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Vanessa ran 4 miles, and Aaron completed his part of the race in 16 minutes. Since Aaron was able to run each mile twice as fast as Vanessa, and Vanessa was able to run twice as far as Aaron, we can calculate the time it would take Vanessa to complete her part of the race.\n\nVanessa's speed = 4 miles / 16 minutes = 0.25 miles per minute.\n\nAaron's speed = 2 * 0.25 = 0.5 miles per minute.\n\nVanessa's time to complete her part = 4 miles / 0.25 miles per minute = 16 minutes.\n\nAnswer: 16",
+        "finish_reason": "eos",
+        "tokens": 140,
+        "metrics": {
+          "parsed_prediction": "16",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

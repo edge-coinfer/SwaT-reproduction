@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1182,
+  "record_id": "gsm8k:test:01182",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "10",
+        "finish_reason": "eos",
+        "tokens": 2,
+        "metrics": {
+          "parsed_prediction": "10",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Bob spends $27,000 distributed between 3 schools to buy books.\n2. He can buy 100 books for $500.\n3. To find how many books he can buy per school, divide the total amount by the number of books per school.\n4. $27,000 divided by 100 books per school equals $270 per school.\n5. $270 divided by $500 per book equals 1.08 books per school.\n\nAnswer: 10",
+        "finish_reason": "eos",
+        "tokens": 116,
+        "metrics": {
+          "parsed_prediction": "10",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "2023-II-3",
+  "index": 53,
+  "year": 2023,
+  "gold": 250,
+  "signature": "86193d06af4da7b85fb71f5c077580cf4ca88bc1448b3c2b4abc4fadc289d4e3",
+  "prompt_tokens": 143,
+  "prediction": "Let $\\triangle ABC$ be an isosceles right triangle with $\\angle A = 90^\\circ$. Let $P$ be a point inside the triangle such that $\\angle PAB = \\angle PBC = \\angle PCA = x$. Since $\\angle A = 90^\\circ$, the sum of the angles at point $P$ inside the triangle must be $180^\\circ$.\n\nLet’s denote the angles at point $P$ as $x$. Then:\n\n$$\n\\angle PAB = x, \\quad \\angle PBC = x, \\quad \\angle PCA = x\n$$\n\nSince $\\angle PAB + \\angle PBC + \\angle PCA = 180^\\circ$, we have:\n\n$$\nx + x + x = 180^\\circ \\Rightarrow 3x = 180^\\circ \\Rightarrow x = 60^\\circ\n$$\n\nNow, consider triangle $PAB$. Since $\\angle PAB = 60^\\circ$, and $\\angle A = 90^\\circ$, we can find the other angles. Let’s denote $\\angle PBA = y$. Then:\n\n$$\n\\angle PBA = y, \\quad \\angle PAB = 60^\\circ, \\quad \\angle A = 90^\\circ\n$$\n\nSo:\n\n$$\ny + 60^\\circ + 90^\\circ = 180^\\circ \\Rightarrow y = 30^\\circ\n$$\n\nNow, consider triangle $PBC$. Since $\\angle PBC = 60^\\circ$, and $\\angle B = 90^\\circ$, we can find the other angles. Let’s denote $\\angle PCB = z$. Then:\n\n$$\n\\angle PCB = z, \\quad \\angle PBC = 60^\\circ, \\quad \\angle B = 90^\\circ\n$$\n\nSo:\n\n$$\nz + 60^\\circ + 90^\\circ = 180^\\circ \\Rightarrow z = 30^\\circ\n$$\n\nNow, consider triangle $PCA$. Since $\\angle PCA = 60^\\circ$, and $\\angle C = 90^\\circ$, we can find the other angles. Let’s denote $\\angle PAC = w$. Then:\n\n$$\n\\angle PAC = w, \\quad \\angle PCA = 60^\\circ, \\quad \\angle C = 90^\\circ\n$$\n\nSo:\n\n$$\nw + 60^\\circ + 90^\\circ = 180^\\circ \\Rightarrow w = 30^\\circ\n$$\n\nNow, consider triangle $ABC$. Since $\\angle A = 90^\\circ$, and the other two angles are $30^\\circ$ and $60^\\circ$, the triangle is an isosceles right triangle with legs of equal length. Let’s denote the legs as $a$ and $a$, and the hypotenuse as $a\\sqrt{2}$.\n\nNow, consider triangle $PAB$. Since $\\angle PAB = 60^\\circ$, and $\\angle A = 90^\\circ$, we can find the length of $AP$. Let’s denote $AP = 10$. Using the Law of Sines in triangle $PAB$:\n\n$$\n\\frac{AP}{\\sin 60^\\circ} = \\frac{AB}{\\sin 30^\\circ}\n$$\n\nSince $\\angle PAB = 60^\\circ$, and $\\angle A = 90^\\circ$, we can find the length of $AB$:\n\n$$\nAB = \\frac{AP \\cdot \\sin 30^\\circ}{\\sin 60^\\circ} = \\frac{10 \\cdot \\frac{1}{2}}{\\frac{\\sqrt{3}}{2}} = 5\n$$\n\nNow, since triangle $ABC$ is an isosceles right triangle with legs of length $5$, the area is:\n\n$$\n\\text{Area} = \\frac{1}{2} \\cdot 5 \\cdot 5 = \\frac{25}{2} = 12.5\n$$\n\nThus, the area of $\\triangle ABC$ is:\n\n#### 12.5",
+  "tokens": 900,
+  "finish_reason": "eos",
+  "score": {
+    "extracted": null,
+    "correct": false,
+    "strict_format": false
+  }
+}

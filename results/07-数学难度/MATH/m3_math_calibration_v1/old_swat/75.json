@@ -1,0 +1,12 @@
+{
+  "prediction": "The tank is $\\frac{1}{5}$ full initially. If three liters are added, the tank becomes $\\frac{1}{4}$ full. The total volume of the tank is $\\frac{1}{5} + \\frac{3}{5} = \\frac{4}{5}$. Therefore, the tank holds $\\frac{4}{5} \\times 5 = 2$ liters when it is full. \n\nAnswer: 2",
+  "tokens": 93,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 2,
+  "correct": false,
+  "gold": 60,
+  "index": 75,
+  "id": "MATH/train/algebra/1205",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

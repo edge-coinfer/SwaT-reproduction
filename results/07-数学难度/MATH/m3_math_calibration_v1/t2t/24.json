@@ -1,0 +1,16 @@
+{
+  "prediction": "#### 25\n\n#### 25",
+  "tokens": 9,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nCompute: $5^2-3(4)+3^2$.\n</TASK>\n\n<ANALYSIS>\nTo solve this expression, follow the order of operations (PEMDAS/BODMAS): Parentheses, Exponents, Multiplication and Division, Addition and Subtraction. First, compute the exponents $5^2$ and $3^2$, then handle the multiplication $3(4)$, and finally perform the subtraction and addition from left to right. A useful consistency check is to verify that each term is calculated correctly and that the operations are performed in the correct order.",
+    "tokens": 124,
+    "finish_reason": "eos"
+  },
+  "extracted": 25,
+  "correct": false,
+  "gold": 22,
+  "index": 24,
+  "id": "MATH/train/prealgebra/774",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

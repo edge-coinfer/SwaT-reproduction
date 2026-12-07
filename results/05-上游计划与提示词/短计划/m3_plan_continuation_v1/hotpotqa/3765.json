@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 3765,
+  "record_id": "hotpotqa_bridge:validation:5ae5366e5542990ba0bbb22b",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Ænglo-Saxon Chronicle",
+        "finish_reason": "eos",
+        "tokens": 6,
+        "metrics": {
+          "parsed_prediction": "ænglosaxon chronicle",
+          "exact_match": 0.0,
+          "f1": 0.5
+        }
+      },
+      "plan": {
+        "prediction": "Ænglo-Saxon Chronicle",
+        "finish_reason": "eos",
+        "tokens": 6,
+        "metrics": {
+          "parsed_prediction": "ænglosaxon chronicle",
+          "exact_match": 0.0,
+          "f1": 0.5
+        }
+      }
+    }
+  }
+}

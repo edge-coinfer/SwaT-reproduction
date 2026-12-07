@@ -1,0 +1,12 @@
+{
+  "prediction": "1^{234} = 1  \n4^6 = 4096  \n4^4 = 256  \n1 + 4096 ÷ 256 = 1 + 16 = 17",
+  "tokens": 53,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 17,
+  "index": 114,
+  "id": "MATH/train/prealgebra/67",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

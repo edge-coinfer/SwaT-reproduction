@@ -1,0 +1,16 @@
+{
+  "prediction": "#### 14\n\n#### 14",
+  "tokens": 9,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nSimplify $\\sqrt{7\\cdot 2}\\cdot \\sqrt{2^3\\cdot 7^3}$.\n</TASK>\n\n<ANALYSIS>\nTo simplify the expression, first combine the square roots into a single square root by multiplying the expressions inside. Then, use properties of exponents to simplify the resulting expression. A useful consistency check is to ensure that the exponents of the prime factors inside the square root are even after simplification, as this would indicate that the expression can be written as a perfect square.",
+    "tokens": 111,
+    "finish_reason": "eos"
+  },
+  "extracted": 14,
+  "correct": false,
+  "gold": 196,
+  "index": 104,
+  "id": "MATH/train/prealgebra/651",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

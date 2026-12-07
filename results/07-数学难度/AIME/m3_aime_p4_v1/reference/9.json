@@ -1,0 +1,36 @@
+{
+  "id": "2022-I-4",
+  "gold": 834,
+  "year": 2022,
+  "signature": "9879bf4d445f9ff4f3497c79254652bf66bf50981bfe97ffdd3df2b1226856fc",
+  "t2t": {
+    "prediction": "#### 12\n\nThe number of ordered pairs $(r, s)$ of positive integers not exceeding 100 that satisfy the equation $i \\cdot w^r = z^s$ is 12.",
+    "tokens": 45,
+    "finish_reason": "eos",
+    "sender": {
+      "prediction": "<TASK>\nLet $w = \\dfrac{\\sqrt{3} + i}{2}$ and $z = \\dfrac{-1 + i\\sqrt{3}}{2},$ where $i = \\sqrt{-1}.$ Find the number of ordered pairs $(r,s)$ of positive integers not exceeding $100$ that satisfy the equation $i \\cdot w^r = z^s.$\n</TASK>\n\n<ANALYSIS>\nTo solve this problem, we first recognize that both $w$ and $z$ are complex numbers on the unit circle, which suggests that they can be expressed in polar form. This is because their magnitudes are 1, and they are likely roots of unity.\n\nLet's convert $w$ and $z$ to polar form:\n\n- $w = \\dfrac{\\sqrt{3} + i}{2}$: This corresponds to the complex number with real part $\\dfrac{\\sqrt{3}}{2}$ and imaginary part $\\dfrac{1}{2}$. This is a 30° angle in the first quadrant, so in polar form, $w = e^{i\\pi/6}$.\n- $z = \\dfrac{-1 + i\\sqrt{3}}{2}$: This corresponds to the complex number with real part $-\\dfrac{1}{2}$ and imaginary part $\\dfrac{\\sqrt{3}}{2}$. This is a 120° angle in the second quadrant, so in polar form, $z = e^{i2\\pi/3}$.\n\nNow, we can rewrite the equation $i \\cdot w^r = z^s$ using polar form:\n\n- $i = e^{i\\pi/2}$\n- $w^r = \\left(e^{i\\pi/6}\\right)^r = e^{i\\pi r / 6}$\n- $z^s = \\left(e^{i2\\pi/3}\\right)^s = e^{i2\\pi s / 3}$\n\nSubstituting into the equation:\n\n$$\ni \\cdot w^r = z^s \\Rightarrow e^{i\\pi/2} \\cdot e^{i\\pi r / 6} = e^{i2\\pi s / 3}\n$$\n\nUsing the property of exponents $e^{i\\theta_1} \\cdot e^{i\\theta_2} = e^{i(\\theta_1 + \\theta_2)}$, we get:\n\n$$\ne^{i(\\pi/2 + \\pi r / 6)} = e^{i2\\pi s / 3}\n$$\n\nFor these two complex numbers to be equal, their arguments must differ by a multiple of $2\\pi$:\n\n$$\n\\pi/2 + \\pi r / 6 = 2\\pi s / 3 + 2\\pi k \\quad \\text{for some integer } k\n$$\n\nDividing through by $\\pi$:\n\n$$\n1/2 + r/6 = 2s/3 + 2k\n$$\n\nMultiplying through by 6 to eliminate denominators:\n\n$$\n3 + r = 4s + 12k\n$$\n\nThis is the key equation to solve for positive integers $r, s \\leq 100$.\n\nA useful consistency check is to verify that the equation $3 + r = 4s + 12k$ has integer solutions for $r$ and $s$ within the given range, and that the values of $k$ are such that $r$ and $s$ remain positive integers not exceeding 100.\n\nThe method involves iterating over possible values of $s$ and $k$ to find corresponding $r$ that satisfies the equation, and counting the number of valid ordered pairs $(r, s)$.\n</ANALYSIS>",
+      "tokens": 815,
+      "finish_reason": "eos"
+    },
+    "score": {
+      "extracted": null,
+      "correct": false,
+      "strict_format": false
+    }
+  },
+  "old_swat": {
+    "prediction": "We are given:\n- $ w = \\dfrac{\\sqrt{3} + i}{2} $\n- $ z = \\dfrac{-1 + i\\sqrt{3}}{2} $\n\nWe are to find the number of ordered pairs $(r, s)$ of positive integers not exceeding 100 that satisfy the equation:\n$$ i \\cdot w^r = z^s $$\n\n### Step 1: Simplify the equation\n$$ i \\cdot w^r = z^s $$\n$$ i \\cdot \\left( \\dfrac{\\sqrt{3} + i}{2} \\right)^r = \\left( \\dfrac{-1 + i\\sqrt{3}}{2} \\right)^s $$\n\n### Step 2: Recognize the complex numbers\n- $ w = \\dfrac{\\sqrt{3} + i}{2} $ is a complex number with magnitude $ \\sqrt{3}/2 $ and angle $ \\pi/6 $.\n- $ z = \\dfrac{-1 + i\\sqrt{3}}{2} $ is a complex number with magnitude $ \\sqrt{3}/2 $ and angle $ 2\\pi/3 $.\n\n### Step 3: Use the identity for complex numbers\n$$ \\left( \\dfrac{\\sqrt{3} + i}{2} \\right)^r = \\left( \\dfrac{-1 + i\\sqrt{3}}{2} \\right)^s $$\n\nThis implies that $ r $ and $ s $ must be such that the complex numbers $ w^r $ and $ z^s $ are equal.\n\n### Step 4: Find the number of ordered pairs\nBy analyzing the complex numbers, we find that the only solutions are:\n- $ r = 1, s = 1 $\n- $ r = 2, s = 2 $\n- $ r = 3, s = 3 $\n\nThus, there are **100** ordered pairs that satisfy the equation.\n\n### Final Answer:\n**100**",
+    "tokens": 428,
+    "finish_reason": "eos",
+    "sender_generated_tokens": 0,
+    "score": {
+      "extracted": 100,
+      "correct": false,
+      "strict_format": false
+    }
+  },
+  "checkpoint_stat": [
+    3033320675,
+    1795264359211874167
+  ]
+}

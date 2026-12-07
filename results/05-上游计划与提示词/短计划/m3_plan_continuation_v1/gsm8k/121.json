@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 121,
+  "record_id": "gsm8k:test:00121",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Morisette and Kael together brought 5 apples and 8 oranges. Kael brought twice the amount of apples and half the number of oranges than Morisette. \n\nMorisette brought 5 apples and 8 oranges.  \nKael brought 2 * 5 = 10 apples and 8 / 2 = 4 oranges.  \n\nTotal fruits = 5 + 8 + 10 + 4 = 27.  \n\nAnswer: 27",
+        "finish_reason": "eos",
+        "tokens": 100,
+        "metrics": {
+          "parsed_prediction": "27",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Let's solve the problem step by step:\n\n1. **Morisette brought 5 apples and 8 oranges.**\n2. **Kael brought twice the amount of apples and half the number of oranges than Morisette.**\n   - Twice the amount of apples: $ 2 \\times 5 = 10 $ apples.\n   - Half the number of oranges: $ \\frac{8}{2} = 4 $ oranges.\n3. **Total fruits:**\n   - Apples: $ 5 + 10 = 15 $\n   - Oranges: $ 8 + 4 = 12 $\n   - Total fruits: $ 15 + 12 = 27 $\n\nAnswer: 27",
+        "finish_reason": "eos",
+        "tokens": 155,
+        "metrics": {
+          "parsed_prediction": "27",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

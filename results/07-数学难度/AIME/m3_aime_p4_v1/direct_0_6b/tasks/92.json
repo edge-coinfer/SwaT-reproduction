@@ -1,0 +1,16 @@
+{
+  "id": "2025-dataset-2",
+  "index": 92,
+  "year": 2025,
+  "gold": 16,
+  "signature": "86193d06af4da7b85fb71f5c077580cf4ca88bc1448b3c2b4abc4fadc289d4e3",
+  "prompt_tokens": 188,
+  "prediction": "Let $ N $ be the number of different assignments of flavors to players that meet the conditions. Each player has a single scoop of chocolate, vanilla, or strawberry ice cream, and at least one player chose each flavor. The number of players who chose chocolate is greater than the number of players who chose vanilla, which is greater than the number of players who chose strawberry.\n\nLet $ c $, $ v $, and $ s $ be the number of players who chose chocolate, vanilla, and strawberry respectively. The conditions are:\n\n1. $ c > v > s $, and\n2. $ c + v + s = 9 $.\n\nWe need to find the number of integer solutions to these equations.\n\nLet $ c = x $, $ v = x - 1 $, and $ s = x - 2 $, since $ c > v > s $, and $ c + v + s = 9 $.\n\nSubstituting:\n\n$$\nx + (x - 1) + (x - 2) = 9\n$$\n$$\n3x - 3 = 9\n$$\n$$\n3x = 12\n$$\n$$\nx = 4\n$$\n\nSo, $ c = 4 $, $ v = 3 $, $ s = 2 $.\n\nNow, the number of assignments is the number of ways to assign these values to the players, considering that each flavor is chosen by at least one player.\n\nThe number of assignments is:\n\n$$\n\\text{Number of assignments} = 4! = 24\n$$\n\nThe remainder when $ 24 $ is divided by $ 1000 $ is:\n\n$$\n\\boxed{24}\n$$",
+  "tokens": 360,
+  "finish_reason": "eos",
+  "score": {
+    "extracted": null,
+    "correct": false,
+    "strict_format": false
+  }
+}

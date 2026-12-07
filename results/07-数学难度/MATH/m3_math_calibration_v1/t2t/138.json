@@ -1,0 +1,16 @@
+{
+  "prediction": "#### 2\n\nThe value of $ y $ is 2.",
+  "tokens": 14,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nWhen the value of $y$ is doubled and then this increased value is divided by 5, the result is 10. What is the value of $y$?\n</TASK>\n\n<ANALYSIS>\nThe problem involves a sequence of operations on the variable $y$. First, $y$ is doubled, which means multiplying it by 2. Then, this result is divided by 5. The final result of these operations is given as 10. To find $y$, we can work backwards from the result, reversing the operations in the opposite order. First, we reverse the division by 5, and then we reverse the multiplication by 2. A useful consistency check is to substitute the found value of $y$ back into the original operations to ensure that the result is indeed 10.\n</ANALYSIS>",
+    "tokens": 175,
+    "finish_reason": "eos"
+  },
+  "extracted": null,
+  "correct": false,
+  "gold": 25,
+  "index": 138,
+  "id": "MATH/train/prealgebra/986",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

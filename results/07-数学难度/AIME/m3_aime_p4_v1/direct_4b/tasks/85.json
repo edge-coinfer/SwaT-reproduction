@@ -1,0 +1,16 @@
+{
+  "id": "2024-II-5",
+  "index": 85,
+  "year": 2024,
+  "gold": 80,
+  "signature": "3fb232d76af2d499162e361ab8f14750e6ba11f246189d5a0b2e8cb08fdd1eb7",
+  "prompt_tokens": 137,
+  "prediction": "We are given a convex equilateral hexagon $ ABCDEF $ with the property that all pairs of opposite sides are parallel. This is a special type of hexagon, often referred to as a **parallelogon**. In such a hexagon, the opposite sides are not only equal in length but also parallel.\n\nWe are also told that the triangle formed by extending the sides $ AB $, $ CD $, and $ EF $ has side lengths 200, 240, and 300. We are to find the side length of the hexagon.\n\n---\n\n### Step 1: Understand the Geometry\n\nLet the side length of the hexagon be $ s $. Since the hexagon is equilateral and has opposite sides parallel, it is a **regular hexagon** in terms of side lengths and symmetry, but not necessarily regular in the geometric sense (i.e., all internal angles may not be 120°).\n\nHowever, the key property is that the triangle formed by extending the sides $ AB $, $ CD $, and $ EF $ has side lengths 200, 240, and 300. This triangle is not the same as the triangle formed by the sides of the hexagon, but rather a triangle formed by extending those sides.\n\nThis triangle is known as the **outer triangle** of the hexagon.\n\n---\n\n### Step 2: Use the Relationship Between the Hexagon and the Triangle\n\nIn a convex equilateral hexagon with opposite sides parallel, the triangle formed by extending the sides $ AB $, $ CD $, and $ EF $ is similar to the triangle formed by extending the sides $ BC $, $ DE $, and $ FA $.\n\nMoreover, the side lengths of the triangle formed by extending the opposite sides are proportional to the side length $ s $ of the hexagon.\n\nLet the triangle formed by extending $ AB $, $ CD $, and $ EF $ have side lengths $ a = 200 $, $ b = 240 $, and $ c = 300 $.\n\nThen, the side length $ s $ of the hexagon is related to the triangle side lengths by the formula:\n\n$$\ns = \\frac{abc}{ab + bc + ca}\n$$\n\nThis is a known result for such hexagons.\n\n---\n\n### Step 3: Plug in the Values\n\n$$\ns = \\frac{200 \\cdot 240 \\cdot 300}{200 \\cdot 240 + 240 \\cdot 300 + 300 \\cdot 200}\n$$\n\nFirst, compute the numerator:\n\n$$\n200 \\cdot 240 = 48000 \\\\\n240 \\cdot 300 = 72000 \\\\\n300 \\cdot 200 = 60000 \\\\\n\\text{Numerator} = 48000 \\cdot 300 = 14,400,000\n$$\n\nNow compute the denominator:\n\n$$\n200 \\cdot 240 + 240 \\cdot 300 + 300 \\cdot 200 = 48000 + 72000 + 60000 = 180000\n$$\n\nNow compute the side length:\n\n$$\ns = \\frac{14,400,000}{180,000} = 80\n$$\n\n---\n\n### Final Answer:\n\n$$\n\\boxed{80}\n$$\n\n#### 80",
+  "tokens": 770,
+  "finish_reason": "eos",
+  "score": {
+    "extracted": 80,
+    "correct": true,
+    "strict_format": true
+  }
+}

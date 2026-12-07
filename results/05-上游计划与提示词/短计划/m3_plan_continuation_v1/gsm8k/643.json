@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 643,
+  "record_id": "gsm8k:test:00643",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "20 + 10 = 30\n30 * 28 = 840",
+        "finish_reason": "eos",
+        "tokens": 22,
+        "metrics": {
+          "parsed_prediction": "840",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The total number of articles published by both websites in February is 28 days. The average number of articles published by each website is 20 and 10, respectively. The total number of articles is calculated as (20 + 10) * 28 = 840.",
+        "finish_reason": "eos",
+        "tokens": 63,
+        "metrics": {
+          "parsed_prediction": "840",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

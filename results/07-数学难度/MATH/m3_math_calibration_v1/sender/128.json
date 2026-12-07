@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nAdam has $15$ of a certain type of rare coin and is interested in knowing how much this collection is worth.  He discovers that $5$ of these coins are worth $12$ dollars in total. Assuming that the value of each coin is the same, how many dollars is his entire collection worth?\n</TASK>\n\n<ANALYSIS>\nTo solve this problem, we first need to determine the value of a single coin. We know that 5 coins are worth $12, so we can divide $12 by 5 to find the value of one coin. Once we have the value of one coin, we can multiply it by the total number of coins Adam has (15) to find the total value of his collection. A useful consistency check is to ensure that the value of one coin is a reasonable amount and that multiplying it by 15 gives a total value that makes sense given the information provided.\n</ANALYSIS>",
+  "finish_reason": "eos",
+  "tokens": 199,
+  "index": 128,
+  "id": "MATH/train/prealgebra/825",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

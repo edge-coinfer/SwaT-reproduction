@@ -1,0 +1,12 @@
+{
+  "prediction": "The product of all positive integer values of $ c $ such that $ 8x^2 + 15x + c = 0 $ has two real roots is $ 15 $.",
+  "tokens": 40,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 5040,
+  "index": 155,
+  "id": "MATH/train/algebra/489",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

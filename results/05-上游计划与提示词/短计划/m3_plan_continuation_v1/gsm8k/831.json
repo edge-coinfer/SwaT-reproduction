@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 831,
+  "record_id": "gsm8k:test:00831",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The total cost is $129.00 + $15 * 10 = $129.00 + $150 = $279.00.",
+        "finish_reason": "eos",
+        "tokens": 41,
+        "metrics": {
+          "parsed_prediction": "279.00",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The total cost for Angela is $129.00 + $15 * 10 = $129.00 + $150 = $279.00.",
+        "finish_reason": "eos",
+        "tokens": 43,
+        "metrics": {
+          "parsed_prediction": "279.00",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

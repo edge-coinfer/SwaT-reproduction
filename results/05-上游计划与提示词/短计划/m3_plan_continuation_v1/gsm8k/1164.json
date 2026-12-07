@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1164,
+  "record_id": "gsm8k:test:01164",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Cole hid 3 dozen = 36 eggs.\nLamar found 5 eggs.\nStacy found 5 * 2 = 10 eggs.\nCharlie found 10 - 2 = 8 eggs.\nMei found 8 / 2 = 4 eggs.\n\nTotal eggs found: 36 + 5 + 10 + 8 + 4 = 63.\n\nTotal eggs still hidden: 36 - 63 = 9.\n\nAnswer: 9",
+        "finish_reason": "eos",
+        "tokens": 103,
+        "metrics": {
+          "parsed_prediction": "9",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Cole hid 3 dozen eggs = 3 × 12 = 36 eggs.\n2. Lamar found 5 eggs.\n3. Stacy found 2 × 5 = 10 eggs.\n4. Charlie found 10 - 2 = 8 eggs.\n5. Mei found 1 × 8 = 8 eggs.\n6. Total eggs found = 5 + 10 + 8 + 8 = 31 eggs.\n7. Total eggs still hidden = 36 - 31 = 5.\n\nAnswer: 5",
+        "finish_reason": "eos",
+        "tokens": 119,
+        "metrics": {
+          "parsed_prediction": "5",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

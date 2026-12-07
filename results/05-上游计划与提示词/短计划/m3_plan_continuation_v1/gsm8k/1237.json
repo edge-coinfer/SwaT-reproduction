@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1237,
+  "record_id": "gsm8k:test:01237",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "13 + 9 = 22",
+        "finish_reason": "eos",
+        "tokens": 9,
+        "metrics": {
+          "parsed_prediction": "22",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. The total number of teachers at Rydell Elementary School is 82.\n2. 13 teachers were sick.\n3. 9 substitute teachers were called in.\n4. To find the number of teachers at school that day, subtract the sick teachers and substitute teachers from the total number of teachers.\n\n82 - 13 - 9 = 58\n\nAnswer: 58",
+        "finish_reason": "eos",
+        "tokens": 83,
+        "metrics": {
+          "parsed_prediction": "58",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

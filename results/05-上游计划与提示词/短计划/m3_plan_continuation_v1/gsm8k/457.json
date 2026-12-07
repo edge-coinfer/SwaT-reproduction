@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 457,
+  "record_id": "gsm8k:test:00457",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "50 - 25 = 25\n25 + 10 = 35\n35 - 30 = 5\n\nAnswer: 5",
+        "finish_reason": "eos",
+        "tokens": 36,
+        "metrics": {
+          "parsed_prediction": "5",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Katelyn saw 50 fairies flying above the nearby forest.\n2. One of her friends saw half as many as Katelyn, which is 25 fairies.\n3. Ten minutes later, 30 fairies flew away.\n4. The total number of fairies is 50 + 25 + 30 = 105.\n5. After 20 minutes, 105 - 30 = 75 fairies remain.\n\nAnswer: 75",
+        "finish_reason": "eos",
+        "tokens": 109,
+        "metrics": {
+          "parsed_prediction": "75",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

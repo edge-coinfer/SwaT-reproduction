@@ -1,0 +1,26 @@
+{
+  "protocol": "f634a3e9a42bed61b98cfabb1fd773266829190dfe0ce41d96cd312e450caa3c",
+  "mode": "half_predicted",
+  "scores": {
+    "parent": {
+      "passed": 34,
+      "extra_passed": 13,
+      "kl": 0.03415038636552968
+    },
+    "global": {
+      "passed": 33,
+      "extra_passed": 11,
+      "kl": 0.03651673046073743
+    },
+    "half_predicted": {
+      "passed": 35,
+      "extra_passed": 13,
+      "kl": 0.03506067048625222
+    },
+    "predicted": {
+      "passed": 34,
+      "extra_passed": 11,
+      "kl": 0.03643960349394807
+    }
+  }
+}

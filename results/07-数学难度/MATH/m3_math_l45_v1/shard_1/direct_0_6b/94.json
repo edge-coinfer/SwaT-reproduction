@@ -1,0 +1,11 @@
+{
+  "prediction": "To find how many integers between 300 and 500 have the sum of their digits equal to 16, we need to consider all three-digit numbers from 300 to 499 (since 500 is excluded). For each number, we check if the sum of its digits is 16.\n\nLet’s denote the digits of the number as $ a $, $ b $, and $ c $, where $ a $ is the hundreds digit, $ b $ is the tens digit, and $ c $ is the units digit. The number is $ 100a + 10b + c $, and the condition is:\n\n$$\na + b + c = 16\n$$\n\nWe need to find all valid combinations of $ a, b, c $ such that $ a \\in \\{3, 4\\} $ (since the number is between 300 and 500), and $ a + b + c = 16 $.\n\n### Valid combinations:\n- $ a = 3 $: Then $ b + c = 13 $\n  - Possible values for $ b $ and $ c $: (3, 10), (4, 9), (5, 8), (6, 7)\n- $ a = 4 $: Then $ b + c = 12 $\n  - Possible values for $ b $ and $ c $: (3, 9), (4, 8), (5, 7), (6, 6)\n\n### Total valid numbers:\n- From $ a = 3 $: 4 numbers\n- From $ a = 4 $: 4 numbers\n\n### Final Answer:\n#### 8 NUMBER",
+  "finish_reason": "eos",
+  "tokens": 369,
+  "extracted": null,
+  "correct": false,
+  "gold": 13,
+  "index": 94,
+  "id": "MATH/train/prealgebra/854",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

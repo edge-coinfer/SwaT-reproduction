@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 891,
+  "record_id": "gsm8k:test:00891",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The answer is 121.",
+        "finish_reason": "eos",
+        "tokens": 8,
+        "metrics": {
+          "parsed_prediction": "121",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "A whirligig spins at five times the speed of a thingamabob. A whatchamacallit spins at eleven times the speed of a thingamabob. A whatchamacallit spins at 121 meters per second. \n\nThe speed of a whirligig is 5 * 121 = 605 meters per second. \n\nAnswer: 605",
+        "finish_reason": "eos",
+        "tokens": 84,
+        "metrics": {
+          "parsed_prediction": "605",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

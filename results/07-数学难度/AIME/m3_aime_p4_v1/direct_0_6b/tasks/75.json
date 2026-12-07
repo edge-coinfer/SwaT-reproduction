@@ -1,0 +1,16 @@
+{
+  "id": "2024-II-1",
+  "index": 75,
+  "year": 2024,
+  "gold": 73,
+  "signature": "86193d06af4da7b85fb71f5c077580cf4ca88bc1448b3c2b4abc4fadc289d4e3",
+  "prompt_tokens": 187,
+  "prediction": "Let $ x $ be the number of residents who own all four things. We are given:\n\n- Total residents: 900\n- Residents with a diamond ring: 195\n- Residents with a set of golf clubs: 367\n- Residents with a garden spade: 562\n- Residents with exactly two things: 437\n- Residents with exactly three things: 234\n\nWe can use the principle of inclusion-exclusion to find the number of residents who own all four things.\n\nLet:\n- $ a $ = number of residents with exactly one thing\n- $ b $ = number of residents with exactly two things\n- $ c $ = number of residents with exactly three things\n- $ d $ = number of residents with all four things\n\nWe are given:\n- $ a + b + c + d = 900 $\n- $ b = 437 $\n- $ c = 234 $\n- $ d = ? $\n\nWe can use the formula for the number of people with exactly two things:\n\n$$\nb = a + c + d\n$$\n\nSubstitute the known values:\n\n$$\n437 = a + 234 + d\n$$\n\nSolve for $ d $:\n\n$$\na = 437 - 234 = 203\n$$\n\nNow substitute $ a = 203 $, $ b = 437 $, and $ c = 234 $ into the total residents equation:\n\n$$\n900 = a + b + c + d = 203 + 437 + 234 + d\n$$\n\n$$\n900 = 874 + d\n$$\n\n$$\nd = 900 - 874 = 26\n$$\n\nThus, the number of residents who own all four things is:\n\n#### 26",
+  "tokens": 407,
+  "finish_reason": "eos",
+  "score": {
+    "extracted": 26,
+    "correct": false,
+    "strict_format": true
+  }
+}

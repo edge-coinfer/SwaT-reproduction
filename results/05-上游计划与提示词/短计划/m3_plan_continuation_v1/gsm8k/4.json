@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 4,
+  "record_id": "gsm8k:test:00004",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The size of Wendi's flock is 20 chickens.  In the morning, she gives her flock 15 cups of feed, and in the afternoon, she gives her flock 25 cups of feed.  The total feed given to the flock is 15 + 25 = 40 cups.  Since the flock has 20 chickens, the feed per chicken is 40 / 20 = 2 cups.  Therefore, the feed given to the final meal of the day is 2 cups.",
+        "finish_reason": "eos",
+        "tokens": 112,
+        "metrics": {
+          "parsed_prediction": "2",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The size of Wendi's flock is 20 chickens.  \nShe feeds each chicken 15 cups in the morning and 25 cups in the afternoon.  \nTotal feed given per day:  \n15 + 25 = 40 cups per day.  \nTotal feed given in 24 hours:  \n40 cups/day × 24 hours/day = 960 cups.  \nFinal meal:  \n960 cups - 15 cups (morning) - 25 cups (afternoon) = 920 cups.  \n\nAnswer: 920",
+        "finish_reason": "eos",
+        "tokens": 125,
+        "metrics": {
+          "parsed_prediction": "920",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "protocol": "d3e4432f2ce7139dedeeca04dd50fc26764884e01330a4c9d53a6e89d66ed0a3",
+  "steps": 1350,
+  "selection": {
+    "step": 720,
+    "rank": [
+      15,
+      -0.05295931114233099,
+      -720
+    ],
+    "protocol": "d3e4432f2ce7139dedeeca04dd50fc26764884e01330a4c9d53a6e89d66ed0a3"
+  },
+  "unchanged_parameter_tensors": 709
+}

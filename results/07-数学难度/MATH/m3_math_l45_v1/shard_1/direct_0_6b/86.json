@@ -1,0 +1,11 @@
+{
+  "prediction": "Let the original length of the rectangle be $ L $ and the original width be $ W $. The area of the rectangle is $ L \\times W $.\n\nAfter increasing the length by 25%, the new length becomes $ L + 0.25L = 1.25L $. The width is decreased to keep the area unchanged, so the new width is $ W' $.\n\nThe area remains the same, so:\n\n$$\n1.25L \\times W' = L \\times W\n$$\n\nDividing both sides by $ L $:\n\n$$\n1.25W' = W\n$$\n\nSolving for $ W' $:\n\n$$\nW' = \\frac{W}{1.25} = 0.8W\n$$\n\nThe width decreased by $ 1 - 0.8 = 0.2 $, or 20%.\n\nFinal answer: 20.",
+  "finish_reason": "eos",
+  "tokens": 194,
+  "extracted": 20,
+  "correct": true,
+  "gold": 20,
+  "index": 86,
+  "id": "MATH/train/prealgebra/118",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

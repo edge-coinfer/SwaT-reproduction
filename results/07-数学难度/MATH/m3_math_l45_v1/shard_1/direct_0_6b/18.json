@@ -1,0 +1,11 @@
+{
+  "prediction": "We are given that the area $ M $ of a circle is $ 20 $ times the circumference $ N $, and we are to find the radius $ r $.\n\nThe formula for the area of a circle is:\n$$\nM = \\pi r^2\n$$\n\nThe formula for the circumference of a circle is:\n$$\nN = 2\\pi r\n$$\n\nWe are given:\n$$\n\\frac{M}{N} = 20\n$$\n\nSubstitute the expressions for $ M $ and $ N $ into the equation:\n$$\n\\frac{\\pi r^2}{2\\pi r} = 20\n$$\n\nSimplify:\n$$\n\\frac{r}{2} = 20\n$$\n\nSolve for $ r $:\n$$\nr = 40\n$$\n\nThe radius of the circle is:\n$$\n\\boxed{40}\n$$",
+  "finish_reason": "eos",
+  "tokens": 190,
+  "extracted": 40,
+  "correct": true,
+  "gold": 40,
+  "index": 18,
+  "id": "MATH/train/prealgebra/726",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

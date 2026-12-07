@@ -1,0 +1,12 @@
+{
+  "prediction": "Evaluate the expression $ (a^2 + b)^2 - (a^2 - b)^2 $, if $ a = 4 $ and $ b = 1 $.\n\nStep 1: Substitute $ a = 4 $ and $ b = 1 $ into the expression.\n\n$ (4^2 + 1)^2 - (4^2 - 1)^2 $\n\nStep 2: Calculate the values inside the parentheses.\n\n$ (16 + 1)^2 - (16 - 1)^2 = 17^2 - 15^2 $\n\nStep 3: Use the difference of squares formula to simplify the expression.\n\n$ 17^2 - 15^2 = (17 - 15)(17 + 15) = 2 \\times 32 = 64 $\n\nFinal answer: 64",
+  "tokens": 185,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 64,
+  "correct": true,
+  "gold": 64,
+  "index": 105,
+  "id": "MATH/train/algebra/50",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

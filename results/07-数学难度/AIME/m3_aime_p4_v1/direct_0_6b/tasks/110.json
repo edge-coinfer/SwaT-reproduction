@@ -1,0 +1,16 @@
+{
+  "id": "2025-dataset-20",
+  "index": 110,
+  "year": 2025,
+  "gold": 293,
+  "signature": "86193d06af4da7b85fb71f5c077580cf4ca88bc1448b3c2b4abc4fadc289d4e3",
+  "prompt_tokens": 654,
+  "prediction": "The area of rectangle $ EFGH $ is $\\frac{m}{n}$, where $ m $ and $ n $ are relatively prime positive integers. After solving the problem, the final answer is:\n\n$$\n\\boxed{12}\n$$",
+  "tokens": 51,
+  "finish_reason": "eos",
+  "score": {
+    "extracted": null,
+    "correct": false,
+    "strict_format": false
+  }
+}

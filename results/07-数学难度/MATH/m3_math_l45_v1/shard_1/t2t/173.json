@@ -1,0 +1,16 @@
+{
+  "prediction": "#### 512",
+  "tokens": 5,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nCompute the sum of the geometric series $-1 + 2 - 4 + 8 - \\cdots + 512$.\n</TASK>\n\n<ANALYSIS>\nThis is a geometric series with the first term $a = -1$ and common ratio $r = -2$. The series alternates in sign and the absolute values of the terms double each time. The last term is $512$, which is $-1 \\times (-2)^8$. To find the sum, we can use the formula for the sum of a finite geometric series: $S_n = a \\frac{1 - r^n}{1 - r}$, where $n$ is the number of terms. First, determine the number of terms by solving $-1 \\times (-2)^{n-1} = 512$. Then apply the formula. A useful consistency check is to verify that the number of terms is consistent with the sequence of terms given.",
+    "tokens": 204,
+    "finish_reason": "eos"
+  },
+  "extracted": 512,
+  "correct": false,
+  "gold": 341,
+  "index": 173,
+  "id": "MATH/train/algebra/1454",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

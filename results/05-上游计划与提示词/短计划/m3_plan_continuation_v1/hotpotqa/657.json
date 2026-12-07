@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 657,
+  "record_id": "hotpotqa_bridge:validation:5ac5101455429924173fb592",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Every Rose Has Its Thorn",
+        "finish_reason": "eos",
+        "tokens": 5,
+        "metrics": {
+          "parsed_prediction": "every rose has its thorn",
+          "exact_match": 1.0,
+          "f1": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Every Rose Has Its Thorn",
+        "finish_reason": "eos",
+        "tokens": 5,
+        "metrics": {
+          "parsed_prediction": "every rose has its thorn",
+          "exact_match": 1.0,
+          "f1": 1.0
+        }
+      }
+    }
+  }
+}

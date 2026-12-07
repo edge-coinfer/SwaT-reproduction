@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 897,
+  "record_id": "gsm8k:test:00897",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Joseph had 3 times as many notebooks as Martha. Martha bought 5 more notebooks for a total of 7 notebooks. \n\nMartha's initial notebooks: 7 - 5 = 2 notebooks. \n\nJoseph's notebooks: 3 * 2 = 6 notebooks. \n\nMartha now has 2 notebooks, Joseph has 6 notebooks. \n\nThe difference is 6 - 2 = 4. \n\nAnswer: 4",
+        "finish_reason": "eos",
+        "tokens": 90,
+        "metrics": {
+          "parsed_prediction": "4",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Joseph had 3 times as many notebooks as Martha. Martha bought 5 more notebooks, making her total 7. Martha now has 7 - 5 = 2 notebooks. Joseph had 3 times as many notebooks as Martha, so Joseph now has 3 * 2 = 6 notebooks. The difference between Joseph and Martha is 6 - 2 = 4. \n\nAnswer: 4",
+        "finish_reason": "eos",
+        "tokens": 83,
+        "metrics": {
+          "parsed_prediction": "4",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

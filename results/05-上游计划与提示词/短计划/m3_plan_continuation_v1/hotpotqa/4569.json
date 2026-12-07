@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 4569,
+  "record_id": "hotpotqa_bridge:validation:5ae1925a554299492dc91b48",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Lady Charlotte Elliot",
+        "finish_reason": "eos",
+        "tokens": 3,
+        "metrics": {
+          "parsed_prediction": "lady charlotte elliot",
+          "exact_match": 0.0,
+          "f1": 0.4
+        }
+      },
+      "plan": {
+        "prediction": "Lady Charlotte Elliot",
+        "finish_reason": "eos",
+        "tokens": 3,
+        "metrics": {
+          "parsed_prediction": "lady charlotte elliot",
+          "exact_match": 0.0,
+          "f1": 0.4
+        }
+      }
+    }
+  }
+}

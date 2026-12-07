@@ -1,0 +1,47 @@
+{
+  "task_id": "HumanEval/23",
+  "protocol": "388613ca31a175713a7f0a5647010eccaba90cb5cf1142e3a091c3d65809a954",
+  "selected_sha": "ee06bd8d5ec51eb567e36f28abbe507c3ccf82097b9d79745458f24d3d48bd90",
+  "student": {
+    "answer_ids": [
+      73594,
+      12669,
+      198,
+      750,
+      12420,
+      3609,
+      25,
+      607,
+      8,
+      1464,
+      526,
+      510,
+      262,
+      4210,
+      5598,
+      279,
+      3084,
+      315,
+      279,
+      2661,
+      914,
+      14442,
+      262,
+      470,
+      2422,
+      3609,
+      340,
+      73594
+    ],
+    "prediction": "```python\ndef strlen(string: str) -> int:\n    \"\"\"Return the length of the given string.\"\"\"\n    return len(string)\n```",
+    "finish_reason": "eos",
+    "execution": {
+      "pass@1": 1.0,
+      "status": "passed"
+    }
+  },
+  "original_pass": 1.0,
+  "native_pass": 0.0,
+  "round1_pass": 1.0,
+  "parent_replay": null
+}

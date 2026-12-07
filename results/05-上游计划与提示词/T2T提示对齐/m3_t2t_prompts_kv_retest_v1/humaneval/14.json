@@ -1,0 +1,117 @@
+{
+  "task_id": "HumanEval/14",
+  "manifest": "ed5f43e8ce76b307c19eab9e205781dcc4e6222d5f5ed835114cd4d4305e1760",
+  "source_ids_digest": "72d75d05105f1549a39ecedbc4ffecd289735425889671d9858dd9830e9ae245",
+  "groups": {
+    "prefill_prefill_trained": {
+      "answer_ids": [
+        262,
+        62576,
+        284,
+        4167,
+        262,
+        369,
+        600,
+        304,
+        2088,
+        6901,
+        3609,
+        9957,
+        286,
+        62576,
+        2057,
+        3609,
+        3447,
+        72,
+        10,
+        16,
+        2546,
+        262,
+        470,
+        62576,
+        198
+      ],
+      "prediction": "    prefixes = []\n    for i in range(len(string)):\n        prefixes.append(string[:i+1])\n    return prefixes\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 28327936,
+      "transferred_tokens": 247,
+      "execution": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "decode_prefill_trained": {
+      "answer_ids": [
+        262,
+        62576,
+        284,
+        4167,
+        262,
+        369,
+        600,
+        304,
+        2088,
+        6901,
+        3609,
+        9957,
+        286,
+        62576,
+        2057,
+        3609,
+        989,
+        14665,
+        10,
+        16,
+        2546,
+        262,
+        470,
+        62576,
+        198
+      ],
+      "prediction": "    prefixes = []\n    for i in range(len(string)):\n        prefixes.append(string[i:i+1])\n    return prefixes\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 75694080,
+      "transferred_tokens": 660,
+      "execution": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "decode_decode_trained": {
+      "answer_ids": [
+        262,
+        62576,
+        284,
+        4167,
+        262,
+        369,
+        600,
+        304,
+        2088,
+        6901,
+        3609,
+        9957,
+        286,
+        62576,
+        2057,
+        3609,
+        989,
+        43057,
+        262,
+        470,
+        62576,
+        198
+      ],
+      "prediction": "    prefixes = []\n    for i in range(len(string)):\n        prefixes.append(string[i:])\n    return prefixes\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 75694080,
+      "transferred_tokens": 660,
+      "execution": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    }
+  }
+}

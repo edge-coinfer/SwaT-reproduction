@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 84,
+  "record_id": "gsm8k:test:00084",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The football team played 22 games. They won 8 more than they lost. Let's solve this:\n\n1. Let the number of games they lost be $ x $.\n2. Then, the number of games they won is $ x + 8 $.\n3. Since the total number of games is 22, we have:\n   $$\n   x + (x + 8) = 22\n   $$\n4. Simplify the equation:\n   $$\n   2x + 8 = 22\n   $$\n5. Subtract 8 from both sides:\n   $$\n   2x = 14\n   $$\n6. Divide both sides by 2:\n   $$\n   x = 7\n   $$\n7. Therefore, the number of games they won is $ x + 8 = 7 + 8 = 15 $.\n\nThe answer is 15.",
+        "finish_reason": "eos",
+        "tokens": 196,
+        "metrics": {
+          "parsed_prediction": "15",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The football team played 22 games. They won 8 more than they lost. Let the number of games they lost be $ x $. Then, the number of games they won is $ x + 8 $. Since the total number of games is 22, we have:\n\n$$\nx + (x + 8) = 22\n$$\n\n$$\n2x + 8 = 22\n$$\n\n$$\n2x = 14\n$$\n\n$$\nx = 7\n$$\n\nTherefore, the number of games they won is $ 7 + 8 = 15 $.\n\nFinal answer: 15",
+        "finish_reason": "eos",
+        "tokens": 136,
+        "metrics": {
+          "parsed_prediction": "15",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

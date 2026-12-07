@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 926,
+  "record_id": "gsm8k:test:00926",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Calculate the number of movies seen:  \n   - Friday and Saturday: 5 + 8 = 13 movies  \n   - Other days: 0  \n   - Popcorn: 2  \n   - Candy: 4  \n\n2. Calculate the total cost:  \n   - Cost of popcorn: 13 * $10 = $130  \n   - Cost of candy: 4 * $8 = $32  \n   - Total cost: $130 + $32 = $162  \n\n3. Calculate the remaining money:  \n   - Parents give $150 to spend  \n   - Remaining money: $150 - $162 = -$12  \n\n4. Determine the number of movies he can see:  \n   - Since he has $-12 left, he can't see any movies.  \n\nAnswer: 0",
+        "finish_reason": "eos",
+        "tokens": 185,
+        "metrics": {
+          "parsed_prediction": "0",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. The month has 31 days, and it is the last day of the month. So, the last day is Friday.\n2. He wants to see popcorn and box of candy that night.\n3. On Friday and Saturday, he saw 5 movies and 8 movies on other days.\n4. He had 2 tubs of popcorn and 4 boxes of candy.\n5. The total number of movies he can see is 5 (Friday/Saturday) + 8 (other days) = 13.\n6. The total number of popcorn and candy he can see is 2 (popcorn) + 4 (candy) = 6.\n7. The total number of movies he can see is 13, and the total number of popcorn and candy he can see is 6.\n8. The answer is 13.",
+        "finish_reason": "eos",
+        "tokens": 178,
+        "metrics": {
+          "parsed_prediction": "13",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

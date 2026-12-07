@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 884,
+  "record_id": "gsm8k:test:00884",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Argo has 200 toys in total. He gives away 40 to Alyssa, 80 to Bonnie, and 30 to Nicky. So, the total number of toys he has now is 200 - 40 - 80 - 30 = 90.",
+        "finish_reason": "eos",
+        "tokens": 67,
+        "metrics": {
+          "parsed_prediction": "90",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Argo starts with 200 toys. He gives away 40 to Alyssa, 80 to Bonnie, and 30 to Nicky. So, the total number of toys given away is $40 + 80 + 30 = 150$. Subtracting this from the initial number of toys, we get $200 - 150 = 50$. \n\nFinal answer: 50",
+        "finish_reason": "eos",
+        "tokens": 94,
+        "metrics": {
+          "parsed_prediction": "50",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

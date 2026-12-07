@@ -1,0 +1,11 @@
+{
+  "prediction": "To find the number of drama club students who take neither mathematics nor physics, we first calculate the total number of students who take at least one of the subjects. This is done by adding the number of students taking mathematics and the number taking physics, then subtracting the overlap (students taking both).\n\n- Students taking mathematics: 36\n- Students taking physics: 27\n- Students taking both: 20\n\nTotal students taking at least one subject:  \n$ 36 + 27 - 20 = 43 $\n\nStudents taking neither subject:  \n$ 60 - 43 = 17 $\n\n#### 17",
+  "finish_reason": "eos",
+  "tokens": 135,
+  "extracted": 17,
+  "correct": true,
+  "gold": 17,
+  "index": 104,
+  "id": "MATH/train/prealgebra/1150",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1248,
+  "record_id": "gsm8k:test:01248",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Jason needs to make 15 calls to potential customers to sell 15 cars.  For every 25 telephone calls, he gets one customer to come into the car dealership to look at new cars.  And for every two customers that come into the car dealership, one will buy a car.  Based on these average numbers, he needs to make 15 calls to sell 15 cars and earn his bonus.  The answer is 15.",
+        "finish_reason": "eos",
+        "tokens": 96,
+        "metrics": {
+          "parsed_prediction": "15",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Jason needs to make 15 calls to potential customers to sell 15 cars. For every 25 telephone calls, he gets one customer to come into the car dealership. And for every two customers, one will buy a car. \n\nBased on the average numbers, he needs to make 15 calls to sell 15 cars. \n\nThe answer is 15.",
+        "finish_reason": "eos",
+        "tokens": 79,
+        "metrics": {
+          "parsed_prediction": "15",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

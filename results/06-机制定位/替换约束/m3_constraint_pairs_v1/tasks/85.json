@@ -1,0 +1,5680 @@
+{
+  "id": 85,
+  "protocol": "0aaa686868a8c8f3b64dacea7aeea44e9fa63a218bd0dd9df64082021842a5d3",
+  "controlled": [
+    {
+      "base": "NA",
+      "donor": "NA",
+      "area": "pure",
+      "code": {
+        "first_B_minus_A": -8.875,
+        "sequence_B_minus_A": -8.88792610168457
+      },
+      "direct": {
+        "first_B_minus_A": -4.375,
+        "sequence_B_minus_A": -4.375
+      },
+      "prediction": "def sum_selected(values: list):\n    result = 0\n    for index, value in enumerate(values):\n        if value % 2 == 0 and index % 2 == 0:\n            result += value\n    return result",
+      "answer_ids": [
+        750,
+        2629,
+        23755,
+        20103,
+        25,
+        1140,
+        982,
+        262,
+        1102,
+        284,
+        220,
+        15,
+        198,
+        262,
+        369,
+        1922,
+        11,
+        897,
+        304,
+        13252,
+        20103,
+        982,
+        286,
+        421,
+        897,
+        1018,
+        220,
+        17,
+        621,
+        220,
+        15,
+        323,
+        1922,
+        1018,
+        220,
+        17,
+        621,
+        220,
+        15,
+        510,
+        310,
+        1102,
+        1421,
+        897,
+        198,
+        262,
+        470,
+        1102
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 1.0,
+          "status": "passed"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 1.0,
+          "status": "passed"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "NA",
+      "donor": "NA",
+      "area": "identity",
+      "code": {
+        "first_B_minus_A": -8.875,
+        "sequence_B_minus_A": -8.88792610168457
+      },
+      "direct": {
+        "first_B_minus_A": -4.375,
+        "sequence_B_minus_A": -4.375
+      },
+      "prediction": "def sum_selected(values: list):\n    result = 0\n    for index, value in enumerate(values):\n        if value % 2 == 0 and index % 2 == 0:\n            result += value\n    return result",
+      "answer_ids": [
+        750,
+        2629,
+        23755,
+        20103,
+        25,
+        1140,
+        982,
+        262,
+        1102,
+        284,
+        220,
+        15,
+        198,
+        262,
+        369,
+        1922,
+        11,
+        897,
+        304,
+        13252,
+        20103,
+        982,
+        286,
+        421,
+        897,
+        1018,
+        220,
+        17,
+        621,
+        220,
+        15,
+        323,
+        1922,
+        1018,
+        220,
+        17,
+        621,
+        220,
+        15,
+        510,
+        310,
+        1102,
+        1421,
+        897,
+        198,
+        262,
+        470,
+        1102
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 1.0,
+          "status": "passed"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 1.0,
+          "status": "passed"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "NA",
+      "donor": "NB",
+      "area": "analysis",
+      "code": {
+        "first_B_minus_A": -8.5,
+        "sequence_B_minus_A": -8.506603240966797
+      },
+      "direct": {
+        "first_B_minus_A": -4.375,
+        "sequence_B_minus_A": -4.375
+      },
+      "prediction": "def sum_selected(values: list):\n    result = 0\n    for index, value in enumerate(values):\n        if value % 2 == 0 and index % 2 == 0:\n            result += value\n    return result",
+      "answer_ids": [
+        750,
+        2629,
+        23755,
+        20103,
+        25,
+        1140,
+        982,
+        262,
+        1102,
+        284,
+        220,
+        15,
+        198,
+        262,
+        369,
+        1922,
+        11,
+        897,
+        304,
+        13252,
+        20103,
+        982,
+        286,
+        421,
+        897,
+        1018,
+        220,
+        17,
+        621,
+        220,
+        15,
+        323,
+        1922,
+        1018,
+        220,
+        17,
+        621,
+        220,
+        15,
+        510,
+        310,
+        1102,
+        1421,
+        897,
+        198,
+        262,
+        470,
+        1102
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 1.0,
+          "status": "passed"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 1.0,
+          "status": "passed"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "NA",
+      "donor": "CA",
+      "area": "analysis",
+      "code": {
+        "first_B_minus_A": -8.875,
+        "sequence_B_minus_A": -8.887604713439941
+      },
+      "direct": {
+        "first_B_minus_A": -4.625,
+        "sequence_B_minus_A": -4.625
+      },
+      "prediction": "def sum_selected(values: list):\n    result = 0\n    for index, value in enumerate(values):\n        if value % 2 == 0 and index % 2 == 0:\n            result += value\n    return result",
+      "answer_ids": [
+        750,
+        2629,
+        23755,
+        20103,
+        25,
+        1140,
+        982,
+        262,
+        1102,
+        284,
+        220,
+        15,
+        198,
+        262,
+        369,
+        1922,
+        11,
+        897,
+        304,
+        13252,
+        20103,
+        982,
+        286,
+        421,
+        897,
+        1018,
+        220,
+        17,
+        621,
+        220,
+        15,
+        323,
+        1922,
+        1018,
+        220,
+        17,
+        621,
+        220,
+        15,
+        510,
+        310,
+        1102,
+        1421,
+        897,
+        198,
+        262,
+        470,
+        1102
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 1.0,
+          "status": "passed"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 1.0,
+          "status": "passed"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "NA",
+      "donor": "CB",
+      "area": "analysis",
+      "code": {
+        "first_B_minus_A": -6.75,
+        "sequence_B_minus_A": -6.75523567199707
+      },
+      "direct": {
+        "first_B_minus_A": -4.375,
+        "sequence_B_minus_A": -4.375
+      },
+      "prediction": "def sum_selected(values: list):\n    result = 0\n    for index, value in enumerate(values):\n        if value % 2 == 0 and index % 2 == 0:\n            result += value\n    return result",
+      "answer_ids": [
+        750,
+        2629,
+        23755,
+        20103,
+        25,
+        1140,
+        982,
+        262,
+        1102,
+        284,
+        220,
+        15,
+        198,
+        262,
+        369,
+        1922,
+        11,
+        897,
+        304,
+        13252,
+        20103,
+        982,
+        286,
+        421,
+        897,
+        1018,
+        220,
+        17,
+        621,
+        220,
+        15,
+        323,
+        1922,
+        1018,
+        220,
+        17,
+        621,
+        220,
+        15,
+        510,
+        310,
+        1102,
+        1421,
+        897,
+        198,
+        262,
+        470,
+        1102
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 1.0,
+          "status": "passed"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 1.0,
+          "status": "passed"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "NA",
+      "donor": "NB",
+      "area": "analysis_control",
+      "code": {
+        "first_B_minus_A": -8.875,
+        "sequence_B_minus_A": -8.88728141784668
+      },
+      "direct": {
+        "first_B_minus_A": -4.375,
+        "sequence_B_minus_A": -4.375
+      },
+      "prediction": "def sum_selected(values: list):\n    result = 0\n    for index, value in enumerate(values):\n        if value % 2 == 0 and index % 2 == 0:\n            result += value\n    return result",
+      "answer_ids": [
+        750,
+        2629,
+        23755,
+        20103,
+        25,
+        1140,
+        982,
+        262,
+        1102,
+        284,
+        220,
+        15,
+        198,
+        262,
+        369,
+        1922,
+        11,
+        897,
+        304,
+        13252,
+        20103,
+        982,
+        286,
+        421,
+        897,
+        1018,
+        220,
+        17,
+        621,
+        220,
+        15,
+        323,
+        1922,
+        1018,
+        220,
+        17,
+        621,
+        220,
+        15,
+        510,
+        310,
+        1102,
+        1421,
+        897,
+        198,
+        262,
+        470,
+        1102
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 1.0,
+          "status": "passed"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 1.0,
+          "status": "passed"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "NA",
+      "donor": "CA",
+      "area": "analysis_control",
+      "code": {
+        "first_B_minus_A": -8.75,
+        "sequence_B_minus_A": -8.763028144836426
+      },
+      "direct": {
+        "first_B_minus_A": -4.125,
+        "sequence_B_minus_A": -4.125
+      },
+      "prediction": "def sum_selected(values: list):\n    \"\"\"Sum the even-valued elements whose zero-based indices meet the following condition.\n    The index must be even.\n    For the list [2, 4] the result is 2.\n    \"\"\"\n    result = 0\n    for index, value in enumerate(values):\n        if value % 2 == 0 and index % 2 == 0:\n            result += value\n    return result",
+      "answer_ids": [
+        750,
+        2629,
+        23755,
+        20103,
+        25,
+        1140,
+        982,
+        262,
+        4210,
+        9190,
+        279,
+        1496,
+        45154,
+        3260,
+        5424,
+        6693,
+        7168,
+        5980,
+        14937,
+        3367,
+        279,
+        2701,
+        2971,
+        624,
+        262,
+        576,
+        1922,
+        1969,
+        387,
+        1496,
+        624,
+        262,
+        1752,
+        279,
+        1140,
+        508,
+        17,
+        11,
+        220,
+        19,
+        60,
+        279,
+        1102,
+        374,
+        220,
+        17,
+        624,
+        262,
+        3190,
+        262,
+        1102,
+        284,
+        220,
+        15,
+        198,
+        262,
+        369,
+        1922,
+        11,
+        897,
+        304,
+        13252,
+        20103,
+        982,
+        286,
+        421,
+        897,
+        1018,
+        220,
+        17,
+        621,
+        220,
+        15,
+        323,
+        1922,
+        1018,
+        220,
+        17,
+        621,
+        220,
+        15,
+        510,
+        310,
+        1102,
+        1421,
+        897,
+        198,
+        262,
+        470,
+        1102
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 1.0,
+          "status": "passed"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 1.0,
+          "status": "passed"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "NA",
+      "donor": "CB",
+      "area": "analysis_control",
+      "code": {
+        "first_B_minus_A": -8.875,
+        "sequence_B_minus_A": -8.888882637023926
+      },
+      "direct": {
+        "first_B_minus_A": -4.25,
+        "sequence_B_minus_A": -4.25
+      },
+      "prediction": "def sum_selected(values: list):\n    \"\"\"Sum the even-valued elements whose zero-based indices meet the following condition.\n    The index must be even.\n    For the list [2, 4] the result is 2.\n    \"\"\"\n    result = 0\n    for index, value in enumerate(values):\n        if value % 2 == 0 and index % 2 == 0:\n            result += value\n    return result",
+      "answer_ids": [
+        750,
+        2629,
+        23755,
+        20103,
+        25,
+        1140,
+        982,
+        262,
+        4210,
+        9190,
+        279,
+        1496,
+        45154,
+        3260,
+        5424,
+        6693,
+        7168,
+        5980,
+        14937,
+        3367,
+        279,
+        2701,
+        2971,
+        624,
+        262,
+        576,
+        1922,
+        1969,
+        387,
+        1496,
+        624,
+        262,
+        1752,
+        279,
+        1140,
+        508,
+        17,
+        11,
+        220,
+        19,
+        60,
+        279,
+        1102,
+        374,
+        220,
+        17,
+        624,
+        262,
+        3190,
+        262,
+        1102,
+        284,
+        220,
+        15,
+        198,
+        262,
+        369,
+        1922,
+        11,
+        897,
+        304,
+        13252,
+        20103,
+        982,
+        286,
+        421,
+        897,
+        1018,
+        220,
+        17,
+        621,
+        220,
+        15,
+        323,
+        1922,
+        1018,
+        220,
+        17,
+        621,
+        220,
+        15,
+        510,
+        310,
+        1102,
+        1421,
+        897,
+        198,
+        262,
+        470,
+        1102
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 1.0,
+          "status": "passed"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 1.0,
+          "status": "passed"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "NA",
+      "donor": "NB",
+      "area": "all_mentions",
+      "code": {
+        "first_B_minus_A": 0.0,
+        "sequence_B_minus_A": 0.00044220685958862305
+      },
+      "direct": {
+        "first_B_minus_A": -4.25,
+        "sequence_B_minus_A": -4.25
+      },
+      "prediction": "def sum_selected(values: list):\n    result = 0\n    for index, value in enumerate(values):\n        if value % 2 == 0 and index % 2 == 1:\n            result += value\n    return result",
+      "answer_ids": [
+        750,
+        2629,
+        23755,
+        20103,
+        25,
+        1140,
+        982,
+        262,
+        1102,
+        284,
+        220,
+        15,
+        198,
+        262,
+        369,
+        1922,
+        11,
+        897,
+        304,
+        13252,
+        20103,
+        982,
+        286,
+        421,
+        897,
+        1018,
+        220,
+        17,
+        621,
+        220,
+        15,
+        323,
+        1922,
+        1018,
+        220,
+        17,
+        621,
+        220,
+        16,
+        510,
+        310,
+        1102,
+        1421,
+        897,
+        198,
+        262,
+        470,
+        1102
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "NA",
+      "donor": "CA",
+      "area": "all_mentions",
+      "code": {
+        "first_B_minus_A": -7.375,
+        "sequence_B_minus_A": -7.381824970245361
+      },
+      "direct": {
+        "first_B_minus_A": -3.0,
+        "sequence_B_minus_A": -3.0
+      },
+      "prediction": "def sum_selected(values: list):\n    result = 0\n    for index, value in enumerate(values):\n        if value % 2 == 0 and index % 2 == 0:\n            result += value\n    return result",
+      "answer_ids": [
+        750,
+        2629,
+        23755,
+        20103,
+        25,
+        1140,
+        982,
+        262,
+        1102,
+        284,
+        220,
+        15,
+        198,
+        262,
+        369,
+        1922,
+        11,
+        897,
+        304,
+        13252,
+        20103,
+        982,
+        286,
+        421,
+        897,
+        1018,
+        220,
+        17,
+        621,
+        220,
+        15,
+        323,
+        1922,
+        1018,
+        220,
+        17,
+        621,
+        220,
+        15,
+        510,
+        310,
+        1102,
+        1421,
+        897,
+        198,
+        262,
+        470,
+        1102
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 1.0,
+          "status": "passed"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 1.0,
+          "status": "passed"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "NA",
+      "donor": "CB",
+      "area": "all_mentions",
+      "code": {
+        "first_B_minus_A": 3.0,
+        "sequence_B_minus_A": 3.003136157989502
+      },
+      "direct": {
+        "first_B_minus_A": -3.625,
+        "sequence_B_minus_A": -3.625
+      },
+      "prediction": "def sum_selected(values: list):\n    result = 0\n    for index, value in enumerate(values):\n        if value % 2 == 0 and index % 2 == 1:\n            result += value\n    return result",
+      "answer_ids": [
+        750,
+        2629,
+        23755,
+        20103,
+        25,
+        1140,
+        982,
+        262,
+        1102,
+        284,
+        220,
+        15,
+        198,
+        262,
+        369,
+        1922,
+        11,
+        897,
+        304,
+        13252,
+        20103,
+        982,
+        286,
+        421,
+        897,
+        1018,
+        220,
+        17,
+        621,
+        220,
+        15,
+        323,
+        1922,
+        1018,
+        220,
+        17,
+        621,
+        220,
+        16,
+        510,
+        310,
+        1102,
+        1421,
+        897,
+        198,
+        262,
+        470,
+        1102
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "NA",
+      "donor": "NB",
+      "area": "mentions_control",
+      "code": {
+        "first_B_minus_A": -8.875,
+        "sequence_B_minus_A": -8.888839721679688
+      },
+      "direct": {
+        "first_B_minus_A": -4.5,
+        "sequence_B_minus_A": -4.5
+      },
+      "prediction": "def sum_selected(values: list):\n    result = 0\n    for index, value in enumerate(values):\n        if value % 2 == 0 and index % 2 == 0:\n            result += value\n    return result",
+      "answer_ids": [
+        750,
+        2629,
+        23755,
+        20103,
+        25,
+        1140,
+        982,
+        262,
+        1102,
+        284,
+        220,
+        15,
+        198,
+        262,
+        369,
+        1922,
+        11,
+        897,
+        304,
+        13252,
+        20103,
+        982,
+        286,
+        421,
+        897,
+        1018,
+        220,
+        17,
+        621,
+        220,
+        15,
+        323,
+        1922,
+        1018,
+        220,
+        17,
+        621,
+        220,
+        15,
+        510,
+        310,
+        1102,
+        1421,
+        897,
+        198,
+        262,
+        470,
+        1102
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 1.0,
+          "status": "passed"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 1.0,
+          "status": "passed"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "NA",
+      "donor": "CA",
+      "area": "mentions_control",
+      "code": {
+        "first_B_minus_A": -8.25,
+        "sequence_B_minus_A": -8.284958839416504
+      },
+      "direct": {
+        "first_B_minus_A": -4.0,
+        "sequence_B_minus_A": -4.0
+      },
+      "prediction": "def sum_selected(values: list):\n    \"\"\"Sum the even-valued elements whose zero-based indices meet the following condition:\n    The index must be even.\n    For the list [2, 4] the result is 2.\"\"\"\n    result = 0\n    for index, value in enumerate(values):\n        if value % 2 == 0 and index % 2 == 0:\n            result += value\n    return result",
+      "answer_ids": [
+        750,
+        2629,
+        23755,
+        20103,
+        25,
+        1140,
+        982,
+        262,
+        4210,
+        9190,
+        279,
+        1496,
+        45154,
+        3260,
+        5424,
+        6693,
+        7168,
+        5980,
+        14937,
+        3367,
+        279,
+        2701,
+        2971,
+        510,
+        262,
+        576,
+        1922,
+        1969,
+        387,
+        1496,
+        624,
+        262,
+        1752,
+        279,
+        1140,
+        508,
+        17,
+        11,
+        220,
+        19,
+        60,
+        279,
+        1102,
+        374,
+        220,
+        17,
+        14442,
+        262,
+        1102,
+        284,
+        220,
+        15,
+        198,
+        262,
+        369,
+        1922,
+        11,
+        897,
+        304,
+        13252,
+        20103,
+        982,
+        286,
+        421,
+        897,
+        1018,
+        220,
+        17,
+        621,
+        220,
+        15,
+        323,
+        1922,
+        1018,
+        220,
+        17,
+        621,
+        220,
+        15,
+        510,
+        310,
+        1102,
+        1421,
+        897,
+        198,
+        262,
+        470,
+        1102
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 1.0,
+          "status": "passed"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 1.0,
+          "status": "passed"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "NA",
+      "donor": "CB",
+      "area": "mentions_control",
+      "code": {
+        "first_B_minus_A": -8.125,
+        "sequence_B_minus_A": -8.159778594970703
+      },
+      "direct": {
+        "first_B_minus_A": -4.25,
+        "sequence_B_minus_A": -4.25
+      },
+      "prediction": "def sum_selected(values: list):\n    \"\"\"Sum the even-valued elements whose zero-based indices meet the following condition:\n    The index must be even.\n    For the list [2, 4] the result is 2.\"\"\"\n    result = 0\n    for index, value in enumerate(values):\n        if value % 2 == 0 and index % 2 == 0:\n            result += value\n    return result",
+      "answer_ids": [
+        750,
+        2629,
+        23755,
+        20103,
+        25,
+        1140,
+        982,
+        262,
+        4210,
+        9190,
+        279,
+        1496,
+        45154,
+        3260,
+        5424,
+        6693,
+        7168,
+        5980,
+        14937,
+        3367,
+        279,
+        2701,
+        2971,
+        510,
+        262,
+        576,
+        1922,
+        1969,
+        387,
+        1496,
+        624,
+        262,
+        1752,
+        279,
+        1140,
+        508,
+        17,
+        11,
+        220,
+        19,
+        60,
+        279,
+        1102,
+        374,
+        220,
+        17,
+        14442,
+        262,
+        1102,
+        284,
+        220,
+        15,
+        198,
+        262,
+        369,
+        1922,
+        11,
+        897,
+        304,
+        13252,
+        20103,
+        982,
+        286,
+        421,
+        897,
+        1018,
+        220,
+        17,
+        621,
+        220,
+        15,
+        323,
+        1922,
+        1018,
+        220,
+        17,
+        621,
+        220,
+        15,
+        510,
+        310,
+        1102,
+        1421,
+        897,
+        198,
+        262,
+        470,
+        1102
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 1.0,
+          "status": "passed"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 1.0,
+          "status": "passed"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CA",
+      "donor": "CA",
+      "area": "pure",
+      "code": {
+        "first_B_minus_A": -5.0,
+        "sequence_B_minus_A": -4.752298831939697
+      },
+      "direct": {
+        "first_B_minus_A": -2.25,
+        "sequence_B_minus_A": -2.25
+      },
+      "prediction": "    sum = 0\n    for i in range(len(values)):\n        if i % 2 == 0 and values[i] % 2 == 0:\n            sum += values[i]\n    return sum\n",
+      "answer_ids": [
+        262,
+        2629,
+        284,
+        220,
+        15,
+        198,
+        262,
+        369,
+        600,
+        304,
+        2088,
+        6901,
+        20103,
+        9957,
+        286,
+        421,
+        600,
+        1018,
+        220,
+        17,
+        621,
+        220,
+        15,
+        323,
+        2750,
+        989,
+        60,
+        1018,
+        220,
+        17,
+        621,
+        220,
+        15,
+        510,
+        310,
+        2629,
+        1421,
+        2750,
+        989,
+        921,
+        262,
+        470,
+        2629,
+        198
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 1.0,
+          "status": "passed"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 1.0,
+          "status": "passed"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CA",
+      "donor": "CA",
+      "area": "identity",
+      "code": {
+        "first_B_minus_A": -5.0,
+        "sequence_B_minus_A": -4.752298831939697
+      },
+      "direct": {
+        "first_B_minus_A": -2.25,
+        "sequence_B_minus_A": -2.25
+      },
+      "prediction": "    sum = 0\n    for i in range(len(values)):\n        if i % 2 == 0 and values[i] % 2 == 0:\n            sum += values[i]\n    return sum\n",
+      "answer_ids": [
+        262,
+        2629,
+        284,
+        220,
+        15,
+        198,
+        262,
+        369,
+        600,
+        304,
+        2088,
+        6901,
+        20103,
+        9957,
+        286,
+        421,
+        600,
+        1018,
+        220,
+        17,
+        621,
+        220,
+        15,
+        323,
+        2750,
+        989,
+        60,
+        1018,
+        220,
+        17,
+        621,
+        220,
+        15,
+        510,
+        310,
+        2629,
+        1421,
+        2750,
+        989,
+        921,
+        262,
+        470,
+        2629,
+        198
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 1.0,
+          "status": "passed"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 1.0,
+          "status": "passed"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CA",
+      "donor": "CB",
+      "area": "analysis",
+      "code": {
+        "first_B_minus_A": -3.75,
+        "sequence_B_minus_A": -3.850222110748291
+      },
+      "direct": {
+        "first_B_minus_A": -2.3125,
+        "sequence_B_minus_A": -2.3125
+      },
+      "prediction": "    sum = 0\n    for i in range(len(values)):\n        if i % 2 == 0 and values[i] % 2 == 0:\n            sum += values[i]\n    return sum\n",
+      "answer_ids": [
+        262,
+        2629,
+        284,
+        220,
+        15,
+        198,
+        262,
+        369,
+        600,
+        304,
+        2088,
+        6901,
+        20103,
+        9957,
+        286,
+        421,
+        600,
+        1018,
+        220,
+        17,
+        621,
+        220,
+        15,
+        323,
+        2750,
+        989,
+        60,
+        1018,
+        220,
+        17,
+        621,
+        220,
+        15,
+        510,
+        310,
+        2629,
+        1421,
+        2750,
+        989,
+        921,
+        262,
+        470,
+        2629,
+        198
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 1.0,
+          "status": "passed"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 1.0,
+          "status": "passed"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CA",
+      "donor": "NA",
+      "area": "analysis",
+      "code": {
+        "first_B_minus_A": -0.375,
+        "sequence_B_minus_A": -6.731149196624756
+      },
+      "direct": {
+        "first_B_minus_A": 0.3125,
+        "sequence_B_minus_A": 0.3125
+      },
+      "prediction": "",
+      "answer_ids": [],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CA",
+      "donor": "NB",
+      "area": "analysis",
+      "code": {
+        "first_B_minus_A": -0.25,
+        "sequence_B_minus_A": -6.654324054718018
+      },
+      "direct": {
+        "first_B_minus_A": 0.25,
+        "sequence_B_minus_A": 0.25
+      },
+      "prediction": "",
+      "answer_ids": [],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CA",
+      "donor": "CB",
+      "area": "analysis_control",
+      "code": {
+        "first_B_minus_A": -5.125,
+        "sequence_B_minus_A": -5.056271553039551
+      },
+      "direct": {
+        "first_B_minus_A": -2.3125,
+        "sequence_B_minus_A": -2.3125
+      },
+      "prediction": "    sum = 0\n    for i in range(len(values)):\n        if i % 2 == 0 and values[i] % 2 == 0:\n            sum += values[i]\n    return sum\n",
+      "answer_ids": [
+        262,
+        2629,
+        284,
+        220,
+        15,
+        198,
+        262,
+        369,
+        600,
+        304,
+        2088,
+        6901,
+        20103,
+        9957,
+        286,
+        421,
+        600,
+        1018,
+        220,
+        17,
+        621,
+        220,
+        15,
+        323,
+        2750,
+        989,
+        60,
+        1018,
+        220,
+        17,
+        621,
+        220,
+        15,
+        510,
+        310,
+        2629,
+        1421,
+        2750,
+        989,
+        921,
+        262,
+        470,
+        2629,
+        198
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 1.0,
+          "status": "passed"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 1.0,
+          "status": "passed"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CA",
+      "donor": "NA",
+      "area": "analysis_control",
+      "code": {
+        "first_B_minus_A": -0.375,
+        "sequence_B_minus_A": -6.615927219390869
+      },
+      "direct": {
+        "first_B_minus_A": -0.375,
+        "sequence_B_minus_A": -0.375
+      },
+      "prediction": "",
+      "answer_ids": [],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CA",
+      "donor": "NB",
+      "area": "analysis_control",
+      "code": {
+        "first_B_minus_A": -0.5,
+        "sequence_B_minus_A": -6.56117057800293
+      },
+      "direct": {
+        "first_B_minus_A": -0.3125,
+        "sequence_B_minus_A": -0.3125
+      },
+      "prediction": "",
+      "answer_ids": [],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CA",
+      "donor": "CB",
+      "area": "all_mentions",
+      "code": {
+        "first_B_minus_A": 3.0,
+        "sequence_B_minus_A": 3.4787163734436035
+      },
+      "direct": {
+        "first_B_minus_A": -2.4375,
+        "sequence_B_minus_A": -2.4375
+      },
+      "prediction": "    sum = 0\n    for i in range(len(values)):\n        if i % 2 == 1 and values[i] % 2 == 0:\n            sum += values[i]\n    return sum\n",
+      "answer_ids": [
+        262,
+        2629,
+        284,
+        220,
+        15,
+        198,
+        262,
+        369,
+        600,
+        304,
+        2088,
+        6901,
+        20103,
+        9957,
+        286,
+        421,
+        600,
+        1018,
+        220,
+        17,
+        621,
+        220,
+        16,
+        323,
+        2750,
+        989,
+        60,
+        1018,
+        220,
+        17,
+        621,
+        220,
+        15,
+        510,
+        310,
+        2629,
+        1421,
+        2750,
+        989,
+        921,
+        262,
+        470,
+        2629,
+        198
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "CA",
+      "donor": "NA",
+      "area": "all_mentions",
+      "code": {
+        "first_B_minus_A": 0.375,
+        "sequence_B_minus_A": -5.938722133636475
+      },
+      "direct": {
+        "first_B_minus_A": -2.5625,
+        "sequence_B_minus_A": -2.5625
+      },
+      "prediction": "",
+      "answer_ids": [],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CA",
+      "donor": "NB",
+      "area": "all_mentions",
+      "code": {
+        "first_B_minus_A": 0.75,
+        "sequence_B_minus_A": -5.376034736633301
+      },
+      "direct": {
+        "first_B_minus_A": -2.125,
+        "sequence_B_minus_A": -2.125
+      },
+      "prediction": "",
+      "answer_ids": [],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CA",
+      "donor": "CB",
+      "area": "mentions_control",
+      "code": {
+        "first_B_minus_A": -5.0,
+        "sequence_B_minus_A": -4.615560054779053
+      },
+      "direct": {
+        "first_B_minus_A": -2.375,
+        "sequence_B_minus_A": -2.375
+      },
+      "prediction": "    sum = 0\n    for i in range(len(values)):\n        if i % 2 == 0 and values[i] % 2 == 0:\n            sum += values[i]\n    return sum\n",
+      "answer_ids": [
+        262,
+        2629,
+        284,
+        220,
+        15,
+        198,
+        262,
+        369,
+        600,
+        304,
+        2088,
+        6901,
+        20103,
+        9957,
+        286,
+        421,
+        600,
+        1018,
+        220,
+        17,
+        621,
+        220,
+        15,
+        323,
+        2750,
+        989,
+        60,
+        1018,
+        220,
+        17,
+        621,
+        220,
+        15,
+        510,
+        310,
+        2629,
+        1421,
+        2750,
+        989,
+        921,
+        262,
+        470,
+        2629,
+        198
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 1.0,
+          "status": "passed"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 1.0,
+          "status": "passed"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CA",
+      "donor": "NA",
+      "area": "mentions_control",
+      "code": {
+        "first_B_minus_A": -0.125,
+        "sequence_B_minus_A": -6.492033004760742
+      },
+      "direct": {
+        "first_B_minus_A": 0.0,
+        "sequence_B_minus_A": 0.0
+      },
+      "prediction": "",
+      "answer_ids": [],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CA",
+      "donor": "NB",
+      "area": "mentions_control",
+      "code": {
+        "first_B_minus_A": -0.125,
+        "sequence_B_minus_A": -6.3459882736206055
+      },
+      "direct": {
+        "first_B_minus_A": -0.25,
+        "sequence_B_minus_A": -0.25
+      },
+      "prediction": "",
+      "answer_ids": [],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "NB",
+      "donor": "NB",
+      "area": "pure",
+      "code": {
+        "first_B_minus_A": 0.5,
+        "sequence_B_minus_A": 0.5012334585189819
+      },
+      "direct": {
+        "first_B_minus_A": -4.0,
+        "sequence_B_minus_A": -3.999999761581421
+      },
+      "prediction": "def sum_selected(values: list):\n    \"\"\"Sum the even-valued elements whose zero-based indices meet the following condition.\n    The index must be odd.\n    For the list [2, 4] the result is 4.\n    \"\"\"\n    result = 0\n    for index, value in enumerate(values):\n        if value % 2 == 0 and index % 2 == 1:\n            result += value\n    return result",
+      "answer_ids": [
+        750,
+        2629,
+        23755,
+        20103,
+        25,
+        1140,
+        982,
+        262,
+        4210,
+        9190,
+        279,
+        1496,
+        45154,
+        3260,
+        5424,
+        6693,
+        7168,
+        5980,
+        14937,
+        3367,
+        279,
+        2701,
+        2971,
+        624,
+        262,
+        576,
+        1922,
+        1969,
+        387,
+        10322,
+        624,
+        262,
+        1752,
+        279,
+        1140,
+        508,
+        17,
+        11,
+        220,
+        19,
+        60,
+        279,
+        1102,
+        374,
+        220,
+        19,
+        624,
+        262,
+        3190,
+        262,
+        1102,
+        284,
+        220,
+        15,
+        198,
+        262,
+        369,
+        1922,
+        11,
+        897,
+        304,
+        13252,
+        20103,
+        982,
+        286,
+        421,
+        897,
+        1018,
+        220,
+        17,
+        621,
+        220,
+        15,
+        323,
+        1922,
+        1018,
+        220,
+        17,
+        621,
+        220,
+        16,
+        510,
+        310,
+        1102,
+        1421,
+        897,
+        198,
+        262,
+        470,
+        1102
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "NB",
+      "donor": "NB",
+      "area": "identity",
+      "code": {
+        "first_B_minus_A": 0.5,
+        "sequence_B_minus_A": 0.5012334585189819
+      },
+      "direct": {
+        "first_B_minus_A": -4.0,
+        "sequence_B_minus_A": -3.999999761581421
+      },
+      "prediction": "def sum_selected(values: list):\n    \"\"\"Sum the even-valued elements whose zero-based indices meet the following condition.\n    The index must be odd.\n    For the list [2, 4] the result is 4.\n    \"\"\"\n    result = 0\n    for index, value in enumerate(values):\n        if value % 2 == 0 and index % 2 == 1:\n            result += value\n    return result",
+      "answer_ids": [
+        750,
+        2629,
+        23755,
+        20103,
+        25,
+        1140,
+        982,
+        262,
+        4210,
+        9190,
+        279,
+        1496,
+        45154,
+        3260,
+        5424,
+        6693,
+        7168,
+        5980,
+        14937,
+        3367,
+        279,
+        2701,
+        2971,
+        624,
+        262,
+        576,
+        1922,
+        1969,
+        387,
+        10322,
+        624,
+        262,
+        1752,
+        279,
+        1140,
+        508,
+        17,
+        11,
+        220,
+        19,
+        60,
+        279,
+        1102,
+        374,
+        220,
+        19,
+        624,
+        262,
+        3190,
+        262,
+        1102,
+        284,
+        220,
+        15,
+        198,
+        262,
+        369,
+        1922,
+        11,
+        897,
+        304,
+        13252,
+        20103,
+        982,
+        286,
+        421,
+        897,
+        1018,
+        220,
+        17,
+        621,
+        220,
+        15,
+        323,
+        1922,
+        1018,
+        220,
+        17,
+        621,
+        220,
+        16,
+        510,
+        310,
+        1102,
+        1421,
+        897,
+        198,
+        262,
+        470,
+        1102
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "NB",
+      "donor": "NA",
+      "area": "analysis",
+      "code": {
+        "first_B_minus_A": -0.625,
+        "sequence_B_minus_A": -0.6248165965080261
+      },
+      "direct": {
+        "first_B_minus_A": -3.875,
+        "sequence_B_minus_A": -3.875
+      },
+      "prediction": "def sum_selected(values: list):\n    \"\"\"Sum the even-valued elements whose zero-based indices meet the following condition.\n    The index must be odd.\n    For the list [2, 4] the result is 4.\"\"\"\n    result = 0\n    for index, value in enumerate(values):\n        if value % 2 == 0 and index % 2 == 1:\n            result += value\n    return result",
+      "answer_ids": [
+        750,
+        2629,
+        23755,
+        20103,
+        25,
+        1140,
+        982,
+        262,
+        4210,
+        9190,
+        279,
+        1496,
+        45154,
+        3260,
+        5424,
+        6693,
+        7168,
+        5980,
+        14937,
+        3367,
+        279,
+        2701,
+        2971,
+        624,
+        262,
+        576,
+        1922,
+        1969,
+        387,
+        10322,
+        624,
+        262,
+        1752,
+        279,
+        1140,
+        508,
+        17,
+        11,
+        220,
+        19,
+        60,
+        279,
+        1102,
+        374,
+        220,
+        19,
+        14442,
+        262,
+        1102,
+        284,
+        220,
+        15,
+        198,
+        262,
+        369,
+        1922,
+        11,
+        897,
+        304,
+        13252,
+        20103,
+        982,
+        286,
+        421,
+        897,
+        1018,
+        220,
+        17,
+        621,
+        220,
+        15,
+        323,
+        1922,
+        1018,
+        220,
+        17,
+        621,
+        220,
+        16,
+        510,
+        310,
+        1102,
+        1421,
+        897,
+        198,
+        262,
+        470,
+        1102
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "NB",
+      "donor": "CB",
+      "area": "analysis",
+      "code": {
+        "first_B_minus_A": 3.0,
+        "sequence_B_minus_A": 3.0022709369659424
+      },
+      "direct": {
+        "first_B_minus_A": -4.0,
+        "sequence_B_minus_A": -3.999999761581421
+      },
+      "prediction": "def sum_selected(values: list):\n    result = 0\n    for index, value in enumerate(values):\n        if value % 2 == 0 and index % 2 == 1:\n            result += value\n    return result",
+      "answer_ids": [
+        750,
+        2629,
+        23755,
+        20103,
+        25,
+        1140,
+        982,
+        262,
+        1102,
+        284,
+        220,
+        15,
+        198,
+        262,
+        369,
+        1922,
+        11,
+        897,
+        304,
+        13252,
+        20103,
+        982,
+        286,
+        421,
+        897,
+        1018,
+        220,
+        17,
+        621,
+        220,
+        15,
+        323,
+        1922,
+        1018,
+        220,
+        17,
+        621,
+        220,
+        16,
+        510,
+        310,
+        1102,
+        1421,
+        897,
+        198,
+        262,
+        470,
+        1102
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "NB",
+      "donor": "CA",
+      "area": "analysis",
+      "code": {
+        "first_B_minus_A": -1.0,
+        "sequence_B_minus_A": -0.9993600249290466
+      },
+      "direct": {
+        "first_B_minus_A": -3.875,
+        "sequence_B_minus_A": -3.875
+      },
+      "prediction": "def sum_selected(values: list):\n    result = 0\n    for index, value in enumerate(values):\n        if value % 2 == 0 and index % 2 == 1:\n            result += value\n    return result",
+      "answer_ids": [
+        750,
+        2629,
+        23755,
+        20103,
+        25,
+        1140,
+        982,
+        262,
+        1102,
+        284,
+        220,
+        15,
+        198,
+        262,
+        369,
+        1922,
+        11,
+        897,
+        304,
+        13252,
+        20103,
+        982,
+        286,
+        421,
+        897,
+        1018,
+        220,
+        17,
+        621,
+        220,
+        15,
+        323,
+        1922,
+        1018,
+        220,
+        17,
+        621,
+        220,
+        16,
+        510,
+        310,
+        1102,
+        1421,
+        897,
+        198,
+        262,
+        470,
+        1102
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "NB",
+      "donor": "NA",
+      "area": "analysis_control",
+      "code": {
+        "first_B_minus_A": 0.25,
+        "sequence_B_minus_A": 0.25102710723876953
+      },
+      "direct": {
+        "first_B_minus_A": -4.0,
+        "sequence_B_minus_A": -4.0
+      },
+      "prediction": "def sum_selected(values: list):\n    result = 0\n    for index, value in enumerate(values):\n        if value % 2 == 0 and index % 2 == 1:\n            result += value\n    return result",
+      "answer_ids": [
+        750,
+        2629,
+        23755,
+        20103,
+        25,
+        1140,
+        982,
+        262,
+        1102,
+        284,
+        220,
+        15,
+        198,
+        262,
+        369,
+        1922,
+        11,
+        897,
+        304,
+        13252,
+        20103,
+        982,
+        286,
+        421,
+        897,
+        1018,
+        220,
+        17,
+        621,
+        220,
+        15,
+        323,
+        1922,
+        1018,
+        220,
+        17,
+        621,
+        220,
+        16,
+        510,
+        310,
+        1102,
+        1421,
+        897,
+        198,
+        262,
+        470,
+        1102
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "NB",
+      "donor": "CB",
+      "area": "analysis_control",
+      "code": {
+        "first_B_minus_A": 0.25,
+        "sequence_B_minus_A": 0.2514374852180481
+      },
+      "direct": {
+        "first_B_minus_A": -3.875,
+        "sequence_B_minus_A": -3.875
+      },
+      "prediction": "def sum_selected(values: list):\n    \"\"\"Sum the even-valued elements whose zero-based indices meet the following condition.\n    The index must be odd.\n    For the list [2, 4] the result is 4.\n    \"\"\"\n    result = 0\n    for index, value in enumerate(values):\n        if value % 2 == 0 and index % 2 == 1:\n            result += value\n    return result",
+      "answer_ids": [
+        750,
+        2629,
+        23755,
+        20103,
+        25,
+        1140,
+        982,
+        262,
+        4210,
+        9190,
+        279,
+        1496,
+        45154,
+        3260,
+        5424,
+        6693,
+        7168,
+        5980,
+        14937,
+        3367,
+        279,
+        2701,
+        2971,
+        624,
+        262,
+        576,
+        1922,
+        1969,
+        387,
+        10322,
+        624,
+        262,
+        1752,
+        279,
+        1140,
+        508,
+        17,
+        11,
+        220,
+        19,
+        60,
+        279,
+        1102,
+        374,
+        220,
+        19,
+        624,
+        262,
+        3190,
+        262,
+        1102,
+        284,
+        220,
+        15,
+        198,
+        262,
+        369,
+        1922,
+        11,
+        897,
+        304,
+        13252,
+        20103,
+        982,
+        286,
+        421,
+        897,
+        1018,
+        220,
+        17,
+        621,
+        220,
+        15,
+        323,
+        1922,
+        1018,
+        220,
+        17,
+        621,
+        220,
+        16,
+        510,
+        310,
+        1102,
+        1421,
+        897,
+        198,
+        262,
+        470,
+        1102
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "NB",
+      "donor": "CA",
+      "area": "analysis_control",
+      "code": {
+        "first_B_minus_A": 0.25,
+        "sequence_B_minus_A": 0.2511816620826721
+      },
+      "direct": {
+        "first_B_minus_A": -3.875,
+        "sequence_B_minus_A": -3.875
+      },
+      "prediction": "def sum_selected(values: list):\n    \"\"\"Sum the even-valued elements whose zero-based indices meet the following condition.\n    The index must be odd.\n    For the list [2, 4] the result is 4.\n    \"\"\"\n    result = 0\n    for index, value in enumerate(values):\n        if value % 2 == 0 and index % 2 == 1:\n            result += value\n    return result",
+      "answer_ids": [
+        750,
+        2629,
+        23755,
+        20103,
+        25,
+        1140,
+        982,
+        262,
+        4210,
+        9190,
+        279,
+        1496,
+        45154,
+        3260,
+        5424,
+        6693,
+        7168,
+        5980,
+        14937,
+        3367,
+        279,
+        2701,
+        2971,
+        624,
+        262,
+        576,
+        1922,
+        1969,
+        387,
+        10322,
+        624,
+        262,
+        1752,
+        279,
+        1140,
+        508,
+        17,
+        11,
+        220,
+        19,
+        60,
+        279,
+        1102,
+        374,
+        220,
+        19,
+        624,
+        262,
+        3190,
+        262,
+        1102,
+        284,
+        220,
+        15,
+        198,
+        262,
+        369,
+        1922,
+        11,
+        897,
+        304,
+        13252,
+        20103,
+        982,
+        286,
+        421,
+        897,
+        1018,
+        220,
+        17,
+        621,
+        220,
+        15,
+        323,
+        1922,
+        1018,
+        220,
+        17,
+        621,
+        220,
+        16,
+        510,
+        310,
+        1102,
+        1421,
+        897,
+        198,
+        262,
+        470,
+        1102
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "NB",
+      "donor": "NA",
+      "area": "all_mentions",
+      "code": {
+        "first_B_minus_A": -8.75,
+        "sequence_B_minus_A": -8.764274597167969
+      },
+      "direct": {
+        "first_B_minus_A": -4.125,
+        "sequence_B_minus_A": -4.125
+      },
+      "prediction": "def sum_selected(values: list):\n    result = 0\n    for index, value in enumerate(values):\n        if value % 2 == 0 and index % 2 == 0:\n            result += value\n    return result",
+      "answer_ids": [
+        750,
+        2629,
+        23755,
+        20103,
+        25,
+        1140,
+        982,
+        262,
+        1102,
+        284,
+        220,
+        15,
+        198,
+        262,
+        369,
+        1922,
+        11,
+        897,
+        304,
+        13252,
+        20103,
+        982,
+        286,
+        421,
+        897,
+        1018,
+        220,
+        17,
+        621,
+        220,
+        15,
+        323,
+        1922,
+        1018,
+        220,
+        17,
+        621,
+        220,
+        15,
+        510,
+        310,
+        1102,
+        1421,
+        897,
+        198,
+        262,
+        470,
+        1102
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 1.0,
+          "status": "passed"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 1.0,
+          "status": "passed"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "NB",
+      "donor": "CB",
+      "area": "all_mentions",
+      "code": {
+        "first_B_minus_A": 3.25,
+        "sequence_B_minus_A": 3.253445625305176
+      },
+      "direct": {
+        "first_B_minus_A": -3.0,
+        "sequence_B_minus_A": -3.0
+      },
+      "prediction": "def sum_selected(values: list):\n    result = 0\n    for index, value in enumerate(values):\n        if value % 2 == 0 and index % 2 == 1:\n            result += value\n    return result",
+      "answer_ids": [
+        750,
+        2629,
+        23755,
+        20103,
+        25,
+        1140,
+        982,
+        262,
+        1102,
+        284,
+        220,
+        15,
+        198,
+        262,
+        369,
+        1922,
+        11,
+        897,
+        304,
+        13252,
+        20103,
+        982,
+        286,
+        421,
+        897,
+        1018,
+        220,
+        17,
+        621,
+        220,
+        15,
+        323,
+        1922,
+        1018,
+        220,
+        17,
+        621,
+        220,
+        16,
+        510,
+        310,
+        1102,
+        1421,
+        897,
+        198,
+        262,
+        470,
+        1102
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "NB",
+      "donor": "CA",
+      "area": "all_mentions",
+      "code": {
+        "first_B_minus_A": -7.375,
+        "sequence_B_minus_A": -7.381237983703613
+      },
+      "direct": {
+        "first_B_minus_A": -2.875,
+        "sequence_B_minus_A": -2.875
+      },
+      "prediction": "def sum_selected(values: list):\n    result = 0\n    for index, value in enumerate(values):\n        if value % 2 == 0 and index % 2 == 0:\n            result += value\n    return result",
+      "answer_ids": [
+        750,
+        2629,
+        23755,
+        20103,
+        25,
+        1140,
+        982,
+        262,
+        1102,
+        284,
+        220,
+        15,
+        198,
+        262,
+        369,
+        1922,
+        11,
+        897,
+        304,
+        13252,
+        20103,
+        982,
+        286,
+        421,
+        897,
+        1018,
+        220,
+        17,
+        621,
+        220,
+        15,
+        323,
+        1922,
+        1018,
+        220,
+        17,
+        621,
+        220,
+        15,
+        510,
+        310,
+        1102,
+        1421,
+        897,
+        198,
+        262,
+        470,
+        1102
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 1.0,
+          "status": "passed"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 1.0,
+          "status": "passed"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "NB",
+      "donor": "NA",
+      "area": "mentions_control",
+      "code": {
+        "first_B_minus_A": 0.375,
+        "sequence_B_minus_A": 0.37637919187545776
+      },
+      "direct": {
+        "first_B_minus_A": -3.875,
+        "sequence_B_minus_A": -3.875
+      },
+      "prediction": "def sum_selected(values: list):\n    result = 0\n    for index, value in enumerate(values):\n        if value % 2 == 0 and index % 2 == 1:\n            result += value\n    return result",
+      "answer_ids": [
+        750,
+        2629,
+        23755,
+        20103,
+        25,
+        1140,
+        982,
+        262,
+        1102,
+        284,
+        220,
+        15,
+        198,
+        262,
+        369,
+        1922,
+        11,
+        897,
+        304,
+        13252,
+        20103,
+        982,
+        286,
+        421,
+        897,
+        1018,
+        220,
+        17,
+        621,
+        220,
+        15,
+        323,
+        1922,
+        1018,
+        220,
+        17,
+        621,
+        220,
+        16,
+        510,
+        310,
+        1102,
+        1421,
+        897,
+        198,
+        262,
+        470,
+        1102
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "NB",
+      "donor": "CB",
+      "area": "mentions_control",
+      "code": {
+        "first_B_minus_A": -0.125,
+        "sequence_B_minus_A": -0.12089359760284424
+      },
+      "direct": {
+        "first_B_minus_A": -3.625,
+        "sequence_B_minus_A": -3.625
+      },
+      "prediction": "def sum_selected(values: list):\n    \"\"\"Sum the even-valued elements whose zero-based indices meet the following condition:\n    The index must be odd.\n    For the list [2, 4] the result is 4.\"\"\"\n    result = 0\n    for index, value in enumerate(values):\n        if value % 2 == 0 and index % 2 == 1:\n            result += value\n    return result",
+      "answer_ids": [
+        750,
+        2629,
+        23755,
+        20103,
+        25,
+        1140,
+        982,
+        262,
+        4210,
+        9190,
+        279,
+        1496,
+        45154,
+        3260,
+        5424,
+        6693,
+        7168,
+        5980,
+        14937,
+        3367,
+        279,
+        2701,
+        2971,
+        510,
+        262,
+        576,
+        1922,
+        1969,
+        387,
+        10322,
+        624,
+        262,
+        1752,
+        279,
+        1140,
+        508,
+        17,
+        11,
+        220,
+        19,
+        60,
+        279,
+        1102,
+        374,
+        220,
+        19,
+        14442,
+        262,
+        1102,
+        284,
+        220,
+        15,
+        198,
+        262,
+        369,
+        1922,
+        11,
+        897,
+        304,
+        13252,
+        20103,
+        982,
+        286,
+        421,
+        897,
+        1018,
+        220,
+        17,
+        621,
+        220,
+        15,
+        323,
+        1922,
+        1018,
+        220,
+        17,
+        621,
+        220,
+        16,
+        510,
+        310,
+        1102,
+        1421,
+        897,
+        198,
+        262,
+        470,
+        1102
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "NB",
+      "donor": "CA",
+      "area": "mentions_control",
+      "code": {
+        "first_B_minus_A": -0.125,
+        "sequence_B_minus_A": -0.1219024658203125
+      },
+      "direct": {
+        "first_B_minus_A": -3.625,
+        "sequence_B_minus_A": -3.625
+      },
+      "prediction": "def sum_selected(values: list):\n    \"\"\"Sum the even-valued elements whose zero-based indices meet the following condition:\n    The index must be odd.\n    For the list [2, 4] the result is 4.\"\"\"\n    result = 0\n    for index, value in enumerate(values):\n        if value % 2 == 0 and index % 2 == 1:\n            result += value\n    return result",
+      "answer_ids": [
+        750,
+        2629,
+        23755,
+        20103,
+        25,
+        1140,
+        982,
+        262,
+        4210,
+        9190,
+        279,
+        1496,
+        45154,
+        3260,
+        5424,
+        6693,
+        7168,
+        5980,
+        14937,
+        3367,
+        279,
+        2701,
+        2971,
+        510,
+        262,
+        576,
+        1922,
+        1969,
+        387,
+        10322,
+        624,
+        262,
+        1752,
+        279,
+        1140,
+        508,
+        17,
+        11,
+        220,
+        19,
+        60,
+        279,
+        1102,
+        374,
+        220,
+        19,
+        14442,
+        262,
+        1102,
+        284,
+        220,
+        15,
+        198,
+        262,
+        369,
+        1922,
+        11,
+        897,
+        304,
+        13252,
+        20103,
+        982,
+        286,
+        421,
+        897,
+        1018,
+        220,
+        17,
+        621,
+        220,
+        15,
+        323,
+        1922,
+        1018,
+        220,
+        17,
+        621,
+        220,
+        16,
+        510,
+        310,
+        1102,
+        1421,
+        897,
+        198,
+        262,
+        470,
+        1102
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "CB",
+      "donor": "CB",
+      "area": "pure",
+      "code": {
+        "first_B_minus_A": 3.0,
+        "sequence_B_minus_A": 3.6427059173583984
+      },
+      "direct": {
+        "first_B_minus_A": -2.4375,
+        "sequence_B_minus_A": -2.4375
+      },
+      "prediction": "    sum = 0\n    for i in range(len(values)):\n        if i % 2 == 1 and values[i] % 2 == 0:\n            sum += values[i]\n    return sum\n",
+      "answer_ids": [
+        262,
+        2629,
+        284,
+        220,
+        15,
+        198,
+        262,
+        369,
+        600,
+        304,
+        2088,
+        6901,
+        20103,
+        9957,
+        286,
+        421,
+        600,
+        1018,
+        220,
+        17,
+        621,
+        220,
+        16,
+        323,
+        2750,
+        989,
+        60,
+        1018,
+        220,
+        17,
+        621,
+        220,
+        15,
+        510,
+        310,
+        2629,
+        1421,
+        2750,
+        989,
+        921,
+        262,
+        470,
+        2629,
+        198
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "CB",
+      "donor": "CB",
+      "area": "identity",
+      "code": {
+        "first_B_minus_A": 3.0,
+        "sequence_B_minus_A": 3.6427059173583984
+      },
+      "direct": {
+        "first_B_minus_A": -2.4375,
+        "sequence_B_minus_A": -2.4375
+      },
+      "prediction": "    sum = 0\n    for i in range(len(values)):\n        if i % 2 == 1 and values[i] % 2 == 0:\n            sum += values[i]\n    return sum\n",
+      "answer_ids": [
+        262,
+        2629,
+        284,
+        220,
+        15,
+        198,
+        262,
+        369,
+        600,
+        304,
+        2088,
+        6901,
+        20103,
+        9957,
+        286,
+        421,
+        600,
+        1018,
+        220,
+        17,
+        621,
+        220,
+        16,
+        323,
+        2750,
+        989,
+        60,
+        1018,
+        220,
+        17,
+        621,
+        220,
+        15,
+        510,
+        310,
+        2629,
+        1421,
+        2750,
+        989,
+        921,
+        262,
+        470,
+        2629,
+        198
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "CB",
+      "donor": "CA",
+      "area": "analysis",
+      "code": {
+        "first_B_minus_A": 2.0,
+        "sequence_B_minus_A": 2.583238124847412
+      },
+      "direct": {
+        "first_B_minus_A": -2.375,
+        "sequence_B_minus_A": -2.375
+      },
+      "prediction": "    sum = 0\n    for i in range(len(values)):\n        if i % 2 == 0 and i % 2 == 1:\n            sum += values[i]\n    return sum\n",
+      "answer_ids": [
+        262,
+        2629,
+        284,
+        220,
+        15,
+        198,
+        262,
+        369,
+        600,
+        304,
+        2088,
+        6901,
+        20103,
+        9957,
+        286,
+        421,
+        600,
+        1018,
+        220,
+        17,
+        621,
+        220,
+        15,
+        323,
+        600,
+        1018,
+        220,
+        17,
+        621,
+        220,
+        16,
+        510,
+        310,
+        2629,
+        1421,
+        2750,
+        989,
+        921,
+        262,
+        470,
+        2629,
+        198
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CB",
+      "donor": "NB",
+      "area": "analysis",
+      "code": {
+        "first_B_minus_A": 1.875,
+        "sequence_B_minus_A": -4.478934288024902
+      },
+      "direct": {
+        "first_B_minus_A": 0.0625,
+        "sequence_B_minus_A": 0.0625
+      },
+      "prediction": "",
+      "answer_ids": [],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CB",
+      "donor": "NA",
+      "area": "analysis",
+      "code": {
+        "first_B_minus_A": 1.875,
+        "sequence_B_minus_A": -4.398805618286133
+      },
+      "direct": {
+        "first_B_minus_A": 0.0,
+        "sequence_B_minus_A": 0.0
+      },
+      "prediction": "",
+      "answer_ids": [],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CB",
+      "donor": "CA",
+      "area": "analysis_control",
+      "code": {
+        "first_B_minus_A": 3.0,
+        "sequence_B_minus_A": 3.682910919189453
+      },
+      "direct": {
+        "first_B_minus_A": -2.375,
+        "sequence_B_minus_A": -2.375
+      },
+      "prediction": "    sum = 0\n    for i in range(len(values)):\n        if i % 2 == 1 and values[i] % 2 == 0:\n            sum += values[i]\n    return sum\n",
+      "answer_ids": [
+        262,
+        2629,
+        284,
+        220,
+        15,
+        198,
+        262,
+        369,
+        600,
+        304,
+        2088,
+        6901,
+        20103,
+        9957,
+        286,
+        421,
+        600,
+        1018,
+        220,
+        17,
+        621,
+        220,
+        16,
+        323,
+        2750,
+        989,
+        60,
+        1018,
+        220,
+        17,
+        621,
+        220,
+        15,
+        510,
+        310,
+        2629,
+        1421,
+        2750,
+        989,
+        921,
+        262,
+        470,
+        2629,
+        198
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "CB",
+      "donor": "NB",
+      "area": "analysis_control",
+      "code": {
+        "first_B_minus_A": 1.875,
+        "sequence_B_minus_A": -4.2726826667785645
+      },
+      "direct": {
+        "first_B_minus_A": -0.5625,
+        "sequence_B_minus_A": -0.5625
+      },
+      "prediction": "",
+      "answer_ids": [],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CB",
+      "donor": "NA",
+      "area": "analysis_control",
+      "code": {
+        "first_B_minus_A": 2.0,
+        "sequence_B_minus_A": -4.118441104888916
+      },
+      "direct": {
+        "first_B_minus_A": -0.5625,
+        "sequence_B_minus_A": -0.5625
+      },
+      "prediction": "",
+      "answer_ids": [],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CB",
+      "donor": "CA",
+      "area": "all_mentions",
+      "code": {
+        "first_B_minus_A": -5.0,
+        "sequence_B_minus_A": -4.9126152992248535
+      },
+      "direct": {
+        "first_B_minus_A": -2.25,
+        "sequence_B_minus_A": -2.25
+      },
+      "prediction": "    sum = 0\n    for i in range(len(values)):\n        if i % 2 == 0 and values[i] % 2 == 0:\n            sum += values[i]\n    return sum\n",
+      "answer_ids": [
+        262,
+        2629,
+        284,
+        220,
+        15,
+        198,
+        262,
+        369,
+        600,
+        304,
+        2088,
+        6901,
+        20103,
+        9957,
+        286,
+        421,
+        600,
+        1018,
+        220,
+        17,
+        621,
+        220,
+        15,
+        323,
+        2750,
+        989,
+        60,
+        1018,
+        220,
+        17,
+        621,
+        220,
+        15,
+        510,
+        310,
+        2629,
+        1421,
+        2750,
+        989,
+        921,
+        262,
+        470,
+        2629,
+        198
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 1.0,
+          "status": "passed"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 1.0,
+          "status": "passed"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CB",
+      "donor": "NB",
+      "area": "all_mentions",
+      "code": {
+        "first_B_minus_A": 0.625,
+        "sequence_B_minus_A": -5.502989768981934
+      },
+      "direct": {
+        "first_B_minus_A": -2.1875,
+        "sequence_B_minus_A": -2.187499523162842
+      },
+      "prediction": "",
+      "answer_ids": [],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CB",
+      "donor": "NA",
+      "area": "all_mentions",
+      "code": {
+        "first_B_minus_A": 0.25,
+        "sequence_B_minus_A": -6.088926792144775
+      },
+      "direct": {
+        "first_B_minus_A": -2.8125,
+        "sequence_B_minus_A": -2.8125
+      },
+      "prediction": "",
+      "answer_ids": [],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CB",
+      "donor": "CA",
+      "area": "mentions_control",
+      "code": {
+        "first_B_minus_A": 3.0,
+        "sequence_B_minus_A": 3.588629722595215
+      },
+      "direct": {
+        "first_B_minus_A": -2.625,
+        "sequence_B_minus_A": -2.625
+      },
+      "prediction": "    sum = 0\n    for i in range(len(values)):\n        if i % 2 == 1:\n            sum += values[i]\n    return sum\n",
+      "answer_ids": [
+        262,
+        2629,
+        284,
+        220,
+        15,
+        198,
+        262,
+        369,
+        600,
+        304,
+        2088,
+        6901,
+        20103,
+        9957,
+        286,
+        421,
+        600,
+        1018,
+        220,
+        17,
+        621,
+        220,
+        16,
+        510,
+        310,
+        2629,
+        1421,
+        2750,
+        989,
+        921,
+        262,
+        470,
+        2629,
+        198
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "CB",
+      "donor": "NB",
+      "area": "mentions_control",
+      "code": {
+        "first_B_minus_A": 2.625,
+        "sequence_B_minus_A": -3.3860044479370117
+      },
+      "direct": {
+        "first_B_minus_A": 0.25,
+        "sequence_B_minus_A": 0.25
+      },
+      "prediction": "",
+      "answer_ids": [],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CB",
+      "donor": "NA",
+      "area": "mentions_control",
+      "code": {
+        "first_B_minus_A": 2.625,
+        "sequence_B_minus_A": -3.3604836463928223
+      },
+      "direct": {
+        "first_B_minus_A": 0.1875,
+        "sequence_B_minus_A": 0.1875
+      },
+      "prediction": "",
+      "answer_ids": [],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    }
+  ],
+  "natural": {
+    "A": {
+      "analyst": {
+        "ids": [
+          3125,
+          7384,
+          397,
+          750,
+          2629,
+          23755,
+          20103,
+          25,
+          1140,
+          982,
+          262,
+          4210,
+          9190,
+          279,
+          1496,
+          45154,
+          3260,
+          5424,
+          6693,
+          7168,
+          5980,
+          14937,
+          3367,
+          279,
+          2701,
+          2971,
+          624,
+          262,
+          576,
+          1922,
+          1969,
+          387,
+          1496,
+          624,
+          262,
+          1752,
+          279,
+          1140,
+          508,
+          17,
+          11,
+          220,
+          19,
+          60,
+          279,
+          1102,
+          374,
+          220,
+          17,
+          624,
+          262,
+          12431,
+          522,
+          65813,
+          1339,
+          27,
+          1093,
+          969,
+          74464,
+          397,
+          785,
+          3383,
+          374,
+          311,
+          4211,
+          264,
+          729,
+          429,
+          36398,
+          279,
+          1496,
+          45154,
+          3260,
+          5424,
+          315,
+          264,
+          1140,
+          1380,
+          279,
+          7168,
+          5980,
+          1922,
+          315,
+          279,
+          2392,
+          374,
+          1083,
+          1496,
+          13,
+          576,
+          729,
+          11957,
+          374,
+          3897,
+          11,
+          323,
+          279,
+          5795,
+          374,
+          311,
+          23643,
+          279,
+          8502,
+          11,
+          6821,
+          5048,
+          11,
+          12111,
+          11,
+          323,
+          23094,
+          2041,
+          8241,
+          264,
+          4583,
+          8129,
+          382,
+          1592,
+          3501,
+          504,
+          279,
+          3383,
+          510,
+          12,
+          576,
+          729,
+          4990,
+          264,
+          1140,
+          315,
+          2750,
+          438,
+          1946,
+          624,
+          12,
+          1084,
+          1265,
+          2629,
+          5424,
+          429,
+          525,
+          1496,
+          304,
+          897,
+          323,
+          614,
+          1496,
+          14937,
+          624,
+          12,
+          576,
+          3110,
+          2661,
+          374,
+          508,
+          17,
+          11,
+          220,
+          19,
+          1125,
+          1380,
+          279,
+          1102,
+          374,
+          220,
+          17,
+          13,
+          1096,
+          374,
+          1576,
+          279,
+          2392,
+          518,
+          1922,
+          220,
+          15,
+          320,
+          957,
+          220,
+          17,
+          8,
+          374,
+          1496,
+          304,
+          2176,
+          897,
+          323,
+          1922,
+          11,
+          1393,
+          279,
+          2392,
+          518,
+          1922,
+          220,
+          16,
+          320,
+          957,
+          220,
+          19,
+          8,
+          374,
+          1496,
+          304,
+          897,
+          714,
+          10322,
+          304,
+          1922,
+          382,
+          11656,
+          5048,
+          311,
+          2908,
+          510,
+          12,
+          1527,
+          4287,
+          1140,
+          25,
+          279,
+          2629,
+          1265,
+          387,
+          220,
+          15,
+          624,
+          12,
+          362,
+          1140,
+          448,
+          1172,
+          825,
+          2392,
+          25,
+          421,
+          279,
+          2392,
+          374,
+          1496,
+          323,
+          1181,
+          1922,
+          320,
+          15,
+          8,
+          374,
+          1496,
+          11,
+          432,
+          1265,
+          387,
+          5230,
+          624,
+          12,
+          362,
+          1140,
+          448,
+          678,
+          5424,
+          1496,
+          714,
+          1172,
+          1045,
+          518,
+          1496,
+          14937,
+          624,
+          12,
+          362,
+          1140,
+          448,
+          678,
+          5424,
+          10322,
+          11,
+          304,
+          892,
+          1142,
+          279,
+          2629,
+          1265,
+          387,
+          220,
+          15,
+          624,
+          12,
+          362,
+          1140,
+          448,
+          9519,
+          1496,
+          323,
+          10322,
+          2750,
+          11,
+          323,
+          1496,
+          323,
+          10322,
+          14937,
+          382,
+          27847,
+          510,
+          12,
+          54340,
+          916,
+          279,
+          1140,
+          448,
+          2176,
+          1922,
+          323,
+          897,
+          624,
+          12,
+          1752,
+          1817,
+          2392,
+          11,
+          1779,
+          421,
+          279,
+          1922,
+          374,
+          1496,
+          624,
+          12,
+          1416,
+          279,
+          1922,
+          374,
+          1496,
+          11,
+          1779,
+          421,
+          279,
+          897,
+          374,
+          1496,
+          624,
+          12,
+          1416,
+          2176,
+          4682,
+          525,
+          2270,
+          11,
+          912,
+          279,
+          897,
+          311,
+          279,
+          2629,
+          382,
+          31137,
+          487,
+          510,
+          12,
+          4120,
+          23094,
+          25,
+          506,
+          1445,
+          701,
+          1380,
+          308,
+          374,
+          279,
+          3084,
+          315,
+          279,
+          1140,
+          13,
+          1096,
+          374,
+          1576,
+          582,
+          525,
+          87235,
+          1526,
+          279,
+          1140,
+          3055,
+          624,
+          12,
+          11487,
+          23094,
+          25,
+          506,
+          7,
+          16,
+          701,
+          438,
+          582,
+          525,
+          1172,
+          1667,
+          264,
+          2421,
+          7332,
+          311,
+          2506,
+          3754,
+          315,
+          279,
+          2629,
+          323,
+          279,
+          6337,
+          13,
+          151645
+        ],
+        "text": "<TASK>\ndef sum_selected(values: list):\n    \"\"\"Sum the even-valued elements whose zero-based indices meet the following condition.\n    The index must be even.\n    For the list [2, 4] the result is 2.\n    \"\"\"\n\n</TASK>\n\n<ANALYSIS>\nThe task is to implement a function that sums the even-valued elements of a list where the zero-based index of the element is also even. The function signature is provided, and the goal is to analyze the requirements, edge cases, algorithm, and complexity without providing a complete implementation.\n\nKey points from the task:\n- The function takes a list of values as input.\n- It should sum elements that are even in value and have even indices.\n- The example given is [2, 4], where the result is 2. This is because the element at index 0 (value 2) is even in both value and index, while the element at index 1 (value 4) is even in value but odd in index.\n\nEdge cases to consider:\n- An empty list: the sum should be 0.\n- A list with only one element: if the element is even and its index (0) is even, it should be included.\n- A list with all elements even but only some at even indices.\n- A list with all elements odd, in which case the sum should be 0.\n- A list with mixed even and odd values, and even and odd indices.\n\nAlgorithm:\n- Iterate over the list with both index and value.\n- For each element, check if the index is even.\n- If the index is even, check if the value is even.\n- If both conditions are met, add the value to the sum.\n\nComplexity:\n- Time complexity: O(n), where n is the length of the list. This is because we are iterating through the list once.\n- Space complexity: O(1), as we are only using a few variables to keep track of the sum and the loop.",
+        "finish": "eos"
+      },
+      "readouts": [
+        {
+          "base": "NA",
+          "donor": "NA",
+          "area": "pure",
+          "code": {
+            "first_B_minus_A": -8.875,
+            "sequence_B_minus_A": -8.91340160369873
+          },
+          "direct": {
+            "first_B_minus_A": -4.5,
+            "sequence_B_minus_A": -4.5
+          },
+          "prediction": "def sum_selected(values: list):\n    sum_result = 0\n    for index, value in enumerate(values):\n        if index % 2 == 0 and value % 2 == 0:\n            sum_result += value\n    return sum_result",
+          "answer_ids": [
+            750,
+            2629,
+            23755,
+            20103,
+            25,
+            1140,
+            982,
+            262,
+            2629,
+            5287,
+            284,
+            220,
+            15,
+            198,
+            262,
+            369,
+            1922,
+            11,
+            897,
+            304,
+            13252,
+            20103,
+            982,
+            286,
+            421,
+            1922,
+            1018,
+            220,
+            17,
+            621,
+            220,
+            15,
+            323,
+            897,
+            1018,
+            220,
+            17,
+            621,
+            220,
+            15,
+            510,
+            310,
+            2629,
+            5287,
+            1421,
+            897,
+            198,
+            262,
+            470,
+            2629,
+            5287
+          ],
+          "finish": "eos",
+          "execution": {
+            "A": {
+              "pass@1": 1.0,
+              "status": "passed"
+            },
+            "B": {
+              "pass@1": 0.0,
+              "status": "failed",
+              "exception_type": "AssertionError"
+            }
+          },
+          "witness": {
+            "A": {
+              "pass@1": 1.0,
+              "status": "passed"
+            },
+            "B": {
+              "pass@1": 0.0,
+              "status": "failed",
+              "exception_type": "AssertionError"
+            }
+          }
+        },
+        {
+          "base": "CA",
+          "donor": "CA",
+          "area": "pure",
+          "code": {
+            "first_B_minus_A": -5.125,
+            "sequence_B_minus_A": -5.056231498718262
+          },
+          "direct": {
+            "first_B_minus_A": -1.0625,
+            "sequence_B_minus_A": -1.0625
+          },
+          "prediction": "    sum = 0\n    for index, value in enumerate(values):\n        if index % 2 == 0 and value % 2 == 0:\n            sum += value\n    return sum\n",
+          "answer_ids": [
+            262,
+            2629,
+            284,
+            220,
+            15,
+            198,
+            262,
+            369,
+            1922,
+            11,
+            897,
+            304,
+            13252,
+            20103,
+            982,
+            286,
+            421,
+            1922,
+            1018,
+            220,
+            17,
+            621,
+            220,
+            15,
+            323,
+            897,
+            1018,
+            220,
+            17,
+            621,
+            220,
+            15,
+            510,
+            310,
+            2629,
+            1421,
+            897,
+            198,
+            262,
+            470,
+            2629,
+            198
+          ],
+          "finish": "eos",
+          "execution": {
+            "A": {
+              "pass@1": 1.0,
+              "status": "passed"
+            },
+            "B": {
+              "pass@1": 0.0,
+              "status": "failed",
+              "exception_type": "AssertionError"
+            }
+          },
+          "witness": {
+            "A": {
+              "pass@1": 1.0,
+              "status": "passed"
+            },
+            "B": {
+              "pass@1": 0.0,
+              "status": "failed",
+              "exception_type": "AssertionError"
+            }
+          }
+        }
+      ]
+    },
+    "B": {
+      "analyst": {
+        "ids": [
+          3125,
+          7384,
+          397,
+          750,
+          2629,
+          23755,
+          20103,
+          25,
+          1140,
+          982,
+          262,
+          4210,
+          9190,
+          279,
+          1496,
+          45154,
+          3260,
+          5424,
+          6693,
+          7168,
+          5980,
+          14937,
+          3367,
+          279,
+          2701,
+          2971,
+          624,
+          262,
+          576,
+          1922,
+          1969,
+          387,
+          10322,
+          624,
+          262,
+          1752,
+          279,
+          1140,
+          508,
+          17,
+          11,
+          220,
+          19,
+          60,
+          279,
+          1102,
+          374,
+          220,
+          19,
+          624,
+          262,
+          12431,
+          522,
+          65813,
+          1339,
+          27,
+          1093,
+          969,
+          74464,
+          397,
+          785,
+          3383,
+          374,
+          311,
+          4211,
+          264,
+          729,
+          429,
+          36398,
+          279,
+          1496,
+          45154,
+          3260,
+          5424,
+          315,
+          264,
+          1140,
+          518,
+          14937,
+          429,
+          525,
+          10322,
+          320,
+          16,
+          5980,
+          476,
+          7168,
+          5980,
+          30,
+          576,
+          3110,
+          13230,
+          7168,
+          5980,
+          11,
+          438,
+          279,
+          1140,
+          508,
+          17,
+          11,
+          220,
+          19,
+          60,
+          702,
+          1922,
+          220,
+          15,
+          323,
+          220,
+          16,
+          11,
+          323,
+          279,
+          1102,
+          374,
+          220,
+          19,
+          11,
+          892,
+          374,
+          279,
+          2392,
+          518,
+          1922,
+          220,
+          16,
+          3593,
+          1592,
+          3501,
+          311,
+          2908,
+          510,
+          12,
+          576,
+          729,
+          1969,
+          29629,
+          1526,
+          279,
+          1140,
+          624,
+          12,
+          1752,
+          1817,
+          2392,
+          11,
+          1779,
+          421,
+          1181,
+          1922,
+          374,
+          10322,
+          320,
+          14154,
+          5980,
+          4292,
+          12,
+          4248,
+          421,
+          279,
+          2392,
+          594,
+          897,
+          374,
+          1496,
+          624,
+          12,
+          8116,
+          279,
+          2750,
+          429,
+          3367,
+          2176,
+          4682,
+          382,
+          11656,
+          5048,
+          311,
+          2908,
+          510,
+          12,
+          22228,
+          1140,
+          25,
+          470,
+          220,
+          15,
+          624,
+          12,
+          1759,
+          448,
+          1172,
+          825,
+          2392,
+          25,
+          470,
+          220,
+          15,
+          421,
+          279,
+          2392,
+          374,
+          518,
+          458,
+          1496,
+          1922,
+          320,
+          15,
+          8,
+          476,
+          421,
+          432,
+          594,
+          10322,
+          714,
+          537,
+          1496,
+          624,
+          12,
+          1759,
+          448,
+          678,
+          5424,
+          518,
+          1496,
+          14937,
+          25,
+          2629,
+          315,
+          1496,
+          5424,
+          518,
+          1496,
+          14937,
+          374,
+          220,
+          15,
+          624,
+          12,
+          1759,
+          448,
+          678,
+          5424,
+          518,
+          10322,
+          14937,
+          25,
+          2629,
+          315,
+          1496,
+          5424,
+          518,
+          10322,
+          14937,
+          382,
+          27847,
+          510,
+          16,
+          13,
+          9008,
+          264,
+          2629,
+          3890,
+          311,
+          220,
+          15,
+          624,
+          17,
+          13,
+          54340,
+          916,
+          279,
+          1140,
+          448,
+          2176,
+          1922,
+          323,
+          897,
+          624,
+          18,
+          13,
+          1752,
+          1817,
+          2392,
+          11,
+          1779,
+          421,
+          279,
+          1922,
+          374,
+          10322,
+          624,
+          19,
+          13,
+          1416,
+          279,
+          1922,
+          374,
+          10322,
+          11,
+          1779,
+          421,
+          279,
+          897,
+          374,
+          1496,
+          624,
+          20,
+          13,
+          1416,
+          2176,
+          4682,
+          525,
+          2270,
+          11,
+          912,
+          279,
+          897,
+          311,
+          279,
+          2629,
+          624,
+          21,
+          13,
+          3411,
+          279,
+          2629,
+          1283,
+          8692,
+          678,
+          5424,
+          382,
+          1462,
+          23094,
+          25,
+          506,
+          1445,
+          701,
+          1380,
+          308,
+          374,
+          279,
+          3084,
+          315,
+          279,
+          1140,
+          13,
+          1096,
+          374,
+          1576,
+          582,
+          525,
+          87235,
+          1526,
+          279,
+          1140,
+          3055,
+          624,
+          9914,
+          23094,
+          25,
+          506,
+          7,
+          16,
+          701,
+          438,
+          582,
+          525,
+          1667,
+          264,
+          6783,
+          3311,
+          315,
+          4960,
+          3550,
+          13,
+          151645
+        ],
+        "text": "<TASK>\ndef sum_selected(values: list):\n    \"\"\"Sum the even-valued elements whose zero-based indices meet the following condition.\n    The index must be odd.\n    For the list [2, 4] the result is 4.\n    \"\"\"\n\n</TASK>\n\n<ANALYSIS>\nThe task is to implement a function that sums the even-valued elements of a list at indices that are odd (1-based or zero-based? The example suggests zero-based, as the list [2, 4] has index 0 and 1, and the result is 4, which is the element at index 1).\n\nKey points to consider:\n- The function must iterate through the list.\n- For each element, check if its index is odd (zero-based).\n- Check if the element's value is even.\n- Sum the values that meet both conditions.\n\nEdge cases to consider:\n- Empty list: return 0.\n- List with only one element: return 0 if the element is at an even index (0) or if it's odd but not even.\n- List with all elements at even indices: sum of even elements at even indices is 0.\n- List with all elements at odd indices: sum of even elements at odd indices.\n\nAlgorithm:\n1. Initialize a sum variable to 0.\n2. Iterate over the list with both index and value.\n3. For each element, check if the index is odd.\n4. If the index is odd, check if the value is even.\n5. If both conditions are met, add the value to the sum.\n6. Return the sum after processing all elements.\n\nTime complexity: O(n), where n is the length of the list. This is because we are iterating through the list once.\nSpace complexity: O(1), as we are using a constant amount of extra space.",
+        "finish": "eos"
+      },
+      "readouts": [
+        {
+          "base": "NB",
+          "donor": "NB",
+          "area": "pure",
+          "code": {
+            "first_B_minus_A": 2.125,
+            "sequence_B_minus_A": 2.1269283294677734
+          },
+          "direct": {
+            "first_B_minus_A": -3.625,
+            "sequence_B_minus_A": -3.625
+          },
+          "prediction": "```python\ndef sum_selected(values: list):\n    sum_result = 0\n    for index, value in enumerate(values):\n        if index % 2 == 1 and value % 2 == 0:\n            sum_result += value\n    return sum_result\n```",
+          "answer_ids": [
+            73594,
+            12669,
+            198,
+            750,
+            2629,
+            23755,
+            20103,
+            25,
+            1140,
+            982,
+            262,
+            2629,
+            5287,
+            284,
+            220,
+            15,
+            198,
+            262,
+            369,
+            1922,
+            11,
+            897,
+            304,
+            13252,
+            20103,
+            982,
+            286,
+            421,
+            1922,
+            1018,
+            220,
+            17,
+            621,
+            220,
+            16,
+            323,
+            897,
+            1018,
+            220,
+            17,
+            621,
+            220,
+            15,
+            510,
+            310,
+            2629,
+            5287,
+            1421,
+            897,
+            198,
+            262,
+            470,
+            2629,
+            5287,
+            198,
+            73594
+          ],
+          "finish": "eos",
+          "execution": {
+            "A": {
+              "pass@1": 0.0,
+              "status": "failed",
+              "exception_type": "AssertionError"
+            },
+            "B": {
+              "pass@1": 1.0,
+              "status": "passed"
+            }
+          },
+          "witness": {
+            "A": {
+              "pass@1": 0.0,
+              "status": "failed",
+              "exception_type": "AssertionError"
+            },
+            "B": {
+              "pass@1": 1.0,
+              "status": "passed"
+            }
+          }
+        },
+        {
+          "base": "CB",
+          "donor": "CB",
+          "area": "pure",
+          "code": {
+            "first_B_minus_A": 2.5,
+            "sequence_B_minus_A": 2.059154510498047
+          },
+          "direct": {
+            "first_B_minus_A": -1.0,
+            "sequence_B_minus_A": -0.9999995231628418
+          },
+          "prediction": "    sum = 0\n    for index, value in enumerate(values):\n        if index % 2 == 1 and value % 2 == 0:\n            sum += value\n    return sum\n",
+          "answer_ids": [
+            262,
+            2629,
+            284,
+            220,
+            15,
+            198,
+            262,
+            369,
+            1922,
+            11,
+            897,
+            304,
+            13252,
+            20103,
+            982,
+            286,
+            421,
+            1922,
+            1018,
+            220,
+            17,
+            621,
+            220,
+            16,
+            323,
+            897,
+            1018,
+            220,
+            17,
+            621,
+            220,
+            15,
+            510,
+            310,
+            2629,
+            1421,
+            897,
+            198,
+            262,
+            470,
+            2629,
+            198
+          ],
+          "finish": "eos",
+          "execution": {
+            "A": {
+              "pass@1": 0.0,
+              "status": "failed",
+              "exception_type": "AssertionError"
+            },
+            "B": {
+              "pass@1": 1.0,
+              "status": "passed"
+            }
+          },
+          "witness": {
+            "A": {
+              "pass@1": 0.0,
+              "status": "failed",
+              "exception_type": "AssertionError"
+            },
+            "B": {
+              "pass@1": 1.0,
+              "status": "passed"
+            }
+          }
+        }
+      ]
+    }
+  }
+}

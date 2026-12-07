@@ -1,0 +1,11 @@
+{
+  "prediction": "The word \"DOG\" has 3 letters. The number of distinct arrangements of these letters is calculated by finding the factorial of the number of letters, which is $3! = 3 \\times 2 \\times 1 = 6$. \n\n#### NUMBER, 6",
+  "finish_reason": "eos",
+  "tokens": 56,
+  "extracted": null,
+  "correct": false,
+  "gold": 6,
+  "index": 102,
+  "id": "MATH/train/prealgebra/257",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

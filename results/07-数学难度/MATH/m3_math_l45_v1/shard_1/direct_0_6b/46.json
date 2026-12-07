@@ -1,0 +1,11 @@
+{
+  "prediction": "Each person shakes hands with everyone except their spouse. Since there are 5 couples, there are 5 people in total, and each person shakes hands with 4 others. Therefore, the total number of handshakes is:\n\n$$\n5 \\times 4 = 20\n$$\n\n#### 20",
+  "finish_reason": "eos",
+  "tokens": 64,
+  "extracted": 20,
+  "correct": false,
+  "gold": 40,
+  "index": 46,
+  "id": "MATH/train/prealgebra/324",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

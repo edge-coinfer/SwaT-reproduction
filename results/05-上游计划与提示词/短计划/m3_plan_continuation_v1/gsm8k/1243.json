@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1243,
+  "record_id": "gsm8k:test:01243",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "10",
+        "finish_reason": "eos",
+        "tokens": 2,
+        "metrics": {
+          "parsed_prediction": "10",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Archie buys 1 bag while they are $3.00 off a bag. So, the total cost is $18.00 - $3.00 = $15.00.\n2. Each bag contains 30 sticks, so the total number of sticks is 30.\n3. The total cost of the sticks is $15.00, so the cost per stick is $15.00 / 30 = $0.50.\n4. Convert $0.50 to cents: 50 cents.\n5. The answer is 50 cents.",
+        "finish_reason": "eos",
+        "tokens": 131,
+        "metrics": {
+          "parsed_prediction": "50",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

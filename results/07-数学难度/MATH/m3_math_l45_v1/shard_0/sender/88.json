@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nA rectangular garden 50 feet long and 10 feet wide is enclosed by a fence. To make the garden larger, while using the same fence, its shape is changed to a square. By how many square feet does this enlarge the garden?\n</TASK>\n\n<ANALYSIS>\nThe original garden is a rectangle with a length of 50 feet and a width of 10 feet. The perimeter of the rectangle is calculated as 2*(length + width) = 2*(50 + 10) = 120 feet. This perimeter is the same as the perimeter of the new square garden. The perimeter of a square is 4*side, so the side length of the square is 120/4 = 30 feet. The area of the original garden is length * width = 50*10 = 500 square feet. The area of the new square garden is side^2 = 30^2 = 900 square feet. The increase in area is 900 - 500 = 400 square feet. A useful consistency check is to ensure that the perimeter remains the same when changing the shape from a rectangle to a square, which it does (120 feet). \n</ANALYSIS>",
+  "finish_reason": "eos",
+  "tokens": 274,
+  "index": 88,
+  "id": "MATH/train/prealgebra/548",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

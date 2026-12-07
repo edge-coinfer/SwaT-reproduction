@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 2039,
+  "record_id": "hotpotqa_bridge:validation:5ae22ede554299234fd0441b",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Disney's show",
+        "finish_reason": "eos",
+        "tokens": 3,
+        "metrics": {
+          "parsed_prediction": "disneys show",
+          "exact_match": 0.0,
+          "f1": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The company is the one that used a voice actor who also voiced He-Man.",
+        "finish_reason": "eos",
+        "tokens": 16,
+        "metrics": {
+          "parsed_prediction": "company is one that used voice actor who also voiced heman",
+          "exact_match": 0.0,
+          "f1": 0.0
+        }
+      }
+    }
+  }
+}

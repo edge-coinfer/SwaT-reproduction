@@ -1,0 +1,11 @@
+{
+  "prediction": "Let's define the number of questions each person gets wrong as follows:\n\n- Let $ A $ be the number of questions Andy gets wrong.\n- Let $ B $ be the number of questions Beth gets wrong.\n- Let $ C $ be the number of questions Charlie gets wrong.\n- Let $ D $ be the number of questions Daniel gets wrong.\n\nWe are given:\n\n1. Andy and Beth together get the same number of questions wrong as Charlie and Daniel together:\n   $$\n   A + B = C + D\n   $$\n\n2. Andy and Daniel together get four more questions wrong than Beth and Charlie do together:\n   $$\n   A + D = (B + C) + 4\n   $$\n\n3. Charlie gets five questions wrong:\n   $$\n   C = 5\n   $$\n\nWe are to find $ A $.\n\nFrom the first equation:\n$$\nA + B = C + D = 5 + D\n$$\n\nFrom the second equation:\n$$\nA + D = (B + C) + 4 = (B + 5) + 4 = B + 9\n$$\n\nNow we have two equations:\n\n1. $ A + B = 5 + D $\n2. $ A + D = B + 9 $\n\nSubtract the second equation from the first:\n$$\n(A + B) - (A + D) = (5 + D) - (B + 9)\n$$\n$$\nB - D = 5 + D - B - 9\n$$\n$$\n2B = 2D - 4\n$$\n$$\nB = D - 2\n$$\n\nNow substitute $ B = D - 2 $ into the first equation:\n$$\nA + (D - 2) = 5 + D\n$$\n$$\nA = 5 + D - D + 2 = 7\n$$\n\nSo, Andy gets 7 questions wrong.\n\n#### 7",
+  "finish_reason": "eos",
+  "tokens": 406,
+  "extracted": 7,
+  "correct": true,
+  "gold": 7,
+  "index": 169,
+  "id": "MATH/train/algebra/671",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

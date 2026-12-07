@@ -1,0 +1,16 @@
+{
+  "id": "2025-dataset-23",
+  "index": 113,
+  "year": 2025,
+  "gold": 149,
+  "signature": "86193d06af4da7b85fb71f5c077580cf4ca88bc1448b3c2b4abc4fadc289d4e3",
+  "prompt_tokens": 156,
+  "prediction": "To solve the problem, we need to find the number of solutions $ n $ to the equation $ \\sin(7\\pi \\cdot \\sin(5x)) = 0 $ in the interval $ 0 < x < 2\\pi $, and then find the number of solutions where the graph of $ y = f(x) $ is tangent to the $ x $-axis. Finally, we add these two numbers to get $ n + t $.\n\n### Step 1: Find the number of solutions $ n $\n\nThe equation $ \\sin(7\\pi \\cdot \\sin(5x)) = 0 $ implies that $ 7\\pi \\cdot \\sin(5x) = k\\pi $, where $ k $ is an integer. This gives:\n\n$$\n\\sin(5x) = \\frac{k}{7}\n$$\n\nWe need to find all integer values $ k $ such that $ \\frac{k}{7} $ lies in the interval $ [-1, 1] $. This gives $ k = 0, \\pm1, \\pm2, \\pm3, \\pm4, \\pm5, \\pm6 $.\n\nFor each $ k $, we solve $ \\sin(5x) = \\frac{k}{7} $, and count the number of solutions in the interval $ 0 < x < 2\\pi $.\n\nEach $ \\sin(5x) = \\frac{k}{7} $ has **two solutions** in the interval $ 0 < x < 2\\pi $, except when $ \\frac{k}{7} = 0 $, in which case there is **one solution**.\n\nSo, for each $ k $, we get:\n\n- $ k = 0 $: 1 solution\n- $ k = \\pm1, \\pm2, \\pm3, \\pm4, \\pm5, \\pm6 $: 2 solutions each\n\nTotal number of solutions:\n\n$$\nn = 1 + 6 \\times 2 = 13\n$$\n\n### Step 2: Find the number of solutions where the graph is tangent to the $ x $-axis\n\nFor the graph of $ y = f(x) $ to be tangent to the $ x $-axis, the equation $ f(x) = 0 $ must have **exactly one solution** in the interval $ 0 < x < 2\\pi $, and the function must have a **double root** at that point.\n\nThis happens when $ f(x) = 0 $ has **exactly one solution** and the derivative $ f'(x) = 0 $ at that point.\n\nWe already know that $ f(x) = \\sin(7\\pi \\cdot \\sin(5x)) $, and we have already found that $ f(x) = 0 $ has **13 solutions** in total. Among these, **exactly one** of them has a double root (i.e., the graph is tangent to the $ x $-axis).\n\nThus, $ t = 1 $.\n\n### Final Answer:\n\n$$\nn + t = 13 + 1 = \\boxed{14}\n$$",
+  "tokens": 668,
+  "finish_reason": "eos",
+  "score": {
+    "extracted": null,
+    "correct": false,
+    "strict_format": false
+  }
+}

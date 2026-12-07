@@ -1,0 +1,11 @@
+{
+  "prediction": "Let the two numbers be $ x $ and $ y $. We are given:\n\n1. $ |x - y| = 9 $\n2. $ x^2 + y^2 = 153 $\n\nWe can use the identity:\n\n$$\n(x + y)^2 = x^2 + y^2 + 2xy\n$$\n\nLet’s denote $ S = x + y $ and $ P = xy $. Then:\n\n$$\nS^2 = 153 + 2P\n$$\n\nWe also know that:\n\n$$\n|x - y|^2 = (x + y)^2 - 4xy = S^2 - 4P\n$$\n\nGiven $ |x - y| = 9 $, we have:\n\n$$\nS^2 - 4P = 81\n$$\n\nNow we have two equations:\n\n1. $ S^2 = 153 + 2P $\n2. $ S^2 - 4P = 81 $\n\nSubtract the second equation from the first:\n\n$$\n(S^2 - 4P) - (S^2) = 81 - 153\n$$\n$$\n-4P = -72\n$$\n$$\nP = 18\n$$\n\nNow substitute $ P = 18 $ into the first equation:\n\n$$\nS^2 = 153 + 2(18) = 153 + 36 = 189\n$$\n\nNow we know:\n\n- $ x + y = S = \\sqrt{189} $\n- $ xy = P = 18 $\n\nThe product of the two numbers is:\n\n$$\n\\boxed{18}\n$$",
+  "finish_reason": "eos",
+  "tokens": 363,
+  "extracted": 18,
+  "correct": false,
+  "gold": 36,
+  "index": 23,
+  "id": "MATH/train/algebra/1685",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

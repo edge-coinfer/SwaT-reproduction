@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 117,
+  "record_id": "gsm8k:test:00117",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "John buys 2 pairs of shoes for each of his 3 children.  Each pair costs $60.  He buys 2 pairs for each child, so he buys 3 children * 2 pairs = 6 pairs.  6 pairs * $60 = $360.  He paid $360.",
+        "finish_reason": "eos",
+        "tokens": 70,
+        "metrics": {
+          "parsed_prediction": "360",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "John buys 2 pairs of shoes for each of his 3 children. He has 3 children, so he buys 3 pairs of shoes. Each pair costs $60, so 3 pairs * $60 = $180.",
+        "finish_reason": "eos",
+        "tokens": 51,
+        "metrics": {
+          "parsed_prediction": "180",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

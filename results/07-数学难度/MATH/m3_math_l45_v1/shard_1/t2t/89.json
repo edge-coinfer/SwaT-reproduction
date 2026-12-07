@@ -1,0 +1,16 @@
+{
+  "prediction": "#### 40\n\nThe average speed for the round trip is 40 km/hr.",
+  "tokens": 19,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nIt takes Mary 30 minutes to walk uphill 1 km from her home to school, but it takes her only 10 minutes to walk from school to home along the same route. What is her average speed, in km/hr, for the round trip?\n</TASK>\n\n<ANALYSIS>\nTo find Mary's average speed for the round trip, we need to calculate the total distance traveled and the total time taken. The total distance is 2 km (1 km uphill and 1 km downhill). The total time is 30 minutes uphill plus 10 minutes downhill, which equals 40 minutes. To find the average speed in km/hr, we need to convert the total time from minutes to hours. The average speed is then total distance divided by total time in hours.\n</ANALYSIS>",
+    "tokens": 170,
+    "finish_reason": "eos"
+  },
+  "extracted": null,
+  "correct": false,
+  "gold": 3,
+  "index": 89,
+  "id": "MATH/train/algebra/275",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

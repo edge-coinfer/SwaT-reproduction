@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 815,
+  "record_id": "gsm8k:test:00815",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Let's solve the problem step by step:\n\n1. Let the amount of salt be $ x $ ounces.\n2. Since she uses the same amount of citrus zest as fragrance, let the amount of citrus zest be $ x $.\n3. Since she uses the same amount of salt as sugar, let the amount of sugar be $ x $.\n4. She uses twice as much oil as salt: $ 2x $.\n5. She uses twice as much salt as zest: $ 2x $.\n6. She uses twice as much salt as sugar: $ 2x $.\n\nNow, let's calculate the total amount of oil:\n\n- Oil = $ 2x $\n- Salt = $ x $\n- Sugar = $ x $\n- Citrus zest = $ x $\n- Total jar = $ 2x + x + x + x + 2x = 6x $\n\nSince the jar is filled to 10 ounces, we have:\n\n$ 6x = 10 $\n\nSolving for $ x $:\n\n$ x = \\frac{10}{6} = \\frac{5}{3} $\n\nNow, calculate the amount of oil:\n\n- Oil = $ 2x = 2 \\times \\frac{5}{3} = \\frac{10}{3} $\n\nBut wait, the answer is supposed to be in ounces. Let's check again.\n\nWait, the problem says she uses the same amount of citrus zest as fragrance and the same amount of salt as sugar. Let's re-express the problem with variables:\n\nLet:\n- Salt = $ x $\n- Sugar = $ x $\n- Citrus zest = $ x $\n- Oil = $ y $\n\nFrom the problem:\n- Oil = $ 2x $\n- Salt = $ x $\n- Sugar = $ x $\n- Citrus zest = $ x $\n\nNow, let's calculate the total jar:\n\n- Oil = $ 2x $\n- Salt = $ x $\n- Sugar = $ x $\n- Citrus zest = $ x $\n\nTotal jar = $ 2x + x + x + x = 5x $\n\nSince the jar is filled to 10 ounces:\n\n$ 5x = 10 $\n\nSolving for $ x $:\n\n$ x = 2 $\n\nNow, calculate the amount of oil:\n\n- Oil = $ 2x = 2 \\times 2 = 4 $\n\nSo, the answer is 4 ounces.\n\nFinal answer: 4",
+        "finish_reason": "eos",
+        "tokens": 509,
+        "metrics": {
+          "parsed_prediction": "4",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Let's solve the problem step by step:\n\n1. Let the amount of salt be $ x $ ounces.\n2. Since the amount of citrus zest is the same as the amount of fragrance, let the amount of citrus zest be $ x $ ounces.\n3. Since the amount of salt is the same as the amount of sugar, let the amount of sugar be $ x $ ounces.\n4. Since the amount of oil is twice as much as salt, let the amount of oil be $ 2x $ ounces.\n5. Since the amount of oil is twice as much as salt, and salt is $ x $, then oil is $ 2x $.\n6. Since the amount of oil is twice as much as salt, and salt is $ x $, then oil is $ 2x $.\n\nNow, we know that the total amount of oil is $ 2x $, and the total amount of the scrub is $ 10 $ ounces. Therefore, we can set up the equation:\n\n$$\n2x + x + x + 2x = 10\n$$\n\nSolving for $ x $:\n\n$$\n6x = 10\n$$\n\n$$\nx = \\frac{10}{6} = \\frac{5}{3}\n$$\n\nNow, the amount of oil is $ 2x = 2 \\times \\frac{5}{3} = \\frac{10}{3} $ ounces.\n\nBut wait, the answer is supposed to be in ounces. Let's check again:\n\nThe problem says she uses the same amount of citrus zest as fragrance and the same amount of salt as sugar. She uses twice as much oil as salt and twice as much salt as zest. Let's re-express the problem in terms of variables:\n\nLet:\n- Salt = $ x $\n- Citrus zest = $ x $\n- Sugar = $ x $\n- Oil = $ 2x $\n\nTotal amount of the scrub is $ 10 $ ounces. Therefore:\n\n$$\nx + x + x + 2x = 10\n$$\n\n$$\n5x = 10\n$$\n\n$$\nx = 2\n$$\n\nOil is $ 2x = 2 \\times 2 = 4 $ ounces.\n\nAnswer: 4",
+        "finish_reason": "eos",
+        "tokens": 473,
+        "metrics": {
+          "parsed_prediction": "4",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

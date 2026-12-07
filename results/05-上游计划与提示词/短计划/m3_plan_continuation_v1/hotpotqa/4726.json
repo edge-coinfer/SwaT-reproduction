@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 4726,
+  "record_id": "hotpotqa_bridge:validation:5a78e86f55429974737f78fb",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "long history of Japan and the Imperial dynasty",
+        "finish_reason": "eos",
+        "tokens": 8,
+        "metrics": {
+          "parsed_prediction": "long history of japan and imperial dynasty",
+          "exact_match": 0.0,
+          "f1": 0.7272727272727273
+        }
+      },
+      "plan": {
+        "prediction": "the long history of Japan and the Imperial dynasty.",
+        "finish_reason": "eos",
+        "tokens": 10,
+        "metrics": {
+          "parsed_prediction": "long history of japan and imperial dynasty",
+          "exact_match": 0.0,
+          "f1": 0.7272727272727273
+        }
+      }
+    }
+  }
+}

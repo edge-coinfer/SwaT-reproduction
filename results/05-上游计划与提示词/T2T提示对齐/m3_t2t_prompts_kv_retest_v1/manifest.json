@@ -1,0 +1,33 @@
+{
+  "first": "d4aaa48ad300c6f4115c6b439c32544fe1d12f2f924f4865b2c1fdfc5148f9e8",
+  "first_summary": "69ee7b46490b68d04441f3b81faf30082ab39332b4cbef323fdd360857958ff2",
+  "groups": [
+    "prefill_prefill_trained",
+    "decode_prefill_trained",
+    "decode_decode_trained"
+  ],
+  "selection": {
+    "step": 1350,
+    "validation_score": 0.6944337557069957,
+    "training_manifest": "f9d8def46e01b1c372e12759ddf5e1862b19a58e200ec2e36d7678218ab874df",
+    "checkpoints": {
+      "prefill": "/mnt/hd2/lewis/SwaT-MathQA-Code/outputs/m3_t2t_prompt_continuation_v1/checkpoint-1350/prefill/renderer.pt",
+      "decode": "/mnt/hd2/lewis/SwaT-MathQA-Code/outputs/m3_t2t_prompt_continuation_v1/checkpoint-1350/decode/renderer.pt"
+    }
+  },
+  "prompts": "88e01611517e44832ca56252a992c058d7bbe65d5be441e71f6dc7304fbf19d2",
+  "sender": "actual first-round generated token IDs replayed in order, including EOS",
+  "weights": {
+    "prefill": {
+      "path": "/mnt/hd2/lewis/SwaT-MathQA-Code/outputs/m3_t2t_prompt_continuation_v1/checkpoint-1350/prefill/renderer.pt",
+      "size": 3033320995,
+      "mtime_ns": 1795778891619337749
+    },
+    "decode": {
+      "path": "/mnt/hd2/lewis/SwaT-MathQA-Code/outputs/m3_t2t_prompt_continuation_v1/checkpoint-1350/decode/renderer.pt",
+      "size": 3033320995,
+      "mtime_ns": 1795778894410338299
+    }
+  },
+  "runner": "31aa832689f34ad3d5003ce276c2c856f0db40418726fd8893111a059a02daf3"
+}

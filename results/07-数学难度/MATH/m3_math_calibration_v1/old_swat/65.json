@@ -1,0 +1,12 @@
+{
+  "prediction": "We are given:\n- $5a + 2b = 0$\n- $a = 2b$\n\nWe can substitute $a = 2b$ into the first equation:\n- $5(2b) + 2b = 0$\n- $10b + 2b = 0$\n- $12b = 0$\n- $b = 0$\n\nNow, we can find $a = 2b = 0$.\n\nFinally, we find $7b = 7 \\times 0 = 0$.\n\nAnswer: 0",
+  "tokens": 122,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 0,
+  "correct": false,
+  "gold": 10,
+  "index": 65,
+  "id": "MATH/train/algebra/1058",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

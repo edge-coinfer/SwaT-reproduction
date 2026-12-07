@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 842,
+  "record_id": "gsm8k:test:00842",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The craftsman gave the hats for $70. She gave four $20 bills, which is $80. The change she got is $20.",
+        "finish_reason": "eos",
+        "tokens": 34,
+        "metrics": {
+          "parsed_prediction": "20",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The craftsman gave Thea four $20 bills, totaling $80. She paid $70, so the change she received is $10.",
+        "finish_reason": "eos",
+        "tokens": 33,
+        "metrics": {
+          "parsed_prediction": "10",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

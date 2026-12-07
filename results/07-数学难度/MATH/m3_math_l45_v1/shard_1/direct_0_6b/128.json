@@ -1,0 +1,11 @@
+{
+  "prediction": "To find how many integers between 1000 and 2000 have all three of the numbers 15, 20, and 25 as factors, we need to find the least common multiple (LCM) of these numbers and then determine how many multiples of this LCM lie within the range 1000 to 2000.\n\n### Step 1: Find the LCM of 15, 20, and 25\n\n- Prime factorization:\n  - 15 = $3 \\times 5$\n  - 20 = $2^2 \\times 5$\n  - 25 = $5^2$\n\n- LCM is the product of the highest powers of all prime factors:\n  - LCM = $2^2 \\times 3 \\times 5^2 = 4 \\times 3 \\times 25 = 300$\n\n### Step 2: Find how many multiples of 300 are between 1000 and 2000\n\n- The smallest multiple of 300 ≥ 1000 is 1200.\n- The largest multiple of 300 ≤ 2000 is 1980.\n\n- Number of multiples = $\\frac{1980 - 1200}{300} + 1 = \\frac{780}{300} + 1 = 2.6 + 1 = 3.6$\n\nSince we are looking for integers, we need to check if there are integer multiples of 300 in this range.\n\n- 1200, 1500, and 1800 are multiples of 300.\n- These are the only multiples of 300 between 1000 and 2000.\n\n### Final Answer:\n\n#### 3 NUMBER",
+  "finish_reason": "eos",
+  "tokens": 409,
+  "extracted": null,
+  "correct": false,
+  "gold": 3,
+  "index": 128,
+  "id": "MATH/train/prealgebra/848",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 861,
+  "record_id": "gsm8k:test:00861",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Let's solve the problem step by step:\n\n1. Claire earns 1 badge every month.\n2. Amber earns twice as long as Claire, so in 1 year (12 months), Amber earns $12 \\times 2 = 24$ badges.\n3. Wendy earns three times the amount of badges as Claire in the same time frame, so in 1 year, Wendy earns $12 \\times 3 = 36$ badges.\n4. The difference between Wendy and Amber is $36 - 24 = 12$ badges.\n\nAnswer: 12",
+        "finish_reason": "eos",
+        "tokens": 123,
+        "metrics": {
+          "parsed_prediction": "12",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Let's solve the problem step by step:\n\n1. Claire earns 1 badge every month.\n2. Amber earns twice as long as Claire, so in 1 year (12 months), Amber earns $ 12 \\times 2 = 24 $ badges.\n3. Wendy earns three times the amount of badges as Claire in the same time frame, so in 1 year, Wendy earns $ 12 \\times 3 = 36 $ badges.\n4. The difference between Wendy and Amber is $ 36 - 24 = 12 $ badges.\n\nAnswer: 12",
+        "finish_reason": "eos",
+        "tokens": 126,
+        "metrics": {
+          "parsed_prediction": "12",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

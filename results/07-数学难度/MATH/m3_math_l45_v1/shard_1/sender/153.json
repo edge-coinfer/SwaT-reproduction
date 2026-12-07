@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nA map of the town that Annie, Barbara, and Charlie live in can be represented by the Cartesian plane. Annie is located at $(6,-20)$ and Barbara is located at $(1, 14)$. They agree to meet at the closest point that is equidistant from their current locations and walk upwards together to get to Charlie's location at $\\left(\\frac{7}{2}, 2\\right)$. How many units upward do Annie and Barbara walk together to get to Charlie?\n</TASK>\n\n<ANALYSIS>\nTo solve this problem, we need to find the point that is equidistant from Annie's and Barbara's locations, which is the midpoint of the line segment connecting their positions. The midpoint formula is $\\left(\\frac{x_1 + x_2}{2}, \\frac{y_1 + y_2}{2}\\right)$. \n\nOnce we find this midpoint, we can calculate the vertical distance (how many units upward) from this midpoint to Charlie's location. This vertical distance is the difference in the y-coordinates of Charlie's location and the midpoint.\n\nA useful consistency check is to ensure that the midpoint lies on the line segment connecting Annie and Barbara, and that the vertical distance from the midpoint to Charlie's location is positive, as they are walking upwards.",
+  "finish_reason": "eos",
+  "tokens": 271,
+  "index": 153,
+  "id": "MATH/train/algebra/886",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

@@ -1,0 +1,240 @@
+{
+  "dataset": "humaneval",
+  "index": 9,
+  "record_id": "humaneval:test:HumanEval/9",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "empty": {
+      "empty": {
+        "prediction": "    max_list = []\n    for num in numbers:\n        max_list.append(max(max_list, num))\n    return max_list\n",
+        "answer_ids": [
+          262,
+          1932,
+          2019,
+          284,
+          4167,
+          262,
+          369,
+          1629,
+          304,
+          5109,
+          510,
+          286,
+          1932,
+          2019,
+          2057,
+          8739,
+          8739,
+          2019,
+          11,
+          1629,
+          1171,
+          262,
+          470,
+          1932,
+          2019,
+          198
+        ],
+        "tokens": 26,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "TypeError"
+        }
+      },
+      "plan": {
+        "prediction": "    result = []\n    for i in range(len(numbers)):\n        max_val = numbers[i]\n        for j in range(i + 1, len(numbers)):\n            if numbers[j] > max_val:\n                max_val = numbers[j]\n        result.append(max_val)\n    return result\n",
+        "answer_ids": [
+          262,
+          1102,
+          284,
+          4167,
+          262,
+          369,
+          600,
+          304,
+          2088,
+          6901,
+          47207,
+          9957,
+          286,
+          1932,
+          6189,
+          284,
+          5109,
+          989,
+          921,
+          286,
+          369,
+          502,
+          304,
+          2088,
+          1956,
+          488,
+          220,
+          16,
+          11,
+          2422,
+          47207,
+          9957,
+          310,
+          421,
+          5109,
+          3809,
+          60,
+          861,
+          1932,
+          6189,
+          510,
+          394,
+          1932,
+          6189,
+          284,
+          5109,
+          3809,
+          921,
+          286,
+          1102,
+          2057,
+          8739,
+          6189,
+          340,
+          262,
+          470,
+          1102,
+          198
+        ],
+        "tokens": 58,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    "plan": {
+      "empty": {
+        "prediction": "    max_list = []\n    for num in numbers:\n        max_list.append(max(max_list, num))\n    return max_list\n",
+        "answer_ids": [
+          262,
+          1932,
+          2019,
+          284,
+          4167,
+          262,
+          369,
+          1629,
+          304,
+          5109,
+          510,
+          286,
+          1932,
+          2019,
+          2057,
+          8739,
+          8739,
+          2019,
+          11,
+          1629,
+          1171,
+          262,
+          470,
+          1932,
+          2019,
+          198
+        ],
+        "tokens": 26,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "TypeError"
+        }
+      },
+      "plan": {
+        "prediction": "    result = []\n    for i in range(len(numbers)):\n        max_val = max(numbers[i])\n        result.append(max_val)\n    return result\n",
+        "answer_ids": [
+          262,
+          1102,
+          284,
+          4167,
+          262,
+          369,
+          600,
+          304,
+          2088,
+          6901,
+          47207,
+          9957,
+          286,
+          1932,
+          6189,
+          284,
+          1932,
+          47207,
+          989,
+          2546,
+          286,
+          1102,
+          2057,
+          8739,
+          6189,
+          340,
+          262,
+          470,
+          1102,
+          198
+        ],
+        "tokens": 30,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "TypeError"
+        }
+      }
+    },
+    "original": {
+      "empty": {
+        "prediction": "max_list = []\n    for i in range(len(numbers)):\n        max_list.append(max(numbers[i:i + 1]))\n    return max_list",
+        "finish_reason": "eos",
+        "tokens": 30,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "IndentationError"
+        }
+      },
+      "plan": {
+        "prediction": "max_list = []\n    for i in range(len(numbers)):\n        max_list.append(max(numbers[i:i + 1]))\n    return max_list",
+        "finish_reason": "eos",
+        "tokens": 29,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "IndentationError"
+        }
+      }
+    }
+  }
+}

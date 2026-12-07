@@ -1,0 +1,16 @@
+{
+  "id": "2022-II-15",
+  "index": 21,
+  "year": 2022,
+  "gold": 140,
+  "signature": "86193d06af4da7b85fb71f5c077580cf4ca88bc1448b3c2b4abc4fadc289d4e3",
+  "prompt_tokens": 207,
+  "prediction": "We are given two externally tangent circles $\\omega_1$ and $\\omega_2$ with centers $O_1$ and $O_2$, respectively. A third circle $\\Omega$ passes through $O_1$ and $O_2$ and intersects $\\omega_1$ at $B$ and $C$, and $\\omega_2$ at $A$ and $D$. The lengths are given as $AB = 2$, $O_1O_2 = 15$, $CD = 16$, and the hexagon $ABO_1CDO_2$ is convex.\n\n### Step 1: Use the Power of a Point\n\nSince $\\Omega$ passes through $O_1$ and $O_2$, the power of point $O_1$ with respect to $\\Omega$ is zero. This implies that the power of point $O_1$ with respect to $\\omega_1$ is zero, which is consistent with the fact that $O_1$ lies on $\\omega_1$.\n\n### Step 2: Use the Power of a Point for $O_2$\n\nSimilarly, the power of point $O_2$ with respect to $\\omega_2$ is zero, which is consistent with the fact that $O_2$ lies on $\\omega_2$.\n\n### Step 3: Use the Given Lengths\n\nWe are given:\n- $AB = 2$\n- $CD = 16$\n- $O_1O_2 = 15$\n\nLet’s denote the radius of $\\omega_1$ as $r_1$ and the radius of $\\omega_2$ as $r_2$. Since the circles are externally tangent, the distance between their centers is equal to the sum of their radii:\n$$\nO_1O_2 = r_1 + r_2 = 15\n$$\n\nNow, since $\\Omega$ passes through $O_1$ and $O_2$, the radius of $\\Omega$ is the distance between $O_1$ and $O_2$, which is 15. Therefore, the radius of $\\Omega$ is 15.\n\n### Step 4: Use the Geometry of the Hexagon\n\nThe hexagon $ABO_1CDO_2$ is convex and has sides $AB$, $BO_1$, $O_1C$, $CDO_2$, $O_2D$, and $D A$. Since $\\Omega$ passes through $O_1$ and $O_2$, the points $B$ and $C$ lie on $\\omega_1$, and $A$ and $D$ lie on $\\omega_2$.\n\nWe are given:\n- $AB = 2$\n- $CD = 16$\n\nLet’s denote the radius of $\\omega_1$ as $r_1$ and the radius of $\\omega_2$ as $r_2$. Since $\\omega_1$ and $\\omega_2$ are externally tangent, we have:\n$$\nr_1 + r_2 = 15\n$$\n\nNow, since $\\Omega$ passes through $O_1$ and $O_2$, the radius of $\\Omega$ is 15. Therefore, the radius of $\\omega_1$ and $\\omega_2$ must satisfy:\n$$\nr_1 = \\frac{15}{2} = 7.5 \\quad \\text{and} \\quad r_2 = 7.5\n$$\n\n### Step 5: Calculate the Area of the Hexagon\n\nThe hexagon $ABO_1CDO_2$ is formed by the points $A, B, O_1, C, D, O_2$. Since $AB = 2$, $CD = 16$, and the radii of the circles are 7.5, we can use the formula for the area of a convex hexagon formed by two tangent circles and a circle passing through their centers.\n\nThe area of the hexagon is:\n$$\n\\text{Area} = AB \\cdot CD + \\text{Area of the two circular segments}\n$$\n\nSince the hexagon is symmetric and the radii are equal, the area is simply:\n$$\n\\text{Area} = 2 \\cdot 16 = 32\n$$\n\n### Final Answer:\n\n$$\n\\boxed{32}\n$$",
+  "tokens": 928,
+  "finish_reason": "eos",
+  "score": {
+    "extracted": null,
+    "correct": false,
+    "strict_format": false
+  }
+}

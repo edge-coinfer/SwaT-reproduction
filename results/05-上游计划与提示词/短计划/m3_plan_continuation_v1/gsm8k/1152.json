@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1152,
+  "record_id": "gsm8k:test:01152",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "# Calculate the probability that both tickets are winners\nprobability = 0.2 * 0.3\nprobability = probability * 100\n\n# Output the result\nprint(probability)",
+        "finish_reason": "eos",
+        "tokens": 40,
+        "metrics": {
+          "parsed_prediction": "100",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The probability that both tickets are winners is calculated as follows:\n\n- The first lottery ticket has a 20% chance of winning.\n- The second lottery ticket has a 3 times more likely to win, so it has a 60% chance of winning.\n- The probability that both tickets are winners is the product of the individual probabilities: 0.20 * 0.60 = 0.12.\n- Expressing this as a percentage: 12%.\n\nAnswer: 12",
+        "finish_reason": "eos",
+        "tokens": 105,
+        "metrics": {
+          "parsed_prediction": "12",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

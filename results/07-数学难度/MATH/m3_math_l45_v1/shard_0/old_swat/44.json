@@ -1,0 +1,12 @@
+{
+  "prediction": "The largest divisor of 342 that is also a factor of 285 is 21.",
+  "tokens": 23,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 57,
+  "index": 44,
+  "id": "MATH/train/prealgebra/657",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

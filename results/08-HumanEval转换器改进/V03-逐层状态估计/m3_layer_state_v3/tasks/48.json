@@ -1,0 +1,53 @@
+{
+  "task_id": "HumanEval/48",
+  "protocol": "9192c50eea1805f2d7d4c8773782b8815be2b1a1319324896d8fc7b28ea0dbbc",
+  "selected_sha": "67ef7c5e737cfd0fd9fb4d977d09b5d63f9c93752f13a5032d02de5996ddd492",
+  "student": {
+    "answer_ids": [
+      73594,
+      12669,
+      198,
+      750,
+      374,
+      73310,
+      36058,
+      7235,
+      25,
+      607,
+      8,
+      1464,
+      1807,
+      510,
+      262,
+      4210,
+      3973,
+      421,
+      279,
+      2661,
+      914,
+      374,
+      264,
+      73097,
+      14442,
+      262,
+      470,
+      1467,
+      621,
+      1467,
+      62154,
+      16,
+      921,
+      73594
+    ],
+    "prediction": "```python\ndef is_palindrome(text: str) -> bool:\n    \"\"\"Check if the given string is a palindrome.\"\"\"\n    return text == text[::-1]\n```",
+    "finish_reason": "eos",
+    "execution": {
+      "pass@1": 1.0,
+      "status": "passed"
+    }
+  },
+  "original_pass": 1.0,
+  "native_pass": 1.0,
+  "round1_pass": 1.0,
+  "parent_replay": null
+}

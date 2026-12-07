@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 1208,
+  "record_id": "hotpotqa_bridge:validation:5ab78a445542992aa3b8c826",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "over 140 million",
+        "finish_reason": "eos",
+        "tokens": 6,
+        "metrics": {
+          "parsed_prediction": "over 140 million",
+          "exact_match": 0.0,
+          "f1": 0.8
+        }
+      },
+      "plan": {
+        "prediction": "over 140 million records worldwide",
+        "finish_reason": "eos",
+        "tokens": 8,
+        "metrics": {
+          "parsed_prediction": "over 140 million records worldwide",
+          "exact_match": 0.0,
+          "f1": 0.5714285714285715
+        }
+      }
+    }
+  }
+}

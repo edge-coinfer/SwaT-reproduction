@@ -1,0 +1,37 @@
+{
+  "task_id": "HumanEval/53",
+  "protocol": "a7b33ba43306c41093c7fd749a270e77be5c813467eeed5a70e3fc7ab3c2fa65",
+  "selected_sha": "281fd80071d74e7e5747a1263b1b28b04e0eb762ab4611291dfb3693c9c45455",
+  "student": {
+    "answer_ids": [
+      750,
+      912,
+      2075,
+      25,
+      526,
+      11,
+      379,
+      25,
+      526,
+      8,
+      1464,
+      526,
+      510,
+      262,
+      470,
+      856,
+      488,
+      379
+    ],
+    "prediction": "def add(x: int, y: int) -> int:\n    return x + y",
+    "finish_reason": "eos",
+    "execution": {
+      "pass@1": 1.0,
+      "status": "passed"
+    }
+  },
+  "original_pass": 1.0,
+  "native_pass": 0.0,
+  "round1_pass": 1.0,
+  "parent_replay": null
+}

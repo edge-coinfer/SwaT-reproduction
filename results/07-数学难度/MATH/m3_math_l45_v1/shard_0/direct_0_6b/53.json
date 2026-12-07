@@ -1,0 +1,11 @@
+{
+  "prediction": "To solve the inequality:\n\n$$\n\\sqrt{n} \\le \\sqrt{4n - 6} < \\sqrt{2n + 5}\n$$\n\nwe first square all parts of the inequality to eliminate the square roots, but we must ensure that the expressions under the square roots are non-negative.\n\n### Step 1: Domain of the square roots\n\n- For $\\sqrt{n}$ to be real, $n \\geq 0$.\n- For $\\sqrt{4n - 6}$ to be real, $4n - 6 \\geq 0 \\Rightarrow n \\geq \\frac{6}{4} = 1.5$.\n- For $\\sqrt{2n + 5}$ to be real, $2n + 5 \\geq 0 \\Rightarrow n \\geq -\\frac{5}{2} = -2.5$.\n\nCombining these, the domain is $n \\geq 1.5$.\n\n### Step 2: Square the inequality\n\nWe square each part of the inequality:\n\n$$\nn \\leq 4n - 6 < 2n + 5\n$$\n\nNow solve the inequality:\n\n1. $n \\leq 4n - 6$\n   $$\n   n - 4n \\leq -6 \\Rightarrow -3n \\leq -6 \\Rightarrow n \\geq 2\n   $$\n\n2. $4n - 6 < 2n + 5$\n   $$\n   4n - 2n < 5 + 6 \\Rightarrow 2n < 11 \\Rightarrow n < \\frac{11}{2} = 5.5\n   $$\n\n### Step 3: Combine the results\n\nFrom the domain $n \\geq 1.5$ and the results of the inequalities, we have:\n\n$$\n2 \\leq n < 5.5\n$$\n\nSince $n$ must be an integer, the possible values of $n$ are:\n\n$$\nn = 2, 3, 4, 5\n$$\n\n### Final Answer:\n\n$$\n\\boxed{4}\n$$",
+  "finish_reason": "eos",
+  "tokens": 456,
+  "extracted": 4,
+  "correct": true,
+  "gold": 4,
+  "index": 53,
+  "id": "MATH/train/algebra/68",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

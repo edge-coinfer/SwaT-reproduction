@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 976,
+  "record_id": "gsm8k:test:00976",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Sunny sold 10 boxes of gingerbread and 4 fewer boxes of apple pie on Sunday than on Saturday. On Sunday, he sold 5 more boxes of gingerbread than on Saturday and 15 boxes of apple pie. \n\nCalculating the total number of boxes sold on Saturday and Sunday:\n- Saturday: 10 gingerbread + 4 = 14 boxes\n- Sunday: 5 more gingerbread than Saturday = 19 boxes, 15 apple pie = 15 boxes\n\nTotal boxes sold: 14 + 19 + 15 = 48 boxes\n\nTotal earnings: 48 boxes * $6 gingerbread + 15 boxes * $15 apple pie = $288 + $225 = $513\n\nAnswer: 513",
+        "finish_reason": "eos",
+        "tokens": 172,
+        "metrics": {
+          "parsed_prediction": "513",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Sunny sold 10 boxes of gingerbread and 4 fewer boxes of apple pie on Sunday than on Saturday. On Saturday, he sold 10 + 4 = 14 boxes of gingerbread and 5 more boxes of apple pie than on Saturday. On Sunday, he sold 14 + 5 = 19 boxes of gingerbread and 15 boxes of apple pie. \n\nThe total number of boxes sold on Saturday is 14 + 15 = 29 boxes. The total number of boxes sold on Sunday is 19 + 15 = 34 boxes. \n\nThe total number of boxes sold for two days is 29 + 34 = 63 boxes. \n\nThe total earnings for two days is 63 boxes * $15 = $945. \n\nAnswer: 945",
+        "finish_reason": "eos",
+        "tokens": 181,
+        "metrics": {
+          "parsed_prediction": "945",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

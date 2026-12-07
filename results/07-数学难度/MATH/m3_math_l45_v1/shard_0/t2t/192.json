@@ -1,0 +1,16 @@
+{
+  "prediction": "#### 12\n\nThe sum of the four positive integers that are divisors of each number in the list is 12.",
+  "tokens": 27,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nThere are four positive integers that are divisors of each number in the list $$36, 72, -12, 114, 96.$$Find the sum of these four positive integers.\n</TASK>\n\n<ANALYSIS>\nTo solve this problem, we need to find the greatest common divisor (GCD) of the absolute values of the numbers in the list, since divisors must be positive. The GCD of a set of numbers is the largest number that divides all of them without leaving a remainder.\n\nFirst, take the absolute values of the numbers in the list: 36, 72, 12, 114, 96.\n\nNext, find the GCD of these numbers. The GCD will be the largest positive integer that divides all of them. Once we have the GCD, the positive divisors of the GCD are the numbers we are looking for.\n\nA useful consistency check is to ensure that each of the four positive integers divides all the numbers in the original list. This confirms that the divisors are indeed common to all numbers in the list.",
+    "tokens": 234,
+    "finish_reason": "eos"
+  },
+  "extracted": null,
+  "correct": false,
+  "gold": 12,
+  "index": 192,
+  "id": "MATH/train/prealgebra/617",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

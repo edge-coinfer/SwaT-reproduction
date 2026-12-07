@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1139,
+  "record_id": "gsm8k:test:01139",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Each pack of bagels costs $10.00 and has 9 bagels in the pack.\n2. If he orders 4 packs, he receives a 10% discount.\n3. The total cost for 4 packs is $10.00 * 4 = $40.00.\n4. With a 10% discount, the total cost is $40.00 * 0.9 = $36.00.\n5. Each single bagel costs $36.00 / 9 = $4.00.\n\nAnswer: 4",
+        "finish_reason": "eos",
+        "tokens": 129,
+        "metrics": {
+          "parsed_prediction": "4",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Each pack of bagels contains 9 bagels, so 4 packs contain $4 \\times 9 = 36$ bagels.\n2. Each pack costs $10.00, so the total cost for 4 packs is $4 \\times 10.00 = 40.00.\n3. The discount is 10%, so the total cost after discount is $40.00 \\times 0.90 = 36.00.\n4. The number of bagels is 36, so each single bagel costs $36.00 / 36 = 1.00.\n\nAnswer: 1.00",
+        "finish_reason": "eos",
+        "tokens": 150,
+        "metrics": {
+          "parsed_prediction": "1.00",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

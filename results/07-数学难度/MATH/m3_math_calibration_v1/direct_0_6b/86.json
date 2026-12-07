@@ -1,0 +1,11 @@
+{
+  "prediction": "To find the value of $ x $, we start by using the formula for the average of three numbers:\n\n$$\n\\text{Average} = \\frac{12 + 21 + x}{3} = 18\n$$\n\nMultiply both sides by 3:\n\n$$\n12 + 21 + x = 54\n$$\n\n$$\nx = 54 - 33 = 21\n$$\n\nThe value of $ x $ is:\n\n#### 21",
+  "finish_reason": "eos",
+  "tokens": 105,
+  "extracted": 21,
+  "correct": true,
+  "gold": 21,
+  "index": 86,
+  "id": "MATH/train/prealgebra/173",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

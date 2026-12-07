@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 496,
+  "record_id": "gsm8k:test:00496",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Let's solve the problem step by step:\n\n1. Let's denote the current age of Bret as $ B $.\n2. According to the problem, Bret is 14 years old now.\n3. In four years, Angela will be three times as old as Bret.\n4. Let's denote Angela's current age as $ A $.\n5. In four years, Bret's age will be $ B + 4 $, and Angela's age will be $ A + 4 $.\n6. According to the problem, $ A + 4 = 3 \\times (B + 4) $.\n7. Substituting $ B = 14 $ into the equation:\n   $$\n   A + 4 = 3 \\times (14 + 4) = 3 \\times 18 = 54\n   $$\n8. Solving for $ A $:\n   $$\n   A = 54 - 4 = 50\n   $$\n\nThe answer is 50.",
+        "finish_reason": "eos",
+        "tokens": 214,
+        "metrics": {
+          "parsed_prediction": "50",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Brett is 14 years old. In four years, Angela will be three times as old as he is now. So, Angela's current age is 14 years minus 4 years, which is 10. Therefore, Angela is 10 years old right now.",
+        "finish_reason": "eos",
+        "tokens": 59,
+        "metrics": {
+          "parsed_prediction": "10",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 835,
+  "record_id": "gsm8k:test:00835",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The problem states that it takes 3 kangaroos traveling at the same speed a total of 18 hours to travel across a highway. This means that the speed of a kangaroo is 18 hours divided by 3 kangaroos, which is 6 hours per kangaroo.\n\nNow, each turtle travels at half the speed of a kangaroo, so the speed of a turtle is 6 hours per kangaroo divided by 2, which is 3 hours per turtle.\n\nTo find out how many hours it will take four turtles to travel the same distance, we divide the total time by the number of turtles. The total time is 18 hours, and the number of turtles is 4. So, 18 hours divided by 4 turtles equals 4.5 hours.\n\nThe answer is 4.5 hours.",
+        "finish_reason": "eos",
+        "tokens": 173,
+        "metrics": {
+          "parsed_prediction": "4.5",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "To solve the problem, we need to determine how long it will take for four turtles, each traveling at half the speed of a kangaroo, to travel across a highway, given that it takes 18 hours for a kangaroo to do so.\n\n1. **Speed of a kangaroo**: Let's assume the speed of a kangaroo is $ v $.\n2. **Speed of a turtle**: Since each turtle travels at half the speed of a kangaroo, the speed of a turtle is $ \\frac{v}{2} $.\n3. **Time for one kangaroo**: The time taken by a kangaroo to travel 18 hours is given as 18 hours.\n4. **Time for one turtle**: The time taken by a turtle to travel the same distance is $ \\frac{18}{2} = 9 $ hours.\n5. **Time for four turtles**: Since there are four turtles, the total time is $ 4 \\times 9 = 36 $ hours.\n\nThus, the answer is 36 hours.",
+        "finish_reason": "eos",
+        "tokens": 218,
+        "metrics": {
+          "parsed_prediction": "36",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

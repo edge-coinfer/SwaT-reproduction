@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 48,
+  "record_id": "gsm8k:test:00048",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Tracy used a piece of wire 4 feet long to support tomato plants in the garden. The wire was cut into pieces 6 inches long. To find how many pieces she obtained, we first convert the length of the wire from feet to inches. Since 1 foot is 12 inches, 4 feet is 48 inches. Then, we divide the total length of the wire by the length of each piece: 48 inches / 6 inches per piece = 8 pieces. \n\nAnswer: 8",
+        "finish_reason": "eos",
+        "tokens": 107,
+        "metrics": {
+          "parsed_prediction": "8",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Tracy used a piece of wire 4 feet long to support tomato plants. The wire was cut into pieces 6 inches long. To find the number of pieces, we convert 4 feet to inches: 4 feet = 48 inches. Then, divide the total length by the length of each piece: 48 inches / 6 inches = 8. Therefore, Tracy obtained 8 pieces. \n\nAnswer: 8",
+        "finish_reason": "eos",
+        "tokens": 89,
+        "metrics": {
+          "parsed_prediction": "8",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

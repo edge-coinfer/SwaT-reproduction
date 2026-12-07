@@ -1,0 +1,16 @@
+{
+  "tasks": 22,
+  "sites": 160,
+  "passed": 86,
+  "exactly_one_failure": 6,
+  "none_passed": 4,
+  "some_passed": 18,
+  "majority_passed": 11,
+  "full_exceptions": {
+    "AssertionError": 21,
+    "IndexError": 1
+  },
+  "finish_reasons": {
+    "eos": 22
+  }
+}

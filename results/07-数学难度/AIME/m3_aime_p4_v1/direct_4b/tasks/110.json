@@ -1,0 +1,16 @@
+{
+  "id": "2025-dataset-20",
+  "index": 110,
+  "year": 2025,
+  "gold": 293,
+  "signature": "3fb232d76af2d499162e361ab8f14750e6ba11f246189d5a0b2e8cb08fdd1eb7",
+  "prompt_tokens": 654,
+  "prediction": "We are given a geometric configuration involving two circles and a rectangle inscribed in one of them. The goal is to find the area of the rectangle $EFGH$, which is inscribed in circle $\\omega_1$ with radius 6, and then compute $m + n$ where the area is $\\frac{m}{n}$ in lowest terms.\n\n---\n\n### Step 1: Understand the Geometry\n\n- Circle $\\omega_2$ has radius 15 and is centered at point $A$, which is at $(9, 0)$.\n- Circle $\\omega_1$ has radius 6 and is centered at point $A$ as well.\n- The two circles are **internally tangent** at point $B$, which is at $(15, 0)$.\n- The distance between the centers of the two circles is $15 - 6 = 9$, which matches the coordinates of $A = (9, 0)$ and $B = (15, 0)$.\n- Point $C$ is on $\\omega_2$ such that $\\overline{BC}$ is a diameter of $\\omega_2$. Since $B = (15, 0)$ and the radius of $\\omega_2$ is 15, the center of $\\omega_2$ is at $(0, 0)$, so $C = (-15, 0)$.\n- Point $D$ is on $\\omega_2$ such that $\\overline{BC} \\perp \\overline{AD}$. Since $\\overline{BC}$ is horizontal (from $(-15, 0)$ to $(15, 0)$), $\\overline{AD}$ must be vertical. Since $A = (9, 0)$, and $\\overline{AD}$ is vertical, point $D$ must be directly above or below $A$ on the vertical line through $A$. The coordinates of $D$ are given as $(9, 12)$, which is 12 units above $A$.\n\n---\n\n### Step 2: Coordinates of Rectangle $EFGH$\n\nFrom the Asymptote code, the coordinates of the rectangle are:\n\n- $E = \\left(9 + \\frac{12}{\\sqrt{5}}, -\\frac{6}{\\sqrt{5}}\\right)$\n- $F = \\left(9 + \\frac{12}{\\sqrt{5}}, \\frac{6}{\\sqrt{5}}\\right)$\n- $G = \\left(9 - \\frac{12}{\\sqrt{5}}, \\frac{6}{\\sqrt{5}}\\right)$\n- $H = \\left(9 - \\frac{12}{\\sqrt{5}}, -\\frac{6}{\\sqrt{5}}\\right)$\n\nThis rectangle is centered at $A = (9, 0)$, and its sides are aligned with the coordinate axes.\n\n---\n\n### Step 3: Compute the Area of Rectangle $EFGH$\n\nThe length of the horizontal side is the difference in the x-coordinates of $E$ and $G$:\n\n$$\n\\text{Length} = \\left(9 + \\frac{12}{\\sqrt{5}}\\right) - \\left(9 - \\frac{12}{\\sqrt{5}}\\right) = \\frac{24}{\\sqrt{5}}\n$$\n\nThe length of the vertical side is the difference in the y-coordinates of $E$ and $H$:\n\n$$\n\\text{Width} = \\left(\\frac{6}{\\sqrt{5}}\\right) - \\left(-\\frac{6}{\\sqrt{5}}\\right) = \\frac{12}{\\sqrt{5}}\n$$\n\nSo the area of the rectangle is:\n\n$$\n\\text{Area} = \\text{Length} \\times \\text{Width} = \\frac{24}{\\sqrt{5}} \\times \\frac{12}{\\sqrt{5}} = \\frac{288}{5}\n$$\n\nThus, the area is $\\frac{288}{5}$, and since 288 and 5 are relatively prime, we have $m = 288$, $n = 5$, and:\n\n$$\nm + n = 288 + 5 = \\boxed{293}\n$$\n\n---\n\n### Final Answer:\n\n#### 293",
+  "tokens": 942,
+  "finish_reason": "eos",
+  "score": {
+    "extracted": 293,
+    "correct": true,
+    "strict_format": true
+  }
+}

@@ -1,0 +1,256 @@
+{
+  "dataset": "humaneval",
+  "index": 62,
+  "record_id": "humaneval:test:HumanEval/62",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "empty": {
+      "empty": {
+        "prediction": "    return [xs[i] for i in range(1, len(xs)) if xs[i] != xs[i - 1]]\n",
+        "answer_ids": [
+          262,
+          470,
+          508,
+          18561,
+          989,
+          60,
+          369,
+          600,
+          304,
+          2088,
+          7,
+          16,
+          11,
+          2422,
+          53322,
+          593,
+          421,
+          11943,
+          989,
+          60,
+          961,
+          11943,
+          989,
+          481,
+          220,
+          16,
+          14288
+        ],
+        "tokens": 27,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "plan": {
+        "prediction": "    derivative = [0] * len(xs)\n    for i in range(len(xs)):\n        derivative[i] = xs[i + 1] * xs[i] - xs[i - 1] * xs[i + 1]\n    return derivative\n",
+        "answer_ids": [
+          262,
+          31805,
+          284,
+          508,
+          15,
+          60,
+          353,
+          2422,
+          53322,
+          340,
+          262,
+          369,
+          600,
+          304,
+          2088,
+          6901,
+          53322,
+          9957,
+          286,
+          31805,
+          989,
+          60,
+          284,
+          11943,
+          989,
+          488,
+          220,
+          16,
+          60,
+          353,
+          11943,
+          989,
+          60,
+          481,
+          11943,
+          989,
+          481,
+          220,
+          16,
+          60,
+          353,
+          11943,
+          989,
+          488,
+          220,
+          16,
+          921,
+          262,
+          470,
+          31805,
+          198
+        ],
+        "tokens": 51,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "IndexError"
+        }
+      }
+    },
+    "plan": {
+      "empty": {
+        "prediction": "    return [x[0] * x[1] * x[2] * x[3] * x[4] * x[5] for x in xs]\n",
+        "answer_ids": [
+          262,
+          470,
+          508,
+          87,
+          58,
+          15,
+          60,
+          353,
+          856,
+          58,
+          16,
+          60,
+          353,
+          856,
+          58,
+          17,
+          60,
+          353,
+          856,
+          58,
+          18,
+          60,
+          353,
+          856,
+          58,
+          19,
+          60,
+          353,
+          856,
+          58,
+          20,
+          60,
+          369,
+          856,
+          304,
+          11943,
+          921
+        ],
+        "tokens": 37,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "TypeError"
+        }
+      },
+      "plan": {
+        "prediction": "    derivative = [0] * len(xs)\n    for i in range(len(xs)):\n        derivative[i] = xs[i] * (len(xs) - i - 1)\n    return derivative\n",
+        "answer_ids": [
+          262,
+          31805,
+          284,
+          508,
+          15,
+          60,
+          353,
+          2422,
+          53322,
+          340,
+          262,
+          369,
+          600,
+          304,
+          2088,
+          6901,
+          53322,
+          9957,
+          286,
+          31805,
+          989,
+          60,
+          284,
+          11943,
+          989,
+          60,
+          353,
+          320,
+          2892,
+          53322,
+          8,
+          481,
+          600,
+          481,
+          220,
+          16,
+          340,
+          262,
+          470,
+          31805,
+          198
+        ],
+        "tokens": 41,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    "original": {
+      "empty": {
+        "prediction": "return [xs[0] - xs[1] * xs[2] - xs[3] * xs[4] - xs[5] * xs[6]]",
+        "finish_reason": "eos",
+        "tokens": 37,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "SyntaxError"
+        }
+      },
+      "plan": {
+        "prediction": "return [xs[i] for i in range(len(xs)) if i != 0 and i != len(xs) - 1]",
+        "finish_reason": "eos",
+        "tokens": 28,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "SyntaxError"
+        }
+      }
+    }
+  }
+}

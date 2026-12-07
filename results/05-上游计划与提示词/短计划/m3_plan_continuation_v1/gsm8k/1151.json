@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1151,
+  "record_id": "gsm8k:test:01151",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Sid traveled at an average speed of 120 miles per 3 hours, which is 40 miles per hour.",
+        "finish_reason": "eos",
+        "tokens": 26,
+        "metrics": {
+          "parsed_prediction": "40",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Sid traveled 110 miles in 2 hours, then an additional 140 miles in 3 hours. The total distance is 110 + 140 = 250 miles, and the total time is 2 + 3 = 5 hours. The average speed is 250 miles divided by 5 hours, which equals 50 miles per hour.",
+        "finish_reason": "eos",
+        "tokens": 84,
+        "metrics": {
+          "parsed_prediction": "50",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

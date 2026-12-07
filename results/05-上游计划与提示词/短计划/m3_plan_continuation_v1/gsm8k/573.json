@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 573,
+  "record_id": "gsm8k:test:00573",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Katina removes $100 from her savings account every month for 2 years. \n\n1. Calculate the number of months in 2 years: $2 \\times 12 = 24$ months.\n2. Subtract $100 from the initial amount every month: $3000 - 100 = 2900$ after the first month, $2900 - 100 = 2800$ after the second month, and so on until the 24th month.\n3. After 24 months, the remaining amount will be $3000 - 24 \\times 100 = 3000 - 2400 = 600$.\n\nFinal answer: 600",
+        "finish_reason": "eos",
+        "tokens": 168,
+        "metrics": {
+          "parsed_prediction": "600",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Katina starts with $3000 in her savings account. She removes $100 every month for 2 years. \n\nFirst, convert 2 years to months: 2 years × 12 months/year = 24 months.\n\nKatina removes $100 every month for 24 months. \n\nTotal amount removed: 24 × $100 = $2400.\n\nRemaining amount in the account: $3000 - $2400 = $600.\n\nAnswer: 600",
+        "finish_reason": "eos",
+        "tokens": 116,
+        "metrics": {
+          "parsed_prediction": "600",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

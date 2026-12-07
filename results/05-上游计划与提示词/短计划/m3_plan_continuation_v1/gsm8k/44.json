@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 44,
+  "record_id": "gsm8k:test:00044",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Calculate the cost of beeswax and wicks:  \n   $10.00 (beeswax) + $10.00 (wicks) = $20.00.\n\n2. Calculate the total revenue from selling 20 candles:  \n   $2.00 × 20 = $40.00.\n\n3. Calculate the profit:  \n   $40.00 - $20.00 = $20.00.\n\nAnswer: 20",
+        "finish_reason": "eos",
+        "tokens": 112,
+        "metrics": {
+          "parsed_prediction": "20",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "1. **Calculate the cost of beeswax and wicks**:  \n   - For every pound of beeswax, he can make 10 tapered candles.  \n   - He sells each candle for $2.00.  \n   - The cost of beeswax and wicks is $10.00.  \n\n2. **Calculate the total revenue**:  \n   - He sells 20 candles, each for $2.00.  \n   - Total revenue = 20 × $2.00 = $40.00.  \n\n3. **Calculate the total cost**:  \n   - Cost of beeswax and wicks = $10.00.  \n   - Total cost = $10.00.  \n\n4. **Calculate the profit**:  \n   - Profit = Total revenue - Total cost = $40.00 - $10.00 = $30.00.  \n\nAnswer: 30",
+        "finish_reason": "eos",
+        "tokens": 205,
+        "metrics": {
+          "parsed_prediction": "30",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

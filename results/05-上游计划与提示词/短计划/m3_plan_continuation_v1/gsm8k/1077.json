@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1077,
+  "record_id": "gsm8k:test:01077",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The fourth train arrives 20 minutes after the third train leaves. The third train arrives 1 hour after the second train leaves, and the second train arrives half an hour after the first train leaves. The first train arrives in 10 minutes. \n\nCalculating the total time:\n\n- First train: 10 minutes\n- Second train: 1 hour (60 minutes) + 0.5 hour (30 minutes) = 90 minutes\n- Third train: 1 hour (60 minutes) = 60 minutes\n- Fourth train: 20 minutes\n\nTotal time: 10 + 90 + 60 + 20 = 180 minutes\n\nAnswer: 180",
+        "finish_reason": "eos",
+        "tokens": 154,
+        "metrics": {
+          "parsed_prediction": "180",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The fourth train arrives 20 minutes after the third train leaves. The third train arrives 1 hour after the second train leaves, and the second train arrives half an hour after the first train leaves. The first train arrives in 10 minutes. \n\nCalculating the total time:\n\n- First train: 10 minutes\n- Second train: 1 hour (60 minutes) + 0.5 hour (30 minutes) = 90 minutes\n- Third train: 1 hour (60 minutes) = 60 minutes\n- Fourth train: 20 minutes\n\nTotal time: 10 + 90 + 60 + 20 = 180 minutes\n\nAnswer: 180",
+        "finish_reason": "eos",
+        "tokens": 154,
+        "metrics": {
+          "parsed_prediction": "180",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

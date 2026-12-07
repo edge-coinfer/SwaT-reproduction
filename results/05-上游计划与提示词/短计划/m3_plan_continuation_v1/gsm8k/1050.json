@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1050,
+  "record_id": "gsm8k:test:01050",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "325 * 4 = 1300\n1955 - 1300 = 655\n655",
+        "finish_reason": "eos",
+        "tokens": 32,
+        "metrics": {
+          "parsed_prediction": "655",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The distance between San Diego, California, and New York City, New York, is approximately 1955 kilometers. If Bernice drove 325 kilometers for 4 days, then the remaining distance she will still need to drive is 1955 - 325 = 1630 kilometers.",
+        "finish_reason": "eos",
+        "tokens": 68,
+        "metrics": {
+          "parsed_prediction": "1630",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,223 @@
+{
+  "dataset": "humaneval",
+  "index": 145,
+  "record_id": "humaneval:test:HumanEval/145",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "empty": {
+      "empty": {
+        "prediction": "    order = sorted(nums, key=lambda x: x)\n    return order\n",
+        "answer_ids": [
+          262,
+          1973,
+          284,
+          10615,
+          21096,
+          11,
+          1376,
+          27504,
+          856,
+          25,
+          856,
+          340,
+          262,
+          470,
+          1973,
+          198
+        ],
+        "tokens": 16,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "plan": {
+        "prediction": "    order = sorted(nums, key=lambda x: x)\n    return order\n",
+        "answer_ids": [
+          262,
+          1973,
+          284,
+          10615,
+          21096,
+          11,
+          1376,
+          27504,
+          856,
+          25,
+          856,
+          340,
+          262,
+          470,
+          1973,
+          198
+        ],
+        "tokens": 16,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    "plan": {
+      "empty": {
+        "prediction": "    sum = 0\n    for num in nums:\n        sum += abs(num)\n    nums.sort(key=lambda x: sum(x))\n    return nums\n",
+        "answer_ids": [
+          262,
+          2629,
+          284,
+          220,
+          15,
+          198,
+          262,
+          369,
+          1629,
+          304,
+          10307,
+          510,
+          286,
+          2629,
+          1421,
+          3647,
+          8068,
+          340,
+          262,
+          10307,
+          10614,
+          4857,
+          27504,
+          856,
+          25,
+          2629,
+          2075,
+          1171,
+          262,
+          470,
+          10307,
+          198
+        ],
+        "tokens": 32,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "TypeError"
+        }
+      },
+      "plan": {
+        "prediction": "    order = []\n    for num in nums:\n        sum = 0\n        for i in range(len(str(num))):\n            sum += int(str(num)[i])\n        order.append((sum, num))\n    order.sort()\n    return [num for (sum, num) in order]\n",
+        "answer_ids": [
+          262,
+          1973,
+          284,
+          4167,
+          262,
+          369,
+          1629,
+          304,
+          10307,
+          510,
+          286,
+          2629,
+          284,
+          220,
+          15,
+          198,
+          286,
+          369,
+          600,
+          304,
+          2088,
+          6901,
+          4199,
+          8068,
+          96200,
+          310,
+          2629,
+          1421,
+          526,
+          4199,
+          8068,
+          6620,
+          72,
+          2546,
+          286,
+          1973,
+          2057,
+          1188,
+          1242,
+          11,
+          1629,
+          1171,
+          262,
+          1973,
+          10614,
+          741,
+          262,
+          470,
+          508,
+          2413,
+          369,
+          320,
+          1242,
+          11,
+          1629,
+          8,
+          304,
+          1973,
+          921
+        ],
+        "tokens": 59,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "ValueError"
+        }
+      }
+    },
+    "original": {
+      "empty": {
+        "prediction": "order = sorted(nums, key=lambda x: sum(int(digit) for digit in str(x)))\n    return order",
+        "finish_reason": "eos",
+        "tokens": 25,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "IndentationError"
+        }
+      },
+      "plan": {
+        "prediction": "def order_by_points(nums):\n    nums.sort(key=lambda x: sum(int(digit) for digit in str(x)))\n    return nums\n    # if there are several items with similar sum of their digits, order them based on their index in original list\n    # for example: [1, 11, -1, -11, -12] == [-1, -11, 1, -12, 11]",
+        "finish_reason": "eos",
+        "tokens": 94,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "ValueError"
+        }
+      }
+    }
+  }
+}

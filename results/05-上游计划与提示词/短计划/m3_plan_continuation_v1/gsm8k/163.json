@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 163,
+  "record_id": "gsm8k:test:00163",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The doll cost as much as 3 action figures and one red car cost $4. The doll cost $5. The total cost of the toys is 5 red cars + 3 action figures + 1 doll = 5*4 + 3*5 + 1*5 = 20 + 15 + 5 = 40.",
+        "finish_reason": "eos",
+        "tokens": 75,
+        "metrics": {
+          "parsed_prediction": "40",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The doll cost as much as 3 action figures and one red car cost $4. The doll cost $5. The total cost of all toys is calculated as follows:\n\n- The doll costs $5.\n- The action figures cost $5 each.\n- The red cars cost $4 each.\n\nThe total cost is:\n- 5 action figures × $5 = $25\n- 3 action figures × $5 = $15\n- 1 red car × $4 = $4\n\nTotal cost = $25 + $15 + $4 = $44\n\nAnswer: 44",
+        "finish_reason": "eos",
+        "tokens": 126,
+        "metrics": {
+          "parsed_prediction": "44",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

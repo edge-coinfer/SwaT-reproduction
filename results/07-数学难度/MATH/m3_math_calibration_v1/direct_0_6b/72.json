@@ -1,0 +1,11 @@
+{
+  "prediction": "Let $ x $ be the number.  \nTwenty-seven increased by twice $ x $ is 39.  \nSo, $ 2x + 27 = 39 $.  \n\nSubtract 27 from both sides:  \n$ 2x = 12 $.  \n\nDivide both sides by 2:  \n$ x = 6 $.  \n\n#### 6",
+  "finish_reason": "eos",
+  "tokens": 78,
+  "extracted": 6,
+  "correct": true,
+  "gold": 6,
+  "index": 72,
+  "id": "MATH/train/prealgebra/442",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

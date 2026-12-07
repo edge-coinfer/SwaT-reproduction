@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 242,
+  "record_id": "gsm8k:test:00242",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Calculate the total number of letters Mike receives: 5 people * 2 letters per week * 5 pages per letter = 50 letters per week.\n2. Calculate the total number of pages he writes: 50 letters * 2 pages per letter = 100 pages per week.\n3. Calculate the total time he spends writing: 100 pages * 6 minutes per page = 600 minutes per week.\n4. Convert minutes to hours: 600 minutes / 60 minutes per hour = 10 hours.\n\nAnswer: 10",
+        "finish_reason": "eos",
+        "tokens": 124,
+        "metrics": {
+          "parsed_prediction": "10",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Mike has 5 people, and he stops being penpals with 2 of them. So, he has 3 remaining penpals.\n2. Each of these 3 penpals sends 2 letters a week that are 5 pages long.\n3. He can write a page every 6 minutes.\n4. To find the total time spent writing, calculate the total number of pages and multiply by the time per page.\n5. Total pages = 3 * 2 = 6 pages per week.\n6. Total time = 6 pages * 6 minutes = 36 minutes.\n7. Convert 36 minutes to hours: 36 / 60 = 0.6 hours.\n8. The answer is 0.6 hours.",
+        "finish_reason": "eos",
+        "tokens": 161,
+        "metrics": {
+          "parsed_prediction": "0.6",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

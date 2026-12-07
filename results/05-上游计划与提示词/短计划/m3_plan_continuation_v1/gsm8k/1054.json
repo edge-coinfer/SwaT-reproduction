@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1054,
+  "record_id": "gsm8k:test:01054",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The kitchen floor has a total area of 200 SqFt. Each tile is 1ft in length and 1ft in width. The cost of each tile is $12. To find the total cost, we first calculate the number of tiles needed. The area of the kitchen floor is 200 SqFt, and each tile covers 1ft². Therefore, the number of tiles is 200. The total cost is 200 tiles × $12 per tile = $2400. \n\nThe final answer is 2400.",
+        "finish_reason": "eos",
+        "tokens": 125,
+        "metrics": {
+          "parsed_prediction": "2400",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The kitchen floor has a total area of 200 sqFt. Each tile is 1ft in length and 1ft in width, so each tile covers 1 sqFt. To find the total number of tiles needed, divide the total area by the area of one tile: 200 sqFt / 1 sqFt = 200 tiles. The cost of each tile is $12, so the total cost is 200 tiles * $12 = $2400. \n\nAnswer: 2400",
+        "finish_reason": "eos",
+        "tokens": 120,
+        "metrics": {
+          "parsed_prediction": "2400",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

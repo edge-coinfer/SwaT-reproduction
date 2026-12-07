@@ -1,0 +1,198 @@
+{
+  "dataset": "humaneval",
+  "index": 152,
+  "record_id": "humaneval:test:HumanEval/152",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "empty": {
+      "empty": {
+        "prediction": "    res = [int(game[i] - guess[i]) for i in range(len(guess))]\n    return res\n",
+        "answer_ids": [
+          262,
+          592,
+          284,
+          508,
+          396,
+          15096,
+          989,
+          60,
+          481,
+          7942,
+          989,
+          2467,
+          369,
+          600,
+          304,
+          2088,
+          6901,
+          98302,
+          22297,
+          262,
+          470,
+          592,
+          198
+        ],
+        "tokens": 23,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 1.0
+        },
+        "execution": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      },
+      "plan": {
+        "prediction": "    res = [abs(int(game[i]) - int(guess[i])) for i in range(len(game))]\n    return res\n",
+        "answer_ids": [
+          262,
+          592,
+          284,
+          508,
+          3435,
+          1548,
+          15096,
+          989,
+          2467,
+          481,
+          526,
+          98302,
+          989,
+          9365,
+          369,
+          600,
+          304,
+          2088,
+          6901,
+          15096,
+          22297,
+          262,
+          470,
+          592,
+          198
+        ],
+        "tokens": 25,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 1.0
+        },
+        "execution": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    "plan": {
+      "empty": {
+        "prediction": "    res = []\n    for i in range(len(game)):\n        res.append(abs(game[i] - guess[i]))\n    return res\n",
+        "answer_ids": [
+          262,
+          592,
+          284,
+          4167,
+          262,
+          369,
+          600,
+          304,
+          2088,
+          6901,
+          15096,
+          9957,
+          286,
+          592,
+          2057,
+          30523,
+          15096,
+          989,
+          60,
+          481,
+          7942,
+          989,
+          10907,
+          262,
+          470,
+          592,
+          198
+        ],
+        "tokens": 27,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 1.0
+        },
+        "execution": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      },
+      "plan": {
+        "prediction": "    res = []\n    for i in range(len(game)):\n        res.append(abs(game[i] - guess[i]))\n    return res\n",
+        "answer_ids": [
+          262,
+          592,
+          284,
+          4167,
+          262,
+          369,
+          600,
+          304,
+          2088,
+          6901,
+          15096,
+          9957,
+          286,
+          592,
+          2057,
+          30523,
+          15096,
+          989,
+          60,
+          481,
+          7942,
+          989,
+          10907,
+          262,
+          470,
+          592,
+          198
+        ],
+        "tokens": 27,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 1.0
+        },
+        "execution": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    "original": {
+      "empty": {
+        "prediction": "res = [abs(i - j) for i, j in zip(*zip(*[game, guess]))]\n    return res",
+        "finish_reason": "eos",
+        "tokens": 27,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "IndentationError"
+        }
+      },
+      "plan": {
+        "prediction": "res = [abs(i - j) for i, j in zip(*zip(*compare))]\n    return res",
+        "finish_reason": "eos",
+        "tokens": 23,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "IndentationError"
+        }
+      }
+    }
+  }
+}

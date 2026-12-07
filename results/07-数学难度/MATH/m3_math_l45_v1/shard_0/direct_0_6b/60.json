@@ -1,0 +1,11 @@
+{
+  "prediction": "We are given a triangle $ABC$ with sides of 6, 8, and 10 units. This is a right triangle because $6^2 + 8^2 = 10^2$. The area of the triangle is:\n\n$$\n\\text{Area} = \\frac{1}{2} \\times 6 \\times 8 = 24 \\text{ square units}\n$$\n\nThe rectangle has an area equal to the area of the triangle, so its area is also 24 square units. Let the width of the rectangle be $w$ and the length be $l$. Then:\n\n$$\nw \\times l = 24\n$$\n\nWe are also told that the width of the rectangle is 4 units. Substituting $w = 4$ into the area equation:\n\n$$\n4 \\times l = 24 \\Rightarrow l = 6\n$$\n\nThe perimeter of the rectangle is:\n\n$$\n2 \\times (4 + 6) = 20 \\text{ units}\n$$\n\nThus, the perimeter of the rectangle is:\n\n$$\n\\boxed{20}\n$$",
+  "finish_reason": "eos",
+  "tokens": 238,
+  "extracted": 20,
+  "correct": true,
+  "gold": 20,
+  "index": 60,
+  "id": "MATH/train/prealgebra/784",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

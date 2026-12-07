@@ -1,0 +1,12 @@
+{
+  "prediction": "1. Start with $r = 11$ and $s = 5$.\n2. Apply the operation $r \\# 0 = r$, so $11 \\# 0 = 11$.\n3. Apply the operation $r \\# s = (r \\# s) + s + 1$, so $11 \\# 5 = 11 + 5 + 1 = 17$.\n4. Apply the operation $r \\# s = (r \\# s) + s + 1$, so $17 \\# 5 = 17 + 5 + 1 = 23$.\n\nThe value of $11 \\# 5$ is 23.",
+  "tokens": 157,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 71,
+  "index": 51,
+  "id": "MATH/train/algebra/28",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

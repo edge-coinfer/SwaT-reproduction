@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1017,
+  "record_id": "gsm8k:test:01017",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Olivia uploaded 72 pictures to Facebook.\n2. She put the same number of pictures into 8 albums.\n3. 3 of the albums were selfies only.\n4. 2 of the albums were portraits.\n5. The number of portraits is 2, and the number of selfies is 3.\n6. The total number of portraits and selfies is 2 + 3 = 5.\n\nAnswer: 5",
+        "finish_reason": "eos",
+        "tokens": 88,
+        "metrics": {
+          "parsed_prediction": "5",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Olivia uploaded 72 pictures to Facebook.\n2. She put the same number of pictures into 8 albums.\n3. 3 of the albums were selfies only.\n4. 2 of the albums were portraits.\n5. The number of portraits and selfies is 2 + 3 = 5.\n\nAnswer: 5",
+        "finish_reason": "eos",
+        "tokens": 68,
+        "metrics": {
+          "parsed_prediction": "5",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "prediction": "Let's solve the problem step by step.\n\nWe are given:\n- $ C $ is the midpoint of $ \\overline{AB} $,\n- $ D $ is the midpoint of $ \\overline{AC} $,\n- $ E $ is the midpoint of $ \\overline{AD} $,\n- $ F $ is the midpoint of $ \\overline{AE} $,\n- $ AF = 3 $.\n\nWe are to find the length of $ \\overline{AB} $.\n\n---\n\n### Step 1: Express the positions of the points in terms of $ AF $\n\nSince $ F $ is the midpoint of $ \\overline{AE} $, we know:\n$$\nAF = \\frac{1}{2} AE\n$$\n\nWe are given $ AF = 3 $, so:\n$$\nAE = 6\n$$\n\nNow, $ E $ is the midpoint of $ \\overline{AD} $, so:\n$$\nAE = \\frac{1}{2} AD\n$$\n\nSubstitute $ AE = 6 $:\n$$\n6 = \\frac{1}{2} AD \\Rightarrow AD = 12\n$$\n\nNow, $ D $ is the midpoint of $ \\overline{AC} $, so:\n$$\nAD = \\frac{1}{2} AC\n$$\n\nSubstitute $ AD = 12 $:\n$$\n12 = \\frac{1}{2} AC \\Rightarrow AC = 24\n$$\n\nNow, $ C $ is the midpoint of $ \\overline{AB} $, so:\n$$\nAC = \\frac{1}{2} AB \\Rightarrow AB = 48\n$$\n\n---\n\n### Final Answer:\n\n$$\n\\boxed{48}\n$$",
+  "finish_reason": "eos",
+  "tokens": 369,
+  "extracted": 48,
+  "correct": true,
+  "gold": 48,
+  "index": 144,
+  "id": "MATH/train/prealgebra/386",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 213,
+  "record_id": "gsm8k:test:00213",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Start with 100 customers on the first day.\n2. Add 50 more customers to get 150 customers on the second day.\n3. Add 500 customers to reach 650 customers.\n4. Subtract 150 customers to find the number of customers on the third day: 650 - 150 = 500.\n\nAnswer: 500",
+        "finish_reason": "eos",
+        "tokens": 90,
+        "metrics": {
+          "parsed_prediction": "500",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The total number of customers by the third day was 500. The next day, she counted 50 more than the first day, so the first day had 500 - 50 = 450 customers. The third day had 500 customers, so the number of customers on the third day is 500.",
+        "finish_reason": "eos",
+        "tokens": 75,
+        "metrics": {
+          "parsed_prediction": "500",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

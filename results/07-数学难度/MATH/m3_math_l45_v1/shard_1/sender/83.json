@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nThe circle centered at $(2,-1)$ and with radius $4$ intersects the circle centered at $(2,5)$ and with radius $\\sqrt{10}$ at two points $A$ and $B$. Find $(AB)^2$.\n</TASK>\n\n<ANALYSIS>\nTo find $(AB)^2$, we can use the fact that $A$ and $B$ lie on both circles. The line segment $AB$ is the chord of intersection of the two circles. The length of this chord can be found using the distance between the centers of the circles and their radii.\n\nFirst, calculate the distance between the centers of the two circles. The centers are at $(2, -1)$ and $(2, 5)$. The distance between them is:\n\n$$\nd = \\sqrt{(2 - 2)^2 + (5 - (-1))^2} = \\sqrt{0 + 6^2} = 6\n$$\n\nNext, use the formula for the length of the chord of intersection of two circles. If two circles with radii $r_1$ and $r_2$ are separated by a distance $d$ between their centers, the length of the chord of intersection is given by:\n\n$$\nAB = 2 \\sqrt{\\frac{r_1^2 + r_2^2 - d^2}{2}}\n$$\n\nSubstitute $r_1 = 4$, $r_2 = \\sqrt{10}$, and $d = 6$ into the formula. This will give the length of the chord $AB$, and squaring it will give $(AB)^2$.\n\nA useful consistency check is to ensure that the distance between the centers is less than the sum of the radii and greater than the absolute difference of the radii, which is true in this case: $4 + \\sqrt{10} \\approx 4 + 3.16 = 7.16 > 6$ and $4 - \\sqrt{10} \\approx 4 - 3.16 = 0.84 < 6$. This confirms that the circles intersect at two points.",
+  "finish_reason": "eos",
+  "tokens": 454,
+  "index": 83,
+  "id": "MATH/train/algebra/444",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

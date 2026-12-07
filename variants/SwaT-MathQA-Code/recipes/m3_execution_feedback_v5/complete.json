@@ -1,0 +1,28 @@
+{
+  "protocol": "4ba857b911eb71611880f32b48c29fae73decfc3636ee35a11d44eeb9b1c845c",
+  "selection": {
+    "protocol": "4ba857b911eb71611880f32b48c29fae73decfc3636ee35a11d44eeb9b1c845c",
+    "step": 460,
+    "rank": [
+      25,
+      -0.0571941251153166,
+      -460
+    ]
+  },
+  "selected_sha": "1e96e35cb1650d4ba405fc63a95a6ae6ce9f2fd16807b0dca3ec1ba2682c22f0",
+  "controls": 48,
+  "unchanged_parameter_tensors": 709,
+  "steps": 1300,
+  "feedback": {
+    "protocol": "1e4a8a92e88017d94c864e20f46e96d4b95c005e88039061aa6c48f0ab356a25",
+    "cases": {
+      "both": 142,
+      "neither": 141,
+      "student_only": 38,
+      "native_only": 23
+    },
+    "sampled_repairs": 22,
+    "total": 344,
+    "held_out": 47
+  }
+}

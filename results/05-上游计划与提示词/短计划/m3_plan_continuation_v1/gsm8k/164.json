@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 164,
+  "record_id": "gsm8k:test:00164",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The accountant charges $90. If she hires the accountant, she'll have $90 in total. If she does the taxes herself, she'll have $35/hour in lost income, which is $35 * 3 = $105. So, the difference is $90 - $105 = $15. Therefore, the answer is 15.",
+        "finish_reason": "eos",
+        "tokens": 82,
+        "metrics": {
+          "parsed_prediction": "15",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Calculate the total hours Jack would lose if she does the taxes herself:  \n   $3 \\text{ fewer hours} = 3 \\text{ hours}$.  \n\n2. Calculate the total income lost:  \n   $3 \\text{ hours} \\times \\$35/\\text{hour} = \\$105$.  \n\n3. Calculate the total income from the accountant:  \n   $90 \\text{ dollars}$.  \n\n4. Calculate the difference in income:  \n   $90 - 105 = -15$.  \n\n5. The answer is $15.",
+        "finish_reason": "eos",
+        "tokens": 125,
+        "metrics": {
+          "parsed_prediction": "15",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

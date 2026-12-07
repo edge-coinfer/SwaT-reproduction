@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nThe average age of the 40 members of a computer science camp is 17 years. There are 20 girls, 15 boys, and 5 adults. If the average age of the girls is 15 and the average age of the boys is 16, what is the average age of the adults?\n</TASK>\n\n<ANALYSIS>\nTo find the average age of the adults, we can use the concept of weighted averages. The total age of all 40 members can be calculated by multiplying the average age by the total number of members. Then, we can subtract the total ages of the girls and boys from this total to find the total age of the adults. Finally, we can divide this total age by the number of adults to find the average age of the adults.\n\nA useful consistency check is to ensure that the total age calculated from the average age of all members matches the sum of the total ages of the girls, boys, and adults. This helps verify that the calculations are correct and that there are no errors in the arithmetic.",
+  "finish_reason": "eos",
+  "tokens": 222,
+  "index": 20,
+  "id": "MATH/train/prealgebra/285",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

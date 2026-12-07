@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nFour positive integers $A$, $B$, $C$ and $D$ have a sum of 36. If $A+2 = B-2 = C \\times 2 = D \\div 2$, what is the value of the product $A \\times B \\times C \\times D$?\n</TASK>\n\n<ANALYSIS>\nWe are given that four integers $A$, $B$, $C$, and $D$ sum to 36, and that they are related by the equation $A+2 = B-2 = C \\times 2 = D \\div 2$. Let's denote this common value as $k$. Therefore, we can express each variable in terms of $k$:\n\n- $A + 2 = k \\Rightarrow A = k - 2$\n- $B - 2 = k \\Rightarrow B = k + 2$\n- $C \\times 2 = k \\Rightarrow C = \\frac{k}{2}$\n- $D \\div 2 = k \\Rightarrow D = 2k$\n\nNow, we substitute these expressions into the sum equation:\n\n$$\nA + B + C + D = 36\n$$\n\n$$\n(k - 2) + (k + 2) + \\frac{k}{2} + 2k = 36\n$$\n\nSimplify the left-hand side:\n\n$$\nk - 2 + k + 2 + \\frac{k}{2} + 2k = 36\n$$\n\n$$\n( k + k + 2k ) + ( -2 + 2 ) + \\frac{k}{2} = 36\n$$\n\n$$\n4k + 0 + \\frac{k}{2} = 36\n$$\n\n$$\n\\frac{8k}{2} + \\frac{k}{2} = 36\n$$\n\n$$\n\\frac{9k}{2} = 36\n$$\n\n$$\n9k = 72\n$$\n\n$$\nk = 8\n$$\n\nNow, we can find the values of $A$, $B$, $C$, and $D$:\n\n- $A = k - 2 = 8 - 2 = 6$\n- $B = k + 2 = 8 + 2 = 10$\n- $C = \\frac{k}{2} = \\frac{8}{2} = 4$\n- $D = 2k = 2 \\times 8 = 16$\n\nA useful consistency check is to verify that the sum of these values is indeed 36:\n\n$$\nA + B + C + D = 6 + 10 + 4 + 16 = 36\n$$\n\nThis confirms that the values are consistent with the given conditions.",
+  "finish_reason": "eos",
+  "tokens": 597,
+  "index": 57,
+  "id": "MATH/train/algebra/1259",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

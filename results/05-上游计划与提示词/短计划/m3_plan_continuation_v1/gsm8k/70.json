@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 70,
+  "record_id": "gsm8k:test:00070",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Judy teaches 5 dance classes, every day, on the weekdays and 8 classes on Saturday. Each class has 15 students and she charges $15.00 per student. \n\nTotal number of classes per week: \n- Weekdays: 5 classes/day * 5 days = 25 classes\n- Saturday: 8 classes\n\nTotal number of classes: 25 + 8 = 33 classes\n\nTotal number of students: 33 classes * 15 students/class = 495 students\n\nTotal money made: 495 students * $15.00 = $7,425\n\nAnswer: 7425",
+        "finish_reason": "eos",
+        "tokens": 144,
+        "metrics": {
+          "parsed_prediction": "7425",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Judy teaches 5 dance classes, every day, on the weekdays and 8 classes on Saturday. Each class has 15 students, and she charges $15.00 per student. \n\n1. Calculate the number of classes per day:\n   - Weekdays: 5 classes\n   - Saturdays: 8 classes\n   - Total classes per day: 5 + 8 = 13 classes\n\n2. Calculate the number of students per day:\n   - Each class has 15 students\n   - Total students per day: 13 × 15 = 195 students\n\n3. Calculate the number of students in a week:\n   - 7 days × 195 students = 1365 students\n\n4. Calculate the total money made in a week:\n   - Each student costs $15.00\n   - Total money made: 1365 × 15 = 20475\n\nAnswer: 20475",
+        "finish_reason": "eos",
+        "tokens": 212,
+        "metrics": {
+          "parsed_prediction": "20475",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

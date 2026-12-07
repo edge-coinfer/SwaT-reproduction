@@ -1,0 +1,12 @@
+{
+  "prediction": "The sum of the even, positive integers less than 62 is 120.",
+  "tokens": 19,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 930,
+  "index": 181,
+  "id": "MATH/train/algebra/913",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

@@ -1,0 +1,11 @@
+{
+  "prediction": "Each of the five members of the basketball team shakes hands with each of the five members of the other team, resulting in $5 \\times 5 = 25$ handshakes. Additionally, each player shakes hands with the two referees, resulting in $5 \\times 2 = 10$ handshakes. \n\nThe total number of handshakes is:\n\n$$\n25 + 10 = 35\n$$\n\n#### 35",
+  "finish_reason": "eos",
+  "tokens": 96,
+  "extracted": 35,
+  "correct": false,
+  "gold": 45,
+  "index": 28,
+  "id": "MATH/train/prealgebra/1068",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

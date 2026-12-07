@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 1433,
+  "record_id": "hotpotqa_bridge:validation:5ac2c22e5542990b17b15485",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "South Africa",
+        "finish_reason": "eos",
+        "tokens": 2,
+        "metrics": {
+          "parsed_prediction": "south africa",
+          "exact_match": 0.0,
+          "f1": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Alabama–based Southern Progress Corporation, a unit of Time Inc.",
+        "finish_reason": "eos",
+        "tokens": 13,
+        "metrics": {
+          "parsed_prediction": "alabama–based southern progress corporation unit of time inc",
+          "exact_match": 0.0,
+          "f1": 0.0
+        }
+      }
+    }
+  }
+}

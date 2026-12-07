@@ -1,0 +1,11 @@
+{
+  "prediction": "$3 \\cdot 9 + 4 \\cdot 10 + 11 \\cdot 3 + 3 \\cdot 8 = 27 + 40 + 33 + 24 = 124$.\n\n#### 124",
+  "finish_reason": "eos",
+  "tokens": 57,
+  "extracted": 124,
+  "correct": true,
+  "gold": 124,
+  "index": 132,
+  "id": "MATH/train/prealgebra/44",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

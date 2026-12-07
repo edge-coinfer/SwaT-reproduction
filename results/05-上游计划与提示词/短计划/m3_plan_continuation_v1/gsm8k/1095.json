@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1095,
+  "record_id": "gsm8k:test:01095",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "After 3 hours, the first train is traveling at 60 miles per hour and the second at 30 miles per hour. The distance between them is 60 * 3 = 180 miles for the first train and 30 * 3 = 90 miles for the second train. The total distance between them is 180 + 90 = 270 miles.",
+        "finish_reason": "eos",
+        "tokens": 87,
+        "metrics": {
+          "parsed_prediction": "270",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "After 3 hours, the first train travels $60 \\times 3 = 180$ miles, and the second train travels $30 \\times 3 = 90$ miles. The total distance between them is $180 + 90 = 270$ miles. \n\nAnswer: 270",
+        "finish_reason": "eos",
+        "tokens": 72,
+        "metrics": {
+          "parsed_prediction": "270",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

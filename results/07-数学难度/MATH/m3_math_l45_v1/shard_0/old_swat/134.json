@@ -1,0 +1,12 @@
+{
+  "prediction": "The stock decreases by 20% on the first day, then increases by 30% of its value at the end of the first day. \n\n1. The stock's value at the end of the first day is $100 \\times (1 - 0.20) = 80$.\n2. The stock's value at the end of the second day is $80 \\times (1 + 0.30) = 104$.\n\nThe overall percent increase is $ \\frac{104 - 100}{100} \\times 100\\% = 4\\% $.\n\nAnswer: 4",
+  "tokens": 143,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 4,
+  "correct": true,
+  "gold": 4,
+  "index": 134,
+  "id": "MATH/train/prealgebra/597",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

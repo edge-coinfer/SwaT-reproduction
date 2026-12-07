@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 862,
+  "record_id": "gsm8k:test:00862",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Calculate the total number of slices Paige baked:  \n   - Each loaf is cut into 8 slices.  \n   - She baked from 1:00 PM to 6:00 PM straight.  \n   - Total time = 5 hours.  \n   - Total slices = 5 * 8 = 40 slices.\n\n2. Calculate the total revenue:  \n   - Each slice is sold for 50 cents.  \n   - Total revenue = 40 * 50 cents = 2000 cents.\n\n3. Convert cents to dollars:  \n   - 2000 cents = 20 dollars.\n\nAnswer: 20",
+        "finish_reason": "eos",
+        "tokens": 140,
+        "metrics": {
+          "parsed_prediction": "20",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Calculate the number of slices Paige baked:  \n   - Each loaf is cut into 8 slices.  \n   - She baked from 1:00 PM to 6:00 PM, which is 5 hours.  \n   - Total slices = 5 hours × 8 slices/hour = 40 slices.\n\n2. Calculate the total revenue:  \n   - Each slice is sold for 50 cents.  \n   - Total revenue = 40 slices × 50 cents/slice = 2000 cents.\n\n3. Convert cents to dollars:  \n   - 2000 cents = 20 dollars.\n\nAnswer: 20",
+        "finish_reason": "eos",
+        "tokens": 141,
+        "metrics": {
+          "parsed_prediction": "20",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

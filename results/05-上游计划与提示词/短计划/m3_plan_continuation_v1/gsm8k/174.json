@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 174,
+  "record_id": "gsm8k:test:00174",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Billy will take 15 minutes to peel and cut all 60 potatoes.",
+        "finish_reason": "eos",
+        "tokens": 17,
+        "metrics": {
+          "parsed_prediction": "60",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Billy will take 15 minutes to finish prepping the potatoes.",
+        "finish_reason": "eos",
+        "tokens": 14,
+        "metrics": {
+          "parsed_prediction": "15",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

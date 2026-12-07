@@ -1,0 +1,12 @@
+{
+  "prediction": "The distance between Annie and Charlie is $ \\sqrt{(6 - 7/2)^2 + (-20 - 2)^2} = \\sqrt{(1/2)^2 + (-22)^2} = \\sqrt{1/4 + 484} = \\sqrt{484.25} = 22.006$. \n\nThe distance between Barbara and Charlie is $ \\sqrt{(1 - 7/2)^2 + (14 - 2)^2} = \\sqrt{(-3/2)^2 + 12^2} = \\sqrt{9/4 + 144} = \\sqrt{144.25} = 12.006$. \n\nThe distance between Annie and Barbara is $ \\sqrt{(6 - 1)^2 + (-20 - 14)^2} = \\sqrt{5^2 + (-34)^2} = \\sqrt{25 + 1156} = \\sqrt{1181} = 34.35$. \n\nThe sum of the distances is $ 22.006 + 12.006 = 34.012 $. \n\nThe answer is 12.",
+  "tokens": 271,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 12,
+  "correct": false,
+  "gold": 5,
+  "index": 153,
+  "id": "MATH/train/algebra/886",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

@@ -1,0 +1,11 @@
+{
+  "prediction": "We are given $0.\\overline{36}$, which is a repeating decimal. To convert it to a fraction, we can use the formula for repeating decimals:\n\n$$\n0.\\overline{ab} = \\frac{ab}{99}\n$$\n\nHere, $ab = 36$, so:\n\n$$\n0.\\overline{36} = \\frac{36}{99}\n$$\n\nWe simplify the fraction by dividing both the numerator and the denominator by their greatest common divisor (GCD), which is 9:\n\n$$\n\\frac{36}{99} = \\frac{4}{11}\n$$\n\nNow, we find the sum of the numerator and the denominator:\n\n$$\n4 + 11 = 15\n$$\n\nThe final answer is:\n\n$$\n\\boxed{15}\n$$",
+  "finish_reason": "eos",
+  "tokens": 177,
+  "extracted": 15,
+  "correct": true,
+  "gold": 15,
+  "index": 26,
+  "id": "MATH/train/prealgebra/998",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

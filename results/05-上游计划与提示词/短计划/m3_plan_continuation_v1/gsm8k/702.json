@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 702,
+  "record_id": "gsm8k:test:00702",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Gissela's truck can haul 4,000 pounds of gravel. Gordy's truck can haul 800 pounds more than Gissela's, so it can haul 4,000 + 800 = 4,800 pounds. When Gary joins, the total is 11,600 pounds. So, Gary's truck must carry 11,600 - 4,800 = 6,800 pounds. \n\nAnswer: 6800",
+        "finish_reason": "eos",
+        "tokens": 113,
+        "metrics": {
+          "parsed_prediction": "6800",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Gissela's truck can haul 4,000 pounds of gravel. Gordy's truck can haul 800 pounds more than Gissela's, so it can haul 4,000 + 800 = 4,800 pounds. When Gary joins, the total haul capacity is 11,600 pounds. To find Gary's truck capacity, subtract Gissela's and Gordy's haul capacities from the total: 11,600 - 4,000 - 4,800 = 2,000 pounds. \n\nAnswer: 2000",
+        "finish_reason": "eos",
+        "tokens": 137,
+        "metrics": {
+          "parsed_prediction": "2000",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "prediction": "We are given the equation:\n\n$$\nm + \\frac{1}{m} = 8\n$$\n\nWe are asked to find the value of:\n\n$$\nm^2 + \\frac{1}{m^2} + 4\n$$\n\n### Step 1: Find $m^2 + \\frac{1}{m^2}$\n\nWe know that:\n\n$$\n\\left(m + \\frac{1}{m}\\right)^2 = m^2 + 2m \\cdot \\frac{1}{m} + \\frac{1}{m^2}\n$$\n\n$$\n= m^2 + 2 + \\frac{1}{m^2}\n$$\n\nWe are given:\n\n$$\nm + \\frac{1}{m} = 8\n$$\n\nSo:\n\n$$\n\\left(m + \\frac{1}{m}\\right)^2 = 8^2 = 64\n$$\n\n$$\nm^2 + 2 + \\frac{1}{m^2} = 64\n$$\n\n$$\nm^2 + \\frac{1}{m^2} = 64 - 2 = 62\n$$\n\n### Step 2: Add 4\n\n$$\nm^2 + \\frac{1}{m^2} + 4 = 62 + 4 = 66\n$$\n\n### Final Answer:\n\n$$\n\\boxed{66}\n$$",
+  "finish_reason": "eos",
+  "tokens": 303,
+  "extracted": 66,
+  "correct": true,
+  "gold": 66,
+  "index": 101,
+  "id": "MATH/train/algebra/53",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

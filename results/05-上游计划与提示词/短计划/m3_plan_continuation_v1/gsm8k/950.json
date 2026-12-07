@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 950,
+  "record_id": "gsm8k:test:00950",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Let's solve the problem step by step:\n\n1. Let the points scored by Azibo be $ A $.\n2. According to the problem, Bahati scored the most points, and it was 20 more than Azibo, so Bahati scored $ A + 20 $.\n3. Bahati also scored 10 more points than Dinar, so Dinar scored $ A + 20 - 10 = A + 10 $.\n4. The total points scored by all three is 45, so we can write the equation:\n   $$\n   A + (A + 20) + (A + 10) = 45\n   $$\n5. Simplify the equation:\n   $$\n   3A + 30 = 45\n   $$\n6. Subtract 30 from both sides:\n   $$\n   3A = 15\n   $$\n7. Divide both sides by 3:\n   $$\n   A = 5\n   $$\n\nSo, the points scored by Azibo is 5.\n\nFinal answer: 5",
+        "finish_reason": "eos",
+        "tokens": 236,
+        "metrics": {
+          "parsed_prediction": "5",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Let the points scored by Azibo be $ x $. \n\nAccording to the problem:\n- Bahati scored the most points, which is $ x + 20 $.\n- Bahati scored 20 more than Azibo, so Bahati's score is $ x + 20 $.\n- Bahati scored 10 more points than Dinar, so Dinar's score is $ x + 20 - 10 = x + 10 $.\n\nThe total points scored by all three is 45:\n$$\nx + (x + 20) + (x + 10) = 45\n$$\n\nSimplify:\n$$\n3x + 30 = 45\n$$\n\nSubtract 30 from both sides:\n$$\n3x = 15\n$$\n\nDivide by 3:\n$$\nx = 5\n$$\n\nSo, the points scored by Azibo is 5.",
+        "finish_reason": "eos",
+        "tokens": 201,
+        "metrics": {
+          "parsed_prediction": "5",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

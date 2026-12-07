@@ -1,0 +1,220 @@
+{
+  "dataset": "humaneval",
+  "index": 13,
+  "record_id": "humaneval:test:HumanEval/13",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "empty": {
+      "empty": {
+        "prediction": "    if a == 0:\n        return b\n    return greatest_common_divisor(a // b, b)\n",
+        "answer_ids": [
+          262,
+          421,
+          264,
+          621,
+          220,
+          15,
+          510,
+          286,
+          470,
+          293,
+          198,
+          262,
+          470,
+          12196,
+          21107,
+          16237,
+          15841,
+          2877,
+          442,
+          293,
+          11,
+          293,
+          340
+        ],
+        "tokens": 23,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "plan": {
+        "prediction": "    if a == b:\n        return a\n    if a > b:\n        return greatest_common_divisor(b, a % b)\n    else:\n        return greatest_common_divisor(a % b, b)\n",
+        "answer_ids": [
+          262,
+          421,
+          264,
+          621,
+          293,
+          510,
+          286,
+          470,
+          264,
+          198,
+          262,
+          421,
+          264,
+          861,
+          293,
+          510,
+          286,
+          470,
+          12196,
+          21107,
+          16237,
+          15841,
+          1883,
+          11,
+          264,
+          1018,
+          293,
+          340,
+          262,
+          770,
+          510,
+          286,
+          470,
+          12196,
+          21107,
+          16237,
+          15841,
+          2877,
+          1018,
+          293,
+          11,
+          293,
+          340
+        ],
+        "tokens": 43,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "RecursionError"
+        }
+      }
+    },
+    "plan": {
+      "empty": {
+        "prediction": "    while a != 0 and b != 0:\n        remainder = a % b\n        a = b\n        b = remainder\n    return a\n",
+        "answer_ids": [
+          262,
+          1393,
+          264,
+          961,
+          220,
+          15,
+          323,
+          293,
+          961,
+          220,
+          15,
+          510,
+          286,
+          26313,
+          284,
+          264,
+          1018,
+          293,
+          198,
+          286,
+          264,
+          284,
+          293,
+          198,
+          286,
+          293,
+          284,
+          26313,
+          198,
+          262,
+          470,
+          264,
+          198
+        ],
+        "tokens": 33,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 1.0
+        },
+        "execution": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      },
+      "plan": {
+        "prediction": "    if a == 0:\n        return b\n    return greatest_common_divisor(b % a, a)\n",
+        "answer_ids": [
+          262,
+          421,
+          264,
+          621,
+          220,
+          15,
+          510,
+          286,
+          470,
+          293,
+          198,
+          262,
+          470,
+          12196,
+          21107,
+          16237,
+          15841,
+          1883,
+          1018,
+          264,
+          11,
+          264,
+          340
+        ],
+        "tokens": 23,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 1.0
+        },
+        "execution": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    "original": {
+      "empty": {
+        "prediction": "while a % b != 0:\n        a, b = b, a % b\n    return a",
+        "finish_reason": "eos",
+        "tokens": 24,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "IndentationError"
+        }
+      },
+      "plan": {
+        "prediction": "if a == 0:\n        return b\n    if b == 0:\n        return a\n    return greatest_common_divisor(a // b, b)",
+        "finish_reason": "eos",
+        "tokens": 34,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "IndentationError"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "prediction": "A convex polygon with $ n $ sides has $ \\frac{n(n-3)}{2} $ diagonals. For a polygon with 23 sides, the number of diagonals is:\n\n$$\n\\frac{23 \\times (23 - 3)}{2} = \\frac{23 \\times 20}{2} = 230\n$$\n\n#### 230",
+  "finish_reason": "eos",
+  "tokens": 86,
+  "extracted": 230,
+  "correct": true,
+  "gold": 230,
+  "index": 186,
+  "id": "MATH/train/prealgebra/1036",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

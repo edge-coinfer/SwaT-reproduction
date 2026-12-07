@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nThe amount of algae covering the Smith's backyard pond doubled every day until it was completely covered in algae on day 30 of the month. On what day of that month was 75% of the pond algae-free?\n</TASK>\n\n<ANALYSIS>\nThe algae doubles every day, meaning the amount of algae follows an exponential growth pattern. If the pond is completely covered on day 30, that means the algae reached 100% coverage on that day. To find the day when 75% of the pond was algae-free, we need to determine when 25% of the pond was covered with algae (since 75% algae-free means 25% covered).\n\nSince the algae doubles every day, we can work backwards from day 30. On day 30, the pond is 100% covered. On day 29, it would have been 50% covered (half of 100%). On day 28, it would have been 25% covered. Therefore, 25% of the pond was covered on day 28, which means 75% of the pond was algae-free on day 28.\n\nA useful consistency check is to verify that the number of days between the day when 25% of the pond was covered and the day it was completely covered is one day (day 28 to day 30), which matches the doubling pattern. This confirms that the calculation is consistent with the exponential growth model.",
+  "finish_reason": "eos",
+  "tokens": 320,
+  "index": 173,
+  "id": "MATH/train/algebra/231",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

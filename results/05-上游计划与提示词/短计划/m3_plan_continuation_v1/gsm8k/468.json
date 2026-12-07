@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 468,
+  "record_id": "gsm8k:test:00468",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Fireman Frank has 200 shoes.  \nOn Monday, he gets 5 pairs of shoes, so he has 200 + 5 = 205 shoes.  \nOn Wednesday, he gains 15 new pairs, so he has 205 + 15 = 220 shoes.  \nOn Friday, he gains 30 new pairs, so he has 220 + 30 = 250 shoes.  \nOn Saturday, he gets rid of 180 shoes, so he has 250 - 180 = 70 shoes.  \nOn Sunday, he has 70 shoes.  \n\nAnswer: 70",
+        "finish_reason": "eos",
+        "tokens": 148,
+        "metrics": {
+          "parsed_prediction": "70",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Start with 200 shoes.\n2. Add 5 pairs on Monday: 200 + 5 * 2 = 210 shoes.\n3. Add 15 new pairs on Wednesday: 210 + 15 * 2 = 240 shoes.\n4. Add 30 new pairs on Friday: 240 + 30 * 2 = 290 shoes.\n5. Subtract 180 shoes on Saturday: 290 - 180 = 110 shoes.\n6. The answer is 110.",
+        "finish_reason": "eos",
+        "tokens": 131,
+        "metrics": {
+          "parsed_prediction": "110",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "task_id": "HumanEval/144",
+  "manifest": "ed5f43e8ce76b307c19eab9e205781dcc4e6222d5f5ed835114cd4d4305e1760",
+  "source_ids_digest": "b85b4b90afca7e0c074d07c14a0bf29963e6d2078e32b61190c34d6d000fded0",
+  "groups": {
+    "prefill_prefill_trained": {
+      "answer_ids": [
+        262,
+        470,
+        320,
+        87,
+        11,
+        308,
+        8,
+        621,
+        320,
+        2413,
+        39522,
+        11,
+        46912,
+        8,
+        323,
+        320,
+        87,
+        353,
+        308,
+        621,
+        63533,
+        353,
+        46912,
+        340
+      ],
+      "prediction": "    return (x, n) == (numerator, denominator) and (x * n == numerator * denominator)\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 39567360,
+      "transferred_tokens": 345,
+      "execution": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "NameError"
+      }
+    },
+    "decode_prefill_trained": {
+      "answer_ids": [
+        262,
+        470,
+        320,
+        87,
+        353,
+        308,
+        8,
+        621,
+        320,
+        87,
+        353,
+        308,
+        8,
+        608,
+        220,
+        16,
+        198
+      ],
+      "prediction": "    return (x * n) == (x * n) / 1\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 90144768,
+      "transferred_tokens": 786,
+      "execution": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "TypeError"
+      }
+    },
+    "decode_decode_trained": {
+      "answer_ids": [
+        262,
+        470,
+        320,
+        87,
+        353,
+        308,
+        8,
+        608,
+        220,
+        16,
+        198
+      ],
+      "prediction": "    return (x * n) / 1\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 90144768,
+      "transferred_tokens": 786,
+      "execution": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "TypeError"
+      }
+    }
+  }
+}

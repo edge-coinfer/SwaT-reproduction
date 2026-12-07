@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 1493,
+  "record_id": "hotpotqa_bridge:validation:5a866b5b554299211dda2b23",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Grand Prix motorcycle road racing championship",
+        "finish_reason": "eos",
+        "tokens": 6,
+        "metrics": {
+          "parsed_prediction": "grand prix motorcycle road racing championship",
+          "exact_match": 0.0,
+          "f1": 0.2222222222222222
+        }
+      },
+      "plan": {
+        "prediction": "250cc world championship",
+        "finish_reason": "eos",
+        "tokens": 6,
+        "metrics": {
+          "parsed_prediction": "250cc world championship",
+          "exact_match": 0.0,
+          "f1": 0.6666666666666666
+        }
+      }
+    }
+  }
+}

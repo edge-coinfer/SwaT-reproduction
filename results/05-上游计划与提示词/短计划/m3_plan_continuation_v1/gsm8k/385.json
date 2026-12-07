@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 385,
+  "record_id": "gsm8k:test:00385",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The choir has 52 members, 50% boys and 50% girls. 52 * 0.5 = 26 boys and 26 girls. 26 + 26 = 52. 52 - 26 = 26. 26 + 3 = 29. 29 + 26 = 55. 55 - 26 = 30. 30 + 26 = 56. 56 - 26 = 30. 30 + 26 = 56. 56 - 26 = 30. 30 + 26 = 56. 56 - 26 = 30. 30 + 26 = 56. 56 - 26 = 30. 30 + 26 = 56. 56 - 26 = 30. 30 + 26 = 56. 56 - 26 = 30. 30 + 26 = 56. 56 - 26 = 30. 30 + 26 = 56. 56 - 26 = 30. 30 + 26 = 56. 56 - 26 = 30. 30 + 26 = 56. 56 - 26 = 30. 30 + 26 = 56. 56 - 26 = 30. 30 + 26 = 56. 56 - 26 = 30. 30 + 26 = 56. 56 - 26 = 30. 30 + 26 = 56. 56 - 26 = 30. 30 + 26 = 56. 56 - 26 = 30. 30 + 26 = 56. 56 - 26 = 30. 30 + 26 = 56. 56 - 26 = 30. 30 + 2",
+        "finish_reason": "cutoff",
+        "tokens": 512,
+        "metrics": {
+          "parsed_prediction": "2",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The choir has 52 members, 50% boys and 50% girls. The total number of members is 52. Half the people cannot make it to the show because their bus breaks down. The choir's 3 teachers decide to sing with them. \n\n1. Calculate the number of boys and girls: \n   - 50% of 52 = 26 boys\n   - 50% of 52 = 26 girls\n\n2. Total number of people not making it to the show: \n   - 52 - 26 - 26 = 0\n\n3. Add the 3 teachers: \n   - 0 + 3 = 3\n\n4. Total number of people singing: \n   - 3 + 26 + 26 = 55\n\nAnswer: 55",
+        "finish_reason": "eos",
+        "tokens": 183,
+        "metrics": {
+          "parsed_prediction": "55",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

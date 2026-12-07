@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nIf $m+\\frac{1}{m}=8$, then what is the value of $m^{2}+\\frac{1}{m^{2}}+4$?\n</TASK>\n\n<ANALYSIS>\nTo solve this, start by squaring both sides of the given equation $m + \\frac{1}{m} = 8$. This will allow you to find $m^2 + \\frac{1}{m^2}$. After finding that value, add 4 to it as required by the problem. A useful consistency check is to verify that the squared equation yields a positive result, which it will, since $m + \\frac{1}{m} = 8$ implies $m$ is a real number.",
+  "finish_reason": "eos",
+  "tokens": 156,
+  "index": 101,
+  "id": "MATH/train/algebra/53",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

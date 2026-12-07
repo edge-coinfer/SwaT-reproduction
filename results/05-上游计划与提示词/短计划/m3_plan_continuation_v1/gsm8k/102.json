@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 102,
+  "record_id": "gsm8k:test:00102",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. John likes to have a glass of water with breakfast, lunch, and dinner every weekday.\n2. On weekends, he likes to have a soda with dinner instead.\n3. There are 5 weekdays and 2 weekend days in a week.\n4. Each day, he drinks 1 glass of water.\n5. Total glasses of water per week: 5 weekdays * 1 glass/day + 2 weekend days * 1 glass/day = 7 glasses.\n\nAnswer: 7",
+        "finish_reason": "eos",
+        "tokens": 100,
+        "metrics": {
+          "parsed_prediction": "7",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. John likes to have a glass of water with breakfast, lunch, and dinner.\n2. He does this every weekday, but on weekends, he has a soda with dinner.\n3. The number of glasses of water he drinks in a week is 5 (every weekday) + 2 (weekend) = 7 glasses.\n\nAnswer: 7",
+        "finish_reason": "eos",
+        "tokens": 73,
+        "metrics": {
+          "parsed_prediction": "7",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

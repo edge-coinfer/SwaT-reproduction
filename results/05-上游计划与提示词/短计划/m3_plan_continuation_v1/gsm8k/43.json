@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 43,
+  "record_id": "gsm8k:test:00043",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. The bag of chips has 5 servings, and each serving has 250 calories.\n2. The daily calorie target is 2000, and you have already consumed 1800 calories.\n3. The remaining calories you can consume is 2000 - 1800 = 200 calories.\n4. Each serving has 250 calories, so the number of grams you can eat is 200 / 250 = 0.8.\n5. The answer is 0.8 grams.",
+        "finish_reason": "eos",
+        "tokens": 119,
+        "metrics": {
+          "parsed_prediction": "0.8",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. The bag of chips has 5 servings, and each serving has 250 calories.\n2. The daily calorie target is 2000, and you have already consumed 1800 calories.\n3. The remaining calories needed are 2000 - 1800 = 200 calories.\n4. Each serving provides 250 calories, so the number of servings needed is 200 / 250 = 0.8 servings.\n5. Since you can't eat a fraction of a serving, you can eat 0 grams of chips.\n\nAnswer: 0",
+        "finish_reason": "eos",
+        "tokens": 131,
+        "metrics": {
+          "parsed_prediction": "0",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

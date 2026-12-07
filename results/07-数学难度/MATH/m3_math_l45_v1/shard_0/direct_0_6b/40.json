@@ -1,0 +1,11 @@
+{
+  "prediction": "Let the original nine numbers be $ a_1, a_2, a_3, a_4, a_5, a_6, a_7, a_8, a_9 $. The arithmetic mean is 54, so:\n\n$$\n\\frac{a_1 + a_2 + a_3 + a_4 + a_5 + a_6 + a_7 + a_8 + a_9}{9} = 54\n$$\n\nThis implies:\n\n$$\na_1 + a_2 + a_3 + a_4 + a_5 + a_6 + a_7 + a_8 + a_9 = 54 \\times 9 = 486\n$$\n\nWhen two numbers $ u $ and $ v $ are added to the list, the new mean is 66 for an eleven-member list:\n\n$$\n\\frac{a_1 + a_2 + a_3 + a_4 + a_5 + a_6 + a_7 + a_8 + a_9 + u + v}{11} = 66\n$$\n\nThis implies:\n\n$$\na_1 + a_2 + a_3 + a_4 + a_5 + a_6 + a_7 + a_8 + a_9 + u + v = 66 \\times 11 = 726\n$$\n\nWe already know the sum of the original nine numbers is 486. Let the sum of $ u $ and $ v $ be $ S $. Then:\n\n$$\n486 + S = 726\n$$\n\n$$\nS = 726 - 486 = 240\n$$\n\nThe mean of $ u $ and $ v $ is:\n\n$$\n\\frac{240}{2} = 120\n$$\n\n#### 120",
+  "finish_reason": "eos",
+  "tokens": 409,
+  "extracted": 120,
+  "correct": true,
+  "gold": 120,
+  "index": 40,
+  "id": "MATH/train/prealgebra/342",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 773,
+  "record_id": "gsm8k:test:00773",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Anthony had 50 pencils. He gave 1/2 of his pencils to Brandon, so he gave away 25 pencils. The remaining pencils are 50 - 25 = 25 pencils. He then gave 3/5 of the remaining pencils to Charlie, so he gave away 3/5 of 25, which is 15 pencils. The remaining pencils are 25 - 15 = 10 pencils. Therefore, Anthony kept 10 pencils.",
+        "finish_reason": "eos",
+        "tokens": 105,
+        "metrics": {
+          "parsed_prediction": "10",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Anthony had 50 pencils. He gave 1/2 of his pencils to Brandon, which is 25 pencils. He then gave 3/5 of the remaining pencils to Charlie. The remaining pencils after giving 25 are 25. The remaining pencils after giving 3/5 of 25 are 25 - (3/5 * 25) = 25 - 15 = 10. Therefore, Anthony kept 10 pencils. \n\nAnswer: 10",
+        "finish_reason": "eos",
+        "tokens": 108,
+        "metrics": {
+          "parsed_prediction": "10",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

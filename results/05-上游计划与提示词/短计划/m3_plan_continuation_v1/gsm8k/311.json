@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 311,
+  "record_id": "gsm8k:test:00311",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The family has 5 people, and 3 eat 3 eggs each day. The rest eat 2 eggs each day. So, the total eggs consumed per day is 3*3 + 2*2 = 9 + 4 = 13 eggs. In a week, there are 7 days, so 13*7 = 91 eggs. The answer is 91.",
+        "finish_reason": "eos",
+        "tokens": 85,
+        "metrics": {
+          "parsed_prediction": "91",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The family has 5 people in total. Three of them eat 3 eggs each day, and the remaining two eat 2 eggs each day. \n\n- For the 3 people: $3 \\times 3 = 9$ eggs/day\n- For the 2 people: $2 \\times 2 = 4$ eggs/day\n\nTotal daily eggs consumed: $9 + 4 = 13$ eggs/day\n\nIn a week (7 days): $13 \\times 7 = 91$ eggs\n\nAnswer: 91",
+        "finish_reason": "eos",
+        "tokens": 115,
+        "metrics": {
+          "parsed_prediction": "91",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

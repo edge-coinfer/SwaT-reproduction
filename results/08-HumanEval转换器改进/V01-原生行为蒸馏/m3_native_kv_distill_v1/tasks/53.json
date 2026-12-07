@@ -1,0 +1,41 @@
+{
+  "protocol": "d3e4432f2ce7139dedeeca04dd50fc26764884e01330a4c9d53a6e89d66ed0a3",
+  "step": 720,
+  "task_id": "HumanEval/53",
+  "student": {
+    "answer_ids": [
+      73594,
+      12669,
+      198,
+      750,
+      912,
+      2075,
+      25,
+      526,
+      11,
+      379,
+      25,
+      526,
+      8,
+      1464,
+      526,
+      510,
+      262,
+      470,
+      856,
+      488,
+      379,
+      198,
+      73594
+    ],
+    "prediction": "```python\ndef add(x: int, y: int) -> int:\n    return x + y\n```",
+    "finish_reason": "eos",
+    "execution": {
+      "pass@1": 1.0,
+      "status": "passed"
+    }
+  },
+  "replay_control": null,
+  "native_pass": 0.0,
+  "original_pass": 1.0
+}

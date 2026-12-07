@@ -1,0 +1,16 @@
+{
+  "prediction": "#### 27\n\nThe number of people who believe fuchsia is \"purply\" is 27.",
+  "tokens": 23,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\n100 people who were surveyed and asked the question: ``Is fuchsia kinda pink, or purply?'' Of them, 60 believe that fuchsia is ``kinda pink'' and 27 believe it is both ``kinda pink,'' and also ``purply.''  Another 17 think that fuchsia is neither ``kinda pink'' nor ``purply.''\n\nHow many of those 100 people believe that fuchsia is ``purply''?\n</TASK>\n\n<ANALYSIS>\nWe are given a survey of 100 people and asked to find how many believe fuchsia is \"purply.\" We know:\n\n- 60 people believe fuchsia is \"kinda pink.\"\n- 27 people believe it is both \"kinda pink\" and \"purply.\"\n- 17 people believe it is neither \"kinda pink\" nor \"purply.\"\n\nTo find the number of people who believe fuchsia is \"purply,\" we need to consider those who believe it is both \"kinda pink\" and \"purply\" (27) and those who believe it is only \"purply\" (unknown). However, we don't have direct information about those who believe it is only \"purply.\" \n\nA useful consistency check is to ensure that the total number of people accounts for all categories: those who believe it is \"kinda pink\" only, those who believe it is \"purply\" only, those who believe it is both, and those who believe it is neither. The sum of these should equal 100. We can use this to verify our calculations.",
+    "tokens": 339,
+    "finish_reason": "eos"
+  },
+  "extracted": null,
+  "correct": false,
+  "gold": 50,
+  "index": 194,
+  "id": "MATH/train/prealgebra/10",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

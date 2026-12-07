@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 476,
+  "record_id": "gsm8k:test:00476",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Sarah spent $300 on books, and each book was $15. She gave an equal number of books to her 4 kids. To find out how many books each child got, we first calculate the total number of books she gave away. \n\nTotal books = $300 / $15 per book = 20 books.\n\nSince she gave an equal number of books to her 4 kids, we divide the total number of books by 4:\n\nBooks per child = 20 / 4 = 5.\n\nAnswer: 5",
+        "finish_reason": "eos",
+        "tokens": 115,
+        "metrics": {
+          "parsed_prediction": "5",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Sarah gave $15 per book, and she spent $300 on the books. Each book was given to her 4 kids, so the total number of books is $300 / $15 = 20. Dividing 20 by 4, each child got 5 books. \n\nAnswer: 5",
+        "finish_reason": "eos",
+        "tokens": 70,
+        "metrics": {
+          "parsed_prediction": "5",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

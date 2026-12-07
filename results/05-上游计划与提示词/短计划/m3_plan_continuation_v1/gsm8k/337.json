@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 337,
+  "record_id": "gsm8k:test:00337",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Luke ate 2 hot dogs. Thomas ate 3 times more than Luke, so Thomas ate 2 * 3 = 6 hot dogs. John ate half the amount Thomas ate, so John ate 6 / 2 = 3 hot dogs. The difference between John and Luke is 3 - 2 = 1.",
+        "finish_reason": "eos",
+        "tokens": 68,
+        "metrics": {
+          "parsed_prediction": "1",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Luke ate 2 hot dogs. Thomas ate three times more than Luke, so Thomas ate 2 * 3 = 6 hot dogs. John ate half the amount Thomas ate, so John ate 6 / 2 = 3 hot dogs. The difference between John and Luke is 6 - 2 = 4. \n\nAnswer: 4",
+        "finish_reason": "eos",
+        "tokens": 72,
+        "metrics": {
+          "parsed_prediction": "4",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "prediction": "#### 10\n\nThe equation is:\n\n$$\n\\frac{20 - x}{30} = \\frac{20}{30 + 5x}\n$$\n\nCross-multiplying:\n\n$$\n(20 - x)(30 + 5x) = 20 \\cdot 30\n$$\n\nExpanding:\n\n$$\n600 + 100x - 30x - 5x^2 = 600\n$$\n\n$$\n600 + 70x - 5x^2 = 600\n$$\n\n$$\n70x - 5x^2 = 0\n$$\n\n$$\nx(70 - 5x) = 0\n$$\n\nSolving:\n\n$$\nx = 0 \\quad \\text{or} \\quad x = 14\n$$\n\nSince $ x = 0 $ would mean no packs, it's not a valid solution, so:\n\n$$\nx = 14\n$$\n\n#### 14",
+  "tokens": 222,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nChewbacca has 20 pieces of cherry gum and 30 pieces of grape gum.  Some of the pieces are in complete packs, while others are loose.  Each complete pack has exactly $x$ pieces of gum. If Chewbacca loses one pack of cherry gum, then the ratio of the number of pieces of cherry gum he has to the number of pieces of grape gum will be exactly the same as if he instead finds 5 packs of grape gum.  Find $x$.\n</TASK>\n\n<ANALYSIS>\nLet $ c $ be the number of complete packs of cherry gum, and $ g $ be the number of complete packs of grape gum. Then, the total number of cherry gum pieces is $ cx + (20 - cx) $, and the total number of grape gum pieces is $ gx + (30 - gx) $.\n\nWhen Chewbacca loses one pack of cherry gum, the number of cherry gum pieces becomes $ cx - x + (20 - cx) = 20 - x $. The number of grape gum pieces remains $ gx + (30 - gx) = 30 $.\n\nWhen Chewbacca finds 5 packs of grape gum, the number of grape gum pieces becomes $ gx + 5x + (30 - gx) = 30 + 5x $. The number of cherry gum pieces remains $ cx + (20 - cx) = 20 $.\n\nThe ratio of cherry gum to grape gum is the same in both scenarios, so:\n\n$$\n\\frac{20 - x}{30} = \\frac{20}{30 + 5x}\n$$\n\nThis equation can be used to solve for $ x $.\n\nA useful consistency check is to ensure that the number of gum pieces remains non-negative in all scenarios, which helps verify that the value of $ x $ is reasonable in the context of the problem.",
+    "tokens": 402,
+    "finish_reason": "eos"
+  },
+  "extracted": 14,
+  "correct": true,
+  "gold": 14,
+  "index": 195,
+  "id": "MATH/train/algebra/487",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

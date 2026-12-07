@@ -1,0 +1,16 @@
+{
+  "prediction": "#### 2",
+  "tokens": 3,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nThe graph of the quadratic $y = ax^2 + bx + c$ is a parabola that passes through the points $(-1,7)$, $(5,7)$, and $(6,10)$.  What is the $x$-coordinate of the vertex of the parabola?\n</TASK>\n\n<ANALYSIS>\nThe parabola passes through the points $(-1,7)$, $(5,7)$, and $(6,10)$.  Since the parabola is symmetric about its vertex, the x-coordinate of the vertex is the average of the x-coordinates of the points that have the same y-coordinate.  In this case, the points $(-1,7)$ and $(5,7)$ have the same y-coordinate, so the x-coordinate of the vertex is the average of -1 and 5, which is 2.  This is a useful consistency check because it shows that the vertex lies on the axis of symmetry of the parabola, which is the vertical line x = 2.  This also means that the parabola is symmetric about x = 2, and the point (6,10) should be a reflection of some other point on the parabola across this line.  This can be used to verify the correctness of the solution.\n</ANALYSIS>",
+    "tokens": 284,
+    "finish_reason": "eos"
+  },
+  "extracted": 2,
+  "correct": true,
+  "gold": 2,
+  "index": 157,
+  "id": "MATH/train/algebra/1387",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

@@ -1,0 +1,12 @@
+{
+  "prediction": "The largest value of $n$ such that $3x^2 + nx + 72$ can be factored as the product of two linear factors with integer coefficients is $n = 12$.",
+  "tokens": 43,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 217,
+  "index": 49,
+  "id": "MATH/train/algebra/1234",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

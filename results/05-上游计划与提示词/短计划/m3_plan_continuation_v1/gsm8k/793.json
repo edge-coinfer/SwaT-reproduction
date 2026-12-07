@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 793,
+  "record_id": "gsm8k:test:00793",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Jamie earns $20 per hour for 8 hours of work each day. Last Tuesday, she worked 11 hours. \n\n1. Calculate the regular hourly rate: $20 per hour.\n2. Calculate the special hourly rate: $20 * 1.5 = $30 per hour.\n3. Calculate the total pay for 11 hours: $20 * 11 = $220.\n4. The special hourly rate is applied to the 11 hours, so the total pay is $30 * 11 = $330.\n\nAnswer: 330",
+        "finish_reason": "eos",
+        "tokens": 128,
+        "metrics": {
+          "parsed_prediction": "330",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Jamie earns $20 per hour for 8 hours of work each day. Last Tuesday, she worked 11 hours. \n\n1. Calculate the base hourly rate: $20 per hour.\n2. Calculate the total hours worked: 11 hours.\n3. Calculate the total earnings: $20 * 11 = $220.\n\nShe was paid $220 for her work that day. \n\nAnswer: 220",
+        "finish_reason": "eos",
+        "tokens": 94,
+        "metrics": {
+          "parsed_prediction": "220",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

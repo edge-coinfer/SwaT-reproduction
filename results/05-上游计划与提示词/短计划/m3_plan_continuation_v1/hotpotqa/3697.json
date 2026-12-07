@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 3697,
+  "record_id": "hotpotqa_bridge:validation:5ae35c945542992e3233c3bd",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Roc-A-Fella Records and Priority Records",
+        "finish_reason": "eos",
+        "tokens": 9,
+        "metrics": {
+          "parsed_prediction": "rocafella records and priority records",
+          "exact_match": 1.0,
+          "f1": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Roc-A-Fella and Priority Records",
+        "finish_reason": "eos",
+        "tokens": 8,
+        "metrics": {
+          "parsed_prediction": "rocafella and priority records",
+          "exact_match": 0.0,
+          "f1": 0.888888888888889
+        }
+      }
+    }
+  }
+}

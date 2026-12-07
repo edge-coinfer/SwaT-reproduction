@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 433,
+  "record_id": "gsm8k:test:00433",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "15 gallons / 5 containers = 3 gallons per container\n3 gallons / 1/4 = 12 pints\n12 pints = 12 / 2 = 6 pints\n\nAnswer: 6",
+        "finish_reason": "eos",
+        "tokens": 49,
+        "metrics": {
+          "parsed_prediction": "6",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "15 gallons of gas were equally divided into 5 different containers. Each container had 3 gallons of gas. Josey needed 1/4 of a container to run her lawnmower. To find out how many pints of gasoline Josey needed, we first convert gallons to pints. Since 1 gallon is 8 pints, 3 gallons is 24 pints. Then, 1/4 of 24 pints is 6 pints. \n\nAnswer: 6",
+        "finish_reason": "eos",
+        "tokens": 104,
+        "metrics": {
+          "parsed_prediction": "6",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

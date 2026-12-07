@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 245,
+  "record_id": "gsm8k:test:00245",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Let the number of fish in each aquarium be $ x $. Since both aquariums have the same number of fish, the total number of fish in the two aquariums is $ 2x $. The difference between the number of snails in the two aquariums is twice the amount of fish in both aquariums, so:\n\n$$\n2x = 32 - x\n$$\n\nSolving for $ x $:\n\n$$\n2x + x = 32 \\\\\n3x = 32 \\\\\nx = \\frac{32}{3}\n$$\n\nSince $ x $ must be an integer, there is a mistake in the problem statement. However, if we assume that the difference between the number of snails in the two aquariums is 32, then:\n\n$$\nx = 16\n$$\n\nSo, the number of fish in each aquarium is 16.",
+        "finish_reason": "eos",
+        "tokens": 183,
+        "metrics": {
+          "parsed_prediction": "16",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Let the number of fish in each aquarium be $ x $. Since there are 4 snails in one aquarium and 32 snails in another, the total number of snails is $ 4 + 32 = 36 $. The difference between the number of snails in the two aquariums is twice the amount of fish in both aquariums. Since both aquariums have the same number of fish, the difference is $ 2x $.\n\nWe know that the difference between the snails and the fish is $ 2x $. The total number of snails is 36, so:\n\n$$\n36 = 2x + x = 3x\n$$\n\nSolving for $ x $:\n\n$$\nx = \\frac{36}{3} = 12\n$$\n\nThus, the number of fish in each aquarium is 12.",
+        "finish_reason": "eos",
+        "tokens": 182,
+        "metrics": {
+          "parsed_prediction": "12",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

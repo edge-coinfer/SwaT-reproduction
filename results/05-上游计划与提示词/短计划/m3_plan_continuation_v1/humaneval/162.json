@@ -1,0 +1,140 @@
+{
+  "dataset": "humaneval",
+  "index": 162,
+  "record_id": "humaneval:test:HumanEval/162",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "empty": {
+      "empty": {
+        "prediction": "    return md5(text)\n",
+        "answer_ids": [
+          262,
+          470,
+          10688,
+          20,
+          7235,
+          340
+        ],
+        "tokens": 6,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "NameError"
+        }
+      },
+      "plan": {
+        "prediction": "    import hashlib\n    return hashlib.md5(text.encode()).hexdigest()\n",
+        "answer_ids": [
+          262,
+          1159,
+          54495,
+          198,
+          262,
+          470,
+          54495,
+          21324,
+          20,
+          7235,
+          17313,
+          6011,
+          97224,
+          741
+        ],
+        "tokens": 14,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    "plan": {
+      "empty": {
+        "prediction": "    return md5(text)\n",
+        "answer_ids": [
+          262,
+          470,
+          10688,
+          20,
+          7235,
+          340
+        ],
+        "tokens": 6,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "NameError"
+        }
+      },
+      "plan": {
+        "prediction": "    import hashlib\n    return hashlib.md5(text.encode()).hexdigest()\n",
+        "answer_ids": [
+          262,
+          1159,
+          54495,
+          198,
+          262,
+          470,
+          54495,
+          21324,
+          20,
+          7235,
+          17313,
+          6011,
+          97224,
+          741
+        ],
+        "tokens": 14,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    "original": {
+      "empty": {
+        "prediction": "return md5(text)\n    if len(text) == 0:\n        return None",
+        "finish_reason": "eos",
+        "tokens": 19,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "IndentationError"
+        }
+      },
+      "plan": {
+        "prediction": "import hashlib\ndef string_to_md5(text):\n    return hashlib.md5(text.encode()).hexdigest()\n    \nif __name__ == '__main__':\n    text = 'Hello world'\n    print(string_to_md5(text))",
+        "finish_reason": "eos",
+        "tokens": 44,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    }
+  }
+}

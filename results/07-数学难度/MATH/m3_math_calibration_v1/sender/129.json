@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nIf $f(x) = 3-\\!\\sqrt{x}$ and $g(x) = 5x +2x^2$, what is $f(g(-5))$?\n</TASK>\n\n<ANALYSIS>\nTo solve $f(g(-5))$, first compute $g(-5)$ by substituting $x = -5$ into $g(x) = 5x + 2x^2$. Then, use the result of $g(-5)$ as the input to $f(x) = 3 - \\sqrt{x}$. A useful consistency check is to ensure that the output of $g(-5)$ is non-negative, since the square root function is only defined for non-negative inputs. If $g(-5)$ is negative, the problem would be undefined in the real numbers.",
+  "finish_reason": "eos",
+  "tokens": 170,
+  "index": 129,
+  "id": "MATH/train/algebra/920",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

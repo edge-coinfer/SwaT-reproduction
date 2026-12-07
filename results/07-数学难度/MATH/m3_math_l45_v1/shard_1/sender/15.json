@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nOn the Cartesian plane, the midpoint between two points $A(a,b)$ and $B(c,d)$ is $M(m,n)$. If $A$ is moved vertically upwards 8 units and horizontally to the right 2 units, and $B$ is moved vertically downwards 2 units and horizontally to the left 10 units, then the new midpoint between $A$ and $B$ is $M'$. What is the distance between $M$ and $M'$?\n</TASK>\n\n<ANALYSIS>\nThe midpoint $M$ is given by the average of the coordinates of $A$ and $B$: $M = \\left( \\frac{a+c}{2}, \\frac{b+d}{2} \\right)$. After the movements, the new coordinates of $A$ are $(a+2, b+8)$ and the new coordinates of $B$ are $(c-10, d-2)$. The new midpoint $M'$ is then $\\left( \\frac{(a+2)+(c-10)}{2}, \\frac{(b+8)+(d-2)}{2} \\right)$. To find the distance between $M$ and $M'$, we can compute the differences in their x and y coordinates and apply the distance formula. A useful consistency check is to note that the movement of $A$ and $B$ affects the midpoint in a predictable way, and the distance between the original and new midpoints should be the same as the distance between the original and new positions of the points divided by 2.\n</ANALYSIS>",
+  "finish_reason": "eos",
+  "tokens": 334,
+  "index": 15,
+  "id": "MATH/train/algebra/1688",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

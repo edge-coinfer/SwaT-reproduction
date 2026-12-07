@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 1082,
+  "record_id": "hotpotqa_bridge:validation:5a9057795542990a984935f7",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "an earlier Funcom game",
+        "finish_reason": "eos",
+        "tokens": 5,
+        "metrics": {
+          "parsed_prediction": "earlier funcom game",
+          "exact_match": 0.0,
+          "f1": 0.2222222222222222
+        }
+      },
+      "plan": {
+        "prediction": "massively multiplayer video game",
+        "finish_reason": "eos",
+        "tokens": 5,
+        "metrics": {
+          "parsed_prediction": "massively multiplayer video game",
+          "exact_match": 0.0,
+          "f1": 0.8
+        }
+      }
+    }
+  }
+}

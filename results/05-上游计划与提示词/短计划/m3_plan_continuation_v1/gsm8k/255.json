@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 255,
+  "record_id": "gsm8k:test:00255",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "10 * 20 = 200\n200 / 40 = 5\n5 * 8 = 40\nAnswer: 40",
+        "finish_reason": "eos",
+        "tokens": 37,
+        "metrics": {
+          "parsed_prediction": "40",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. There are 20 cows in each stall, so 20 × 10 = 200 cows in total.\n2. Mr. Sylas buys 40 cows, and divides them equally into 20 stalls, so 40 ÷ 20 = 2 cows per stall.\n3. 8 stalls × 2 cows per stall = 16 cows.\n4. The answer is 16.",
+        "finish_reason": "eos",
+        "tokens": 94,
+        "metrics": {
+          "parsed_prediction": "16",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

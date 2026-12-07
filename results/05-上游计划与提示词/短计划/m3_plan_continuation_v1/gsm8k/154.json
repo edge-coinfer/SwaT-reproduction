@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 154,
+  "record_id": "gsm8k:test:00154",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "16 * 3 + 16 * 2 = 16 * 5 = 80",
+        "finish_reason": "eos",
+        "tokens": 23,
+        "metrics": {
+          "parsed_prediction": "80",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Kimo attends classes on 16 weeks of school. In one semester, there are 16 weeks. Each week, he attends 3 classes (Monday, Wednesday, Friday) and 2 classes (Tuesday, Thursday). \n\nTotal classes per week: 3 + 2 = 5 classes. \n\nTotal classes in one semester: 16 weeks × 5 classes/week = 80 classes.\n\nTotal hours spent attending classes: 80 classes × 3 hours/class = 240 hours.\n\nAnswer: 240",
+        "finish_reason": "eos",
+        "tokens": 114,
+        "metrics": {
+          "parsed_prediction": "240",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

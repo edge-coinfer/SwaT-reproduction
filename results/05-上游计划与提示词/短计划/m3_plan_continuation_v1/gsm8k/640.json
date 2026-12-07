@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 640,
+  "record_id": "gsm8k:test:00640",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The base price of the truck is $30,000. The king cab upgrade costs $7,500. Leather seats cost one-third of that, so $2,500. Running boards cost $500 less than leather seats, so $2,000. The upgraded exterior light package costs $1,500. \n\nAdding all these together: $30,000 + $7,500 + $2,500 + $2,000 + $1,500 = 42,500. \n\nThe total cost of Bill's new truck is $42,500.",
+        "finish_reason": "eos",
+        "tokens": 144,
+        "metrics": {
+          "parsed_prediction": "42500",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The base price of the truck is $30,000. The king cab upgrade costs $7,500. Leather seats cost one-third of that, so $2,500. Running boards cost $500 less than leather seats, so $1,000. The upgraded exterior light package costs $1,500. \n\nAdding all these together: $30,000 + $7,500 + $2,500 + $1,000 + $1,500 = 41,500. \n\nThe total cost of Bill's new truck is $41,500.",
+        "finish_reason": "eos",
+        "tokens": 144,
+        "metrics": {
+          "parsed_prediction": "41500",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

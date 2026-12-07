@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1076,
+  "record_id": "gsm8k:test:01076",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "15 + 11 * 9 + 5.50 * 6 = 15 + 99 + 33 = 147",
+        "finish_reason": "eos",
+        "tokens": 35,
+        "metrics": {
+          "parsed_prediction": "147",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Terry sells 6 milkshakes for $5.50 each, so he makes 6 * 5.50 = $33.\nHe sells 9 burger platters for $11 each, so he makes 9 * 11 = $99.\nHe sells 20 sodas for $1.50 each, so he makes 20 * 1.50 = $30.\nTotal money made: 33 + 99 + 30 = 162.\n\nAnswer: 162",
+        "finish_reason": "eos",
+        "tokens": 118,
+        "metrics": {
+          "parsed_prediction": "162",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

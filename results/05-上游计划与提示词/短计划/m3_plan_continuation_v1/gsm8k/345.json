@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 345,
+  "record_id": "gsm8k:test:00345",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The restaurant has 40 tables with 4 legs each and 50 tables with 3 legs each. \n\nCalculating the total number of legs:\n- 40 tables × 4 legs = 160 legs\n- 50 tables × 3 legs = 150 legs\n\nTotal legs = 160 + 150 = 310\n\nAnswer: 310",
+        "finish_reason": "eos",
+        "tokens": 88,
+        "metrics": {
+          "parsed_prediction": "310",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The restaurant has 40 tables with 4 legs each and 50 tables with 3 legs each. \n\nCalculating the total number of legs:\n- For the 40 tables with 4 legs: $40 \\times 4 = 160$ legs\n- For the 50 tables with 3 legs: $50 \\times 3 = 150$ legs\n\nTotal legs: $160 + 150 = 310$\n\nAnswer: 310",
+        "finish_reason": "eos",
+        "tokens": 110,
+        "metrics": {
+          "parsed_prediction": "310",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

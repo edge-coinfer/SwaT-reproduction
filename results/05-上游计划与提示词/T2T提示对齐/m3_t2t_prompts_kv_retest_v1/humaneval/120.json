@@ -1,0 +1,108 @@
+{
+  "task_id": "HumanEval/120",
+  "manifest": "ed5f43e8ce76b307c19eab9e205781dcc4e6222d5f5ed835114cd4d4305e1760",
+  "source_ids_digest": "b42cf69de6edcc2398f8c8558b51fd4c1e4c43803db190605fadec125ccf549a",
+  "groups": {
+    "prefill_prefill_trained": {
+      "answer_ids": [
+        262,
+        470,
+        10615,
+        10939,
+        11,
+        1376,
+        27504,
+        856,
+        25,
+        856,
+        6732,
+        2546
+      ],
+      "prediction": "    return sorted(arr, key=lambda x: x[k])\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 47136768,
+      "transferred_tokens": 411,
+      "execution": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "TypeError"
+      }
+    },
+    "decode_prefill_trained": {
+      "answer_ids": [
+        262,
+        470,
+        10615,
+        10939,
+        11,
+        1376,
+        27504,
+        856,
+        25,
+        481,
+        87,
+        340
+      ],
+      "prediction": "    return sorted(arr, key=lambda x: -x)\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 111706112,
+      "transferred_tokens": 974,
+      "execution": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "decode_decode_trained": {
+      "answer_ids": [
+        262,
+        1932,
+        2019,
+        284,
+        4167,
+        262,
+        369,
+        600,
+        304,
+        2088,
+        6901,
+        10939,
+        9957,
+        286,
+        421,
+        2890,
+        989,
+        60,
+        861,
+        1932,
+        2019,
+        7609,
+        16,
+        10343,
+        310,
+        1932,
+        2019,
+        2057,
+        10939,
+        989,
+        2546,
+        262,
+        470,
+        1932,
+        2019,
+        3447,
+        74,
+        921
+      ],
+      "prediction": "    max_list = []\n    for i in range(len(arr)):\n        if arr[i] > max_list[-1]:\n            max_list.append(arr[i])\n    return max_list[:k]\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 111706112,
+      "transferred_tokens": 974,
+      "execution": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "IndexError"
+      }
+    }
+  }
+}

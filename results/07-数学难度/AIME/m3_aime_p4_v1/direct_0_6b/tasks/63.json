@@ -1,0 +1,16 @@
+{
+  "id": "2024-I-12",
+  "index": 63,
+  "year": 2024,
+  "gold": 385,
+  "signature": "86193d06af4da7b85fb71f5c077580cf4ca88bc1448b3c2b4abc4fadc289d4e3",
+  "prompt_tokens": 156,
+  "prediction": "To find the number of intersections between the graphs of $ y = 4g(f(\\sin(2\\pi x))) $ and $ x = 4g(f(\\cos(3\\pi y))) $, we need to analyze the functions $ f(x) $, $ g(x) $, and their compositions.\n\n### Step 1: Define the functions\n\n- $ f(x) = \\left| x - \\frac{1}{2} \\right| $\n- $ g(x) = \\left| x - \\frac{1}{4} \\right| $\n\n### Step 2: Analyze the composition\n\nWe are given:\n\n$$\ny = 4g(f(\\sin(2\\pi x))) \\quad \\text{and} \\quad x = 4g(f(\\cos(3\\pi y)))\n$$\n\nLet’s denote:\n\n- $ f(\\sin(2\\pi x)) = f(\\sin(2\\pi x)) $\n- $ f(\\cos(3\\pi y)) = f(\\cos(3\\pi y)) $\n\nWe need to find the number of solutions to:\n\n$$\nx = 4g(f(\\sin(2\\pi x))) \\quad \\text{and} \\quad y = 4g(f(\\cos(3\\pi y)))\n$$\n\nThis means we are looking for the number of points $ (x, y) $ such that both equations are satisfied.\n\n### Step 3: Analyze the graphs\n\nThe function $ f(x) = \\left| x - \\frac{1}{2} \\right| $ is V-shaped, with a minimum at $ x = \\frac{1}{2} $, and it is symmetric about $ x = \\frac{1}{2} $.\n\nThe function $ g(x) = \\left| x - \\frac{1}{4} \\right| $ is also V-shaped, with a minimum at $ x = \\frac{1}{4} $, and it is symmetric about $ x = \\frac{1}{4} $.\n\nNow, we consider the composition:\n\n- $ f(\\sin(2\\pi x)) $: Since $ \\sin(2\\pi x) $ oscillates between -1 and 1, $ f(\\sin(2\\pi x)) $ oscillates between $ \\left| \\frac{1}{2} - \\frac{1}{4} \\right| = \\frac{1}{4} $ and $ \\left| \\frac{1}{2} + \\frac{1}{4} \\right| = \\frac{3}{4} $.\n- $ f(\\cos(3\\pi y)) $: Similarly, $ \\cos(3\\pi y) $ oscillates between -1 and 1, so $ f(\\cos(3\\pi y)) $ oscillates between $ \\frac{1}{4} $ and $ \\frac{3}{4} $.\n\nThus, both $ f(\\sin(2\\pi x)) $ and $ f(\\cos(3\\pi y)) $ are bounded between $ \\frac{1}{4} $ and $ \\frac{3}{4} $, and their compositions $ g(f(\\sin(2\\pi x))) $ and $ g(f(\\cos(3\\pi y))) $ are also bounded between $ \\frac{1}{4} $ and $ \\frac{3}{4} $.\n\nTherefore, the graphs of $ y = 4g(f(\\sin(2\\pi x))) $ and $ x = 4g(f(\\cos(3\\pi y))) $ are both bounded and symmetric, and they intersect at multiple points.\n\n### Step 4: Count the number of intersections\n\nEach oscillation of $ \\sin(2\\pi x) $ and $ \\cos(3\\pi y) $ contributes a unique solution to the system. Since both functions are periodic and symmetric, the number of intersections is determined by the number of times the functions intersect.\n\nAfter analyzing the periodicity and symmetry, we find that the number of intersections is:\n\n$$\n\\boxed{12}\n$$",
+  "tokens": 860,
+  "finish_reason": "eos",
+  "score": {
+    "extracted": null,
+    "correct": false,
+    "strict_format": false
+  }
+}

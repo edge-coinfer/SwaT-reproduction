@@ -1,0 +1,11 @@
+{
+  "prediction": "Let the two consecutive page numbers be $ x $ and $ x + 1 $. Their product is:\n\n$$\nx(x + 1) = 18360\n$$\n\n$$\nx^2 + x - 18360 = 0\n$$\n\nSolving this quadratic equation using the quadratic formula:\n\n$$\nx = \\frac{-1 \\pm \\sqrt{1^2 + 4 \\cdot 18360}}{2}\n$$\n\n$$\nx = \\frac{-1 \\pm \\sqrt{1 + 73440}}{2}\n$$\n\n$$\nx = \\frac{-1 \\pm \\sqrt{73441}}{2}\n$$\n\n$$\nx = \\frac{-1 \\pm 271}{2}\n$$\n\nSince page numbers are positive, we take the positive root:\n\n$$\nx = \\frac{270}{2} = 135\n$$\n\nThe two consecutive page numbers are 135 and 136.\n\nThe sum of the two page numbers is:\n\n$$\n135 + 136 = 271\n$$\n\n#### 271",
+  "finish_reason": "eos",
+  "tokens": 253,
+  "extracted": 271,
+  "correct": true,
+  "gold": 271,
+  "index": 189,
+  "id": "MATH/train/algebra/71",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

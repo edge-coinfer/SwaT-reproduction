@@ -1,0 +1,11 @@
+{
+  "prediction": "To rationalize the denominator of $\\frac{1+\\sqrt{3}}{1-\\sqrt{3}}$, we multiply both the numerator and the denominator by the conjugate of the denominator, which is $1+\\sqrt{3}$:\n\n$$\n\\frac{1+\\sqrt{3}}{1-\\sqrt{3}} \\cdot \\frac{1+\\sqrt{3}}{1+\\sqrt{3}} = \\frac{(1+\\sqrt{3})^2}{(1)^2 - (\\sqrt{3})^2}\n$$\n\n$$\n= \\frac{1 + 2\\sqrt{3} + 3}{1 - 3} = \\frac{4 + 2\\sqrt{3}}{-2}\n$$\n\n$$\n= \\frac{-2(2 + \\sqrt{3})}{2} = -2 - 2\\sqrt{3}\n$$\n\nNow, express the answer in the form $A + B\\sqrt{C}$, where $A = -2$, $B = -2$, and $C = 3$. Therefore, $ABC = (-2)(-2)(3) = 12$.\n\n#### 12",
+  "finish_reason": "eos",
+  "tokens": 247,
+  "extracted": 12,
+  "correct": false,
+  "gold": 6,
+  "index": 97,
+  "id": "MATH/train/algebra/672",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

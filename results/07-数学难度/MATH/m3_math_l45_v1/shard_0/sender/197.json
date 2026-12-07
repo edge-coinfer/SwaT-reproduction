@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nLet $A$ and $B$ be real numbers such that $\\frac{A}{x-5}+B(x+1)=\\frac{-3x^2+12x+22}{x-5}$. What is $A+B$?\n</TASK>\n\n<ANALYSIS>\nTo solve for $A$ and $B$, we can start by combining the terms on the left-hand side of the equation over a common denominator. The left-hand side is $\\frac{A}{x-5} + B(x+1)$, which can be rewritten as $\\frac{A + B(x+1)(x-5)}{x-5}$. Setting this equal to the right-hand side $\\frac{-3x^2+12x+22}{x-5}$, we can equate the numerators:\n\n$$\nA + B(x+1)(x-5) = -3x^2 + 12x + 22\n$$\n\nExpanding the left-hand side:\n\n$$\nA + B(x^2 - 4x - 5) = -3x^2 + 12x + 22\n$$\n\nNow, group like terms and compare coefficients of $x^2$, $x$, and the constant term to solve for $A$ and $B$. A useful consistency check is to verify that the resulting values of $A$ and $B$ satisfy the original equation for a specific value of $x$ (e.g., $x = 6$) to ensure no algebraic errors were made.",
+  "finish_reason": "eos",
+  "tokens": 332,
+  "index": 197,
+  "id": "MATH/train/algebra/102",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

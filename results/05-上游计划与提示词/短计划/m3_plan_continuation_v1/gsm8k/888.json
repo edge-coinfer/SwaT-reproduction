@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 888,
+  "record_id": "gsm8k:test:00888",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Lani baked 55 cookies. She ate 5 five cookies and placed the rest equally into five jars. The total number of cookies she ate is 5 * 5 = 25. The remaining cookies are 55 - 25 = 30. Dividing 30 by 5 jars gives 6 cookies per jar. \n\nAnswer: 6",
+        "finish_reason": "eos",
+        "tokens": 78,
+        "metrics": {
+          "parsed_prediction": "6",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Lani baked 55 cookies. She ate 5 cookies and placed the rest equally into 5 jars. The remaining cookies are $55 - 5 = 50$. Dividing 50 by 5 gives 10. \n\nAnswer: 10",
+        "finish_reason": "eos",
+        "tokens": 57,
+        "metrics": {
+          "parsed_prediction": "10",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

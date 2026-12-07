@@ -1,0 +1,124 @@
+{
+  "sender": "__SENDER__",
+  "receiver": "__RECEIVER__",
+  "traces": {
+    "raw": "{run}/traces/gsm8k_train.jsonl",
+    "clean": "{run}/traces/gsm8k_train_clean.jsonl",
+    "min_raw_rows": 7400,
+    "min_clean_rows": 6500,
+    "gpus": 1,
+    "generate_args": {
+      "receiver-model": "{receiver}",
+      "tasks": ["gsm8k:train"],
+      "batch-size": 32,
+      "max-new-tokens": 512,
+      "max-length": 2048,
+      "device": "cuda:0"
+    }
+  },
+  "train_common": {
+    "args": {
+      "sender-model": "{sender}",
+      "receiver-model": "{receiver}",
+      "exclude-answer-message": true,
+      "arch": "v2",
+      "d-model": 1024,
+      "n-layers": 9,
+      "n-heads": 16,
+      "ffn-dim": 4096,
+      "causal-cross-attention": true,
+      "bound-cache-stats": true,
+      "bound-stats-exact-grad": true,
+      "max-length": 8192,
+      "seed": 44,
+      "device": "cuda:0",
+      "receiver-device": "cuda:0",
+      "renderer-device": "cuda:0"
+    }
+  },
+  "stage1": {
+    "gpus": 1,
+    "args": {
+      "output-dir": "{run}/stage1",
+      "datasets": [
+        "{repo}/multiagent/data/renderer_text/pg19_wikitext103_train_4k4k_20m.jsonl",
+        "qasper+nox:train",
+        "quality:train",
+        "hotpotqa:train",
+        "musique:train"
+      ],
+      "limit-per-dataset": 2500,
+      "max-trace-length": 4096,
+      "batch-size": 1,
+      "epochs": 1,
+      "max-steps": 5000,
+      "learning-rate": 0.0003,
+      "lr-scheduler": "cosine",
+      "warmup-steps": 300,
+      "weight-decay": 0.001,
+      "max-grad-norm": 1.0,
+      "grad-skip-threshold": 5.0,
+      "stat-calibration-batches": 8,
+      "phase-schedule": "kv-only",
+      "position-mode": "interp",
+      "downstream-eval-every": 1000,
+      "downstream-eval-datasets": ["qasper:validation", "quality:boosted"],
+      "downstream-eval-samples": 64,
+      "downstream-eval-strides": [1, 4],
+      "downstream-generate-samples": 64,
+      "downstream-max-new-tokens": 32,
+      "report-every": 30,
+      "save-every": 5000
+    }
+  },
+  "stage2": {
+    "gpus": 1,
+    "args": {
+      "output-dir": "{run}/stage2",
+      "init-weights-from": "{stage1_checkpoint}",
+      "datasets": [
+        "{repo}/multiagent/data/renderer_text/pg19_wikitext103_train_4k4k_20m.jsonl",
+        "qasper+nox:train",
+        "quality+limit=2500:train",
+        "hotpotqa+limit=2500:train",
+        "musique+limit=2500:train",
+        "arc-c:train",
+        "hellaswag+limit=3000:train",
+        "winogrande+limit=3000:train",
+        "mmlu+limit=3000:auxiliary_train",
+        "{traces}"
+      ],
+      "limit-per-dataset": 7500,
+      "max-trace-length": 4096,
+      "dense-max-length": 4096,
+      "epochs": 2,
+      "max-steps": 24000,
+      "learning-rate": 0.000003,
+      "lr-scheduler": "constant",
+      "warmup-steps": 50,
+      "phase-schedule": "mixed",
+      "ce-batch-fraction": 1.0,
+      "ce-loss": "hard",
+      "dense-batch-fraction": 0.3,
+      "dense-w-choices": [0, 1, 4, 16],
+      "dense-datasets": [
+        "{repo}/multiagent/data/renderer_text/pg19_train_4k4k_20m.jsonl",
+        "{repo}/multiagent/data/renderer_text/wikitext103_train_4k4k_10m.jsonl"
+      ],
+      "downstream-eval-every": 500,
+      "downstream-eval-datasets": ["qasper:validation", "quality:boosted"],
+      "downstream-eval-strides": [1, 4],
+      "save-every": 4000,
+      "empty-cache-every": 0,
+      "checkpoint-receiver": true
+    }
+  },
+  "eval": {
+    "enabled": false,
+    "output_dir": "{run}/eval",
+    "common_args": {"seed": 42, "device": "cuda:0"},
+    "vanilla": {"gpus": 1, "args": {"model": "{receiver}"}},
+    "renderer": {"gpus": 1, "args": {}},
+    "benchmarks": []
+  }
+}

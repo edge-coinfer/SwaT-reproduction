@@ -1,0 +1,11 @@
+{
+  "prediction": "Given $\\frac{x}{y} = \\frac{10}{4}$ and $y = 18$, we can solve for $x$ as follows:\n\n$$\n\\frac{x}{18} = \\frac{10}{4}\n$$\n\n$$\nx = \\frac{10}{4} \\times 18 = 45\n$$\n\n#### 45",
+  "finish_reason": "eos",
+  "tokens": 82,
+  "extracted": 45,
+  "correct": true,
+  "gold": 45,
+  "index": 2,
+  "id": "MATH/train/prealgebra/422",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

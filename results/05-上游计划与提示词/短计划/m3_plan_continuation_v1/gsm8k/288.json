@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 288,
+  "record_id": "gsm8k:test:00288",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The delivery trucks can carry a total weight of 2000 pounds. Each flagstone weighs 75 pounds. To transport 80 flagstones, we need to calculate the total weight required and then determine how many trucks are needed.\n\n1. Calculate the total weight required for 80 flagstones:\n   $$\n   80 \\text{ flagstones} \\times 75 \\text{ pounds/flagstone} = 6000 \\text{ pounds}\n   $$\n\n2. Determine how many trucks are needed to carry 6000 pounds:\n   $$\n   \\frac{6000 \\text{ pounds}}{2000 \\text{ pounds/truck}} = 3 \\text{ trucks}\n   $$\n\nAnswer: 3",
+        "finish_reason": "eos",
+        "tokens": 164,
+        "metrics": {
+          "parsed_prediction": "3",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Each flagstone weighs 75 pounds.\n2. The delivery trucks can carry a total weight of 2000 pounds.\n3. The company needs to transport 80 flagstones.\n4. Calculate the total weight required: $ 80 \\times 75 = 6000 $ pounds.\n5. Divide the total weight by the truck capacity: $ 6000 \\div 2000 = 3 $.\n\nAnswer: 3",
+        "finish_reason": "eos",
+        "tokens": 101,
+        "metrics": {
+          "parsed_prediction": "3",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

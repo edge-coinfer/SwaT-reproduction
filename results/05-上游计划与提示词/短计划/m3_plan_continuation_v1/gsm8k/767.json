@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 767,
+  "record_id": "gsm8k:test:00767",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Sam needs 5 kilograms of oranges for 1 liter of juice. To make 4 liters, he needs 4 * 5 = 20 kilograms of oranges. Each kilogram costs $3, so 20 * 3 = $60.",
+        "finish_reason": "eos",
+        "tokens": 54,
+        "metrics": {
+          "parsed_prediction": "60",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Sam needs 5 kilograms of oranges for 1 liter of juice. To make 4 liters of juice, he needs 4 * 5 = 20 kilograms of oranges. Each kilogram costs $3, so 20 * $3 = $60. \n\nAnswer: 60",
+        "finish_reason": "eos",
+        "tokens": 62,
+        "metrics": {
+          "parsed_prediction": "60",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

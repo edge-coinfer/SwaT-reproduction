@@ -1,0 +1,11 @@
+{
+  "prediction": "To convert cubic yards to cubic feet, we use the conversion factor: 1 yard = 3 feet. Therefore, 1 cubic yard = 3 cubic feet.\n\nThree cubic yards = 3 × 3 = 9 cubic feet.\n\nFinal answer: 9 cubic feet.",
+  "finish_reason": "eos",
+  "tokens": 57,
+  "extracted": null,
+  "correct": false,
+  "gold": 81,
+  "index": 53,
+  "id": "MATH/train/algebra/683",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

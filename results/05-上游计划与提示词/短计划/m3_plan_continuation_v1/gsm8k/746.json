@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 746,
+  "record_id": "gsm8k:test:00746",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The first amusement park has a $26 fee for each adult and a $12 fee for each child. The second has a $14 fee for each adult and $10 for each child. If there are 2 adults and 2 children in their family, the total cost for the first park is $26 * 2 + $12 * 2 = $52. The total cost for the second park is $14 * 2 + $10 * 2 = $38. The difference is $52 - $38 = $14. Therefore, they will be able to save $14.",
+        "finish_reason": "eos",
+        "tokens": 135,
+        "metrics": {
+          "parsed_prediction": "14",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The first amusement park has a $26 fee for each adult and a $12 fee for each child. The second has a $14 fee for each adult and $10 for each child. \n\nFor the first park: \n- 2 adults × $26 = $52\n- 2 children × $12 = $24\n- Total = $52 + $24 = $76\n\nFor the second park: \n- 2 adults × $14 = $28\n- 2 children × $10 = $20\n- Total = $28 + $20 = $48\n\nThe second park has a lower total cost. \n\nThe difference is $76 - $48 = $28.\n\nAnswer: 28",
+        "finish_reason": "eos",
+        "tokens": 167,
+        "metrics": {
+          "parsed_prediction": "28",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

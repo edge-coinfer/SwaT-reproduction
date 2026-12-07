@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 241,
+  "record_id": "gsm8k:test:00241",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Dolly and Pandora have 2 books each, so together they have 4 books. If they read each other's books as well as their own, they collectively read 4 + 2 = 6 books.",
+        "finish_reason": "eos",
+        "tokens": 44,
+        "metrics": {
+          "parsed_prediction": "6",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Dolly and Pandora collectively read 3 books.",
+        "finish_reason": "eos",
+        "tokens": 10,
+        "metrics": {
+          "parsed_prediction": "3",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

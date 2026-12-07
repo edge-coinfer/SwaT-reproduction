@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 5158,
+  "record_id": "hotpotqa_bridge:validation:5a7a11c85542996a35c170b4",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The series which the Four III is the final installment of is \"Si Da Ming Bu\"",
+        "finish_reason": "eos",
+        "tokens": 18,
+        "metrics": {
+          "parsed_prediction": "series which four iii is final installment of is si da ming bu",
+          "exact_match": 0.0,
+          "f1": 0.125
+        }
+      },
+      "plan": {
+        "prediction": "The series is called \"The Four\"",
+        "finish_reason": "eos",
+        "tokens": 8,
+        "metrics": {
+          "parsed_prediction": "series is called four",
+          "exact_match": 0.0,
+          "f1": 0.28571428571428575
+        }
+      }
+    }
+  }
+}

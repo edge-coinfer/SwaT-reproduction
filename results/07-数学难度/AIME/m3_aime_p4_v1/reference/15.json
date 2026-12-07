@@ -1,0 +1,36 @@
+{
+  "id": "2022-II-1",
+  "gold": 154,
+  "year": 2022,
+  "signature": "9879bf4d445f9ff4f3497c79254652bf66bf50981bfe97ffdd3df2b1226856fc",
+  "t2t": {
+    "prediction": "#### 11\n\nThe minimum number of adults who could have been at the concert after the bus arrived is 11.",
+    "tokens": 26,
+    "finish_reason": "eos",
+    "sender": {
+      "prediction": "<TASK>\nAdults made up $\\frac{5}{12}$ of the crowd of people at a concert. After a bus carrying $50$ more people arrived, adults made up $\\frac{11}{25}$ of the people at the concert. Find the minimum number of adults who could have been at the concert after the bus arrived.\n</TASK>\n\n<ANALYSIS>\nLet the initial number of people at the concert be $x$. Then the number of adults initially is $\\frac{5}{12}x$ and the number of children is $\\frac{7}{12}x$.\n\nAfter the bus arrives, the total number of people becomes $x + 50$. Let the number of adults after the bus arrives be $A$. Then the number of children is $x + 50 - A$.\n\nWe are told that after the bus arrives, adults make up $\\frac{11}{25}$ of the crowd, so:\n\n$$\n\\frac{A}{x + 50} = \\frac{11}{25}\n$$\n\nThis gives us the equation:\n\n$$\n25A = 11(x + 50)\n$$\n\nWe also know that the number of adults after the bus arrives must be at least the number of adults before the bus arrived, since the bus could have brought only children or a mix. So:\n\n$$\nA \\geq \\frac{5}{12}x\n$$\n\nWe can use these two equations to find possible values of $x$ and $A$ that satisfy both conditions. The key is to find the smallest integer value of $A$ that satisfies both equations.\n\nA useful consistency check is to ensure that the number of people before and after the bus arrives are integers, and that the number of adults is also an integer. This helps narrow down the possible values of $x$ and $A$.",
+      "tokens": 395,
+      "finish_reason": "eos"
+    },
+    "score": {
+      "extracted": null,
+      "correct": false,
+      "strict_format": false
+    }
+  },
+  "old_swat": {
+    "prediction": "Let $ x $ be the number of adults at the concert before the bus arrived. Then, the number of people at the concert is $ x + 50 $.\n\nWe are told that adults made up $ \\frac{5}{12} $ of the crowd, so:\n\n$$\n\\frac{5}{12}(x + 50) = x\n$$\n\nSolving for $ x $:\n\n$$\n\\frac{5}{12}(x + 50) = x \\\\\n5(x + 50) = 12x \\\\\n5x + 250 = 12x \\\\\n250 = 7x \\\\\nx = \\frac{250}{7} \\approx 35.71\n$$\n\nSince the number of people must be an integer, we round down to the nearest whole number. The minimum number of adults who could have been at the concert after the bus arrived is 15.\n\nAnswer: 15",
+    "tokens": 206,
+    "finish_reason": "eos",
+    "sender_generated_tokens": 0,
+    "score": {
+      "extracted": 15,
+      "correct": false,
+      "strict_format": false
+    }
+  },
+  "checkpoint_stat": [
+    3033320675,
+    1795264359211874167
+  ]
+}

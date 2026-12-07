@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 559,
+  "record_id": "gsm8k:test:00559",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "10",
+        "finish_reason": "eos",
+        "tokens": 3,
+        "metrics": {
+          "parsed_prediction": "10",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Octavia drinks half the daily recommended cups of coffee. The daily recommended cups are 4, so Octavia drinks 4 / 2 = 2 cups.\n2. Juan drinks 10 times the amount of coffee she drinks. So, Juan drinks 2 * 10 = 20 cups.\n3. The doctor has asked Juan to reduce his coffee intake to the daily recommendation of 4 cups. So, the amount he needs to reduce is 20 - 4 = 16 cups.\n\nAnswer: 16",
+        "finish_reason": "eos",
+        "tokens": 113,
+        "metrics": {
+          "parsed_prediction": "16",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

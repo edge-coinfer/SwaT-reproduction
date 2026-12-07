@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 557,
+  "record_id": "gsm8k:test:00557",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The bag of buttons had 21 buttons in it. Seven buttons had two holes and the rest had four holes. The total number of holes is calculated as follows: 7 buttons * 2 holes + 14 buttons * 4 holes = 14 + 56 = 70. The answer is 70.",
+        "finish_reason": "eos",
+        "tokens": 70,
+        "metrics": {
+          "parsed_prediction": "70",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The bag of buttons had 21 buttons in total. Seven buttons had two holes and the rest had four holes. The total number of holes is calculated as follows:\n\n7 buttons with 2 holes = 14 holes  \nThe remaining 14 buttons have 4 holes each = 14 × 4 = 56 holes  \nTotal holes = 14 + 56 = 70\n\nAnswer: 70",
+        "finish_reason": "eos",
+        "tokens": 90,
+        "metrics": {
+          "parsed_prediction": "70",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

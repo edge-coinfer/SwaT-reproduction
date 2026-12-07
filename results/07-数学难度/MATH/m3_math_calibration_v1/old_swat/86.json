@@ -1,0 +1,12 @@
+{
+  "prediction": "The average of 12, 21, and $x$ is 18. To find $x$, we can use the formula for the average:\n\n$$\n\\frac{12 + 21 + x}{3} = 18\n$$\n\nSolving for $x$:\n\n$$\n12 + 21 + x = 54\n$$\n$$\nx = 54 - 33 = 21\n$$\n\nThe value of $x$ is 21.",
+  "tokens": 110,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 21,
+  "index": 86,
+  "id": "MATH/train/prealgebra/173",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1049,
+  "record_id": "gsm8k:test:01049",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Half of 50 books are English: 50 / 2 = 25\n10% of 50 books are German: 10% of 50 = 5\nAll others are Spanish: 50 - 25 - 5 = 20\nAnswer: 20",
+        "finish_reason": "eos",
+        "tokens": 68,
+        "metrics": {
+          "parsed_prediction": "20",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Half of the 50 books are English: $ \\frac{1}{2} \\times 50 = 25 $.\n\n10% of the books are German: $ 0.10 \\times 50 = 5 $.\n\nThe remaining books are Spanish: $ 50 - 25 - 5 = 20 $.\n\nAnswer: 20",
+        "finish_reason": "eos",
+        "tokens": 82,
+        "metrics": {
+          "parsed_prediction": "20",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

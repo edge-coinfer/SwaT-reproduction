@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 5503,
+  "record_id": "hotpotqa_bridge:validation:5a765fe85542992d0ec060c5",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "the most influential private citizen in the America of his day",
+        "finish_reason": "eos",
+        "tokens": 11,
+        "metrics": {
+          "parsed_prediction": "most influential private citizen in america of his day",
+          "exact_match": 1.0,
+          "f1": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "the most influential private citizen in the America of his day",
+        "finish_reason": "eos",
+        "tokens": 11,
+        "metrics": {
+          "parsed_prediction": "most influential private citizen in america of his day",
+          "exact_match": 1.0,
+          "f1": 1.0
+        }
+      }
+    }
+  }
+}

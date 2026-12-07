@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1031,
+  "record_id": "gsm8k:test:01031",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "# Calculate the number of tickets each graduate receives\ntotal_seats = 6000\ngraduates_seats = 950 + 300\nremaining_seats = total_seats - graduates_seats\n\n# Each graduate gets half of the remaining seats\ntickets_per_graduate = remaining_seats / 2\n\n# Output the result\nprint(tickets_per_graduate)",
+        "finish_reason": "eos",
+        "tokens": 81,
+        "metrics": {
+          "parsed_prediction": "2",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The total number of seats available is 6000. After accounting for 950 seats for graduates and 300 seats for faculty, the remaining seats are 6000 - 950 - 300 = 4750. The tickets are split equally, so each graduate receives 4750 / 600 = 7.916666... tickets. Since tickets are whole numbers, each graduate receives 7 tickets. \n\nAnswer: 7",
+        "finish_reason": "eos",
+        "tokens": 109,
+        "metrics": {
+          "parsed_prediction": "7",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

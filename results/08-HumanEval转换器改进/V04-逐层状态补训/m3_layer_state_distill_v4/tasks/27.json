@@ -1,0 +1,50 @@
+{
+  "task_id": "HumanEval/27",
+  "protocol": "c1d28f198dff4a00360ebf4a6bf7ba7c6a6612a7d02dd222762210fb6ca44d09",
+  "selected_sha": "b014ee51e27e716c2e80255a03406f75ff804a28cd65258826aef40bc5c76ef6",
+  "student": {
+    "answer_ids": [
+      73594,
+      12669,
+      198,
+      750,
+      18287,
+      19096,
+      3609,
+      982,
+      262,
+      4210,
+      2461,
+      264,
+      2661,
+      914,
+      11,
+      18287,
+      42047,
+      5766,
+      311,
+      39482,
+      323,
+      16774,
+      45291,
+      14442,
+      262,
+      470,
+      914,
+      54537,
+      5638,
+      741,
+      73594
+    ],
+    "prediction": "```python\ndef flip_case(string):\n    \"\"\"For a given string, flip lowercase characters to uppercase and vice versa.\"\"\"\n    return string.swapcase()\n```",
+    "finish_reason": "eos",
+    "execution": {
+      "pass@1": 1.0,
+      "status": "passed"
+    }
+  },
+  "original_pass": 1.0,
+  "native_pass": 1.0,
+  "round1_pass": 1.0,
+  "parent_replay": null
+}

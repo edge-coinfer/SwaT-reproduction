@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 661,
+  "record_id": "gsm8k:test:00661",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The normal brand of coffee costs $5 per pound. Roger had to buy a more expensive brand that cost 20% more, so the cost per pound is $5 * 1.20 = $6. He decided to buy a week's worth of coffee, which is 7 days * 1 pound = 7 pounds. The total cost of coffee is 7 pounds * $6 = $42. He also bought a donut for $2. The total cost is $42 + $2 = $44. \n\nAnswer: 44",
+        "finish_reason": "eos",
+        "tokens": 118,
+        "metrics": {
+          "parsed_prediction": "44",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "1. The normal brand of coffee costs $5 per pound.\n2. The more expensive brand costs 20% more, so $5 * 1.20 = $6 per pound.\n3. Roger buys a week's worth of coffee, which is 7 days * 1 pound = 7 pounds.\n4. The cost of coffee is 7 * $6 = $42.\n5. He also buys a donut for $2.\n6. Total cost is $42 + $2 = $44.\n\nAnswer: 44",
+        "finish_reason": "eos",
+        "tokens": 116,
+        "metrics": {
+          "parsed_prediction": "44",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

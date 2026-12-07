@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1206,
+  "record_id": "gsm8k:test:01206",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Calculate 40% of $250,000:  \n   $250,000 × 0.40 = $100,000.\n\n2. Calculate 60% of $100,000:  \n   $100,000 × 0.60 = $60,000.\n\n3. Subtract the debt from the total amount:  \n   $100,000 - $60,000 = $40,000.\n\n4. The leftover amount is $40,000.  \n   Final answer: 40000",
+        "finish_reason": "eos",
+        "tokens": 147,
+        "metrics": {
+          "parsed_prediction": "40000",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Calculate the loan amount: $250,000 * 40% = $100,000.\n2. Calculate the amount used to pay off debts: $100,000 * 60% = $60,000.\n3. Subtract the debt payment from the loan amount: $100,000 - $60,000 = $40,000.\n\nAnswer: 40000",
+        "finish_reason": "eos",
+        "tokens": 107,
+        "metrics": {
+          "parsed_prediction": "40000",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

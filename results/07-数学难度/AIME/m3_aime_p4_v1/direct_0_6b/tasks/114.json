@@ -1,0 +1,16 @@
+{
+  "id": "2025-dataset-24",
+  "index": 114,
+  "year": 2025,
+  "gold": 907,
+  "signature": "86193d06af4da7b85fb71f5c077580cf4ca88bc1448b3c2b4abc4fadc289d4e3",
+  "prompt_tokens": 142,
+  "prediction": "To solve the problem, we need to count the number of subsets of 16 chairs such that no two people sit next to each other. This is equivalent to choosing an even number of chairs from a row of 16 chairs, with the condition that no two selected chairs are adjacent.\n\n### Step 1: Count valid subsets\n\nWe can model this as placing 8 people in 16 chairs such that no two are adjacent. This is equivalent to placing 8 non-adjacent objects in 16 positions.\n\nThis is a classic stars and bars problem. The number of ways to choose 8 non-adjacent chairs from 16 is:\n\n$$\n\\binom{16 - 8 + 1}{8} = \\binom{9}{8} = 9\n$$\n\nSo, there are 9 valid subsets.\n\n### Step 2: Find the remainder when $N$ is divided by 1000\n\n$$\nN = 9 \\Rightarrow \\text{Remainder when } N \\text{ is divided by } 1000 = 9\n$$\n\n### Final Answer:\n\n$$\n\\boxed{009}\n$$",
+  "tokens": 246,
+  "finish_reason": "eos",
+  "score": {
+    "extracted": null,
+    "correct": false,
+    "strict_format": false
+  }
+}

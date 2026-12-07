@@ -1,0 +1,11 @@
+{
+  "prediction": "The largest multiple of $9$ whose negation is greater than $-100$ is $9 \\times 11 = 99$. \n\n#### 99",
+  "finish_reason": "eos",
+  "tokens": 37,
+  "extracted": 99,
+  "correct": true,
+  "gold": 99,
+  "index": 196,
+  "id": "MATH/train/prealgebra/944",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

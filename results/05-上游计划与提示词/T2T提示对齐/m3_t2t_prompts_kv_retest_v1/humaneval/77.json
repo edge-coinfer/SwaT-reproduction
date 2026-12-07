@@ -1,0 +1,101 @@
+{
+  "task_id": "HumanEval/77",
+  "manifest": "ed5f43e8ce76b307c19eab9e205781dcc4e6222d5f5ed835114cd4d4305e1760",
+  "source_ids_digest": "574ea442b005fe3c5ff7e1b2539b2db23a45a76132bbc85c1c24934a363a6c14",
+  "groups": {
+    "prefill_prefill_trained": {
+      "answer_ids": [
+        262,
+        470,
+        264,
+        2604,
+        220,
+        15,
+        323,
+        264,
+        1018,
+        220,
+        18,
+        621,
+        220,
+        15,
+        198
+      ],
+      "prediction": "    return a >= 0 and a % 3 == 0\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 34521088,
+      "transferred_tokens": 301,
+      "execution": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "decode_prefill_trained": {
+      "answer_ids": [
+        262,
+        470,
+        374,
+        45411,
+        2877,
+        340
+      ],
+      "prediction": "    return iscube(a)\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 94617600,
+      "transferred_tokens": 825,
+      "execution": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "RecursionError"
+      }
+    },
+    "decode_decode_trained": {
+      "answer_ids": [
+        262,
+        421,
+        264,
+        621,
+        220,
+        15,
+        510,
+        286,
+        470,
+        3007,
+        198,
+        262,
+        421,
+        264,
+        1018,
+        220,
+        17,
+        621,
+        220,
+        15,
+        510,
+        286,
+        470,
+        374,
+        45411,
+        2877,
+        442,
+        220,
+        17,
+        340,
+        262,
+        470,
+        3557,
+        198
+      ],
+      "prediction": "    if a == 0:\n        return True\n    if a % 2 == 0:\n        return iscube(a // 2)\n    return False\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 94617600,
+      "transferred_tokens": 825,
+      "execution": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    }
+  }
+}

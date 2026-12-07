@@ -1,0 +1,76 @@
+{
+  "task_id": "HumanEval/52",
+  "manifest": "ed5f43e8ce76b307c19eab9e205781dcc4e6222d5f5ed835114cd4d4305e1760",
+  "source_ids_digest": "e9abad1daece2fcc940d98b71b7809e45e28e2d4bdca3e33e43dc4560092d6f4",
+  "groups": {
+    "prefill_prefill_trained": {
+      "answer_ids": [
+        262,
+        470,
+        678,
+        2075,
+        366,
+        259,
+        369,
+        856,
+        304,
+        326,
+        340
+      ],
+      "prediction": "    return all(x < t for x in l)\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 31195136,
+      "transferred_tokens": 272,
+      "execution": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "decode_prefill_trained": {
+      "answer_ids": [
+        262,
+        470,
+        678,
+        2026,
+        366,
+        259,
+        369,
+        384,
+        304,
+        326,
+        340
+      ],
+      "prediction": "    return all(e < t for e in l)\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 80396288,
+      "transferred_tokens": 701,
+      "execution": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "decode_decode_trained": {
+      "answer_ids": [
+        262,
+        470,
+        678,
+        2075,
+        366,
+        259,
+        369,
+        856,
+        304,
+        326,
+        340
+      ],
+      "prediction": "    return all(x < t for x in l)\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 80396288,
+      "transferred_tokens": 701,
+      "execution": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nWhen three numbers are added two at a time the sums are 29, 46, and 53. What is the sum of all three numbers?\n</TASK>\n\n<ANALYSIS>\nWhen three numbers are added two at a time, the sum of all three numbers can be found by adding the three pairwise sums and then dividing by 2. This is because each number is counted twice in the total of the pairwise sums. A useful consistency check is to ensure that the sum of the three pairwise sums is even, as it must be divisible by 2 to get the sum of the original three numbers.",
+  "finish_reason": "eos",
+  "tokens": 129,
+  "index": 55,
+  "id": "MATH/train/algebra/1275",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

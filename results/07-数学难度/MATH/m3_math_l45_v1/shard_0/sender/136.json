@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nJamie has a jar of coins containing the same number of nickels, dimes and quarters. The total value of the coins in the jar is $\\$$13.20. How many nickels does Jamie have?\n</TASK>\n\n<ANALYSIS>\nLet the number of nickels, dimes, and quarters be $ x $. Since there are the same number of each type of coin, the total value can be expressed as:\n\n- Value of nickels: $ 0.05x $\n- Value of dimes: $ 0.10x $\n- Value of quarters: $ 0.25x $\n\nThe total value is the sum of these:\n\n$$ 0.05x + 0.10x + 0.25x = 13.20 $$\n\nCombining like terms:\n\n$$ 0.40x = 13.20 $$\n\nTo find $ x $, divide both sides by 0.40:\n\n$$ x = \\frac{13.20}{0.40} $$\n\nA useful consistency check is to ensure that the total value of the coins, when calculated using the number of each type of coin, equals $\\$$13.20. This helps verify that the value of $ x $ is correct.",
+  "finish_reason": "eos",
+  "tokens": 276,
+  "index": 136,
+  "id": "MATH/train/prealgebra/872",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

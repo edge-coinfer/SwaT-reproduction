@@ -1,0 +1,11 @@
+{
+  "prediction": "Leigh walked 40 yards south, 60 yards west, 10 yards north, and 20 yards east. The net displacement is calculated by adding the westward and eastward movements, and subtracting the southward and northward movements. \n\n- Net displacement in the east-west direction: $60 - 20 = 40$ yards.\n- Net displacement in the north-south direction: $40 - 10 = 30$ yards.\n\nThe total distance from point $A$ to point $B$ is the hypotenuse of a right triangle with legs 40 and 30. \n\n$$\n\\text{Length of } \\overline{AB} = \\sqrt{40^2 + 30^2} = \\sqrt{1600 + 900} = \\sqrt{2500} = 50 \\text{ yards}\n$$\n\nThe final answer is:\n\n$$\n\\boxed{50}\n$$",
+  "finish_reason": "eos",
+  "tokens": 212,
+  "extracted": 50,
+  "correct": true,
+  "gold": 50,
+  "index": 160,
+  "id": "MATH/train/prealgebra/612",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

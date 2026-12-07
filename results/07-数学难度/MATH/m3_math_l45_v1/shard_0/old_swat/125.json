@@ -1,0 +1,12 @@
+{
+  "prediction": "The sum of the first 20 positive even integers is 20 * 21 / 2 = 210. The sum of four consecutive even integers is 210. Let the four consecutive even integers be $ x, x+2, x+4, x+6 $. The sum is $ 4x + 12 = 210 $, so $ 4x = 200 $, and $ x = 50 $. The largest of these four integers is 52.",
+  "tokens": 112,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 108,
+  "index": 125,
+  "id": "MATH/train/algebra/1510",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

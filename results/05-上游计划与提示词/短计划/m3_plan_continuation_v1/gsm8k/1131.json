@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1131,
+  "record_id": "gsm8k:test:01131",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Calculate the total number of planks: 80 * 0.4 * 5 = 160\n2. Calculate the total number of planks sold: 160 * 1.2 = 192\n3. The total amount made is 192.",
+        "finish_reason": "eos",
+        "tokens": 65,
+        "metrics": {
+          "parsed_prediction": "192",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Calculate the total number of planks:  \n   $ 80 \\times 0.8 = 64 $ planks.\n\n2. Calculate the number of planks per log:  \n   $ 64 \\times 5 = 320 $ planks.\n\n3. Calculate the total revenue from selling the planks:  \n   $ 320 \\times 1.2 = 384 $.\n\n4. The total amount John makes is:  \n   $ 384 $.\n\nAnswer: 384",
+        "finish_reason": "eos",
+        "tokens": 116,
+        "metrics": {
+          "parsed_prediction": "384",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nFrom point $A$, Leigh walked 40 yards south, 60 yards west, 10 yards north, and 20 yards east to point $B$. What is the length, in yards, of $\\overline{AB}$?\n</TASK>\n\n<ANALYSIS>\nTo find the length of $\\overline{AB}$, we need to determine the net displacement from point $A$ to point $B$. This involves calculating the total movement in the north-south direction and the east-west direction separately.\n\nFirst, consider the north-south movement: Leigh walked 40 yards south and then 10 yards north. The net movement in the north-south direction is $40 - 10 = 30$ yards south.\n\nNext, consider the east-west movement: Leigh walked 60 yards west and then 20 yards east. The net movement in the east-west direction is $60 - 20 = 40$ yards west.\n\nThe displacement from $A$ to $B$ is the hypotenuse of a right triangle with legs of 30 yards (south) and 40 yards (west). This can be calculated using the Pythagorean theorem.\n\nA useful consistency check is to ensure that the net movements in each direction are correctly calculated and that the directions (south and west) are perpendicular, allowing the use of the Pythagorean theorem.",
+  "finish_reason": "eos",
+  "tokens": 294,
+  "index": 160,
+  "id": "MATH/train/prealgebra/612",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

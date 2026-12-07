@@ -1,0 +1,11 @@
+{
+  "prediction": "We are given that the arithmetic mean of the set $\\{6, 13, 18, 4, x\\}$ is 10. The formula for the arithmetic mean is:\n\n$$\n\\frac{6 + 13 + 18 + 4 + x}{5} = 10\n$$\n\nFirst, add the known values:\n\n$$\n6 + 13 + 18 + 4 = 41\n$$\n\nNow, substitute into the equation:\n\n$$\n\\frac{41 + x}{5} = 10\n$$\n\nMultiply both sides by 5:\n\n$$\n41 + x = 50\n$$\n\nSubtract 41 from both sides:\n\n$$\nx = 9\n$$\n\n#### 9",
+  "finish_reason": "eos",
+  "tokens": 165,
+  "extracted": 9,
+  "correct": true,
+  "gold": 9,
+  "index": 120,
+  "id": "MATH/train/prealgebra/585",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

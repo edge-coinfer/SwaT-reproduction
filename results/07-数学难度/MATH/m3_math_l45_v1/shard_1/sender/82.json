@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nA $\\emph{convex}$ polygon is a polygon in which every interior angle is less than 180 degrees.  A $\\emph{diagonal}$ of a convex polygon is a line segment that connects two non-adjacent vertices.  How many diagonals does a convex polygon with 20 sides have?\n</TASK>\n\n<ANALYSIS>\nTo determine the number of diagonals in a convex polygon with $ n $ sides, we can use the formula:\n\n$$\n\\text{Number of diagonals} = \\frac{n(n - 3)}{2}\n$$\n\nThis formula works because each vertex can connect to $ n - 3 $ other vertices via diagonals (excluding itself and its two adjacent vertices). Since each diagonal is counted twice in this process (once from each endpoint), we divide by 2.\n\nFor a polygon with 20 sides, we can use this formula to find the number of diagonals. A useful consistency check is to verify the formula with a smaller polygon, such as a quadrilateral (4 sides), which has 2 diagonals. Using the formula:\n\n$$\n\\frac{4(4 - 3)}{2} = \\frac{4 \\cdot 1}{2} = 2\n$$\n\nThis matches the known result, confirming the formula is correct.",
+  "finish_reason": "eos",
+  "tokens": 277,
+  "index": 82,
+  "id": "MATH/train/prealgebra/405",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1318,
+  "record_id": "gsm8k:test:01318",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Each pizza has 8 slices, and there are 7 pizzas. So, 7 pizzas × 8 slices = 56 slices. Henry and his friends want to share the pizzas equally, so 56 slices ÷ 4 people = 14 slices per person.",
+        "finish_reason": "eos",
+        "tokens": 58,
+        "metrics": {
+          "parsed_prediction": "14",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Henry and 3 of his friends order 7 pizzas for lunch. Each pizza is cut into 8 slices.\n2. Total number of slices = 7 pizzas × 8 slices per pizza = 56 slices.\n3. Henry and his friends want to share the pizzas equally. Each person should get an equal share.\n4. Total number of people = 7 (Henry and 3 friends) = 8 people.\n5. Each person should get 56 slices ÷ 8 people = 7 slices.\n\nAnswer: 7",
+        "finish_reason": "eos",
+        "tokens": 113,
+        "metrics": {
+          "parsed_prediction": "7",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

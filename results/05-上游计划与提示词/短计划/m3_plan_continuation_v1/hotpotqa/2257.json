@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 2257,
+  "record_id": "hotpotqa_bridge:validation:5ab721325542992aa3b8c7a2",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Psych",
+        "finish_reason": "eos",
+        "tokens": 1,
+        "metrics": {
+          "parsed_prediction": "psych",
+          "exact_match": 0.0,
+          "f1": 0.33333333333333337
+        }
+      },
+      "plan": {
+        "prediction": "Psych",
+        "finish_reason": "eos",
+        "tokens": 1,
+        "metrics": {
+          "parsed_prediction": "psych",
+          "exact_match": 0.0,
+          "f1": 0.33333333333333337
+        }
+      }
+    }
+  }
+}

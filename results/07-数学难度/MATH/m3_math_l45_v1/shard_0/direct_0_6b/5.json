@@ -1,0 +1,11 @@
+{
+  "prediction": "The midpoint of the segment with endpoints at (0, 0) and (2, 3) is calculated as follows:\n\n$$\n\\left( \\frac{0 + 2}{2}, \\frac{0 + 3}{2} \\right) = (1, 1.5)\n$$\n\nThe midpoint of the segment with endpoints at (5, 0) and (6, 3) is calculated as follows:\n\n$$\n\\left( \\frac{5 + 6}{2}, \\frac{0 + 3}{2} \\right) = (5.5, 1.5)\n$$\n\nThe slope of the line containing the two midpoints is:\n\n$$\n\\text{slope} = \\frac{1.5 - 1.5}{5.5 - 1} = \\frac{0}{4.5} = 0\n$$\n\nThe answer is:\n\n#### 0",
+  "finish_reason": "eos",
+  "tokens": 194,
+  "extracted": 0,
+  "correct": true,
+  "gold": 0,
+  "index": 5,
+  "id": "MATH/train/algebra/709",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

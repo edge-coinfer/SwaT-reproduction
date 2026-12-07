@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 4143,
+  "record_id": "hotpotqa_bridge:validation:5a7326cb5542994cef4bc47f",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "the band members",
+        "finish_reason": "eos",
+        "tokens": 3,
+        "metrics": {
+          "parsed_prediction": "band members",
+          "exact_match": 0.0,
+          "f1": 0.4
+        }
+      },
+      "plan": {
+        "prediction": "the chords from the second half of this song",
+        "finish_reason": "eos",
+        "tokens": 9,
+        "metrics": {
+          "parsed_prediction": "chords from second half of this song",
+          "exact_match": 0.0,
+          "f1": 0.13333333333333333
+        }
+      }
+    }
+  }
+}

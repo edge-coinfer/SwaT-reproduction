@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 35,
+  "record_id": "gsm8k:test:00035",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Mike plays ping pong for 40 minutes. In the first 20 minutes, he scores 4 points. In the second 20 minutes, he scores 25% more points. \n\nFirst, calculate the points in the second 20 minutes:  \n25% of 40 points is 10 points.  \nSo, 4 + 10 = 14 points in total.  \n\nAnswer: 14",
+        "finish_reason": "eos",
+        "tokens": 93,
+        "metrics": {
+          "parsed_prediction": "14",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Mike plays ping pong for 40 minutes. In the first 20 minutes, he scores 4 points. In the second 20 minutes, he scores 25% more points. \n\nFirst, calculate the points in the second 20 minutes:  \n25% of 4 points is 1 point, so he scores 4 + 1 = 5 points in the second 20 minutes.\n\nTotal points scored:  \n4 (first 20 minutes) + 5 (second 20 minutes) = 9 points.\n\nAnswer: 9",
+        "finish_reason": "eos",
+        "tokens": 120,
+        "metrics": {
+          "parsed_prediction": "9",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

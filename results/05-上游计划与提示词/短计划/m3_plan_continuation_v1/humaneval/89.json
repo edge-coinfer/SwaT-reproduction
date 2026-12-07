@@ -1,0 +1,218 @@
+{
+  "dataset": "humaneval",
+  "index": 89,
+  "record_id": "humaneval:test:HumanEval/89",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "empty": {
+      "empty": {
+        "prediction": "    alphabet = 'abcdefghijklmnopqrstuvwxyz'\n    encrypted = ''\n    for i in range(len(s)):\n        encrypted += alphabet[(i + 1) % len(alphabet)]\n    return encrypted\n",
+        "answer_ids": [
+          262,
+          27790,
+          284,
+          364,
+          67512,
+          1248,
+          262,
+          24455,
+          284,
+          11776,
+          262,
+          369,
+          600,
+          304,
+          2088,
+          6901,
+          1141,
+          9957,
+          286,
+          24455,
+          1421,
+          27790,
+          9697,
+          72,
+          488,
+          220,
+          16,
+          8,
+          1018,
+          2422,
+          17643,
+          18485,
+          5563,
+          262,
+          470,
+          24455,
+          198
+        ],
+        "tokens": 37,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "plan": {
+        "prediction": "    encrypted = ''\n    for i in range(len(s)):\n        encrypted += chr(ord(s[i]) - 2)\n    return encrypted\n",
+        "answer_ids": [
+          262,
+          24455,
+          284,
+          11776,
+          262,
+          369,
+          600,
+          304,
+          2088,
+          6901,
+          1141,
+          9957,
+          286,
+          24455,
+          1421,
+          28131,
+          79625,
+          1141,
+          989,
+          2467,
+          481,
+          220,
+          17,
+          340,
+          262,
+          470,
+          24455,
+          198
+        ],
+        "tokens": 28,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    "plan": {
+      "empty": {
+        "prediction": "    return ''.join([chr(ord(s) - 2 * i) for i in range(2)])\n",
+        "answer_ids": [
+          262,
+          470,
+          42863,
+          5987,
+          2561,
+          16789,
+          79625,
+          1141,
+          8,
+          481,
+          220,
+          17,
+          353,
+          600,
+          8,
+          369,
+          600,
+          304,
+          2088,
+          7,
+          17,
+          27144
+        ],
+        "tokens": 22,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "TypeError"
+        }
+      },
+      "plan": {
+        "prediction": "    encrypted = ''\n    for i in range(len(s)):\n        encrypted += chr(ord(s[i]) + 2 * 2)\n    return encrypted\n",
+        "answer_ids": [
+          262,
+          24455,
+          284,
+          11776,
+          262,
+          369,
+          600,
+          304,
+          2088,
+          6901,
+          1141,
+          9957,
+          286,
+          24455,
+          1421,
+          28131,
+          79625,
+          1141,
+          989,
+          2467,
+          488,
+          220,
+          17,
+          353,
+          220,
+          17,
+          340,
+          262,
+          470,
+          24455,
+          198
+        ],
+        "tokens": 31,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    "original": {
+      "empty": {
+        "prediction": "alphabet = \"abcdefghijklmnopqrstuvwxyz\"\n    for i in range(len(alphabet)):\n        for j in range(len(alphabet)):\n            if i * 2 + j == len(alphabet):\n                alphabet = alphabet[j] + alphabet[i]\n    return alphabet",
+        "finish_reason": "eos",
+        "tokens": 51,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "IndentationError"
+        }
+      },
+      "plan": {
+        "prediction": "alphabet = \"abcdefghijklmnopqrstuvwxyz\"\n    encrypted = \"\"\n    for i in range(len(s)):\n        encrypted += alphabet[(i + 1) % len(alphabet)]\n    return encrypted",
+        "finish_reason": "eos",
+        "tokens": 36,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "IndentationError"
+        }
+      }
+    }
+  }
+}

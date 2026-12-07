@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nWhat is the smallest positive value of $m$ so that the equation $10x^2 - mx + 420 = 0$ has integral solutions?\n</TASK>\n\n<ANALYSIS>\nTo solve this problem, we need to find the smallest positive value of $m$ such that the quadratic equation $10x^2 - mx + 420 = 0$ has integral solutions. \n\nFirst, recall that for a quadratic equation $ax^2 + bx + c = 0$ to have integral solutions, the discriminant $b^2 - 4ac$ must be a perfect square. In this case, the discriminant is $m^2 - 4 \\cdot 10 \\cdot 420 = m^2 - 16800$. This discriminant must be a perfect square for the roots to be rational, and since we want integral solutions, the discriminant must also be a perfect square that allows the roots to be integers.\n\nAdditionally, the roots of the quadratic equation can be expressed using the quadratic formula:\n$$\nx = \\frac{m \\pm \\sqrt{m^2 - 16800}}{20}\n$$\nFor these roots to be integers, the numerator $m \\pm \\sqrt{m^2 - 16800}$ must be divisible by 20. This gives us a condition to check for each candidate value of $m$.\n\nA useful consistency check is to ensure that the product of the roots, given by $\\frac{c}{a} = \\frac{420}{10} = 42$, is an integer. This confirms that the roots are rational, and since we are looking for integral solutions, this condition is necessary. We can then look for values of $m$ such that the discriminant is a perfect square and the roots are integers. The smallest such $m$ will be the answer.",
+  "finish_reason": "eos",
+  "tokens": 408,
+  "index": 151,
+  "id": "MATH/train/algebra/864",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

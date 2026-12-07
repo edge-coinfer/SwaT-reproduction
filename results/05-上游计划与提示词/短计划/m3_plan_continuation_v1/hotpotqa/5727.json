@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 5727,
+  "record_id": "hotpotqa_bridge:validation:5a7a10755542996a35c170b1",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "It releases hydrogen ions.",
+        "finish_reason": "eos",
+        "tokens": 5,
+        "metrics": {
+          "parsed_prediction": "it releases hydrogen ions",
+          "exact_match": 0.0,
+          "f1": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "acidification of its surroundings",
+        "finish_reason": "eos",
+        "tokens": 5,
+        "metrics": {
+          "parsed_prediction": "acidification of its surroundings",
+          "exact_match": 0.0,
+          "f1": 0.26666666666666666
+        }
+      }
+    }
+  }
+}

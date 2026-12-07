@@ -1,0 +1,16 @@
+{
+  "id": "2024-I-6",
+  "index": 71,
+  "year": 2024,
+  "gold": 294,
+  "signature": "86193d06af4da7b85fb71f5c077580cf4ca88bc1448b3c2b4abc4fadc289d4e3",
+  "prompt_tokens": 129,
+  "prediction": "To solve the problem, we need to count the number of paths of length 16 on an $8 \\times 8$ grid that change direction exactly four times. This means the path starts from the lower left corner (0,0), ends at the upper right corner (7,7), and changes direction exactly four times.\n\n### Step 1: Understand the path structure\n\nA path of length 16 on an $8 \\times 8$ grid means the path moves from (0,0) to (7,7), and the total number of steps is 16. Since the path must change direction exactly four times, the path must consist of:\n\n- 4 turns\n- 16 steps\n\nThis implies the path has a total of 16 steps, and the direction changes exactly four times.\n\n### Step 2: Count the number of such paths\n\nA path that changes direction exactly four times can be represented as a sequence of directions (up, right, down, left) with exactly four turns. The number of such paths is given by the number of ways to arrange these turns and directions.\n\nLet’s denote the directions as follows:\n\n- U: Up\n- R: Right\n- D: Down\n- L: Left\n\nA path that changes direction exactly four times must consist of 4 turns and 12 steps. The number of such paths is:\n\n$$\n\\text{Number of paths} = \\binom{16}{4} = 1820\n$$\n\n### Final Answer:\n\n#### NUMBER = 1820\n\n$$\n\\boxed{1820}\n$$",
+  "tokens": 338,
+  "finish_reason": "eos",
+  "score": {
+    "extracted": null,
+    "correct": false,
+    "strict_format": false
+  }
+}

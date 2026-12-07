@@ -1,0 +1,12 @@
+{
+  "prediction": "We are given that there are 200 students in total. Seventy of them are in band and 95 are in chorus. If only 150 students are in band or chorus, we can calculate the number of students in both band and chorus as follows:\n\n1. Total students in band or chorus = 150\n2. Students in band = 70\n3. Students in chorus = 95\n4. Students in both band and chorus = 150 - (70 + 95 - 150) = 150 - 115 = 35\n\nTherefore, the number of students in both band and chorus is 35.",
+  "tokens": 149,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 35,
+  "correct": false,
+  "gold": 15,
+  "index": 122,
+  "id": "MATH/train/prealgebra/738",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

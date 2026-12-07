@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 492,
+  "record_id": "gsm8k:test:00492",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "8 + 3 * 8 = 32",
+        "finish_reason": "eos",
+        "tokens": 11,
+        "metrics": {
+          "parsed_prediction": "32",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The small pizza costs $8, and the family-size pizza costs 3 times as much as the small pizza, so it costs $24. Adding both pizzas together, $8 + $24 = $32. Therefore, the total amount Sally spends is $32.",
+        "finish_reason": "eos",
+        "tokens": 58,
+        "metrics": {
+          "parsed_prediction": "32",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

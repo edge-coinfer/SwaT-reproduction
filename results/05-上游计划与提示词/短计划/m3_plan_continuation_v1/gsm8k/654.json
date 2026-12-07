@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 654,
+  "record_id": "gsm8k:test:00654",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Lori needs 1 egg to make 2 deviled egg halves.  She anticipates that each of her guests will eat 3 deviled egg halves.  If she is inviting 16 guests, then she needs 16 * 3 = 48 deviled egg halves.  Since each egg can make 2 deviled egg halves, she needs 48 / 2 = 24 eggs.  Since each dozen contains 12 eggs, she needs 24 / 12 = 2 dozens.  Therefore, the answer is 2.",
+        "finish_reason": "eos",
+        "tokens": 121,
+        "metrics": {
+          "parsed_prediction": "2",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Lori needs 1 egg to make 2 deviled egg halves. She anticipates that each guest will eat 3 deviled egg halves. If she is inviting 16 guests, the total number of deviled egg halves needed is 16 guests × 3 deviled egg halves per guest = 48 deviled egg halves. Since each egg can make 2 deviled egg halves, the total number of eggs needed is 48 deviled egg halves ÷ 2 deviled egg halves per egg = 24 eggs. Since each dozen contains 12 eggs, the total number of dozens needed is 24 eggs ÷ 12 eggs per dozen = 2 dozens. \n\nAnswer: 2",
+        "finish_reason": "eos",
+        "tokens": 151,
+        "metrics": {
+          "parsed_prediction": "2",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

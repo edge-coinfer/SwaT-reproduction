@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 744,
+  "record_id": "gsm8k:test:00744",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Calculate the total number of animals:\n   - Dogs: 8\n   - Cats: 5\n   - Birds: 3\n   - Horses: 12\n   Total = 8 + 5 + 3 + 12 = 28\n\n2. Divide the total number of animals by the number of days in a week (7):\n   - 28 / 7 = 4\n\nAnswer: 4",
+        "finish_reason": "eos",
+        "tokens": 94,
+        "metrics": {
+          "parsed_prediction": "4",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Add the number of animals that need to be groomed:  \n   8 dogs + 5 cats + 3 birds + 12 horses = 24 animals.\n\n2. Divide the total number of animals by the number of days in a week (7):  \n   24 animals ÷ 7 days = 3 animals per day.\n\nAnswer: 3",
+        "finish_reason": "eos",
+        "tokens": 79,
+        "metrics": {
+          "parsed_prediction": "3",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

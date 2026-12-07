@@ -1,0 +1,11 @@
+{
+  "prediction": "Let's solve the problem step by step:\n\n1. Find the greatest power of 2 that divides 144:\n   $$\n   144 = 2^4 \\cdot 3^2\n   $$\n   So, the greatest power of 2 that divides 144 is $2^4$.\n\n2. Find the greatest power of 3 that divides 144:\n   $$\n   144 = 2^4 \\cdot 3^2\n   $$\n   So, the greatest power of 3 that divides 144 is $3^2$.\n\n3. Evaluate the expression:\n   $$\n   \\left(\\frac{1}{5}\\right)^{y - x} = \\left(\\frac{1}{5}\\right)^{2 - 4} = \\left(\\frac{1}{5}\\right)^{-2} = \\left(\\frac{5}{1}\\right)^2 = 25\n   $$\n\nThe final answer is:\n$$\n25\n$$",
+  "finish_reason": "eos",
+  "tokens": 222,
+  "extracted": 25,
+  "correct": true,
+  "gold": 25,
+  "index": 200,
+  "id": "MATH/train/prealgebra/650",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

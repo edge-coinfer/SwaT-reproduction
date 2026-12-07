@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1269,
+  "record_id": "gsm8k:test:01269",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Calculate the distance traveled west: \n   - Time: 5 hours\n   - Speed: 18mph\n   - Distance: 5 * 18 = 90 miles\n\n2. Calculate the distance traveled east: \n   - Time: 8 hours\n   - Speed: 18mph\n   - Distance: 8 * 18 = 144 miles\n\n3. Add the distances: \n   - Total distance: 90 + 144 = 234 miles\n\n4. The answer is 234 miles.",
+        "finish_reason": "eos",
+        "tokens": 123,
+        "metrics": {
+          "parsed_prediction": "234",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Calculate the distance traveled west:  \n   - Time: 5 hours  \n   - Speed: 18 mph  \n   - Distance: $ 5 \\times 18 = 90 $ miles  \n\n2. Calculate the distance traveled east:  \n   - Time: 8 hours  \n   - Speed: 18 mph  \n   - Distance: $ 8 \\times 18 = 144 $ miles  \n\n3. Add the distances:  \n   - Total distance: $ 90 + 144 = 234 $ miles  \n\nAnswer: 234",
+        "finish_reason": "eos",
+        "tokens": 126,
+        "metrics": {
+          "parsed_prediction": "234",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

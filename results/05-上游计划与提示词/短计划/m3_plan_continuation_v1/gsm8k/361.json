@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 361,
+  "record_id": "gsm8k:test:00361",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The train travels 75 + 100 + 50 = 225 miles from the first city to the third city.  It does this trip 3 times a day.  The train needs service every 18,000 miles.  The total distance is 225 * 3 = 675 miles.  The total number of days is 675 / 18,000 = 0.0375.  The train needs to go between services 18,000 miles.  The total number of days is 18,000 / 18,000 = 1 day.  The answer is 18.",
+        "finish_reason": "eos",
+        "tokens": 155,
+        "metrics": {
+          "parsed_prediction": "18",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The train travels 75 miles from the first city to the second city, 100 miles from the second city to the third city, and 50 miles less than that combined distance to go from the third city to the first city. The combined distance from the first to the third city is 75 + 100 = 175 miles. The distance from the third city to the first city is 175 - 50 = 125 miles. The total distance of the trip is 175 + 125 = 300 miles. The train does this trip 3 times a day. The train needs service every 18,000 miles. The total distance of the trip is 300 miles, so the number of days it goes between services is 300 / 18,000 = 0.016666... days. Since the train goes 3 times a day, the number of days it goes between services is 0.016666... * 3 = 0.05 days. Since the train needs service every 18,000 miles, the number of days it goes between services is 0.05 days. Therefore, the answer is 180 days.",
+        "finish_reason": "eos",
+        "tokens": 281,
+        "metrics": {
+          "parsed_prediction": "180",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

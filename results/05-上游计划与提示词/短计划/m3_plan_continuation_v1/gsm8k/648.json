@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 648,
+  "record_id": "gsm8k:test:00648",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "# Calculate the total number of cupcakes\ntotal_cupcakes = 2 * 25 + 2 + 2\n\n# Output the result\nprint(total_cupcakes)",
+        "finish_reason": "eos",
+        "tokens": 37,
+        "metrics": {
+          "parsed_prediction": "2",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. The problem states that Howie wants to get one of each for everyone in his class, including himself, his teacher, and his 25 classmates.\n2. He gets the same amount of 2 cupcakes for each himself, his teacher, and his 25 classmates.\n3. The total number of cupcakes is calculated as follows: 2 cupcakes per person × (1 + 1 + 25) = 2 × 26 = 52.\n4. However, the problem states that he gets the same amount of 2 cupcakes for himself, his teacher, and his 25 classmates. This means that the total number of cupcakes is 2 × 26 = 52.\n5. The answer is 52.\n\nAnswer: 52",
+        "finish_reason": "eos",
+        "tokens": 162,
+        "metrics": {
+          "parsed_prediction": "52",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

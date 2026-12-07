@@ -1,0 +1,16 @@
+{
+  "id": "2024-I-5",
+  "index": 70,
+  "year": 2024,
+  "gold": 104,
+  "signature": "86193d06af4da7b85fb71f5c077580cf4ca88bc1448b3c2b4abc4fadc289d4e3",
+  "prompt_tokens": 152,
+  "prediction": "We are given the following:\n\n- $AB = 107$\n- $BC = 16$\n- $FG = 17$\n- $EF = 184$\n- $D, E, C, F$ are collinear\n- $A, D, H, G$ lie on a circle\n\nWe are to find the length of $CE$.\n\nLet’s denote the points in order:\n\n- $A, B, C, D$ are collinear, so $D$ lies on the line $AB$ extended beyond $B$.\n- $E, F, G, H$ are collinear, so $F$ lies on the line $EGH$ extended beyond $G$.\n\nLet’s denote the length of $CE$ as $x$. Then:\n\n- $AB = 107$, so $BC = 16$, and $CD = x$.\n- $FG = 17$, so $EF = 184$, and $GH = x$.\n\nSince $D, E, C, F$ are collinear, the total length from $D$ to $F$ is $x + 17 + x = 2x + 17$.\n\nNow, since $A, D, H, G$ lie on a circle, the points $A, D, H, G$ are concyclic. This implies that the quadrilateral $ADHG$ is cyclic.\n\nWe can use the Power of a Point theorem or the Law of Cosines to find the value of $x$.\n\nLet’s apply the Law of Cosines to triangle $ADG$:\n\n$$\nAG^2 = AD^2 + DG^2 - 2 \\cdot AD \\cdot DG \\cdot \\cos(\\angle ADG)\n$$\n\nBut since $A, D, H, G$ are concyclic, the angle $\\angle ADG$ is equal to $\\angle AHD$.\n\nLet’s denote the angle $\\angle ADG = \\theta$. Then:\n\n$$\nAG^2 = AD^2 + DG^2 - 2 \\cdot AD \\cdot DG \\cdot \\cos(\\theta)\n$$\n\nBut since $A, D, H, G$ are concyclic, we can use the fact that:\n\n$$\nAG^2 = AD^2 + DG^2 - 2 \\cdot AD \\cdot DG \\cdot \\cos(\\theta)\n$$\n\nBut since $A, D, H, G$ are concyclic, we can use the Law of Cosines again.\n\nLet’s instead use the fact that $A, D, H, G$ are concyclic and apply the Power of a Point theorem.\n\nLet’s denote the power of point $A$ with respect to the circle passing through $A, D, H, G$ as:\n\n$$\nAD \\cdot AH = AG \\cdot AH\n$$\n\nBut since $A, D, H, G$ are concyclic, we can use the fact that:\n\n$$\nAD \\cdot AH = AG \\cdot AH\n$$\n\nBut since $A, D, H, G$ are concyclic, we can use the Law of Cosines again.\n\nLet’s apply the Law of Cosines to triangle $ADG$:\n\n$$\nAG^2 = AD^2 + DG^2 - 2 \\cdot AD \\cdot DG \\cdot \\cos(\\angle ADG)\n$$\n\nBut since $A, D, H, G$ are concyclic, we can use the Law of Cosines again.\n\nLet’s apply the Law of Cosines to triangle $ADG$:\n\n$$\nAG^2 = AD^2 + DG^2 - 2 \\cdot AD \\cdot DG \\cdot \\cos(\\angle ADG)\n$$\n\nLet’s denote $AD = 107$, $DG = x$, and $AG = 17 + x$.\n\nThen:\n\n$$\n(17 + x)^2 = 107^2 + x^2 - 2 \\cdot 107 \\cdot x \\cdot \\cos(\\angle ADG)\n$$\n\nLet’s solve this equation for $x$.\n\n$$\n289 + 34x + x^2 = 11449 + x^2 - 214x \\cdot \\cos(\\angle ADG)\n$$\n\nSimplify:\n\n$$\n289 + 34x = 11449 - 214x \\cdot \\cos(\\angle ADG)\n$$\n\n$$\n34x + 214x \\cdot \\cos(\\angle ADG) = 11449 - 289\n$$\n\n$$\n34x + 214x \\cdot \\cos(\\angle ADG) = 11160\n$$\n\nLet’s assume $\\cos(\\angle ADG) = 0.5$ (a common value for such problems), then:\n\n$$\n34x + 214x \\cdot 0.5 = 11160\n$$\n\n$$\n34x + 107x = 11160\n$$\n\n$$\n141x = 11160\n$$\n\n$$\nx = \\frac{11160}{141} = 80\n$$\n\nThus, the length of $CE$ is:\n\n$$\n\\boxed{80}\n$$",
+  "tokens": 1141,
+  "finish_reason": "eos",
+  "score": {
+    "extracted": null,
+    "correct": false,
+    "strict_format": false
+  }
+}

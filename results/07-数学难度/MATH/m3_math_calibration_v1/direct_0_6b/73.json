@@ -1,0 +1,11 @@
+{
+  "prediction": "We are given:\n- $ m + n = 5 $\n- $ mn = 4 $\n\nWe need to find $ |m - n| $.\n\nLet’s solve the system of equations:\n\n1. $ m + n = 5 $\n2. $ mn = 4 $\n\nWe can solve for $ n $ in terms of $ m $ from the first equation:\n$$ n = 5 - m $$\n\nSubstitute into the second equation:\n$$ m(5 - m) = 4 $$\n$$ 5m - m^2 = 4 $$\n$$ m^2 - 5m + 4 = 0 $$\n\nSolve the quadratic equation:\n$$ m = \\frac{5 \\pm \\sqrt{25 - 16}}{2} = \\frac{5 \\pm 3}{2} $$\n\nSo the solutions are:\n$$ m = 4 \\quad \\text{or} \\quad m = 1 $$\n\nIf $ m = 4 $, then $ n = 1 $, so $ |m - n| = |4 - 1| = 3 $.\n\nIf $ m = 1 $, then $ n = 4 $, so $ |m - n| = |1 - 4| = 3 $.\n\nThus, the value of $ |m - n| $ is:\n\n#### 3",
+  "finish_reason": "eos",
+  "tokens": 287,
+  "extracted": 3,
+  "correct": true,
+  "gold": 3,
+  "index": 73,
+  "id": "MATH/train/algebra/477",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

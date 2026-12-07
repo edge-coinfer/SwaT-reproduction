@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 81,
+  "record_id": "gsm8k:test:00081",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "10 + 21 + 23 = 54\n54 - 9 = 45\n45 - 28 = 17\n\nAnswer: 17",
+        "finish_reason": "eos",
+        "tokens": 41,
+        "metrics": {
+          "parsed_prediction": "17",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Charlie had 10 stickers.\n2. He bought 21 stickers from the mall, so he had 10 + 21 = 31 stickers.\n3. He got 23 stickers for his birthday, so he had 31 + 23 = 54 stickers.\n4. He gave 9 stickers to his sister, so he had 54 - 9 = 45 stickers.\n5. He used 28 stickers to decorate a greeting card, so he had 45 - 28 = 17 stickers left.\n\nAnswer: 17",
+        "finish_reason": "eos",
+        "tokens": 127,
+        "metrics": {
+          "parsed_prediction": "17",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 977,
+  "record_id": "gsm8k:test:00977",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Pamela reapplies an ounce of sunscreen every hour she's outside.  Her sunscreen comes in 8-ounce bottles.  While on vacation, if she will be outside 4 hours a day over 8 days, how many bottles of sunscreen will she need to pack?\n\nSolve the problem. You may include necessary calculations. End with a separate final line exactly in the form of 8.",
+        "finish_reason": "eos",
+        "tokens": 82,
+        "metrics": {
+          "parsed_prediction": "8",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Pamela reaps an ounce of sunscreen every hour she's outside. Her sunscreen comes in 8-ounce bottles. While on vacation, she will be outside 4 hours a day over 8 days. \n\nFirst, calculate the total number of hours she will be outside: 4 hours/day * 8 days = 32 hours.\n\nNext, calculate the total number of ounces of sunscreen she will need: 32 hours * 1 ounce/hour = 32 ounces.\n\nFinally, calculate the number of 8-ounce bottles required: 32 ounces / 8 ounces/bottle = 4 bottles.\n\nAnswer: 4",
+        "finish_reason": "eos",
+        "tokens": 133,
+        "metrics": {
+          "parsed_prediction": "4",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

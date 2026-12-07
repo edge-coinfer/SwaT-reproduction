@@ -1,0 +1,12 @@
+{
+  "prediction": "8^n × 8^n × 8^n = 64^3  \n8^(3n) = 64^3  \n8^(3n) = (8^3)^3 = 8^9  \n3n = 9  \nn = 3",
+  "tokens": 57,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 2,
+  "index": 79,
+  "id": "MATH/train/algebra/1027",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

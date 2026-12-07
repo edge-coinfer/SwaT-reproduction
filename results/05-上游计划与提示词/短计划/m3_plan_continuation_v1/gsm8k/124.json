@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 124,
+  "record_id": "gsm8k:test:00124",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Start with the total number of letters: 60 (letters needing stamps) + 60 (letters already stamped) = 120 letters.\n2. Calculate one-third of 120: 120 / 3 = 40.\n3. Subtract the 40 letters from the total: 120 - 40 = 80.\n4. The pile of already-stamped letters has 80 letters.\n5. The answer is 80.",
+        "finish_reason": "eos",
+        "tokens": 106,
+        "metrics": {
+          "parsed_prediction": "80",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Jennie began with a pile of 60 letters needing stamps. She put stamps on one-third of the letters, which is 20 letters. The pile of already-stamped letters now has 30 letters. Therefore, the number of letters in the pile when Jennie began is 60 - 20 = 40. \n\nAnswer: 40",
+        "finish_reason": "eos",
+        "tokens": 77,
+        "metrics": {
+          "parsed_prediction": "40",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

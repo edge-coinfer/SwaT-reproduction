@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 1814,
+  "record_id": "hotpotqa_bridge:validation:5ae684fe5542991bbc97610e",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The series was made into a TV series for the BBC channel CBeebies by Brown Bag Films and subsequently broadcast internationally.",
+        "finish_reason": "eos",
+        "tokens": 24,
+        "metrics": {
+          "parsed_prediction": "series was made into tv series for bbc channel cbeebies by brown bag films and subsequently broadcast internationally",
+          "exact_match": 0.0,
+          "f1": 0.0909090909090909
+        }
+      },
+      "plan": {
+        "prediction": "The series was made into a TV series for the BBC channel CBeebies by Brown Bag Films and subsequently broadcast internationally.",
+        "finish_reason": "eos",
+        "tokens": 24,
+        "metrics": {
+          "parsed_prediction": "series was made into tv series for bbc channel cbeebies by brown bag films and subsequently broadcast internationally",
+          "exact_match": 0.0,
+          "f1": 0.0909090909090909
+        }
+      }
+    }
+  }
+}

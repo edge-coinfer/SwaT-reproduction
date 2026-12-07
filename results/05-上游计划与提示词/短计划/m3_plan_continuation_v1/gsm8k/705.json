@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 705,
+  "record_id": "gsm8k:test:00705",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The cat can run 15 feet/second, so in 40 seconds, it can run 15 * 40 = 600 feet. The turtle is 5 times faster than the cat, so it can crawl 600 / 5 = 120 feet. \n\nAnswer: 120",
+        "finish_reason": "eos",
+        "tokens": 71,
+        "metrics": {
+          "parsed_prediction": "120",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The cat can run 15 feet/second, so in 40 seconds, it can run $15 \\times 40 = 600$ feet. Since the cat is 5 times faster than the turtle, the turtle can crawl $600 \\div 5 = 120$ feet in 40 seconds. \n\nFinal answer: 120",
+        "finish_reason": "eos",
+        "tokens": 82,
+        "metrics": {
+          "parsed_prediction": "120",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

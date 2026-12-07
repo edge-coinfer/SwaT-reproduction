@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 5283,
+  "record_id": "hotpotqa_bridge:validation:5add352b5542990dbb2f7dc4",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Steven Soderbergh and the cast of Ocean's 11",
+        "finish_reason": "eos",
+        "tokens": 14,
+        "metrics": {
+          "parsed_prediction": "steven soderbergh and cast of oceans 11",
+          "exact_match": 0.0,
+          "f1": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Steven Soderbergh and the cast of Ocean's Thirteen",
+        "finish_reason": "eos",
+        "tokens": 13,
+        "metrics": {
+          "parsed_prediction": "steven soderbergh and cast of oceans thirteen",
+          "exact_match": 0.0,
+          "f1": 0.0
+        }
+      }
+    }
+  }
+}

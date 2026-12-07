@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1315,
+  "record_id": "gsm8k:test:01315",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Ana spends 3 minutes peeling an orange and Jane spends 4 minutes doing the same. If they start picking oranges from this basket to peel at the same time, how many more oranges will Ana have peeled than Jane after an hour?\n\n1. Calculate the number of oranges each person can peel in an hour:\n   - Ana: 60 minutes / 3 minutes = 20 oranges\n   - Jane: 60 minutes / 4 minutes = 15 oranges\n\n2. Calculate the difference in the number of oranges peeled:\n   - 20 - 15 = 5\n\nAnswer: 5",
+        "finish_reason": "eos",
+        "tokens": 128,
+        "metrics": {
+          "parsed_prediction": "5",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Let's solve the problem step by step:\n\n1. The problem states that Ana and Jane start peeling oranges at the same time.\n2. Ana spends 3 minutes peeling an orange, and Jane spends 4 minutes peeling an orange.\n3. We are to find out how many more oranges Ana has peeled than Jane after an hour (which is 60 minutes).\n4. Let's calculate the number of oranges each has peeled:\n   - Ana: $ \\frac{60 \\text{ minutes}}{3 \\text{ minutes/orange}} = 20 \\text{ oranges} $\n   - Jane: $ \\frac{60 \\text{ minutes}}{4 \\text{ minutes/orange}} = 15 \\text{ oranges} $\n5. The difference in the number of oranges peeled is $ 20 - 15 = 5 $.\n\nAnswer: 5",
+        "finish_reason": "eos",
+        "tokens": 186,
+        "metrics": {
+          "parsed_prediction": "5",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

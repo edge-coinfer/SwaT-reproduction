@@ -1,0 +1,11 @@
+{
+  "prediction": "The quadrilateral $ABCD$ is a trapezoid because two sides are perpendicular to each other: $\\overline{AB} \\perp \\overline{BC}$ and $\\overline{DC} \\perp \\overline{BC}$. The sides $AB$ and $DC$ are parallel.\n\nWe are given:\n- $AB = 9$ cm\n- $DC = 4$ cm\n- $BC = 12$ cm\n\nThe perimeter of a trapezoid is the sum of all its sides:\n$$\n\\text{Perimeter} = AB + BC + DC + CD\n$$\n\nSince $CD = 4$ cm, we have:\n$$\n\\text{Perimeter} = 9 + 12 + 4 + 4 = 29 \\text{ cm}\n$$\n\n#### 29",
+  "finish_reason": "eos",
+  "tokens": 181,
+  "extracted": 29,
+  "correct": false,
+  "gold": 38,
+  "index": 54,
+  "id": "MATH/train/prealgebra/763",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

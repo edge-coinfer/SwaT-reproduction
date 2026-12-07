@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1069,
+  "record_id": "gsm8k:test:01069",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "20 * 20 * 2 = 800",
+        "finish_reason": "eos",
+        "tokens": 14,
+        "metrics": {
+          "parsed_prediction": "800",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The total number of tons of fertiliser that reached the farmers that day is 1200.",
+        "finish_reason": "eos",
+        "tokens": 21,
+        "metrics": {
+          "parsed_prediction": "1200",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

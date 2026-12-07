@@ -1,0 +1,16 @@
+{
+  "prediction": "#### 12\n\nThe value of $ t $ is 12.",
+  "tokens": 16,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nOn Tuesday, I worked $t+1$ hours and earned $3t-3$ dollars per hour. My friend Andrew worked $3t-5$ hours but only earned $t+2$ dollars an hour. At the end of the day, I had earned two dollars more than he had. What is the value of $t$?\n</TASK>\n\n<ANALYSIS>\nThe problem involves setting up an equation based on the earnings of two people. The key is to calculate the total earnings for both the speaker and Andrew, then set up an equation that reflects the difference in their earnings being $2 dollars.\n\nFor the speaker: Total earnings = (hours worked) × (earnings per hour) = $(t+1)(3t-3)$.\n\nFor Andrew: Total earnings = (hours worked) × (earnings per hour) = $(3t-5)(t+2)$.\n\nThe difference between the speaker's earnings and Andrew's earnings is $2 dollars, so the equation is:\n\n$(t+1)(3t-3) - (3t-5)(t+2) = 2$.\n\nA useful consistency check is to expand both products and simplify the equation to verify that the resulting quadratic equation is correct and that the coefficients match the given conditions.",
+    "tokens": 267,
+    "finish_reason": "eos"
+  },
+  "extracted": null,
+  "correct": false,
+  "gold": 5,
+  "index": 113,
+  "id": "MATH/train/algebra/833",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

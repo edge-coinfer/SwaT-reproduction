@@ -1,0 +1,12 @@
+{
+  "prediction": "The number of pairs of positive integers $(x, y)$ that satisfy $x^2 - y^2 = 51$ is 2.",
+  "tokens": 31,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 2,
+  "index": 141,
+  "id": "MATH/train/algebra/1516",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

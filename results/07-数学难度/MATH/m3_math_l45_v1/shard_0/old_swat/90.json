@@ -1,0 +1,12 @@
+{
+  "prediction": "1. Calculate the number of cookies per student:  \n   $15 \\times 108 = 1620$ cookies.\n\n2. Calculate the number of cookies for the smaller party:  \n   $1620 \\times 0.75 = 1215$ cookies.\n\n3. Calculate the number of recipes needed:  \n   $1215 \\div 15 = 81$ recipes.\n\nAnswer: 81",
+  "tokens": 98,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 81,
+  "correct": false,
+  "gold": 11,
+  "index": 90,
+  "id": "MATH/train/prealgebra/516",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

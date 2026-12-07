@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nIf $C=\\frac{5}{9}(F-32)$, what is $F$ when $C=20$?\n</TASK>\n\n<ANALYSIS>\nTo find $F$ when $C=20$, start by substituting $C=20$ into the equation $C=\\frac{5}{9}(F-32)$. This gives $20 = \\frac{5}{9}(F-32)$. Next, isolate $F-32$ by multiplying both sides of the equation by $\\frac{9}{5}$. This will give $F-32 = 20 \\times \\frac{9}{5}$. A useful consistency check is to verify that the result makes sense in the context of temperature conversion, as $C=20$ corresponds to a reasonable Fahrenheit value. For example, $20^\\circ C$ is approximately $68^\\circ F$, so the result should be close to this value.",
+  "finish_reason": "eos",
+  "tokens": 208,
+  "index": 140,
+  "id": "MATH/train/prealgebra/750",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

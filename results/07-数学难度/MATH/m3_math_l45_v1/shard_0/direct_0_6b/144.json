@@ -1,0 +1,11 @@
+{
+  "prediction": "The cost of transporting a 250 g control module is calculated as follows:\n\n- Convert grams to kilograms: $250 \\, \\text{g} = 0.250 \\, \\text{kg}$.\n- Multiply by the cost per kilogram: $0.250 \\, \\text{kg} \\times 22,000 \\, \\text{\\$/kg} = 5,500 \\, \\text{\\$}$.\n\nThe number of dollars in the cost of transporting a 250 g control module is: **5500**.",
+  "finish_reason": "eos",
+  "tokens": 129,
+  "extracted": null,
+  "correct": false,
+  "gold": 5500,
+  "index": 144,
+  "id": "MATH/train/prealgebra/90",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

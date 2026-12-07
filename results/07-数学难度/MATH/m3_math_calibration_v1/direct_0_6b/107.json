@@ -1,0 +1,11 @@
+{
+  "prediction": "To solve the equation $|x - 7| - 3 = -2$, we first isolate the absolute value expression:\n\n$$\n|x - 7| = -2 + 3 = 1\n$$\n\nNow, we solve the equation $|x - 7| = 1$. The absolute value equals 1 when:\n\n$$\nx - 7 = 1 \\quad \\text{or} \\quad x - 7 = -1\n$$\n\nSolving these:\n\n1. $x - 7 = 1 \\Rightarrow x = 8$\n2. $x - 7 = -1 \\Rightarrow x = 6$\n\nThe possible values of $x$ are 6 and 8. The product of these values is:\n\n$$\n6 \\times 8 = 48\n$$\n\n#### 48",
+  "finish_reason": "eos",
+  "tokens": 175,
+  "extracted": 48,
+  "correct": true,
+  "gold": 48,
+  "index": 107,
+  "id": "MATH/train/algebra/520",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

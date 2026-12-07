@@ -1,0 +1,82 @@
+{
+  "task_id": "HumanEval/29",
+  "manifest": "ed5f43e8ce76b307c19eab9e205781dcc4e6222d5f5ed835114cd4d4305e1760",
+  "source_ids_digest": "f85c318310aa5260b74b53a684d2ba3c8e796b0f3a722f4d98eeba660bd8d517",
+  "groups": {
+    "prefill_prefill_trained": {
+      "answer_ids": [
+        262,
+        470,
+        508,
+        917,
+        369,
+        914,
+        304,
+        9069,
+        421,
+        914,
+        26157,
+        28918,
+        5563
+      ],
+      "prediction": "    return [string for string in strings if string.startswith(prefix)]\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 31539200,
+      "transferred_tokens": 275,
+      "execution": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "decode_prefill_trained": {
+      "answer_ids": [
+        262,
+        470,
+        508,
+        917,
+        369,
+        914,
+        304,
+        9069,
+        421,
+        914,
+        26157,
+        28918,
+        5563
+      ],
+      "prediction": "    return [string for string in strings if string.startswith(prefix)]\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 82001920,
+      "transferred_tokens": 715,
+      "execution": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "decode_decode_trained": {
+      "answer_ids": [
+        262,
+        470,
+        508,
+        917,
+        369,
+        914,
+        304,
+        9069,
+        421,
+        914,
+        26157,
+        28918,
+        5563
+      ],
+      "prediction": "    return [string for string in strings if string.startswith(prefix)]\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 82001920,
+      "transferred_tokens": 715,
+      "execution": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    }
+  }
+}

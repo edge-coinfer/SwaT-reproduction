@@ -1,0 +1,11 @@
+{
+  "prediction": "We are given the equations:\n\n1. $ x + y = 4 $\n2. $ x^2 + y^2 = 8 $\n\nWe are to find $ x^3 + y^3 $.\n\n### Step 1: Use the identity for $ x^3 + y^3 $\n\n$$\nx^3 + y^3 = (x + y)^3 - 3xy(x + y)\n$$\n\n### Step 2: Substitute the known values\n\nWe know $ x + y = 4 $, so:\n\n$$\nx^3 + y^3 = (4)^3 - 3xy(4) = 64 - 12xy\n$$\n\n### Step 3: Find $ xy $\n\nWe can find $ xy $ using the identity:\n\n$$\n(x + y)^2 = x^2 + 2xy + y^2\n$$\n\nSubstitute the known values:\n\n$$\n4^2 = 8 + 2xy\n$$\n$$\n16 = 8 + 2xy\n$$\n$$\n2xy = 8\n$$\n$$\nxy = 4\n$$\n\n### Step 4: Substitute back into the expression for $ x^3 + y^3 $\n\n$$\nx^3 + y^3 = 64 - 12(4) = 64 - 48 = 16\n$$\n\n### Final Answer:\n\n#### 16",
+  "finish_reason": "eos",
+  "tokens": 302,
+  "extracted": 16,
+  "correct": true,
+  "gold": 16,
+  "index": 51,
+  "id": "MATH/train/algebra/1399",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

@@ -1,0 +1,12 @@
+{
+  "prediction": "The solutions are $x = \\frac{1}{2} \\pm \\frac{\\sqrt{3}}{2}$ and $y = \\frac{1}{2} \\pm \\frac{\\sqrt{3}}{2}$. The expression is completely simplified, and the value of $a + b + c + d$ is 12.",
+  "tokens": 73,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 17,
+  "index": 159,
+  "id": "MATH/train/algebra/647",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

@@ -1,0 +1,11 @@
+{
+  "prediction": "We are given that 60% of the students selected soda, and 20% selected milk. We are told that 72 students selected soda. Let's find the number of students who selected milk.\n\n1. 60% of the students selected soda, which is 72 students.\n2. To find the total number of students, we can use the fact that 60% of the students selected soda. Let the total number of students be $ x $.\n\n$$\n0.60x = 72\n$$\n\nSolving for $ x $:\n\n$$\nx = \\frac{72}{0.60} = 120\n$$\n\nSo, the total number of students is 120.\n\n3. Since 20% of the students selected milk, we calculate:\n\n$$\n0.20 \\times 120 = 24\n$$\n\nThus, the number of students who selected milk is:\n\n$$\n\\boxed{24}\n$$",
+  "finish_reason": "eos",
+  "tokens": 212,
+  "extracted": 24,
+  "correct": true,
+  "gold": 24,
+  "index": 130,
+  "id": "MATH/train/prealgebra/438",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

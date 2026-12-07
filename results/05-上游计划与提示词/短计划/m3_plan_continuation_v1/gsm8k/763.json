@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 763,
+  "record_id": "gsm8k:test:00763",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The first house needs 1/2 of the second house, and the third house needs double the first. The total shingles needed is 250. Let's solve this step by step:\n\n1. The first house needs 1/2 of the second house. Let the second house need $ x $ cases of shingles. Then the first house needs $ \\frac{1}{2}x $ cases.\n2. The third house needs double the first house, so it needs $ 2 \\times \\frac{1}{2}x = x $ cases.\n3. The total shingles needed is 250. So, $ \\frac{1}{2}x + x + x = 250 $.\n4. Simplify the equation: $ \\frac{1}{2}x + x + x = 250 $ → $ \\frac{1}{2}x + 2x = 250 $ → $ \\frac{5}{2}x = 250 $.\n5. Solve for $ x $: $ x = 250 \\times \\frac{2}{5} = 100 $.\n6. The third house needs $ x = 100 $ cases of shingles.\n\nAnswer: 100",
+        "finish_reason": "eos",
+        "tokens": 272,
+        "metrics": {
+          "parsed_prediction": "100",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The first house needs 1/2 of the second house, and the third house needs double the first. The total shingles needed is 250. Let's calculate:\n\n- First house: 1/2 of the second house = 1/2 * 250 = 125\n- Third house: 2 * 125 = 250\n\nAnswer: 250",
+        "finish_reason": "eos",
+        "tokens": 88,
+        "metrics": {
+          "parsed_prediction": "250",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

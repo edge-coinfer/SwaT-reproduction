@@ -1,0 +1,11 @@
+{
+  "prediction": "We are given the values:\n\n- $ A = \\sqrt{2008} + \\sqrt{2009} $\n- $ B = -\\sqrt{2008} - \\sqrt{2009} $\n- $ C = \\sqrt{2008} - \\sqrt{2009} $\n- $ D = \\sqrt{2009} - \\sqrt{2008} $\n\nWe are to find $ABCD$.\n\nFirst, compute the product:\n\n$$\nABCD = A \\cdot B \\cdot C \\cdot D\n$$\n\nWe can observe that:\n\n- $ A \\cdot D = (\\sqrt{2008} + \\sqrt{2009})(\\sqrt{2009} - \\sqrt{2008}) = (\\sqrt{2008})^2 - (\\sqrt{2009})^2 = 2008 - 2009 = -1 $\n- $ B \\cdot C = (-\\sqrt{2008} - \\sqrt{2009})(\\sqrt{2008} - \\sqrt{2009}) = -(\\sqrt{2008} + \\sqrt{2009})(\\sqrt{2008} - \\sqrt{2009}) = -1 $\n\nSo:\n\n$$\nABCD = (-1) \\cdot (-1) = 1\n$$\n\nFinal answer:\n\n$$\n\\boxed{1}\n$$",
+  "finish_reason": "eos",
+  "tokens": 326,
+  "extracted": 1,
+  "correct": true,
+  "gold": 1,
+  "index": 121,
+  "id": "MATH/train/algebra/385",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

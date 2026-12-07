@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 3953,
+  "record_id": "hotpotqa_bridge:validation:5abcef9e55429959677d6b52",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "West Cheshire League Division One",
+        "finish_reason": "eos",
+        "tokens": 6,
+        "metrics": {
+          "parsed_prediction": "west cheshire league division one",
+          "exact_match": 0.0,
+          "f1": 0.6
+        }
+      },
+      "plan": {
+        "prediction": "West Cheshire League",
+        "finish_reason": "eos",
+        "tokens": 4,
+        "metrics": {
+          "parsed_prediction": "west cheshire league",
+          "exact_match": 0.0,
+          "f1": 0.7499999999999999
+        }
+      }
+    }
+  }
+}

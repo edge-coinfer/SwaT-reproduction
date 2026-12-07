@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 760,
+  "record_id": "gsm8k:test:00760",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "10",
+        "finish_reason": "eos",
+        "tokens": 3,
+        "metrics": {
+          "parsed_prediction": "10",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The problem states that 20% of 50 people think horse #2 will win the race. 60% of the remaining people think horse #7 will win. The rest of the people think horse #12 will win. \n\nTo solve the problem:\n\n1. Calculate 20% of 50 people: 0.20 * 50 = 10 people.\n2. Calculate 60% of the remaining 30 people: 0.60 * 30 = 18 people.\n3. Subtract the two results from 50 to find the number of people who think horse #12 will win: 50 - 10 - 18 = 12.\n\nThe answer is 12.",
+        "finish_reason": "eos",
+        "tokens": 162,
+        "metrics": {
+          "parsed_prediction": "12",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

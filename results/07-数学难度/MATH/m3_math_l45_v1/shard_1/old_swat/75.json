@@ -1,0 +1,12 @@
+{
+  "prediction": "The positive difference between the two roots of the quadratic equation $3x^2 - 7x - 8 = 0$ is $\\frac{\\sqrt{17}}{2}$. The square root of 17 is not divisible by any prime number, so $m = 17$ and $n = 2$. Therefore, the answer is 17 + 2 = 29.",
+  "tokens": 86,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 29,
+  "correct": false,
+  "gold": 148,
+  "index": 75,
+  "id": "MATH/train/algebra/606",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

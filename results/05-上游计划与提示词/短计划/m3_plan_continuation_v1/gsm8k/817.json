@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 817,
+  "record_id": "gsm8k:test:00817",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "8 + 40 = 48\n48 + 63 = 111\n111 - 8 = 103\n103 - 40 = 63\n\nAnswer: 63",
+        "finish_reason": "eos",
+        "tokens": 51,
+        "metrics": {
+          "parsed_prediction": "63",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Paul needs 63 cupcakes for the birthday party. He already has 8 chocolate cupcakes and 40 toffee cupcakes. To find out how many more he should buy, we add the number of cupcakes he already has to the number he needs: 8 + 40 = 48. Then subtract this from the total number of cupcakes needed: 63 - 48 = 15. So, Paul should buy 15 more cupcakes.",
+        "finish_reason": "eos",
+        "tokens": 96,
+        "metrics": {
+          "parsed_prediction": "15",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

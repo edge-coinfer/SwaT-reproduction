@@ -1,0 +1,11 @@
+{
+  "prediction": "$$\n\\sqrt{7 \\cdot 2} \\cdot \\sqrt{2^3 \\cdot 7^3} = \\sqrt{(7 \\cdot 2) \\cdot (2^3 \\cdot 7^3)} = \\sqrt{2^4 \\cdot 7^4} = (2^4 \\cdot 7^4)^{1/2} = 2^2 \\cdot 7^2 = 4 \\cdot 49 = 196\n$$\n\n#### 196",
+  "finish_reason": "eos",
+  "tokens": 112,
+  "extracted": 196,
+  "correct": true,
+  "gold": 196,
+  "index": 104,
+  "id": "MATH/train/prealgebra/651",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

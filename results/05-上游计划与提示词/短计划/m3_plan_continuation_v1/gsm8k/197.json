@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 197,
+  "record_id": "gsm8k:test:00197",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The rest of the population is made up of children. The total population is 23786. The number of men is 8417 and the number of women is 9092. The total number of people is 8417 + 9092 = 17509. The rest of the population is 23786 - 17509 = 6277. Therefore, the number of children is 6277.",
+        "finish_reason": "eos",
+        "tokens": 108,
+        "metrics": {
+          "parsed_prediction": "6277",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The total population of Soda is 237866. The number of men is 8417 and the number of women is 9092. The rest of the population is made up of children. To find the number of children, subtract the number of men and women from the total population:\n\n237866 - 8417 - 9092 = 237866 - 17509 = 220357.\n\nThe number of children is 220357.",
+        "finish_reason": "eos",
+        "tokens": 121,
+        "metrics": {
+          "parsed_prediction": "220357",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "prediction": "Let's solve the problem step by step:\n\n1. The arithmetic mean of 12 scores is 82.  \n   So, the total sum of the 12 scores is:  \n   $ 12 \\times 82 = 984 $.\n\n2. When the highest and lowest scores are removed, there are 10 scores left.  \n   The new mean is 84, so the total sum of the remaining 10 scores is:  \n   $ 10 \\times 84 = 840 $.\n\n3. The sum of the remaining 10 scores is the original sum minus the highest and lowest scores.  \n   So, the sum of the highest and lowest scores is:  \n   $ 984 - 840 = 144 $.\n\n4. The lowest score is part of this 144.  \n   Since the highest score is 98, the lowest score is:  \n   $ 144 - 98 = 46 $.\n\n#### 46",
+  "finish_reason": "eos",
+  "tokens": 223,
+  "extracted": 46,
+  "correct": true,
+  "gold": 46,
+  "index": 98,
+  "id": "MATH/train/prealgebra/921",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

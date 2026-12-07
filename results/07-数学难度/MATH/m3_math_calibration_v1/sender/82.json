@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nIf $\\frac{4}{3} (r + s + t) = 12$, what is the average of $r$, $s$, and $t$?\n</TASK>\n\n<ANALYSIS>\nThe equation $\\frac{4}{3} (r + s + t) = 12$ can be used to find the sum $r + s + t$ by multiplying both sides by $\\frac{3}{4}$. Once the sum is known, the average of $r$, $s$, and $t$ is simply the sum divided by 3. A useful consistency check is to verify that the average is a rational number, given the equation involves fractions.",
+  "finish_reason": "eos",
+  "tokens": 144,
+  "index": 82,
+  "id": "MATH/train/prealgebra/937",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

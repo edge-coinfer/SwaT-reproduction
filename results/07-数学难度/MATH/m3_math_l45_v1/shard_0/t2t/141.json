@@ -1,0 +1,16 @@
+{
+  "prediction": "#### 11\n\n#### 11",
+  "tokens": 9,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nHow many pairs of positive integers $(x,y)$ satisfy $x^2-y^2=51$?\n</TASK>\n\n<ANALYSIS>\nThe equation $x^2 - y^2 = 51$ can be factored as $(x - y)(x + y) = 51$. Since $x$ and $y$ are positive integers, both $x - y$ and $x + y$ must be positive integers as well. Additionally, $x + y > x - y$, and both factors must multiply to 51. \n\nTo find the number of solutions, we need to find all pairs of positive integers $(a, b)$ such that $a \\cdot b = 51$ and $a < b$, and then check if $x = \\frac{a + b}{2}$ and $y = \\frac{b - a}{2}$ are integers. \n\nA useful consistency check is to ensure that $a + b$ and $b - a$ are both even, which would guarantee that $x$ and $y$ are integers. This is because $x = \\frac{a + b}{2}$ and $y = \\frac{b - a}{2}$ must be integers. Therefore, $a + b$ and $b - a$ must both be even, which implies that $a$ and $b$ must be of the same parity (both even or both odd). \n\nSince 51 is odd, both $a$ and $b$ must be odd, as the product of two odd numbers is odd. This is a key consistency check to ensure that the factor pairs of 51 are both odd.",
+    "tokens": 353,
+    "finish_reason": "eos"
+  },
+  "extracted": 11,
+  "correct": false,
+  "gold": 2,
+  "index": 141,
+  "id": "MATH/train/algebra/1516",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

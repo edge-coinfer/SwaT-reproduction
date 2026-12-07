@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nIn a rectangular coordinate system, what is the number of units in the distance from the origin to the point (7, -24)?\n</TASK>\n\n<ANALYSIS>\nTo find the distance from the origin (0, 0) to the point (7, -24), we can use the distance formula derived from the Pythagorean theorem. The distance formula is:\n\n$$\n\\text{Distance} = \\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}\n$$\n\nIn this case, the origin is (0, 0) and the point is (7, -24). Plugging these values into the formula, we get:\n\n$$\n\\text{Distance} = \\sqrt{(7 - 0)^2 + (-24 - 0)^2} = \\sqrt{7^2 + (-24)^2}\n$$\n\nA useful consistency check is to ensure that the values under the square root are positive, which they are in this case (49 and 576). This confirms that the calculation is valid.",
+  "finish_reason": "eos",
+  "tokens": 233,
+  "index": 63,
+  "id": "MATH/train/algebra/1216",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

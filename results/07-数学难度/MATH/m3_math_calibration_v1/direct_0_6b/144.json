@@ -1,0 +1,11 @@
+{
+  "prediction": "The perimeter of a triangle is the sum of its three sides. The sides are 14 cm, 8 cm, and 9 cm. \n\n$$\n\\text{Perimeter} = 14 + 8 + 9 = 31 \\text{ cm}\n$$\n\n#### 31",
+  "finish_reason": "eos",
+  "tokens": 64,
+  "extracted": 31,
+  "correct": true,
+  "gold": 31,
+  "index": 144,
+  "id": "MATH/train/prealgebra/1011",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

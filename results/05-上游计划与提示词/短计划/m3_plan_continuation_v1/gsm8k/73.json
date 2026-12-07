@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 73,
+  "record_id": "gsm8k:test:00073",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Shiela bought five cell phones for $150 each for a 3-month installment. A 2% interest will be charged for each unit. \n\nFirst, calculate the total cost of the cell phones: \n$150 × 5 = $750.\n\nNext, calculate the interest for each unit: \n2% of $150 = $3.\n\nThen, calculate the total interest for all units: \n$3 × 5 = $15.\n\nFinally, divide the total cost by the number of months to find the monthly payment: \n$750 ÷ 3 = $250.\n\nShiela will pay $250 each month for 3 months.",
+        "finish_reason": "eos",
+        "tokens": 148,
+        "metrics": {
+          "parsed_prediction": "3",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Shiela's total cost for the cell phones is $150 each, so for five phones, the total cost is $150 × 5 = $750. Since she is paying for a 3-month installment, the interest is charged for each unit. The interest rate is 2% per unit. For each unit, the interest is 2% of $150, which is $3. So, the total interest for all five units is $3 × 5 = $15. Therefore, the total amount paid for the installment is $750 + $15 = $765. Dividing this by 3 months gives $765 ÷ 3 = $255. So, Shiela will pay $255 each month for 3 months.",
+        "finish_reason": "eos",
+        "tokens": 172,
+        "metrics": {
+          "parsed_prediction": "3",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

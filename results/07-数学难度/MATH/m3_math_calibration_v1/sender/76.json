@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nAllen and Ben are painting a fence. The ratio of the amount of work Allen does to the amount of work Ben does is $3:5$. If the fence requires a total of $240$ square feet to be painted, how many square feet does Ben paint?\n</TASK>\n\n<ANALYSIS>\nThe ratio of Allen's work to Ben's work is 3:5, meaning for every 3 parts of work Allen does, Ben does 5 parts. The total parts of work are 3 + 5 = 8. The total area to be painted is 240 square feet, so each part of the ratio corresponds to 240 / 8 = 30 square feet. Since Ben does 5 parts of the work, his contribution is 5 × 30 = 150 square feet.\n\nUseful consistency check: The total work done by both should add up to 240. Allen's work would be 3 × 30 = 90, and Ben's work is 150. 90 + 150 = 240, which matches the total area. This confirms the calculation is consistent.",
+  "finish_reason": "eos",
+  "tokens": 251,
+  "index": 76,
+  "id": "MATH/train/prealgebra/335",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

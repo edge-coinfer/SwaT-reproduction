@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 422,
+  "record_id": "gsm8k:test:00422",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "# Calculate the total cost over 2 years\n# 2 years = 24 months\n# First 6 months: $8/month\n# Next 6 months: $12/month\n# Then 8 months: $14/month\n# Total cost = (6 * 8) + (6 * 12) + (8 * 14)\n\ntotal_cost = (6 * 8) + (6 * 12) + (8 * 14)\ntotal_cost = total_cost * 12  # Convert months to years\n\n# Output the result\nprint(total_cost)  # Output: 1200",
+        "finish_reason": "eos",
+        "tokens": 137,
+        "metrics": {
+          "parsed_prediction": "1200",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The first 6 months at $8 a month cost $48. Then, the service increased to $12 a month for the next 6 months, costing $72. After 8 months, the price increased to $14 a month, costing $112. Adding these together: $48 + $72 + $112 = $232. However, since the task asks for 2 years, which is 24 months, we need to calculate the cost over 24 months. The first 6 months at $8 cost $48, the next 6 months at $12 cost $72, and the remaining 12 months at $14 cost $168. Adding these: $48 + $72 + $168 = $288. But since the task says \"after 8 months of the normal rate,\" we need to calculate the cost over 24 months. The first 6 months at $8 cost $48, the next 6 months at $12 cost $72, and the remaining 12 months at $14 cost $168. Adding these: $48 + $72 + $168 = $288. However, the correct answer is $288.",
+        "finish_reason": "eos",
+        "tokens": 279,
+        "metrics": {
+          "parsed_prediction": "288",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

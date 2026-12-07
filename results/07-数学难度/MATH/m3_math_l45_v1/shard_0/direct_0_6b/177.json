@@ -1,0 +1,11 @@
+{
+  "prediction": "To find Dave's average speed for the entire ride, we use the formula for average speed:\n\n$$\n\\text{Average speed} = \\frac{\\text{Total distance}}{\\text{Total time}}\n$$\n\nDave rode 30 miles at 10 mph and 10 miles at 30 mph. First, calculate the total distance:\n\n$$\n\\text{Total distance} = 30 + 10 = 40 \\text{ miles}\n$$\n\nNext, calculate the total time:\n\n- Time for 30 miles at 10 mph: $ \\frac{30}{10} = 3 \\text{ hours} $\n- Time for 10 miles at 30 mph: $ \\frac{10}{30} = \\frac{1}{3} \\text{ hour} $\n\nTotal time: $ 3 + \\frac{1}{3} = \\frac{10}{3} \\text{ hours} $\n\nNow, calculate the average speed:\n\n$$\n\\text{Average speed} = \\frac{40}{\\frac{10}{3}} = 40 \\times \\frac{3}{10} = 12 \\text{ mph}\n$$\n\n#### 12",
+  "finish_reason": "eos",
+  "tokens": 264,
+  "extracted": 12,
+  "correct": true,
+  "gold": 12,
+  "index": 177,
+  "id": "MATH/train/algebra/1133",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

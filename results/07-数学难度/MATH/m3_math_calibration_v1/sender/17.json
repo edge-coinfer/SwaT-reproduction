@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nThe square of an integer is 182 greater than the integer itself. What is the sum of all integers for which this is true?\n</TASK>\n\n<ANALYSIS>\nThis problem can be translated into a quadratic equation. Let the integer be $ x $. According to the problem, the square of the integer is 182 greater than the integer itself, so we can write:\n\n$$\nx^2 = x + 182\n$$\n\nRearranging this equation gives:\n\n$$\nx^2 - x - 182 = 0\n$$\n\nThis is a quadratic equation in the form $ ax^2 + bx + c = 0 $, where $ a = 1 $, $ b = -1 $, and $ c = -182 $. To find the integers that satisfy this equation, we can solve for $ x $ using the quadratic formula:\n\n$$\nx = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}\n$$\n\nA useful consistency check is to verify that the discriminant $ b^2 - 4ac $ is a perfect square, which would ensure that the solutions are integers. In this case, the discriminant is:\n\n$$\n(-1)^2 - 4(1)(-182) = 1 + 728 = 729\n$$\n\nSince 729 is a perfect square ($ 27^2 $), the solutions will be integers. This confirms that the equation has integer solutions.",
+  "finish_reason": "eos",
+  "tokens": 325,
+  "index": 17,
+  "id": "MATH/train/algebra/39",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

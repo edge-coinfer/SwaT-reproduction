@@ -1,0 +1,47 @@
+{
+  "task_id": "HumanEval/86",
+  "conditions": {
+    "empty": {
+      "prediction": "```python\ndef prefix():\n    pass\n```",
+      "answer_ids": [
+        73594,
+        12669,
+        198,
+        750,
+        9252,
+        3932,
+        262,
+        1494,
+        198,
+        73594
+      ],
+      "finish_reason": "eos",
+      "execution": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "plan": {
+      "prediction": "```python\ndef prefix():\n    pass\n```",
+      "answer_ids": [
+        73594,
+        12669,
+        198,
+        750,
+        9252,
+        3932,
+        262,
+        1494,
+        198,
+        73594
+      ],
+      "finish_reason": "eos",
+      "execution": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    }
+  }
+}

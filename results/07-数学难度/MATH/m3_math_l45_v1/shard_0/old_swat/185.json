@@ -1,0 +1,12 @@
+{
+  "prediction": "We evaluate the function $f(x) = x^2 + 2\\sqrt{x}$ at $x = 2$ and $x = 8$:\n\n- $f(2) = 2^2 + 2\\sqrt{2} = 4 + 2\\sqrt{2}$\n- $f(8) = 8^2 + 2\\sqrt{8} = 64 + 8\\sqrt{2}$\n\nNow, we calculate $2f(2) - f(8)$:\n\n- $2f(2) = 2(4 + 2\\sqrt{2}) = 8 + 4\\sqrt{2}$\n- $2f(2) - f(8) = (8 + 4\\sqrt{2}) - (64 + 8\\sqrt{2}) = -56 - 4\\sqrt{2}$\n\nThe final answer is $-56 - 4\\sqrt{2}$.",
+  "tokens": 210,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": -56,
+  "index": 185,
+  "id": "MATH/train/algebra/851",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

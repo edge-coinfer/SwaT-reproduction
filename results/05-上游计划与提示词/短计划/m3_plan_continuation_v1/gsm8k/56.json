@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 56,
+  "record_id": "gsm8k:test:00056",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Peter has $7 for a ticket and $7 for popcorn, totaling $14. He has $42 for the week. To find out how many times he can go to the movies, we divide the total amount he has by the cost per visit:\n\n42 / 14 = 3\n\nAnswer: 3",
+        "finish_reason": "eos",
+        "tokens": 67,
+        "metrics": {
+          "parsed_prediction": "3",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Peter has $7 for a ticket and $7 for popcorn, totaling $14.\n2. He has $42 for the week.\n3. Subtract the total cost of the ticket and popcorn from his weekly budget: $42 - $14 = $28.\n4. Divide the remaining amount by the cost per visit to find the number of times he can go to the movies: $28 / $7 = 4.\n\nAnswer: 4",
+        "finish_reason": "eos",
+        "tokens": 97,
+        "metrics": {
+          "parsed_prediction": "4",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

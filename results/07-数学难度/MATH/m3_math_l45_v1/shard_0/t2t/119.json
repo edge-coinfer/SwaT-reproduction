@@ -1,0 +1,16 @@
+{
+  "prediction": "#### 30",
+  "tokens": 4,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nLet $f$ be a linear function for which $f(6)-f(2)=12$. What is $f(12)-f(2)?$\n</TASK>\n\n<ANALYSIS>\nA linear function has the form $f(x) = mx + b$, where $m$ is the slope and $b$ is the y-intercept. The difference $f(6) - f(2)$ represents the change in the function's value over an interval of 4 units (from $x=2$ to $x=6$). Since the function is linear, the rate of change (slope) is constant, so the difference $f(12) - f(2)$ will also be proportional to the length of the interval from $x=2$ to $x=12$, which is 10 units. Therefore, the ratio of the intervals (10/4) can be used to scale the given difference of 12.\n\nA useful consistency check is to recognize that the difference $f(x_2) - f(x_1)$ for a linear function is equal to $m(x_2 - x_1)$, where $m$ is the slope. Since $f(6) - f(2) = 12$, the slope $m = \\frac{12}{6 - 2} = 3$. Then, $f(12) - f(2) = 3(12 - 2) = 30$. This confirms that the difference increases linearly with the interval length.",
+    "tokens": 330,
+    "finish_reason": "eos"
+  },
+  "extracted": 30,
+  "correct": true,
+  "gold": 30,
+  "index": 119,
+  "id": "MATH/train/algebra/750",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

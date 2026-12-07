@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 753,
+  "record_id": "gsm8k:test:00753",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Jeff has 8 dozen glasses and 4 dozen plates. 8 dozen is 8*12=96 glasses and 4 dozen is 4*12=48 plates. 10 glasses and 6 plates were broken. 96-10=86 glasses and 48-6=42 plates. 86+42=128. 128 glasses and plates. 128 is the answer.",
+        "finish_reason": "eos",
+        "tokens": 99,
+        "metrics": {
+          "parsed_prediction": "128",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Jeff has 8 dozen glasses and 4 dozen plates. 8 dozen is 8 × 12 = 96 glasses and 4 dozen is 4 × 12 = 48 plates. 10 glasses and 6 plates were broken. 96 - 10 = 86 glasses and 48 - 6 = 42 plates. 86 + 42 = 128. 128 glasses and plates. 128 = 128.",
+        "finish_reason": "eos",
+        "tokens": 111,
+        "metrics": {
+          "parsed_prediction": "128",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

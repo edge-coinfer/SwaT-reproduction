@@ -1,0 +1,16 @@
+{
+  "id": "2022-I-13",
+  "index": 4,
+  "year": 2022,
+  "gold": 392,
+  "signature": "86193d06af4da7b85fb71f5c077580cf4ca88bc1448b3c2b4abc4fadc289d4e3",
+  "prompt_tokens": 245,
+  "prediction": "Let $ S $ be the set of all rational numbers that can be expressed as $ 0.\\overline{abcd} $, where at least one of the digits $ a, b, c, d $ is nonzero. Each such number can be written as a fraction $ \\frac{abcd}{9999} $, where $ abcd $ is a four-digit number with at least one digit nonzero.\n\nWe are to find the number of distinct numerators $ N $ obtained when numbers in $ S $ are written as fractions in lowest terms. That is, for each $ \\frac{abcd}{9999} $, we reduce it to its lowest terms and count the distinct numerators.\n\n### Step 1: Count the numerators\nEach number in $ S $ is of the form $ \\frac{abcd}{9999} $, where $ abcd $ is a four-digit number with at least one digit nonzero. The numerator of each such fraction is $ abcd $, and we are to count how many distinct values of $ abcd $ exist such that $ abcd $ is not divisible by 9999.\n\n### Step 2: Count the number of valid four-digit numbers\nWe are to count the number of four-digit numbers $ abcd $ (i.e., numbers from 1000 to 9999) such that $ abcd $ is not divisible by 9999. Since $ 9999 $ is a multiple of 9999, the only number divisible by 9999 is 9999 itself. Therefore, the number of valid four-digit numbers is:\n\n$$\n9999 - 1 = 9998\n$$\n\n### Step 3: Count the distinct numerators\nEach valid numerator $ abcd $ is unique, and since $ abcd $ ranges from 1000 to 9999, and each number is unique, the number of distinct numerators is exactly 9998.\n\n### Step 4: Find the remainder when $ N $ is divided by 1000\n$$\nN = 9998 \\Rightarrow \\text{Remainder when divided by 1000} = 998\n$$\n\n### Final Answer:\n$$\n\\boxed{998}\n$$",
+  "tokens": 495,
+  "finish_reason": "eos",
+  "score": {
+    "extracted": null,
+    "correct": false,
+    "strict_format": false
+  }
+}

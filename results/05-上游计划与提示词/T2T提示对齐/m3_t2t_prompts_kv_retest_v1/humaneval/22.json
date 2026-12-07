@@ -1,0 +1,85 @@
+{
+  "task_id": "HumanEval/22",
+  "manifest": "ed5f43e8ce76b307c19eab9e205781dcc4e6222d5f5ed835114cd4d4305e1760",
+  "source_ids_digest": "c4d4559910b95a9b940b2f621522f9c044de4aa999891f92a29d6c316076306e",
+  "groups": {
+    "prefill_prefill_trained": {
+      "answer_ids": [
+        262,
+        470,
+        508,
+        396,
+        2075,
+        8,
+        369,
+        856,
+        304,
+        2750,
+        921
+      ],
+      "prediction": "    return [int(x) for x in values]\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 32112640,
+      "transferred_tokens": 280,
+      "execution": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "TypeError"
+      }
+    },
+    "decode_prefill_trained": {
+      "answer_ids": [
+        262,
+        470,
+        508,
+        87,
+        369,
+        856,
+        304,
+        2750,
+        421,
+        11402,
+        2075,
+        11,
+        526,
+        5563
+      ],
+      "prediction": "    return [x for x in values if isinstance(x, int)]\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 81313792,
+      "transferred_tokens": 709,
+      "execution": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "decode_decode_trained": {
+      "answer_ids": [
+        262,
+        470,
+        508,
+        396,
+        2075,
+        8,
+        369,
+        856,
+        304,
+        2750,
+        421,
+        11402,
+        2075,
+        11,
+        526,
+        5563
+      ],
+      "prediction": "    return [int(x) for x in values if isinstance(x, int)]\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 81313792,
+      "transferred_tokens": 709,
+      "execution": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    }
+  }
+}

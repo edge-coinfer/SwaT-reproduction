@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 110,
+  "record_id": "gsm8k:test:00110",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Calculate the total number of rolls up for both Marcell and Beatrice:\n   - Marcell: 14 rolls up\n   - Beatrice: 24 rolls up\n   - Total: 14 + 24 = 38 rolls up\n\n2. Calculate the total number of rolls up for both Marcell and Beatrice:\n   - Marcell: 3 rolls up\n   - Beatrice: 14 rolls up\n   - Total: 3 + 14 = 17 rolls up\n\n3. Calculate the average number of rolls up eaten:\n   - Average: 38 / 17 = 2.235\n\n4. Round to the nearest whole number:\n   - Average: 2\n\nAnswer: 2",
+        "finish_reason": "eos",
+        "tokens": 162,
+        "metrics": {
+          "parsed_prediction": "2",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Calculate the total number of rolls Beatrice ate:  \n   2 rolls wide × 24 rolls up = 48 rolls.\n\n2. Calculate the total number of rolls Marcell ate:  \n   3 rolls wide × 14 rolls up = 42 rolls.\n\n3. Add the total number of rolls eaten by both:  \n   48 + 42 = 90 rolls.\n\n4. Divide the total number of rolls by 2 to find the average:  \n   90 ÷ 2 = 45.\n\n5. The average number of rolls they ate is 45.",
+        "finish_reason": "eos",
+        "tokens": 131,
+        "metrics": {
+          "parsed_prediction": "45",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

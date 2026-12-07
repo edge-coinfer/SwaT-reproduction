@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1193,
+  "record_id": "gsm8k:test:01193",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Jason earned $3.00 for doing his laundry, $1.50 for cleaning his room, $0.75 for taking the trash to the curb, and $0.50 for emptying the dishwasher. In a two-week period, he did these activities 6 times, once, twice, and once respectively. \n\nCalculating the total earnings:\n- Laundry: 6 times * $3.00 = $18.00\n- Cleaning room: 1 time * $1.50 = $1.50\n- Trash: 2 times * $0.75 = $1.50\n- Dishwasher: 6 times * $0.50 = $3.00\n\nTotal earnings: $18.00 + $1.50 + $1.50 + $3.00 = $24.00\n\nAnswer: 24",
+        "finish_reason": "eos",
+        "tokens": 195,
+        "metrics": {
+          "parsed_prediction": "24",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Jason earned $1.50 for cleaning his room, $0.75 for taking the trash to the curb, $0.50 for emptying the dishwasher, and $0.50 for taking the trash to the curb. In a two-week period, he did these activities 6 times, once, and once respectively. \n\nCalculating the total earnings:\n- Laundry: $3.00\n- Cleaning room: $1.50\n- Trash to curb: $0.75 * 6 = $4.50\n- Emptying dishwasher: $0.50 * 6 = $3.00\n\nTotal earnings: $3.00 + $1.50 + $4.50 + $3.00 = $12.00\n\nAnswer: 12",
+        "finish_reason": "eos",
+        "tokens": 175,
+        "metrics": {
+          "parsed_prediction": "12",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

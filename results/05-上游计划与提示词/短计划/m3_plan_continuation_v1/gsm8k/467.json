@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 467,
+  "record_id": "gsm8k:test:00467",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Let's break down the problem step by step:\n\n1. Each room has 2 sheets.\n2. Each room has 1 comforter.\n3. Each room has 2 pillow cases.\n4. Each room has 2 towels.\n5. Each room has 2 * 2 = 4 pillow cases.\n6. Each room has 2 * 4 = 8 towels.\n\nNow, calculate the total number of pieces of laundry in 80 rooms:\n\n- Comforters: 80 rooms * 1 comforter = 80\n- Pillow cases: 80 rooms * 4 pillow cases = 320\n- Towels: 80 rooms * 8 towels = 640\n\nTotal pieces of laundry = 80 + 320 + 640 = 1040\n\nAnswer: 1040",
+        "finish_reason": "eos",
+        "tokens": 182,
+        "metrics": {
+          "parsed_prediction": "1040",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Each room has 2 sheets.\n2. Each room has 2 comforters.\n3. Each room has 2 × 2 = 4 pillow cases.\n4. Each room has 2 × 4 = 8 towels.\n5. Each room has 8 × 2 = 16 pieces of laundry.\n\nTotal pieces of laundry in 80 rooms = 80 × 16 = 1280.\n\nAnswer: 1280",
+        "finish_reason": "eos",
+        "tokens": 99,
+        "metrics": {
+          "parsed_prediction": "1280",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

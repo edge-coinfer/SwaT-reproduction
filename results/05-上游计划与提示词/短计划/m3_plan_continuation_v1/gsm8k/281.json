@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 281,
+  "record_id": "gsm8k:test:00281",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The problem states that a cobra has 70 spots and a mamba has 60 spots. There are 40 cobras and 60 mambas in the park. To find half the number of spots they all have combined, we first calculate the total spots:\n\nTotal spots = (70 spots/cobra * 40 cobras) + (60 spots/mamba * 60 mambas)\n\nTotal spots = 2800 + 3600 = 6400 spots\n\nHalf of the total spots is half of 6400, which is 3200.\n\nAnswer: 3200",
+        "finish_reason": "eos",
+        "tokens": 141,
+        "metrics": {
+          "parsed_prediction": "3200",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The problem states that a cobra has 70 spots and a mamba has half as many spots as a cobra. Therefore, a mamba has 70 / 2 = 35 spots. \n\nThere are 40 cobras and 60 mambas in the snake park. The total number of spots is calculated as follows:\n\n- Total spots = (Number of cobras × 70) + (Number of mambas × 35)\n- Total spots = (40 × 70) + (60 × 35)\n- Total spots = 2800 + 2100 = 4900\n\nHalf of the total number of spots is 4900 / 2 = 2450.\n\nThe answer is 2450.",
+        "finish_reason": "eos",
+        "tokens": 175,
+        "metrics": {
+          "parsed_prediction": "2450",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

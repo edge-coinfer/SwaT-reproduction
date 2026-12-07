@@ -1,0 +1,12 @@
+{
+  "prediction": "We are given that the sum of the four positive integers $A$, $B$, $C$, and $D$ is 64. Also, the following relationships hold:\n\n- $A + 3 = B - 3$\n- $B - 3 = C \\times 3$\n- $C \\times 3 = D \\div 3$\n\nWe can solve these equations step by step.\n\n1. From the first equation: $A + 3 = B - 3$  \n   So, $A = B - 6$\n\n2. From the second equation: $B - 3 = C \\times 3$  \n   So, $C = \\frac{B - 3}{3}$\n\n3. From the third equation: $C \\times 3 = D \\div 3$  \n   So, $D = 9C$\n\nNow, substitute $C = \\frac{B - 3}{3}$ into the equation for $D$:\n\n- $D = 9C = 9 \\times \\frac{B - 3}{3} = 3(B - 3)$\n\nNow, substitute $A = B - 6$ and $D = 3(B - 3)$ into the sum equation:\n\n$$\nA + B + C + D = 64\n$$\n$$\n(B - 6) + B + \\frac{B - 3}{3} + 3(B - 3) = 64\n$$\n\nSimplify the equation:\n\n$$\nB - 6 + B + \\frac{B - 3}{3} + 3B - 9 = 64\n$$\n$$\n4B - 15 + \\frac{B - 3}{3} = 64\n$$\n\nMultiply through by 3 to eliminate the fraction:\n\n$$\n12B - 45 + B - 3 = 192\n$$\n$$\n13B - 48 = 192\n$$\n$$\n13B = 240\n$$\n$$\nB = 18\n$$\n\nNow substitute $B = 18$ back into the equations to find $A$, $C$, and $D$:\n\n- $A = B - 6 = 12$\n- $C = \\frac{B - 3}{3} = \\frac{15}{3} = 5$\n- $D = 3(B - 3) = 3(15) = 45$\n\nNow calculate the product $A \\times B \\times C \\times D$:\n\n$$\nA \\times B \\times C \\times D = 12 \\times 18 \\times 5 \\times 45 = 36000\n$$\n\nThe value of the product is 36000.",
+  "tokens": 610,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 19440,
+  "index": 45,
+  "id": "MATH/train/algebra/848",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

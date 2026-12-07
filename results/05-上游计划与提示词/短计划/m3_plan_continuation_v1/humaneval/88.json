@@ -1,0 +1,120 @@
+{
+  "dataset": "humaneval",
+  "index": 88,
+  "record_id": "humaneval:test:HumanEval/88",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "empty": {
+      "empty": {
+        "prediction": "    return sorted(array)\n",
+        "answer_ids": [
+          262,
+          470,
+          10615,
+          6110,
+          340
+        ],
+        "tokens": 5,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "plan": {
+        "prediction": "    return sorted(array)\n",
+        "answer_ids": [
+          262,
+          470,
+          10615,
+          6110,
+          340
+        ],
+        "tokens": 5,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    "plan": {
+      "empty": {
+        "prediction": "    return sorted(array)\n",
+        "answer_ids": [
+          262,
+          470,
+          10615,
+          6110,
+          340
+        ],
+        "tokens": 5,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "plan": {
+        "prediction": "    return sorted(array)\n",
+        "answer_ids": [
+          262,
+          470,
+          10615,
+          6110,
+          340
+        ],
+        "tokens": 5,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    "original": {
+      "empty": {
+        "prediction": "return sorted(array, key=lambda x: (sum(array[0], array[-1]) % 2, x))",
+        "finish_reason": "eos",
+        "tokens": 25,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "SyntaxError"
+        }
+      },
+      "plan": {
+        "prediction": "array.sort(key=lambda x: (x[0] + x[-1]) % 2)\n    return array",
+        "finish_reason": "eos",
+        "tokens": 24,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "IndentationError"
+        }
+      }
+    }
+  }
+}

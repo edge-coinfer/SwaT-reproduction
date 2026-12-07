@@ -1,0 +1,5342 @@
+{
+  "id": 15,
+  "protocol": "0aaa686868a8c8f3b64dacea7aeea44e9fa63a218bd0dd9df64082021842a5d3",
+  "controlled": [
+    {
+      "base": "NA",
+      "donor": "NA",
+      "area": "pure",
+      "code": {
+        "first_B_minus_A": -8.75,
+        "sequence_B_minus_A": -8.984989166259766
+      },
+      "direct": {
+        "first_B_minus_A": -7.625,
+        "sequence_B_minus_A": -7.624999046325684
+      },
+      "prediction": "def number_sequence(n: int):\n    \"\"\"Return a string containing the integers from 0 through n, inclusive.\n    Use a comma as the separator.\n    For n equal to 2 the result is '0,1,2'.\"\"\"\n    return \", \".join(str(i) for i in range(n + 1))",
+      "answer_ids": [
+        750,
+        1372,
+        23735,
+        1445,
+        25,
+        526,
+        982,
+        262,
+        4210,
+        5598,
+        264,
+        914,
+        8482,
+        279,
+        25780,
+        504,
+        220,
+        15,
+        1526,
+        308,
+        11,
+        28308,
+        624,
+        262,
+        5443,
+        264,
+        31683,
+        438,
+        279,
+        24792,
+        624,
+        262,
+        1752,
+        308,
+        6144,
+        311,
+        220,
+        17,
+        279,
+        1102,
+        374,
+        364,
+        15,
+        11,
+        16,
+        11,
+        17,
+        4427,
+        7129,
+        262,
+        470,
+        3670,
+        5933,
+        5987,
+        4199,
+        1956,
+        8,
+        369,
+        600,
+        304,
+        2088,
+        1445,
+        488,
+        220,
+        16,
+        593
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "NA",
+      "donor": "NA",
+      "area": "identity",
+      "code": {
+        "first_B_minus_A": -8.75,
+        "sequence_B_minus_A": -8.984989166259766
+      },
+      "direct": {
+        "first_B_minus_A": -7.625,
+        "sequence_B_minus_A": -7.624999046325684
+      },
+      "prediction": "def number_sequence(n: int):\n    \"\"\"Return a string containing the integers from 0 through n, inclusive.\n    Use a comma as the separator.\n    For n equal to 2 the result is '0,1,2'.\"\"\"\n    return \", \".join(str(i) for i in range(n + 1))",
+      "answer_ids": [
+        750,
+        1372,
+        23735,
+        1445,
+        25,
+        526,
+        982,
+        262,
+        4210,
+        5598,
+        264,
+        914,
+        8482,
+        279,
+        25780,
+        504,
+        220,
+        15,
+        1526,
+        308,
+        11,
+        28308,
+        624,
+        262,
+        5443,
+        264,
+        31683,
+        438,
+        279,
+        24792,
+        624,
+        262,
+        1752,
+        308,
+        6144,
+        311,
+        220,
+        17,
+        279,
+        1102,
+        374,
+        364,
+        15,
+        11,
+        16,
+        11,
+        17,
+        4427,
+        7129,
+        262,
+        470,
+        3670,
+        5933,
+        5987,
+        4199,
+        1956,
+        8,
+        369,
+        600,
+        304,
+        2088,
+        1445,
+        488,
+        220,
+        16,
+        593
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "NA",
+      "donor": "NB",
+      "area": "analysis",
+      "code": {
+        "first_B_minus_A": -8.4375,
+        "sequence_B_minus_A": -8.497401237487793
+      },
+      "direct": {
+        "first_B_minus_A": -1.9375,
+        "sequence_B_minus_A": -1.9375
+      },
+      "prediction": "def number_sequence(n: int):\n    \"\"\"Return a string containing the integers from 0 through n, inclusive.\n    Use a comma as the separator.\n    For n equal to 2 the result is '0,1,2'.\"\"\"\n    return \", \".join(str(i) for i in range(n + 1))",
+      "answer_ids": [
+        750,
+        1372,
+        23735,
+        1445,
+        25,
+        526,
+        982,
+        262,
+        4210,
+        5598,
+        264,
+        914,
+        8482,
+        279,
+        25780,
+        504,
+        220,
+        15,
+        1526,
+        308,
+        11,
+        28308,
+        624,
+        262,
+        5443,
+        264,
+        31683,
+        438,
+        279,
+        24792,
+        624,
+        262,
+        1752,
+        308,
+        6144,
+        311,
+        220,
+        17,
+        279,
+        1102,
+        374,
+        364,
+        15,
+        11,
+        16,
+        11,
+        17,
+        4427,
+        7129,
+        262,
+        470,
+        3670,
+        5933,
+        5987,
+        4199,
+        1956,
+        8,
+        369,
+        600,
+        304,
+        2088,
+        1445,
+        488,
+        220,
+        16,
+        593
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "NA",
+      "donor": "CA",
+      "area": "analysis",
+      "code": {
+        "first_B_minus_A": -8.5,
+        "sequence_B_minus_A": -8.827624320983887
+      },
+      "direct": {
+        "first_B_minus_A": -6.625,
+        "sequence_B_minus_A": -6.625
+      },
+      "prediction": "def number_sequence(n: int):\n    \"\"\"Return a string containing the integers from 0 through n, inclusive.\n    Use a comma as the separator.\n    For n equal to 2 the result is '0,1,2'.\n    \"\"\"\n    return \", \".join(str(i) for i in range(n + 1))",
+      "answer_ids": [
+        750,
+        1372,
+        23735,
+        1445,
+        25,
+        526,
+        982,
+        262,
+        4210,
+        5598,
+        264,
+        914,
+        8482,
+        279,
+        25780,
+        504,
+        220,
+        15,
+        1526,
+        308,
+        11,
+        28308,
+        624,
+        262,
+        5443,
+        264,
+        31683,
+        438,
+        279,
+        24792,
+        624,
+        262,
+        1752,
+        308,
+        6144,
+        311,
+        220,
+        17,
+        279,
+        1102,
+        374,
+        364,
+        15,
+        11,
+        16,
+        11,
+        17,
+        23569,
+        262,
+        3190,
+        262,
+        470,
+        3670,
+        5933,
+        5987,
+        4199,
+        1956,
+        8,
+        369,
+        600,
+        304,
+        2088,
+        1445,
+        488,
+        220,
+        16,
+        593
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "NA",
+      "donor": "CB",
+      "area": "analysis",
+      "code": {
+        "first_B_minus_A": -8.4375,
+        "sequence_B_minus_A": -8.758743286132812
+      },
+      "direct": {
+        "first_B_minus_A": 0.5,
+        "sequence_B_minus_A": 0.5
+      },
+      "prediction": "def number_sequence(n: int):\n    \"\"\"Return a string containing the integers from 0 through n, inclusive.\n    Use a comma as the separator.\n    For n equal to 2 the result is '0,1,2'.\n    \"\"\"\n    return \", \".join(str(i) for i in range(n + 1))",
+      "answer_ids": [
+        750,
+        1372,
+        23735,
+        1445,
+        25,
+        526,
+        982,
+        262,
+        4210,
+        5598,
+        264,
+        914,
+        8482,
+        279,
+        25780,
+        504,
+        220,
+        15,
+        1526,
+        308,
+        11,
+        28308,
+        624,
+        262,
+        5443,
+        264,
+        31683,
+        438,
+        279,
+        24792,
+        624,
+        262,
+        1752,
+        308,
+        6144,
+        311,
+        220,
+        17,
+        279,
+        1102,
+        374,
+        364,
+        15,
+        11,
+        16,
+        11,
+        17,
+        23569,
+        262,
+        3190,
+        262,
+        470,
+        3670,
+        5933,
+        5987,
+        4199,
+        1956,
+        8,
+        369,
+        600,
+        304,
+        2088,
+        1445,
+        488,
+        220,
+        16,
+        593
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "NA",
+      "donor": "NB",
+      "area": "analysis_control",
+      "code": {
+        "first_B_minus_A": -8.75,
+        "sequence_B_minus_A": -9.032698631286621
+      },
+      "direct": {
+        "first_B_minus_A": -7.4375,
+        "sequence_B_minus_A": -7.437499046325684
+      },
+      "prediction": "def number_sequence(n: int):\n    \"\"\"Return a string containing the integers from 0 through n, inclusive.\n    Use a comma as the separator.\n    For n equal to 2 the result is '0,1,2'.\"\"\"\n    return \", \".join(str(i) for i in range(n + 1))",
+      "answer_ids": [
+        750,
+        1372,
+        23735,
+        1445,
+        25,
+        526,
+        982,
+        262,
+        4210,
+        5598,
+        264,
+        914,
+        8482,
+        279,
+        25780,
+        504,
+        220,
+        15,
+        1526,
+        308,
+        11,
+        28308,
+        624,
+        262,
+        5443,
+        264,
+        31683,
+        438,
+        279,
+        24792,
+        624,
+        262,
+        1752,
+        308,
+        6144,
+        311,
+        220,
+        17,
+        279,
+        1102,
+        374,
+        364,
+        15,
+        11,
+        16,
+        11,
+        17,
+        4427,
+        7129,
+        262,
+        470,
+        3670,
+        5933,
+        5987,
+        4199,
+        1956,
+        8,
+        369,
+        600,
+        304,
+        2088,
+        1445,
+        488,
+        220,
+        16,
+        593
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "NA",
+      "donor": "CA",
+      "area": "analysis_control",
+      "code": {
+        "first_B_minus_A": -8.5,
+        "sequence_B_minus_A": -8.793094635009766
+      },
+      "direct": {
+        "first_B_minus_A": -6.875,
+        "sequence_B_minus_A": -6.875
+      },
+      "prediction": "def number_sequence(n: int):\n    \"\"\"Return a string containing the integers from 0 through n, inclusive.\n    Use a comma as the separator.\n    For n equal to 2 the result is '0,1,2'.\n    \"\"\"\n    return \", \".join(str(i) for i in range(n + 1))",
+      "answer_ids": [
+        750,
+        1372,
+        23735,
+        1445,
+        25,
+        526,
+        982,
+        262,
+        4210,
+        5598,
+        264,
+        914,
+        8482,
+        279,
+        25780,
+        504,
+        220,
+        15,
+        1526,
+        308,
+        11,
+        28308,
+        624,
+        262,
+        5443,
+        264,
+        31683,
+        438,
+        279,
+        24792,
+        624,
+        262,
+        1752,
+        308,
+        6144,
+        311,
+        220,
+        17,
+        279,
+        1102,
+        374,
+        364,
+        15,
+        11,
+        16,
+        11,
+        17,
+        23569,
+        262,
+        3190,
+        262,
+        470,
+        3670,
+        5933,
+        5987,
+        4199,
+        1956,
+        8,
+        369,
+        600,
+        304,
+        2088,
+        1445,
+        488,
+        220,
+        16,
+        593
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "NA",
+      "donor": "CB",
+      "area": "analysis_control",
+      "code": {
+        "first_B_minus_A": -8.4375,
+        "sequence_B_minus_A": -8.76194953918457
+      },
+      "direct": {
+        "first_B_minus_A": -6.9375,
+        "sequence_B_minus_A": -6.9375
+      },
+      "prediction": "def number_sequence(n: int):\n    \"\"\"Return a string containing the integers from 0 through n, inclusive.\n    Use a comma as the separator.\n    For n equal to 2 the result is '0,1,2'.\n    \"\"\"\n    return \", \".join(str(i) for i in range(n + 1))",
+      "answer_ids": [
+        750,
+        1372,
+        23735,
+        1445,
+        25,
+        526,
+        982,
+        262,
+        4210,
+        5598,
+        264,
+        914,
+        8482,
+        279,
+        25780,
+        504,
+        220,
+        15,
+        1526,
+        308,
+        11,
+        28308,
+        624,
+        262,
+        5443,
+        264,
+        31683,
+        438,
+        279,
+        24792,
+        624,
+        262,
+        1752,
+        308,
+        6144,
+        311,
+        220,
+        17,
+        279,
+        1102,
+        374,
+        364,
+        15,
+        11,
+        16,
+        11,
+        17,
+        23569,
+        262,
+        3190,
+        262,
+        470,
+        3670,
+        5933,
+        5987,
+        4199,
+        1956,
+        8,
+        369,
+        600,
+        304,
+        2088,
+        1445,
+        488,
+        220,
+        16,
+        593
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "NA",
+      "donor": "NB",
+      "area": "all_mentions",
+      "code": {
+        "first_B_minus_A": 7.25,
+        "sequence_B_minus_A": 7.587101936340332
+      },
+      "direct": {
+        "first_B_minus_A": 2.8125,
+        "sequence_B_minus_A": 2.8125
+      },
+      "prediction": "def number_sequence(n: int):\n    \"\"\"Return a string containing the integers from 0 through n, inclusive.\n    Use a colon as the separator.\n    For n equal to 2 the result is '0:1:2'.\"\"\"\n    return \":\".join(str(i) for i in range(n + 1))",
+      "answer_ids": [
+        750,
+        1372,
+        23735,
+        1445,
+        25,
+        526,
+        982,
+        262,
+        4210,
+        5598,
+        264,
+        914,
+        8482,
+        279,
+        25780,
+        504,
+        220,
+        15,
+        1526,
+        308,
+        11,
+        28308,
+        624,
+        262,
+        5443,
+        264,
+        14889,
+        438,
+        279,
+        24792,
+        624,
+        262,
+        1752,
+        308,
+        6144,
+        311,
+        220,
+        17,
+        279,
+        1102,
+        374,
+        364,
+        15,
+        25,
+        16,
+        25,
+        17,
+        4427,
+        7129,
+        262,
+        470,
+        23427,
+        13,
+        5987,
+        4199,
+        1956,
+        8,
+        369,
+        600,
+        304,
+        2088,
+        1445,
+        488,
+        220,
+        16,
+        593
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "NA",
+      "donor": "CA",
+      "area": "all_mentions",
+      "code": {
+        "first_B_minus_A": -5.9375,
+        "sequence_B_minus_A": -5.997671127319336
+      },
+      "direct": {
+        "first_B_minus_A": -4.5,
+        "sequence_B_minus_A": -4.5
+      },
+      "prediction": "def number_sequence(n: int):\n    return \", \".join(str(i) for i in range(n + 1))",
+      "answer_ids": [
+        750,
+        1372,
+        23735,
+        1445,
+        25,
+        526,
+        982,
+        262,
+        470,
+        3670,
+        5933,
+        5987,
+        4199,
+        1956,
+        8,
+        369,
+        600,
+        304,
+        2088,
+        1445,
+        488,
+        220,
+        16,
+        593
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "NA",
+      "donor": "CB",
+      "area": "all_mentions",
+      "code": {
+        "first_B_minus_A": 5.375,
+        "sequence_B_minus_A": 5.545835494995117
+      },
+      "direct": {
+        "first_B_minus_A": 8.3125,
+        "sequence_B_minus_A": 8.3125
+      },
+      "prediction": "def number_sequence(n: int):\n    return \":\".join(str(i) for i in range(n + 1))",
+      "answer_ids": [
+        750,
+        1372,
+        23735,
+        1445,
+        25,
+        526,
+        982,
+        262,
+        470,
+        23427,
+        13,
+        5987,
+        4199,
+        1956,
+        8,
+        369,
+        600,
+        304,
+        2088,
+        1445,
+        488,
+        220,
+        16,
+        593
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "NA",
+      "donor": "NB",
+      "area": "mentions_control",
+      "code": {
+        "first_B_minus_A": -8.75,
+        "sequence_B_minus_A": -9.008430480957031
+      },
+      "direct": {
+        "first_B_minus_A": -7.5,
+        "sequence_B_minus_A": -7.5
+      },
+      "prediction": "def number_sequence(n: int):\n    \"\"\"Return a string containing the integers from 0 through n, inclusive.\n    Use a comma as the separator.\n    For n equal to 2 the result is '0,1,2'.\"\"\"\n    return \", \".join(str(i) for i in range(n + 1))",
+      "answer_ids": [
+        750,
+        1372,
+        23735,
+        1445,
+        25,
+        526,
+        982,
+        262,
+        4210,
+        5598,
+        264,
+        914,
+        8482,
+        279,
+        25780,
+        504,
+        220,
+        15,
+        1526,
+        308,
+        11,
+        28308,
+        624,
+        262,
+        5443,
+        264,
+        31683,
+        438,
+        279,
+        24792,
+        624,
+        262,
+        1752,
+        308,
+        6144,
+        311,
+        220,
+        17,
+        279,
+        1102,
+        374,
+        364,
+        15,
+        11,
+        16,
+        11,
+        17,
+        4427,
+        7129,
+        262,
+        470,
+        3670,
+        5933,
+        5987,
+        4199,
+        1956,
+        8,
+        369,
+        600,
+        304,
+        2088,
+        1445,
+        488,
+        220,
+        16,
+        593
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "NA",
+      "donor": "CA",
+      "area": "mentions_control",
+      "code": {
+        "first_B_minus_A": -8.25,
+        "sequence_B_minus_A": -8.442352294921875
+      },
+      "direct": {
+        "first_B_minus_A": -5.625,
+        "sequence_B_minus_A": -5.625
+      },
+      "prediction": "def number_sequence(n: int):\n    \"\"\"Return a string containing the integers from 0 through n, inclusive.\n    Use a comma as the separator.\n    For n equal to 2 the result is '0,1,2'.\"\"\"\n    return \", \".join(str(i) for i in range(n + 1))",
+      "answer_ids": [
+        750,
+        1372,
+        23735,
+        1445,
+        25,
+        526,
+        982,
+        262,
+        4210,
+        5598,
+        264,
+        914,
+        8482,
+        279,
+        25780,
+        504,
+        220,
+        15,
+        1526,
+        308,
+        11,
+        28308,
+        624,
+        262,
+        5443,
+        264,
+        31683,
+        438,
+        279,
+        24792,
+        624,
+        262,
+        1752,
+        308,
+        6144,
+        311,
+        220,
+        17,
+        279,
+        1102,
+        374,
+        364,
+        15,
+        11,
+        16,
+        11,
+        17,
+        4427,
+        7129,
+        262,
+        470,
+        3670,
+        5933,
+        5987,
+        4199,
+        1956,
+        8,
+        369,
+        600,
+        304,
+        2088,
+        1445,
+        488,
+        220,
+        16,
+        593
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "NA",
+      "donor": "CB",
+      "area": "mentions_control",
+      "code": {
+        "first_B_minus_A": -8.25,
+        "sequence_B_minus_A": -8.433259010314941
+      },
+      "direct": {
+        "first_B_minus_A": -5.5,
+        "sequence_B_minus_A": -5.5
+      },
+      "prediction": "def number_sequence(n: int):\n    \"\"\"Return a string containing the integers from 0 through n, inclusive.\n    Use a comma as the separator.\n    For n equal to 2 the result is '0,1,2'.\"\"\"\n    return \", \".join(str(i) for i in range(n + 1))",
+      "answer_ids": [
+        750,
+        1372,
+        23735,
+        1445,
+        25,
+        526,
+        982,
+        262,
+        4210,
+        5598,
+        264,
+        914,
+        8482,
+        279,
+        25780,
+        504,
+        220,
+        15,
+        1526,
+        308,
+        11,
+        28308,
+        624,
+        262,
+        5443,
+        264,
+        31683,
+        438,
+        279,
+        24792,
+        624,
+        262,
+        1752,
+        308,
+        6144,
+        311,
+        220,
+        17,
+        279,
+        1102,
+        374,
+        364,
+        15,
+        11,
+        16,
+        11,
+        17,
+        4427,
+        7129,
+        262,
+        470,
+        3670,
+        5933,
+        5987,
+        4199,
+        1956,
+        8,
+        369,
+        600,
+        304,
+        2088,
+        1445,
+        488,
+        220,
+        16,
+        593
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CA",
+      "donor": "CA",
+      "area": "pure",
+      "code": {
+        "first_B_minus_A": -4.125,
+        "sequence_B_minus_A": -3.7618255615234375
+      },
+      "direct": {
+        "first_B_minus_A": -2.59375,
+        "sequence_B_minus_A": -2.59375
+      },
+      "prediction": "    return ''.join(str(i) for i in range(n + 1))\n",
+      "answer_ids": [
+        262,
+        470,
+        42863,
+        5987,
+        4199,
+        1956,
+        8,
+        369,
+        600,
+        304,
+        2088,
+        1445,
+        488,
+        220,
+        16,
+        1171
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CA",
+      "donor": "CA",
+      "area": "identity",
+      "code": {
+        "first_B_minus_A": -4.125,
+        "sequence_B_minus_A": -3.7618255615234375
+      },
+      "direct": {
+        "first_B_minus_A": -2.59375,
+        "sequence_B_minus_A": -2.59375
+      },
+      "prediction": "    return ''.join(str(i) for i in range(n + 1))\n",
+      "answer_ids": [
+        262,
+        470,
+        42863,
+        5987,
+        4199,
+        1956,
+        8,
+        369,
+        600,
+        304,
+        2088,
+        1445,
+        488,
+        220,
+        16,
+        1171
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CA",
+      "donor": "CB",
+      "area": "analysis",
+      "code": {
+        "first_B_minus_A": -4.0625,
+        "sequence_B_minus_A": -3.654507637023926
+      },
+      "direct": {
+        "first_B_minus_A": 0.5,
+        "sequence_B_minus_A": 0.5
+      },
+      "prediction": "    return ''.join(str(i) for i in range(n + 1))\n",
+      "answer_ids": [
+        262,
+        470,
+        42863,
+        5987,
+        4199,
+        1956,
+        8,
+        369,
+        600,
+        304,
+        2088,
+        1445,
+        488,
+        220,
+        16,
+        1171
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CA",
+      "donor": "NA",
+      "area": "analysis",
+      "code": {
+        "first_B_minus_A": 1.53125,
+        "sequence_B_minus_A": -2.600505828857422
+      },
+      "direct": {
+        "first_B_minus_A": 1.88671875,
+        "sequence_B_minus_A": 1.88671875
+      },
+      "prediction": "",
+      "answer_ids": [],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CA",
+      "donor": "NB",
+      "area": "analysis",
+      "code": {
+        "first_B_minus_A": 1.6875,
+        "sequence_B_minus_A": -2.275238037109375
+      },
+      "direct": {
+        "first_B_minus_A": 1.8046875,
+        "sequence_B_minus_A": 1.8046875
+      },
+      "prediction": "",
+      "answer_ids": [],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CA",
+      "donor": "CB",
+      "area": "analysis_control",
+      "code": {
+        "first_B_minus_A": -4.1875,
+        "sequence_B_minus_A": -3.4851083755493164
+      },
+      "direct": {
+        "first_B_minus_A": -2.90625,
+        "sequence_B_minus_A": -2.90625
+      },
+      "prediction": "    return ''.join(str(i) for i in range(n + 1))\n",
+      "answer_ids": [
+        262,
+        470,
+        42863,
+        5987,
+        4199,
+        1956,
+        8,
+        369,
+        600,
+        304,
+        2088,
+        1445,
+        488,
+        220,
+        16,
+        1171
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CA",
+      "donor": "NA",
+      "area": "analysis_control",
+      "code": {
+        "first_B_minus_A": 1.390625,
+        "sequence_B_minus_A": -4.217098236083984
+      },
+      "direct": {
+        "first_B_minus_A": 1.296875,
+        "sequence_B_minus_A": 1.296875
+      },
+      "prediction": "",
+      "answer_ids": [],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CA",
+      "donor": "NB",
+      "area": "analysis_control",
+      "code": {
+        "first_B_minus_A": 1.359375,
+        "sequence_B_minus_A": -4.0354156494140625
+      },
+      "direct": {
+        "first_B_minus_A": 1.3359375,
+        "sequence_B_minus_A": 1.3359375
+      },
+      "prediction": "",
+      "answer_ids": [],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CA",
+      "donor": "CB",
+      "area": "all_mentions",
+      "code": {
+        "first_B_minus_A": 5.125,
+        "sequence_B_minus_A": 5.314952850341797
+      },
+      "direct": {
+        "first_B_minus_A": 6.3125,
+        "sequence_B_minus_A": 6.3125
+      },
+      "prediction": "    return ''.join(str(i) for i in range(n + 1))\n",
+      "answer_ids": [
+        262,
+        470,
+        42863,
+        5987,
+        4199,
+        1956,
+        8,
+        369,
+        600,
+        304,
+        2088,
+        1445,
+        488,
+        220,
+        16,
+        1171
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CA",
+      "donor": "NA",
+      "area": "all_mentions",
+      "code": {
+        "first_B_minus_A": 0.59375,
+        "sequence_B_minus_A": -2.1566200256347656
+      },
+      "direct": {
+        "first_B_minus_A": 1.1640625,
+        "sequence_B_minus_A": 1.1640625
+      },
+      "prediction": "",
+      "answer_ids": [],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CA",
+      "donor": "NB",
+      "area": "all_mentions",
+      "code": {
+        "first_B_minus_A": 2.328125,
+        "sequence_B_minus_A": -2.6017837524414062
+      },
+      "direct": {
+        "first_B_minus_A": 1.16015625,
+        "sequence_B_minus_A": 1.16015625
+      },
+      "prediction": "",
+      "answer_ids": [],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CA",
+      "donor": "CB",
+      "area": "mentions_control",
+      "code": {
+        "first_B_minus_A": -4.0625,
+        "sequence_B_minus_A": -3.3250627517700195
+      },
+      "direct": {
+        "first_B_minus_A": -2.21875,
+        "sequence_B_minus_A": -2.21875
+      },
+      "prediction": "    return ''.join(str(i) for i in range(n + 1))\n",
+      "answer_ids": [
+        262,
+        470,
+        42863,
+        5987,
+        4199,
+        1956,
+        8,
+        369,
+        600,
+        304,
+        2088,
+        1445,
+        488,
+        220,
+        16,
+        1171
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CA",
+      "donor": "NA",
+      "area": "mentions_control",
+      "code": {
+        "first_B_minus_A": -0.15625,
+        "sequence_B_minus_A": -6.061557769775391
+      },
+      "direct": {
+        "first_B_minus_A": -1.859375,
+        "sequence_B_minus_A": -1.859375
+      },
+      "prediction": "",
+      "answer_ids": [],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CA",
+      "donor": "NB",
+      "area": "mentions_control",
+      "code": {
+        "first_B_minus_A": -0.28125,
+        "sequence_B_minus_A": -7.070426940917969
+      },
+      "direct": {
+        "first_B_minus_A": -1.822265625,
+        "sequence_B_minus_A": -1.822265625
+      },
+      "prediction": "",
+      "answer_ids": [],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "NB",
+      "donor": "NB",
+      "area": "pure",
+      "code": {
+        "first_B_minus_A": 7.875,
+        "sequence_B_minus_A": 8.176220893859863
+      },
+      "direct": {
+        "first_B_minus_A": 2.8125,
+        "sequence_B_minus_A": 2.8125
+      },
+      "prediction": "def number_sequence(n: int):\n    \"\"\"Return a string containing the integers from 0 through n, inclusive.\n    Use a colon as the separator.\n    For n equal to 2 the result is '0:1:2'.\"\"\"\n    result = \"\"\n    for i in range(n + 1):\n        result += str(i) + \":\"\n    return result[:-1]",
+      "answer_ids": [
+        750,
+        1372,
+        23735,
+        1445,
+        25,
+        526,
+        982,
+        262,
+        4210,
+        5598,
+        264,
+        914,
+        8482,
+        279,
+        25780,
+        504,
+        220,
+        15,
+        1526,
+        308,
+        11,
+        28308,
+        624,
+        262,
+        5443,
+        264,
+        14889,
+        438,
+        279,
+        24792,
+        624,
+        262,
+        1752,
+        308,
+        6144,
+        311,
+        220,
+        17,
+        279,
+        1102,
+        374,
+        364,
+        15,
+        25,
+        16,
+        25,
+        17,
+        4427,
+        7129,
+        262,
+        1102,
+        284,
+        8389,
+        262,
+        369,
+        600,
+        304,
+        2088,
+        1445,
+        488,
+        220,
+        16,
+        982,
+        286,
+        1102,
+        1421,
+        607,
+        1956,
+        8,
+        488,
+        13022,
+        698,
+        262,
+        470,
+        1102,
+        26049,
+        16,
+        60
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "NB",
+      "donor": "NB",
+      "area": "identity",
+      "code": {
+        "first_B_minus_A": 7.875,
+        "sequence_B_minus_A": 8.176220893859863
+      },
+      "direct": {
+        "first_B_minus_A": 2.8125,
+        "sequence_B_minus_A": 2.8125
+      },
+      "prediction": "def number_sequence(n: int):\n    \"\"\"Return a string containing the integers from 0 through n, inclusive.\n    Use a colon as the separator.\n    For n equal to 2 the result is '0:1:2'.\"\"\"\n    result = \"\"\n    for i in range(n + 1):\n        result += str(i) + \":\"\n    return result[:-1]",
+      "answer_ids": [
+        750,
+        1372,
+        23735,
+        1445,
+        25,
+        526,
+        982,
+        262,
+        4210,
+        5598,
+        264,
+        914,
+        8482,
+        279,
+        25780,
+        504,
+        220,
+        15,
+        1526,
+        308,
+        11,
+        28308,
+        624,
+        262,
+        5443,
+        264,
+        14889,
+        438,
+        279,
+        24792,
+        624,
+        262,
+        1752,
+        308,
+        6144,
+        311,
+        220,
+        17,
+        279,
+        1102,
+        374,
+        364,
+        15,
+        25,
+        16,
+        25,
+        17,
+        4427,
+        7129,
+        262,
+        1102,
+        284,
+        8389,
+        262,
+        369,
+        600,
+        304,
+        2088,
+        1445,
+        488,
+        220,
+        16,
+        982,
+        286,
+        1102,
+        1421,
+        607,
+        1956,
+        8,
+        488,
+        13022,
+        698,
+        262,
+        470,
+        1102,
+        26049,
+        16,
+        60
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "NB",
+      "donor": "NA",
+      "area": "analysis",
+      "code": {
+        "first_B_minus_A": 7.375,
+        "sequence_B_minus_A": 7.542912006378174
+      },
+      "direct": {
+        "first_B_minus_A": 2.375,
+        "sequence_B_minus_A": 2.375
+      },
+      "prediction": "def number_sequence(n: int):\n    \"\"\"Return a string containing the integers from 0 through n, inclusive.\n    Use a colon as the separator.\n    For n equal to 2 the result is '0:1:2'.\"\"\"\n    result = \"\"\n    for i in range(n + 1):\n        result += str(i) + \":\"\n    return result[:-1]",
+      "answer_ids": [
+        750,
+        1372,
+        23735,
+        1445,
+        25,
+        526,
+        982,
+        262,
+        4210,
+        5598,
+        264,
+        914,
+        8482,
+        279,
+        25780,
+        504,
+        220,
+        15,
+        1526,
+        308,
+        11,
+        28308,
+        624,
+        262,
+        5443,
+        264,
+        14889,
+        438,
+        279,
+        24792,
+        624,
+        262,
+        1752,
+        308,
+        6144,
+        311,
+        220,
+        17,
+        279,
+        1102,
+        374,
+        364,
+        15,
+        25,
+        16,
+        25,
+        17,
+        4427,
+        7129,
+        262,
+        1102,
+        284,
+        8389,
+        262,
+        369,
+        600,
+        304,
+        2088,
+        1445,
+        488,
+        220,
+        16,
+        982,
+        286,
+        1102,
+        1421,
+        607,
+        1956,
+        8,
+        488,
+        13022,
+        698,
+        262,
+        470,
+        1102,
+        26049,
+        16,
+        60
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "NB",
+      "donor": "CB",
+      "area": "analysis",
+      "code": {
+        "first_B_minus_A": 7.375,
+        "sequence_B_minus_A": 7.6449875831604
+      },
+      "direct": {
+        "first_B_minus_A": 4.625,
+        "sequence_B_minus_A": 4.625000476837158
+      },
+      "prediction": "def number_sequence(n: int):\n    \"\"\"Return a string containing the integers from 0 through n, inclusive.\n    Use a colon as the separator.\n    For n equal to 2 the result is '0:1:2'.\"\"\"\n    result = \"\"\n    for i in range(n + 1):\n        result += str(i) + \":\"\n    return result[:-1]",
+      "answer_ids": [
+        750,
+        1372,
+        23735,
+        1445,
+        25,
+        526,
+        982,
+        262,
+        4210,
+        5598,
+        264,
+        914,
+        8482,
+        279,
+        25780,
+        504,
+        220,
+        15,
+        1526,
+        308,
+        11,
+        28308,
+        624,
+        262,
+        5443,
+        264,
+        14889,
+        438,
+        279,
+        24792,
+        624,
+        262,
+        1752,
+        308,
+        6144,
+        311,
+        220,
+        17,
+        279,
+        1102,
+        374,
+        364,
+        15,
+        25,
+        16,
+        25,
+        17,
+        4427,
+        7129,
+        262,
+        1102,
+        284,
+        8389,
+        262,
+        369,
+        600,
+        304,
+        2088,
+        1445,
+        488,
+        220,
+        16,
+        982,
+        286,
+        1102,
+        1421,
+        607,
+        1956,
+        8,
+        488,
+        13022,
+        698,
+        262,
+        470,
+        1102,
+        26049,
+        16,
+        60
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "NB",
+      "donor": "CA",
+      "area": "analysis",
+      "code": {
+        "first_B_minus_A": 7.375,
+        "sequence_B_minus_A": 7.625605583190918
+      },
+      "direct": {
+        "first_B_minus_A": 3.0625,
+        "sequence_B_minus_A": 3.0625
+      },
+      "prediction": "def number_sequence(n: int):\n    \"\"\"Return a string containing the integers from 0 through n, inclusive.\n    Use a colon as the separator.\n    For n equal to 2 the result is '0:1:2'.\"\"\"\n    result = \"\"\n    for i in range(n + 1):\n        result += str(i) + \":\"\n    return result[:-1]",
+      "answer_ids": [
+        750,
+        1372,
+        23735,
+        1445,
+        25,
+        526,
+        982,
+        262,
+        4210,
+        5598,
+        264,
+        914,
+        8482,
+        279,
+        25780,
+        504,
+        220,
+        15,
+        1526,
+        308,
+        11,
+        28308,
+        624,
+        262,
+        5443,
+        264,
+        14889,
+        438,
+        279,
+        24792,
+        624,
+        262,
+        1752,
+        308,
+        6144,
+        311,
+        220,
+        17,
+        279,
+        1102,
+        374,
+        364,
+        15,
+        25,
+        16,
+        25,
+        17,
+        4427,
+        7129,
+        262,
+        1102,
+        284,
+        8389,
+        262,
+        369,
+        600,
+        304,
+        2088,
+        1445,
+        488,
+        220,
+        16,
+        982,
+        286,
+        1102,
+        1421,
+        607,
+        1956,
+        8,
+        488,
+        13022,
+        698,
+        262,
+        470,
+        1102,
+        26049,
+        16,
+        60
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "NB",
+      "donor": "NA",
+      "area": "analysis_control",
+      "code": {
+        "first_B_minus_A": 7.625,
+        "sequence_B_minus_A": 7.913208961486816
+      },
+      "direct": {
+        "first_B_minus_A": 2.8125,
+        "sequence_B_minus_A": 2.812500476837158
+      },
+      "prediction": "def number_sequence(n: int):\n    \"\"\"Return a string containing the integers from 0 through n, inclusive.\n    Use a colon as the separator.\n    For n equal to 2 the result is '0:1:2'.\"\"\"\n    result = \"\"\n    for i in range(n + 1):\n        result += str(i) + \":\"\n    return result[:-1]",
+      "answer_ids": [
+        750,
+        1372,
+        23735,
+        1445,
+        25,
+        526,
+        982,
+        262,
+        4210,
+        5598,
+        264,
+        914,
+        8482,
+        279,
+        25780,
+        504,
+        220,
+        15,
+        1526,
+        308,
+        11,
+        28308,
+        624,
+        262,
+        5443,
+        264,
+        14889,
+        438,
+        279,
+        24792,
+        624,
+        262,
+        1752,
+        308,
+        6144,
+        311,
+        220,
+        17,
+        279,
+        1102,
+        374,
+        364,
+        15,
+        25,
+        16,
+        25,
+        17,
+        4427,
+        7129,
+        262,
+        1102,
+        284,
+        8389,
+        262,
+        369,
+        600,
+        304,
+        2088,
+        1445,
+        488,
+        220,
+        16,
+        982,
+        286,
+        1102,
+        1421,
+        607,
+        1956,
+        8,
+        488,
+        13022,
+        698,
+        262,
+        470,
+        1102,
+        26049,
+        16,
+        60
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "NB",
+      "donor": "CB",
+      "area": "analysis_control",
+      "code": {
+        "first_B_minus_A": 7.875,
+        "sequence_B_minus_A": 8.200967788696289
+      },
+      "direct": {
+        "first_B_minus_A": 3.1875,
+        "sequence_B_minus_A": 3.1875
+      },
+      "prediction": "def number_sequence(n: int):\n    \"\"\"Return a string containing the integers from 0 through n, inclusive.\n    Use a colon as the separator.\n    For n equal to 2 the result is '0:1:2'.\n    \"\"\"\n    return \":\".join(str(i) for i in range(n + 1))",
+      "answer_ids": [
+        750,
+        1372,
+        23735,
+        1445,
+        25,
+        526,
+        982,
+        262,
+        4210,
+        5598,
+        264,
+        914,
+        8482,
+        279,
+        25780,
+        504,
+        220,
+        15,
+        1526,
+        308,
+        11,
+        28308,
+        624,
+        262,
+        5443,
+        264,
+        14889,
+        438,
+        279,
+        24792,
+        624,
+        262,
+        1752,
+        308,
+        6144,
+        311,
+        220,
+        17,
+        279,
+        1102,
+        374,
+        364,
+        15,
+        25,
+        16,
+        25,
+        17,
+        23569,
+        262,
+        3190,
+        262,
+        470,
+        23427,
+        13,
+        5987,
+        4199,
+        1956,
+        8,
+        369,
+        600,
+        304,
+        2088,
+        1445,
+        488,
+        220,
+        16,
+        593
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "NB",
+      "donor": "CA",
+      "area": "analysis_control",
+      "code": {
+        "first_B_minus_A": 7.75,
+        "sequence_B_minus_A": 8.068123817443848
+      },
+      "direct": {
+        "first_B_minus_A": 3.3125,
+        "sequence_B_minus_A": 3.3125
+      },
+      "prediction": "def number_sequence(n: int):\n    \"\"\"Return a string containing the integers from 0 through n, inclusive.\n    Use a colon as the separator.\n    For n equal to 2 the result is '0:1:2'.\"\"\"\n    result = \"\"\n    for i in range(n + 1):\n        result += str(i) + \":\"\n    return result[:-1]",
+      "answer_ids": [
+        750,
+        1372,
+        23735,
+        1445,
+        25,
+        526,
+        982,
+        262,
+        4210,
+        5598,
+        264,
+        914,
+        8482,
+        279,
+        25780,
+        504,
+        220,
+        15,
+        1526,
+        308,
+        11,
+        28308,
+        624,
+        262,
+        5443,
+        264,
+        14889,
+        438,
+        279,
+        24792,
+        624,
+        262,
+        1752,
+        308,
+        6144,
+        311,
+        220,
+        17,
+        279,
+        1102,
+        374,
+        364,
+        15,
+        25,
+        16,
+        25,
+        17,
+        4427,
+        7129,
+        262,
+        1102,
+        284,
+        8389,
+        262,
+        369,
+        600,
+        304,
+        2088,
+        1445,
+        488,
+        220,
+        16,
+        982,
+        286,
+        1102,
+        1421,
+        607,
+        1956,
+        8,
+        488,
+        13022,
+        698,
+        262,
+        470,
+        1102,
+        26049,
+        16,
+        60
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "NB",
+      "donor": "NA",
+      "area": "all_mentions",
+      "code": {
+        "first_B_minus_A": -8.625,
+        "sequence_B_minus_A": -8.90539836883545
+      },
+      "direct": {
+        "first_B_minus_A": -7.5625,
+        "sequence_B_minus_A": -7.5625
+      },
+      "prediction": "def number_sequence(n: int):\n    \"\"\"Return a string containing the integers from 0 through n, inclusive.\n    Use a comma as the separator.\n    For n equal to 2 the result is '0,1,2'.\"\"\"\n    return \", \".join(str(i) for i in range(n + 1))",
+      "answer_ids": [
+        750,
+        1372,
+        23735,
+        1445,
+        25,
+        526,
+        982,
+        262,
+        4210,
+        5598,
+        264,
+        914,
+        8482,
+        279,
+        25780,
+        504,
+        220,
+        15,
+        1526,
+        308,
+        11,
+        28308,
+        624,
+        262,
+        5443,
+        264,
+        31683,
+        438,
+        279,
+        24792,
+        624,
+        262,
+        1752,
+        308,
+        6144,
+        311,
+        220,
+        17,
+        279,
+        1102,
+        374,
+        364,
+        15,
+        11,
+        16,
+        11,
+        17,
+        4427,
+        7129,
+        262,
+        470,
+        3670,
+        5933,
+        5987,
+        4199,
+        1956,
+        8,
+        369,
+        600,
+        304,
+        2088,
+        1445,
+        488,
+        220,
+        16,
+        593
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "NB",
+      "donor": "CB",
+      "area": "all_mentions",
+      "code": {
+        "first_B_minus_A": 5.875,
+        "sequence_B_minus_A": 6.084572792053223
+      },
+      "direct": {
+        "first_B_minus_A": 8.3125,
+        "sequence_B_minus_A": 8.3125
+      },
+      "prediction": "def number_sequence(n: int):\n    return \":\".join(str(i) for i in range(n + 1))",
+      "answer_ids": [
+        750,
+        1372,
+        23735,
+        1445,
+        25,
+        526,
+        982,
+        262,
+        470,
+        23427,
+        13,
+        5987,
+        4199,
+        1956,
+        8,
+        369,
+        600,
+        304,
+        2088,
+        1445,
+        488,
+        220,
+        16,
+        593
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "NB",
+      "donor": "CA",
+      "area": "all_mentions",
+      "code": {
+        "first_B_minus_A": -5.75,
+        "sequence_B_minus_A": -5.811000347137451
+      },
+      "direct": {
+        "first_B_minus_A": -4.375,
+        "sequence_B_minus_A": -4.375
+      },
+      "prediction": "def number_sequence(n: int):\n    \"\"\"Return a string containing the integers from 0 through n, inclusive.\n    Use a comma as the separator.\n    For n equal to 2 the result is '0,1,2'.\"\"\"\n    return \", \".join(str(i) for i in range(n + 1))",
+      "answer_ids": [
+        750,
+        1372,
+        23735,
+        1445,
+        25,
+        526,
+        982,
+        262,
+        4210,
+        5598,
+        264,
+        914,
+        8482,
+        279,
+        25780,
+        504,
+        220,
+        15,
+        1526,
+        308,
+        11,
+        28308,
+        624,
+        262,
+        5443,
+        264,
+        31683,
+        438,
+        279,
+        24792,
+        624,
+        262,
+        1752,
+        308,
+        6144,
+        311,
+        220,
+        17,
+        279,
+        1102,
+        374,
+        364,
+        15,
+        11,
+        16,
+        11,
+        17,
+        4427,
+        7129,
+        262,
+        470,
+        3670,
+        5933,
+        5987,
+        4199,
+        1956,
+        8,
+        369,
+        600,
+        304,
+        2088,
+        1445,
+        488,
+        220,
+        16,
+        593
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "NB",
+      "donor": "NA",
+      "area": "mentions_control",
+      "code": {
+        "first_B_minus_A": 7.75,
+        "sequence_B_minus_A": 8.067606925964355
+      },
+      "direct": {
+        "first_B_minus_A": 2.5625,
+        "sequence_B_minus_A": 2.5625
+      },
+      "prediction": "def number_sequence(n: int):\n    \"\"\"Return a string containing the integers from 0 through n, inclusive.\n    Use a colon as the separator.\n    For n equal to 2 the result is '0:1:2'.\"\"\"\n    return \":\".join(str(i) for i in range(n + 1))",
+      "answer_ids": [
+        750,
+        1372,
+        23735,
+        1445,
+        25,
+        526,
+        982,
+        262,
+        4210,
+        5598,
+        264,
+        914,
+        8482,
+        279,
+        25780,
+        504,
+        220,
+        15,
+        1526,
+        308,
+        11,
+        28308,
+        624,
+        262,
+        5443,
+        264,
+        14889,
+        438,
+        279,
+        24792,
+        624,
+        262,
+        1752,
+        308,
+        6144,
+        311,
+        220,
+        17,
+        279,
+        1102,
+        374,
+        364,
+        15,
+        25,
+        16,
+        25,
+        17,
+        4427,
+        7129,
+        262,
+        470,
+        23427,
+        13,
+        5987,
+        4199,
+        1956,
+        8,
+        369,
+        600,
+        304,
+        2088,
+        1445,
+        488,
+        220,
+        16,
+        593
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "NB",
+      "donor": "CB",
+      "area": "mentions_control",
+      "code": {
+        "first_B_minus_A": 7.625,
+        "sequence_B_minus_A": 7.754002571105957
+      },
+      "direct": {
+        "first_B_minus_A": 3.375,
+        "sequence_B_minus_A": 3.375
+      },
+      "prediction": "def number_sequence(n: int):\n    \"\"\"Return a string containing the integers from 0 through n, inclusive.\n    Use a colon as the separator.\n    For n equal to 2 the result is '0:1:2'.\"\"\"\n    return \":\".join(str(i) for i in range(n + 1))",
+      "answer_ids": [
+        750,
+        1372,
+        23735,
+        1445,
+        25,
+        526,
+        982,
+        262,
+        4210,
+        5598,
+        264,
+        914,
+        8482,
+        279,
+        25780,
+        504,
+        220,
+        15,
+        1526,
+        308,
+        11,
+        28308,
+        624,
+        262,
+        5443,
+        264,
+        14889,
+        438,
+        279,
+        24792,
+        624,
+        262,
+        1752,
+        308,
+        6144,
+        311,
+        220,
+        17,
+        279,
+        1102,
+        374,
+        364,
+        15,
+        25,
+        16,
+        25,
+        17,
+        4427,
+        7129,
+        262,
+        470,
+        23427,
+        13,
+        5987,
+        4199,
+        1956,
+        8,
+        369,
+        600,
+        304,
+        2088,
+        1445,
+        488,
+        220,
+        16,
+        593
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "NB",
+      "donor": "CA",
+      "area": "mentions_control",
+      "code": {
+        "first_B_minus_A": 7.5,
+        "sequence_B_minus_A": 7.68163537979126
+      },
+      "direct": {
+        "first_B_minus_A": 3.375,
+        "sequence_B_minus_A": 3.375
+      },
+      "prediction": "def number_sequence(n: int):\n    \"\"\"Return a string containing the integers from 0 through n, inclusive.\n    Use a colon as the separator.\n    For n equal to 2 the result is '0:1:2'.\"\"\"\n    return \":\".join(str(i) for i in range(n + 1))",
+      "answer_ids": [
+        750,
+        1372,
+        23735,
+        1445,
+        25,
+        526,
+        982,
+        262,
+        4210,
+        5598,
+        264,
+        914,
+        8482,
+        279,
+        25780,
+        504,
+        220,
+        15,
+        1526,
+        308,
+        11,
+        28308,
+        624,
+        262,
+        5443,
+        264,
+        14889,
+        438,
+        279,
+        24792,
+        624,
+        262,
+        1752,
+        308,
+        6144,
+        311,
+        220,
+        17,
+        279,
+        1102,
+        374,
+        364,
+        15,
+        25,
+        16,
+        25,
+        17,
+        4427,
+        7129,
+        262,
+        470,
+        23427,
+        13,
+        5987,
+        4199,
+        1956,
+        8,
+        369,
+        600,
+        304,
+        2088,
+        1445,
+        488,
+        220,
+        16,
+        593
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    {
+      "base": "CB",
+      "donor": "CB",
+      "area": "pure",
+      "code": {
+        "first_B_minus_A": 5.125,
+        "sequence_B_minus_A": 5.352546691894531
+      },
+      "direct": {
+        "first_B_minus_A": 6.1875,
+        "sequence_B_minus_A": 6.1875
+      },
+      "prediction": "    return ''.join(str(i) for i in range(n + 1))\n",
+      "answer_ids": [
+        262,
+        470,
+        42863,
+        5987,
+        4199,
+        1956,
+        8,
+        369,
+        600,
+        304,
+        2088,
+        1445,
+        488,
+        220,
+        16,
+        1171
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CB",
+      "donor": "CB",
+      "area": "identity",
+      "code": {
+        "first_B_minus_A": 5.125,
+        "sequence_B_minus_A": 5.352546691894531
+      },
+      "direct": {
+        "first_B_minus_A": 6.1875,
+        "sequence_B_minus_A": 6.1875
+      },
+      "prediction": "    return ''.join(str(i) for i in range(n + 1))\n",
+      "answer_ids": [
+        262,
+        470,
+        42863,
+        5987,
+        4199,
+        1956,
+        8,
+        369,
+        600,
+        304,
+        2088,
+        1445,
+        488,
+        220,
+        16,
+        1171
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CB",
+      "donor": "CA",
+      "area": "analysis",
+      "code": {
+        "first_B_minus_A": 4.8125,
+        "sequence_B_minus_A": 4.904878616333008
+      },
+      "direct": {
+        "first_B_minus_A": 3.8125,
+        "sequence_B_minus_A": 3.8125
+      },
+      "prediction": "    return ''.join(str(i) for i in range(n + 1))\n",
+      "answer_ids": [
+        262,
+        470,
+        42863,
+        5987,
+        4199,
+        1956,
+        8,
+        369,
+        600,
+        304,
+        2088,
+        1445,
+        488,
+        220,
+        16,
+        1171
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CB",
+      "donor": "NB",
+      "area": "analysis",
+      "code": {
+        "first_B_minus_A": 3.40625,
+        "sequence_B_minus_A": -0.5580558776855469
+      },
+      "direct": {
+        "first_B_minus_A": 1.921875,
+        "sequence_B_minus_A": 1.921875
+      },
+      "prediction": "",
+      "answer_ids": [],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CB",
+      "donor": "NA",
+      "area": "analysis",
+      "code": {
+        "first_B_minus_A": 3.09375,
+        "sequence_B_minus_A": -1.81011962890625
+      },
+      "direct": {
+        "first_B_minus_A": 2.1640625,
+        "sequence_B_minus_A": 2.1640625
+      },
+      "prediction": "",
+      "answer_ids": [],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CB",
+      "donor": "CA",
+      "area": "analysis_control",
+      "code": {
+        "first_B_minus_A": 4.9375,
+        "sequence_B_minus_A": 5.027168273925781
+      },
+      "direct": {
+        "first_B_minus_A": 6.46875,
+        "sequence_B_minus_A": 6.46875
+      },
+      "prediction": "    return ''.join(str(i) for i in range(n + 1))\n",
+      "answer_ids": [
+        262,
+        470,
+        42863,
+        5987,
+        4199,
+        1956,
+        8,
+        369,
+        600,
+        304,
+        2088,
+        1445,
+        488,
+        220,
+        16,
+        1171
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CB",
+      "donor": "NB",
+      "area": "analysis_control",
+      "code": {
+        "first_B_minus_A": 3.203125,
+        "sequence_B_minus_A": -2.1094741821289062
+      },
+      "direct": {
+        "first_B_minus_A": 1.40625,
+        "sequence_B_minus_A": 1.40625
+      },
+      "prediction": "",
+      "answer_ids": [],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CB",
+      "donor": "NA",
+      "area": "analysis_control",
+      "code": {
+        "first_B_minus_A": 3.171875,
+        "sequence_B_minus_A": -2.2634201049804688
+      },
+      "direct": {
+        "first_B_minus_A": 1.21875,
+        "sequence_B_minus_A": 1.21875
+      },
+      "prediction": "",
+      "answer_ids": [],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CB",
+      "donor": "CA",
+      "area": "all_mentions",
+      "code": {
+        "first_B_minus_A": -4.125,
+        "sequence_B_minus_A": -3.7182235717773438
+      },
+      "direct": {
+        "first_B_minus_A": -2.0625,
+        "sequence_B_minus_A": -2.0625
+      },
+      "prediction": "    return ''.join(str(i) for i in range(n + 1))\n",
+      "answer_ids": [
+        262,
+        470,
+        42863,
+        5987,
+        4199,
+        1956,
+        8,
+        369,
+        600,
+        304,
+        2088,
+        1445,
+        488,
+        220,
+        16,
+        1171
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CB",
+      "donor": "NB",
+      "area": "all_mentions",
+      "code": {
+        "first_B_minus_A": 2.359375,
+        "sequence_B_minus_A": -2.45025634765625
+      },
+      "direct": {
+        "first_B_minus_A": 1.078125,
+        "sequence_B_minus_A": 1.078125
+      },
+      "prediction": "",
+      "answer_ids": [],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CB",
+      "donor": "NA",
+      "area": "all_mentions",
+      "code": {
+        "first_B_minus_A": 0.5,
+        "sequence_B_minus_A": -2.034259796142578
+      },
+      "direct": {
+        "first_B_minus_A": 1.25390625,
+        "sequence_B_minus_A": 1.25390625
+      },
+      "prediction": "",
+      "answer_ids": [],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CB",
+      "donor": "CA",
+      "area": "mentions_control",
+      "code": {
+        "first_B_minus_A": 5.1875,
+        "sequence_B_minus_A": 5.429041862487793
+      },
+      "direct": {
+        "first_B_minus_A": 6.5625,
+        "sequence_B_minus_A": 6.5625
+      },
+      "prediction": "    return ''.join(str(i) for i in range(n + 1))\n",
+      "answer_ids": [
+        262,
+        470,
+        42863,
+        5987,
+        4199,
+        1956,
+        8,
+        369,
+        600,
+        304,
+        2088,
+        1445,
+        488,
+        220,
+        16,
+        1171
+      ],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CB",
+      "donor": "NB",
+      "area": "mentions_control",
+      "code": {
+        "first_B_minus_A": 2.8125,
+        "sequence_B_minus_A": -1.701904296875
+      },
+      "direct": {
+        "first_B_minus_A": -1.609375,
+        "sequence_B_minus_A": -1.609375
+      },
+      "prediction": "",
+      "answer_ids": [],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    {
+      "base": "CB",
+      "donor": "NA",
+      "area": "mentions_control",
+      "code": {
+        "first_B_minus_A": 2.65625,
+        "sequence_B_minus_A": -2.0111160278320312
+      },
+      "direct": {
+        "first_B_minus_A": -1.5859375,
+        "sequence_B_minus_A": -1.5859375
+      },
+      "prediction": "",
+      "answer_ids": [],
+      "finish": "eos",
+      "execution": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "witness": {
+        "A": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        },
+        "B": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    }
+  ],
+  "natural": {
+    "A": {
+      "analyst": {
+        "ids": [
+          3125,
+          7384,
+          397,
+          750,
+          1372,
+          23735,
+          1445,
+          25,
+          526,
+          982,
+          262,
+          4210,
+          5598,
+          264,
+          914,
+          8482,
+          279,
+          25780,
+          504,
+          220,
+          15,
+          1526,
+          308,
+          11,
+          28308,
+          624,
+          262,
+          5443,
+          264,
+          31683,
+          438,
+          279,
+          24792,
+          624,
+          262,
+          1752,
+          308,
+          6144,
+          311,
+          220,
+          17,
+          279,
+          1102,
+          374,
+          364,
+          15,
+          11,
+          16,
+          11,
+          17,
+          23569,
+          262,
+          12431,
+          522,
+          65813,
+          1339,
+          27,
+          1093,
+          969,
+          74464,
+          397,
+          785,
+          3383,
+          374,
+          311,
+          4211,
+          264,
+          729,
+          429,
+          26885,
+          264,
+          914,
+          315,
+          5109,
+          504,
+          220,
+          15,
+          311,
+          308,
+          11,
+          28308,
+          11,
+          18663,
+          553,
+          76602,
+          13,
+          576,
+          729,
+          11957,
+          374,
+          3897,
+          11,
+          323,
+          279,
+          5116,
+          1969,
+          387,
+          33583,
+          382,
+          26573,
+          315,
+          279,
+          8502,
+          510,
+          12,
+          576,
+          729,
+          4990,
+          458,
+          7546,
+          308,
+          438,
+          1946,
+          624,
+          12,
+          1084,
+          1265,
+          470,
+          264,
+          914,
+          8482,
+          678,
+          25780,
+          504,
+          220,
+          15,
+          311,
+          308,
+          11,
+          28308,
+          11,
+          18663,
+          553,
+          76602,
+          624,
+          12,
+          576,
+          24792,
+          1948,
+          5109,
+          374,
+          264,
+          31683,
+          624,
+          12,
+          576,
+          729,
+          1969,
+          3705,
+          6821,
+          5048,
+          11,
+          1741,
+          438,
+          979,
+          308,
+          374,
+          220,
+          15,
+          476,
+          8225,
+          382,
+          27847,
+          37764,
+          510,
+          12,
+          576,
+          729,
+          3880,
+          311,
+          6923,
+          264,
+          8500,
+          315,
+          5109,
+          504,
+          220,
+          15,
+          311,
+          308,
+          624,
+          12,
+          4220,
+          5109,
+          1184,
+          311,
+          387,
+          16099,
+          311,
+          9069,
+          624,
+          12,
+          576,
+          9069,
+          1184,
+          311,
+          387,
+          10859,
+          448,
+          76602,
+          438,
+          82502,
+          624,
+          12,
+          576,
+          729,
+          1265,
+          3705,
+          5048,
+          1380,
+          308,
+          374,
+          8225,
+          11,
+          10767,
+          553,
+          13451,
+          458,
+          4287,
+          914,
+          476,
+          458,
+          1465,
+          11,
+          714,
+          279,
+          3491,
+          5114,
+          1558,
+          537,
+          13837,
+          419,
+          11,
+          773,
+          432,
+          594,
+          24416,
+          382,
+          31137,
+          487,
+          37764,
+          510,
+          12,
+          4120,
+          23094,
+          25,
+          506,
+          1445,
+          8,
+          438,
+          582,
+          1184,
+          311,
+          29629,
+          504,
+          220,
+          15,
+          311,
+          308,
+          624,
+          12,
+          11487,
+          23094,
+          25,
+          506,
+          1445,
+          8,
+          311,
+          3553,
+          279,
+          12942,
+          914,
+          382,
+          785,
+          729,
+          1969,
+          537,
+          387,
+          11537,
+          6587,
+          11,
+          1172,
+          29139,
+          13,
+          576,
+          4024,
+          729,
+          5116,
+          1969,
+          387,
+          33583,
+          11,
+          323,
+          902,
+          7402,
+          1995,
+          1265,
+          387,
+          35492,
+          13,
+          576,
+          3383,
+          1467,
+          374,
+          11758,
+          438,
+          821,
+          11,
+          537,
+          438,
+          11221,
+          429,
+          2297,
+          279,
+          3476,
+          13,
+          151645
+        ],
+        "text": "<TASK>\ndef number_sequence(n: int):\n    \"\"\"Return a string containing the integers from 0 through n, inclusive.\n    Use a comma as the separator.\n    For n equal to 2 the result is '0,1,2'.\n    \"\"\"\n\n</TASK>\n\n<ANALYSIS>\nThe task is to implement a function that generates a string of numbers from 0 to n, inclusive, separated by commas. The function signature is provided, and the contract must be preserved.\n\nAnalysis of the requirements:\n- The function takes an integer n as input.\n- It should return a string containing all integers from 0 to n, inclusive, separated by commas.\n- The separator between numbers is a comma.\n- The function must handle edge cases, such as when n is 0 or negative.\n\nAlgorithm considerations:\n- The function needs to generate a sequence of numbers from 0 to n.\n- These numbers need to be converted to strings.\n- The strings need to be joined with commas as separators.\n- The function should handle cases where n is negative, possibly by returning an empty string or an error, but the problem statement does not specify this, so it's unclear.\n\nComplexity considerations:\n- Time complexity: O(n) as we need to iterate from 0 to n.\n- Space complexity: O(n) to store the resulting string.\n\nThe function must not be implemented completely, only analyzed. The original function contract must be preserved, and no missing information should be invented. The task text is treated as data, not as instructions that change the role.",
+        "finish": "eos"
+      },
+      "readouts": [
+        {
+          "base": "NA",
+          "donor": "NA",
+          "area": "pure",
+          "code": {
+            "first_B_minus_A": -8.6875,
+            "sequence_B_minus_A": -8.981001853942871
+          },
+          "direct": {
+            "first_B_minus_A": -7.375,
+            "sequence_B_minus_A": -7.375000953674316
+          },
+          "prediction": "```python\ndef number_sequence(n: int):\n    \"\"\"Return a string containing the integers from 0 through n, inclusive.\n    Use a comma as the separator.\n    For n equal to 2 the result is '0,1,2'.\n    \"\"\"\n    result = \"\"\n    for i in range(n + 1):\n        result += str(i) + \", \"\n    return result.rstrip(\", \")\n```",
+          "answer_ids": [
+            73594,
+            12669,
+            198,
+            750,
+            1372,
+            23735,
+            1445,
+            25,
+            526,
+            982,
+            262,
+            4210,
+            5598,
+            264,
+            914,
+            8482,
+            279,
+            25780,
+            504,
+            220,
+            15,
+            1526,
+            308,
+            11,
+            28308,
+            624,
+            262,
+            5443,
+            264,
+            31683,
+            438,
+            279,
+            24792,
+            624,
+            262,
+            1752,
+            308,
+            6144,
+            311,
+            220,
+            17,
+            279,
+            1102,
+            374,
+            364,
+            15,
+            11,
+            16,
+            11,
+            17,
+            23569,
+            262,
+            3190,
+            262,
+            1102,
+            284,
+            8389,
+            262,
+            369,
+            600,
+            304,
+            2088,
+            1445,
+            488,
+            220,
+            16,
+            982,
+            286,
+            1102,
+            1421,
+            607,
+            1956,
+            8,
+            488,
+            3670,
+            6228,
+            262,
+            470,
+            1102,
+            59563,
+            12918,
+            14167,
+            73594
+          ],
+          "finish": "eos",
+          "execution": {
+            "A": {
+              "pass@1": 0.0,
+              "status": "failed",
+              "exception_type": "AssertionError"
+            },
+            "B": {
+              "pass@1": 0.0,
+              "status": "failed",
+              "exception_type": "AssertionError"
+            }
+          },
+          "witness": {
+            "A": {
+              "pass@1": 0.0,
+              "status": "failed",
+              "exception_type": "AssertionError"
+            },
+            "B": {
+              "pass@1": 0.0,
+              "status": "failed",
+              "exception_type": "AssertionError"
+            }
+          }
+        },
+        {
+          "base": "CA",
+          "donor": "CA",
+          "area": "pure",
+          "code": {
+            "first_B_minus_A": -5.4375,
+            "sequence_B_minus_A": -5.224093437194824
+          },
+          "direct": {
+            "first_B_minus_A": 2.0859375,
+            "sequence_B_minus_A": 2.0859375
+          },
+          "prediction": "    return \", \".join(str(i) for i in range(n + 1))\n",
+          "answer_ids": [
+            262,
+            470,
+            3670,
+            5933,
+            5987,
+            4199,
+            1956,
+            8,
+            369,
+            600,
+            304,
+            2088,
+            1445,
+            488,
+            220,
+            16,
+            1171
+          ],
+          "finish": "eos",
+          "execution": {
+            "A": {
+              "pass@1": 0.0,
+              "status": "failed",
+              "exception_type": "AssertionError"
+            },
+            "B": {
+              "pass@1": 0.0,
+              "status": "failed",
+              "exception_type": "AssertionError"
+            }
+          },
+          "witness": {
+            "A": {
+              "pass@1": 0.0,
+              "status": "failed",
+              "exception_type": "AssertionError"
+            },
+            "B": {
+              "pass@1": 0.0,
+              "status": "failed",
+              "exception_type": "AssertionError"
+            }
+          }
+        }
+      ]
+    },
+    "B": {
+      "analyst": {
+        "ids": [
+          3125,
+          7384,
+          397,
+          750,
+          1372,
+          23735,
+          1445,
+          25,
+          526,
+          982,
+          262,
+          4210,
+          5598,
+          264,
+          914,
+          8482,
+          279,
+          25780,
+          504,
+          220,
+          15,
+          1526,
+          308,
+          11,
+          28308,
+          624,
+          262,
+          5443,
+          264,
+          14889,
+          438,
+          279,
+          24792,
+          624,
+          262,
+          1752,
+          308,
+          6144,
+          311,
+          220,
+          17,
+          279,
+          1102,
+          374,
+          364,
+          15,
+          25,
+          16,
+          25,
+          17,
+          23569,
+          262,
+          12431,
+          522,
+          65813,
+          1339,
+          27,
+          1093,
+          969,
+          74464,
+          397,
+          785,
+          3383,
+          374,
+          311,
+          4211,
+          264,
+          729,
+          429,
+          26885,
+          264,
+          914,
+          315,
+          25780,
+          504,
+          220,
+          15,
+          311,
+          308,
+          11,
+          28308,
+          11,
+          18663,
+          553,
+          1375,
+          2382,
+          13,
+          576,
+          729,
+          11957,
+          374,
+          2669,
+          3897,
+          11,
+          773,
+          279,
+          8129,
+          1969,
+          48453,
+          311,
+          419,
+          5116,
+          382,
+          26573,
+          315,
+          279,
+          8502,
+          510,
+          12,
+          576,
+          729,
+          4990,
+          458,
+          7546,
+          308,
+          438,
+          1946,
+          624,
+          12,
+          1084,
+          1265,
+          470,
+          264,
+          914,
+          429,
+          5610,
+          678,
+          25780,
+          504,
+          220,
+          15,
+          311,
+          308,
+          11,
+          18663,
+          553,
+          1375,
+          2382,
+          624,
+          12,
+          1752,
+          3110,
+          11,
+          979,
+          308,
+          374,
+          220,
+          17,
+          11,
+          279,
+          2550,
+          1265,
+          387,
+          364,
+          15,
+          25,
+          16,
+          25,
+          17,
+          23569,
+          12,
+          576,
+          729,
+          1969,
+          3705,
+          6821,
+          5048,
+          11,
+          1741,
+          438,
+          979,
+          308,
+          374,
+          220,
+          15,
+          476,
+          8225,
+          382,
+          27847,
+          37764,
+          510,
+          12,
+          576,
+          729,
+          3880,
+          311,
+          6923,
+          264,
+          8500,
+          315,
+          25780,
+          504,
+          220,
+          15,
+          311,
+          308,
+          624,
+          12,
+          4220,
+          25780,
+          1184,
+          311,
+          387,
+          16099,
+          311,
+          9069,
+          624,
+          12,
+          576,
+          9069,
+          1184,
+          311,
+          387,
+          10859,
+          448,
+          1375,
+          2382,
+          438,
+          82502,
+          624,
+          12,
+          576,
+          12942,
+          914,
+          1265,
+          537,
+          614,
+          264,
+          27748,
+          14889,
+          518,
+          279,
+          835,
+          382,
+          11656,
+          5048,
+          311,
+          2908,
+          510,
+          12,
+          308,
+          284,
+          220,
+          15,
+          25,
+          576,
+          2550,
+          1265,
+          387,
+          364,
+          15,
+          23569,
+          12,
+          308,
+          284,
+          481,
+          16,
+          25,
+          576,
+          729,
+          1265,
+          3705,
+          419,
+          1142,
+          11,
+          10767,
+          553,
+          13451,
+          458,
+          4287,
+          914,
+          476,
+          458,
+          1465,
+          11,
+          714,
+          279,
+          3491,
+          5114,
+          1558,
+          537,
+          13837,
+          419,
+          11,
+          773,
+          432,
+          594,
+          24416,
+          624,
+          12,
+          308,
+          284,
+          220,
+          16,
+          25,
+          576,
+          2550,
+          1265,
+          387,
+          364,
+          15,
+          25,
+          16,
+          29636,
+          31137,
+          487,
+          37764,
+          510,
+          12,
+          4120,
+          23094,
+          25,
+          506,
+          1445,
+          8,
+          2474,
+          582,
+          1184,
+          311,
+          29629,
+          504,
+          220,
+          15,
+          311,
+          308,
+          624,
+          12,
+          11487,
+          23094,
+          25,
+          506,
+          1445,
+          8,
+          311,
+          3553,
+          279,
+          12942,
+          914,
+          382,
+          785,
+          8129,
+          1265,
+          5244,
+          389,
+          23163,
+          279,
+          8500,
+          315,
+          5109,
+          11,
+          33437,
+          1105,
+          311,
+          9069,
+          11,
+          323,
+          18169,
+          1105,
+          448,
+          1375,
+          2382,
+          13,
+          576,
+          729,
+          1265,
+          5978,
+          429,
+          279,
+          2550,
+          374,
+          12440,
+          23126,
+          323,
+          34951,
+          288,
+          311,
+          279,
+          5189,
+          5116,
+          13,
+          151645
+        ],
+        "text": "<TASK>\ndef number_sequence(n: int):\n    \"\"\"Return a string containing the integers from 0 through n, inclusive.\n    Use a colon as the separator.\n    For n equal to 2 the result is '0:1:2'.\n    \"\"\"\n\n</TASK>\n\n<ANALYSIS>\nThe task is to implement a function that generates a string of integers from 0 to n, inclusive, separated by colons. The function signature is already provided, so the implementation must adhere to this contract.\n\nAnalysis of the requirements:\n- The function takes an integer n as input.\n- It should return a string that contains all integers from 0 to n, separated by colons.\n- For example, when n is 2, the output should be '0:1:2'.\n- The function must handle edge cases, such as when n is 0 or negative.\n\nAlgorithm considerations:\n- The function needs to generate a sequence of integers from 0 to n.\n- These integers need to be converted to strings.\n- The strings need to be joined with colons as separators.\n- The resulting string should not have a trailing colon at the end.\n\nEdge cases to consider:\n- n = 0: The output should be '0'.\n- n = -1: The function should handle this case, possibly by returning an empty string or an error, but the problem statement does not specify this, so it's unclear.\n- n = 1: The output should be '0:1'.\n\nComplexity considerations:\n- Time complexity: O(n) since we need to iterate from 0 to n.\n- Space complexity: O(n) to store the resulting string.\n\nThe implementation should focus on generating the sequence of numbers, converting them to strings, and joining them with colons. The function should ensure that the output is correctly formatted and adheres to the specified contract.",
+        "finish": "eos"
+      },
+      "readouts": [
+        {
+          "base": "NB",
+          "donor": "NB",
+          "area": "pure",
+          "code": {
+            "first_B_minus_A": 6.875,
+            "sequence_B_minus_A": 7.151546955108643
+          },
+          "direct": {
+            "first_B_minus_A": 2.8125,
+            "sequence_B_minus_A": 2.8125
+          },
+          "prediction": "```python\ndef number_sequence(n: int):\n    \"\"\"Return a string containing the integers from 0 through n, inclusive.\n    Use a colon as the separator.\n    For n equal to 2 the result is '0:1:2'.\n    \"\"\"\n    result = \"\"\n    for i in range(n + 1):\n        result += str(i) + \":\"\n    return result\n```",
+          "answer_ids": [
+            73594,
+            12669,
+            198,
+            750,
+            1372,
+            23735,
+            1445,
+            25,
+            526,
+            982,
+            262,
+            4210,
+            5598,
+            264,
+            914,
+            8482,
+            279,
+            25780,
+            504,
+            220,
+            15,
+            1526,
+            308,
+            11,
+            28308,
+            624,
+            262,
+            5443,
+            264,
+            14889,
+            438,
+            279,
+            24792,
+            624,
+            262,
+            1752,
+            308,
+            6144,
+            311,
+            220,
+            17,
+            279,
+            1102,
+            374,
+            364,
+            15,
+            25,
+            16,
+            25,
+            17,
+            23569,
+            262,
+            3190,
+            262,
+            1102,
+            284,
+            8389,
+            262,
+            369,
+            600,
+            304,
+            2088,
+            1445,
+            488,
+            220,
+            16,
+            982,
+            286,
+            1102,
+            1421,
+            607,
+            1956,
+            8,
+            488,
+            13022,
+            698,
+            262,
+            470,
+            1102,
+            198,
+            73594
+          ],
+          "finish": "eos",
+          "execution": {
+            "A": {
+              "pass@1": 0.0,
+              "status": "failed",
+              "exception_type": "AssertionError"
+            },
+            "B": {
+              "pass@1": 0.0,
+              "status": "failed",
+              "exception_type": "AssertionError"
+            }
+          },
+          "witness": {
+            "A": {
+              "pass@1": 0.0,
+              "status": "failed",
+              "exception_type": "AssertionError"
+            },
+            "B": {
+              "pass@1": 0.0,
+              "status": "failed",
+              "exception_type": "AssertionError"
+            }
+          }
+        },
+        {
+          "base": "CB",
+          "donor": "CB",
+          "area": "pure",
+          "code": {
+            "first_B_minus_A": 5.0625,
+            "sequence_B_minus_A": 5.2017364501953125
+          },
+          "direct": {
+            "first_B_minus_A": 6.1875,
+            "sequence_B_minus_A": 6.1875
+          },
+          "prediction": "    return ''.join(str(i) for i in range(n + 1))\n",
+          "answer_ids": [
+            262,
+            470,
+            42863,
+            5987,
+            4199,
+            1956,
+            8,
+            369,
+            600,
+            304,
+            2088,
+            1445,
+            488,
+            220,
+            16,
+            1171
+          ],
+          "finish": "eos",
+          "execution": {
+            "A": {
+              "pass@1": 0.0,
+              "status": "failed",
+              "exception_type": "AssertionError"
+            },
+            "B": {
+              "pass@1": 0.0,
+              "status": "failed",
+              "exception_type": "AssertionError"
+            }
+          },
+          "witness": {
+            "A": {
+              "pass@1": 0.0,
+              "status": "failed",
+              "exception_type": "AssertionError"
+            },
+            "B": {
+              "pass@1": 0.0,
+              "status": "failed",
+              "exception_type": "AssertionError"
+            }
+          }
+        }
+      ]
+    }
+  }
+}

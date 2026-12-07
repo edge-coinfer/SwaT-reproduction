@@ -1,0 +1,43 @@
+{
+  "protocol": "f634a3e9a42bed61b98cfabb1fd773266829190dfe0ce41d96cd312e450caa3c",
+  "parent_run": "m3_docstring_distill_v2",
+  "selected_sha": "e3af1dc03cb4f74afdc9ff5101f7b806461d6ee319f76be722ec852e341872c1",
+  "magnitude_fit": {
+    "penalty": 100.0,
+    "training_tasks": 344,
+    "global_cv_mse": 0.0003672352533468623,
+    "parent_mse": 0.0055921082054858455,
+    "prediction_cv_mse": {
+      "1.0": 8.4068610901941e-05,
+      "10.0": 7.84638117893118e-05,
+      "100.0": 6.570376618001405e-05,
+      "1000.0": 7.204079440314194e-05,
+      "10000.0": 0.00012597732966396026
+    }
+  },
+  "mode": "half_predicted",
+  "summary": {
+    "parent": {
+      "passed": 34,
+      "extra_passed": 13,
+      "kl": 0.03415038636552968
+    },
+    "global": {
+      "passed": 33,
+      "extra_passed": 11,
+      "kl": 0.03651673046073743
+    },
+    "half_predicted": {
+      "passed": 35,
+      "extra_passed": 13,
+      "kl": 0.03506067048625222
+    },
+    "predicted": {
+      "passed": 34,
+      "extra_passed": 11,
+      "kl": 0.03643960349394807
+    }
+  },
+  "controls": 70,
+  "unchanged_parameter_tensors": 709
+}

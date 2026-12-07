@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 416,
+  "record_id": "gsm8k:test:00416",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The herd consists of camels and dromedaries. There are 180 heads and 304 bumps. Camels have two humps each, and dromedaries have one hump each. \n\nWe can calculate the number of camels and dromedaries as follows:\n\nLet the number of camels be $ c $ and the number of dromedaries be $ d $.\n\nWe have:\n- $ c + d = 180 $ (total heads)\n- $ 2c + d = 304 $ (total bumps)\n\nSolving these equations:\n\n1. From the first equation: $ d = 180 - c $\n2. Substitute into the second equation: $ 2c + (180 - c) = 304 $\n3. Simplify: $ c + 180 = 304 $\n4. Solve: $ c = 124 $\n\nSubstitute $ c = 124 $ back into the first equation: $ d = 180 - 124 = 56 $\n\nTherefore, the number of dromedaries is 56.",
+        "finish_reason": "eos",
+        "tokens": 245,
+        "metrics": {
+          "parsed_prediction": "56",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The problem states that there are 180 heads and 304 bumps. Since camels have two humps and dromedaries have one hump, we can calculate the number of dromedaries as follows:\n\n1. Calculate the number of camels:  \n   $$\n   \\frac{180}{2} = 90 \\text{ camels}\n   $$\n\n2. Calculate the number of dromedaries:  \n   $$\n   \\frac{304}{1} = 304 \\text{ dromedaries}\n   $$\n\nThus, the number of dromedaries is 304.",
+        "finish_reason": "eos",
+        "tokens": 140,
+        "metrics": {
+          "parsed_prediction": "304",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

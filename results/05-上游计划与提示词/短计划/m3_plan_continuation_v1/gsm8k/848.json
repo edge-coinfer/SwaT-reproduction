@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 848,
+  "record_id": "gsm8k:test:00848",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The problem states that the clothing store has 40 white shirts and 50 floral shirts. Half of the white shirts have collars, and 20 of the floral shirts have buttons. To find how many more floral shirts with no buttons are there than white shirts with no collars, we need to calculate:\n\n- Number of white shirts with no collars: 40 (half of 80) - 20 (collar shirts) = 20\n- Number of floral shirts with no buttons: 50 (total) - 20 (button shirts) = 30\n\nThe difference is 30 (floral shirts with no buttons) - 20 (white shirts with no collars) = 10.\n\nAnswer: 10",
+        "finish_reason": "eos",
+        "tokens": 163,
+        "metrics": {
+          "parsed_prediction": "10",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The clothing store has 40 white shirts and 50 floral shirts. Half of the white shirts have collars, so there are 20 white shirts with collars. 20 of the floral shirts have buttons, so there are 20 floral shirts with buttons. The number of floral shirts with no buttons is 50 - 20 = 30. The number of white shirts with no collars is 40 - 20 = 20. The difference between the two is 30 - 20 = 10. \n\nAnswer: 10",
+        "finish_reason": "eos",
+        "tokens": 125,
+        "metrics": {
+          "parsed_prediction": "10",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "prediction": "Caroline can make 12 lassis out of 2 mangoes.  \nShe can make 12 / 2 = 6 lassis out of 12 mangoes.  \nAnswer: 6",
+  "tokens": 44,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 6,
+  "correct": false,
+  "gold": 66,
+  "index": 116,
+  "id": "MATH/train/prealgebra/662",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

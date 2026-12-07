@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1038,
+  "record_id": "gsm8k:test:01038",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Jim's total income before college is $50,000 per year. His job before college is $50,000, so he loses $50,000 in income. His college degree tripled his income, so his income after college is $150,000 per year. The total amount he would earn is $150,000 per year. The total amount he would lose is $50,000 per year. The total amount he would save is $100,000 per year. The total amount he would take is $100,000 per year. The total amount he would take is $100,000 per year. The total amount he would take is $100,000 per year. The total amount he would take is $100,000 per year. The total amount he would take is $100,000 per year. The total amount he would take is $100,000 per year. The total amount he would take is $100,000 per year. The total amount he would take is $100,000 per year. The total amount he would take is $100,000 per year. The total amount he would take is $100,000 per year. The total amount he would take is $100,000 per year. The total amount he would take is $100,000 per year. The total amount he would take is $100,000 per year. The total amount he would take is $100,000 per year. The total amount he would take is $100,000 per year. The total amount he would take is $100,000 per year. The total amount he would take is $100,000 per year. The total amount he would take is $100,000 per year. The total amount he would take is $100,000 per year. The total amount he would take is $100,000 per year. The total amount he would take is $100,000 per year. The total amount he would take is $100,0",
+        "finish_reason": "cutoff",
+        "tokens": 512,
+        "metrics": {
+          "parsed_prediction": "1000",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Jim's total income before college is $50,000 per year. His college degree tripled his income, so his income after college is $150,000 per year. He had a job before college for 25 years, so he lost $50,000 in those years. To find the time it would take to earn the money equivalent to the loans and the money lost, we can calculate the time required to earn $150,000 from his job and the time required to earn $100,000 from his job (since he lost $50,000 in those years). \n\nThe time to earn $150,000 from his job is $150,000 / $50,000 = 3 years. The time to earn $100,000 from his job is $100,000 / $50,000 = 2 years. Adding these two times together gives 3 + 2 = 5 years. \n\nTherefore, it would take Jim 5 years to earn the money equivalent to the loans and the money lost from not working while in school.",
+        "finish_reason": "eos",
+        "tokens": 259,
+        "metrics": {
+          "parsed_prediction": "5",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

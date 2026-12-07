@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nBill buys a stock that decreases by $20\\%$ on the first day, and then on the second day the stock increases by $30\\%$ of its value at the end of the first day. What was the overall percent increase in Bill's stock over the two days?\n</TASK>\n\n<ANALYSIS>\nThe problem involves percentage changes over two days. On the first day, the stock decreases by 20%, which means it retains 80% of its original value. On the second day, the stock increases by 30% of its value at the end of the first day. To find the overall percent increase, we need to calculate the final value relative to the original value and then determine the percentage change.\n\nA useful consistency check is to assume an initial value for the stock (e.g., $100) and track the changes day by day. This helps verify that the percentage changes are applied correctly to the updated value each day, not the original value.",
+  "finish_reason": "eos",
+  "tokens": 208,
+  "index": 134,
+  "id": "MATH/train/prealgebra/597",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

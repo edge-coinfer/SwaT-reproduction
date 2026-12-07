@@ -1,0 +1,16 @@
+{
+  "id": "2023-I-4",
+  "index": 39,
+  "year": 2023,
+  "gold": 12,
+  "signature": "86193d06af4da7b85fb71f5c077580cf4ca88bc1448b3c2b4abc4fadc289d4e3",
+  "prompt_tokens": 152,
+  "prediction": "The sum of all positive integers $ m $ such that $ \\frac{13!}{m} $ is a perfect square is $ 2^a3^b5^c7^d11^e13^f $, where $ a, b, c, d, e, f $ are positive integers. We are to find $ a + b + c + d + e + f $.\n\nTo solve this, we first compute $ 13! $:\n\n$$\n13! = 13 \\times 12 \\times 11 \\times 10 \\times 9 \\times 8 \\times 7 \\times 6 \\times 5 \\times 4 \\times 3 \\times 2 \\times 1\n$$\n\nWe then factorize $ 13! $ into its prime factors:\n\n$$\n13! = 2^8 \\times 3^6 \\times 5^2 \\times 7^2 \\times 11^1 \\times 13^1\n$$\n\nNow, we need to find all positive integers $ m $ such that $ \\frac{13!}{m} $ is a perfect square. For $ \\frac{13!}{m} $ to be a perfect square, all exponents in its prime factorization must be even. This means $ m $ must contain the prime factors with odd exponents in $ 13! $, and we must ensure that the exponents in $ m $ are such that the remaining exponents in $ 13!/m $ are even.\n\nThe exponents in $ 13! $ are:\n\n- $ 2^8 $: even\n- $ 3^6 $: even\n- $ 5^2 $: even\n- $ 7^2 $: even\n- $ 11^1 $: odd\n- $ 13^1 $: odd\n\nTo make $ \\frac{13!}{m} $ a perfect square, $ m $ must contain the odd exponents in $ 13! $, and the exponents in $ m $ must be such that the remaining exponents in $ 13!/m $ are even. This means $ m $ must contain the odd exponents in $ 13! $, and the exponents in $ m $ must be such that the remaining exponents in $ 13!/m $ are even.\n\nThe only such $ m $ is $ 11 \\times 13 = 143 $.\n\nThus, the sum of all such $ m $ is $ 143 $.\n\n$$\n\\boxed{143}\n$$",
+  "tokens": 571,
+  "finish_reason": "eos",
+  "score": {
+    "extracted": null,
+    "correct": false,
+    "strict_format": false
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 4642,
+  "record_id": "hotpotqa_bridge:validation:5a79ad485542994bb9457036",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "slalom, downhill, super combined, and super slalom",
+        "finish_reason": "eos",
+        "tokens": 12,
+        "metrics": {
+          "parsed_prediction": "slalom downhill super combined and super slalom",
+          "exact_match": 0.0,
+          "f1": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "any competition where an individual or a team compete for a prize where skill is the main predictor of the winner.",
+        "finish_reason": "eos",
+        "tokens": 22,
+        "metrics": {
+          "parsed_prediction": "any competition where individual or team compete for prize where skill is main predictor of winner",
+          "exact_match": 0.0,
+          "f1": 0.0
+        }
+      }
+    }
+  }
+}

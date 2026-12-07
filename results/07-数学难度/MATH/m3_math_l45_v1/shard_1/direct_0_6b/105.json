@@ -1,0 +1,11 @@
+{
+  "prediction": "Let $ a, b, c $ be nonnegative real numbers. We are given:\n\n- $ a^2 + b^2 + c^2 = 39 $\n- $ ab + bc + ca = 21 $\n\nWe are to find $ a + b + c $.\n\nWe know the identity:\n\n$$\n(a + b + c)^2 = a^2 + b^2 + c^2 + 2(ab + bc + ca)\n$$\n\nSubstituting the given values:\n\n$$\n(a + b + c)^2 = 39 + 2 \\cdot 21 = 39 + 42 = 81\n$$\n\nTaking the square root:\n\n$$\na + b + c = \\sqrt{81} = 9\n$$\n\n#### 9",
+  "finish_reason": "eos",
+  "tokens": 168,
+  "extracted": 9,
+  "correct": true,
+  "gold": 9,
+  "index": 105,
+  "id": "MATH/train/algebra/1470",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

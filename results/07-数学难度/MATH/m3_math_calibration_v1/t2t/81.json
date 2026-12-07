@@ -1,0 +1,16 @@
+{
+  "prediction": "#### 10\n\n#### 10",
+  "tokens": 9,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nA triangle has vertices at coordinates (2,2), (5,6) and (6,2).  What is the number of units in the length of the longest side of the triangle?\n</TASK>\n\n<ANALYSIS>\nTo find the length of the longest side of the triangle, you can use the distance formula to calculate the lengths of all three sides. The distance formula between two points (x1, y1) and (x2, y2) is √[(x2 - x1)² + (y2 - y1)²]. Once you have the lengths of all three sides, you can compare them to determine which is the longest. A useful consistency check is to ensure that the sum of the lengths of any two sides is greater than the length of the third side, which is a property of triangles.",
+    "tokens": 175,
+    "finish_reason": "eos"
+  },
+  "extracted": 10,
+  "correct": false,
+  "gold": 5,
+  "index": 81,
+  "id": "MATH/train/algebra/1228",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 283,
+  "record_id": "gsm8k:test:00283",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Calculate the total length of the necklace: 25 inches.\n2. Calculate the length of the topaz gemstones: 8 gemstones × 1 inch = 8 inches.\n3. Calculate the length of the silver beads: (25 - 8) inches = 17 inches.\n4. Calculate the number of silver beads: 17 inches ÷ 0.25 inch = 68 beads.\n\nAnswer: 68",
+        "finish_reason": "eos",
+        "tokens": 96,
+        "metrics": {
+          "parsed_prediction": "68",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Calculate the total length of the necklace: 25 inches.\n2. Calculate the length of the topaz gemstones: 8 gemstones × 1 inch = 8 inches.\n3. Calculate the length of the silver beads: 25 inches - 8 inches = 17 inches.\n4. Calculate the number of silver beads: 17 inches ÷ 0.25 inch = 68 beads.\n\nAnswer: 68",
+        "finish_reason": "eos",
+        "tokens": 96,
+        "metrics": {
+          "parsed_prediction": "68",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

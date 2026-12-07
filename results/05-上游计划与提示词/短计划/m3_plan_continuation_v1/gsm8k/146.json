@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 146,
+  "record_id": "gsm8k:test:00146",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Johnny picks up all the blocks.  The first box has 500 pieces, the second has 3 times more, which is 1500 pieces, and the third has 1/4 of the number of pieces, which is 125 pieces.  Adding them together: 500 + 1500 + 125 = 2125.  So the answer is 2125.",
+        "finish_reason": "eos",
+        "tokens": 95,
+        "metrics": {
+          "parsed_prediction": "2125",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Johnny picks up all the blocks.  The first box has 500 pieces, the second has 3 times more, which is 1500 pieces, and the third has 1/4 the number of pieces, which is 125 pieces.  Adding these together: 500 + 1500 + 125 = 2125.  Therefore, the answer is 2125.",
+        "finish_reason": "eos",
+        "tokens": 95,
+        "metrics": {
+          "parsed_prediction": "2125",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

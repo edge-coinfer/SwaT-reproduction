@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 195,
+  "record_id": "gsm8k:test:00195",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "A pen costs as much as a pencil and an eraser combined. A pencil costs $1.20 and an eraser costs $0.30. The total cost of a pen is $1.20 + $0.30 = $1.50. \n\n8 pens will cost 8 * $1.50 = $12. \n\nAnswer: 12",
+        "finish_reason": "eos",
+        "tokens": 82,
+        "metrics": {
+          "parsed_prediction": "12",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "A pen costs as much as a pencil and an eraser combined. A pencil costs $1.20 and an eraser costs $0.30. The total cost of a pen is $1.20 + $0.30 = $1.50. \n\nTo find the cost of 8 pens, multiply the cost of one pen by 8: $1.50 × 8 = $12.\n\nThe answer is 12.",
+        "finish_reason": "eos",
+        "tokens": 98,
+        "metrics": {
+          "parsed_prediction": "12",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

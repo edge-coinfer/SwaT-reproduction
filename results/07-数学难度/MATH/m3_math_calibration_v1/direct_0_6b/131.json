@@ -1,0 +1,11 @@
+{
+  "prediction": "To find the fiftieth term of the arithmetic sequence, we first need to determine the common difference $ d $.\n\nGiven:\n- The first term is $ a_1 = 5 $\n- The thirteenth term is $ a_{13} = 29 $\n\nThe formula for the nth term of an arithmetic sequence is:\n$$\na_n = a_1 + (n - 1)d\n$$\n\nFor the thirteenth term:\n$$\n29 = 5 + (13 - 1)d\n$$\n$$\n29 = 5 + 12d\n$$\n$$\n12d = 24\n$$\n$$\nd = 2\n$$\n\nNow, to find the fiftieth term:\n$$\na_{50} = 5 + (50 - 1) \\cdot 2\n$$\n$$\na_{50} = 5 + 49 \\cdot 2\n$$\n$$\na_{50} = 5 + 98 = 103\n$$\n\n#### 103",
+  "finish_reason": "eos",
+  "tokens": 233,
+  "extracted": 103,
+  "correct": true,
+  "gold": 103,
+  "index": 131,
+  "id": "MATH/train/algebra/31",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

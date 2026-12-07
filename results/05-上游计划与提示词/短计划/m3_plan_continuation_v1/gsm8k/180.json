@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 180,
+  "record_id": "gsm8k:test:00180",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The winner got 3/4 of the votes, which is 3/4 * 80 = 60 votes. The total votes is 80, so the loser got 80 - 60 = 20 votes.",
+        "finish_reason": "eos",
+        "tokens": 52,
+        "metrics": {
+          "parsed_prediction": "20",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The total number of votes is 80. The winner got 3/4 of the votes, so the winner got $ \\frac{3}{4} \\times 80 = 60 $ votes. The loser got the remaining votes, which is $ 80 - 60 = 20 $. \n\nThe number of votes the loser got is 20. \n\nAnswer: 20",
+        "finish_reason": "eos",
+        "tokens": 86,
+        "metrics": {
+          "parsed_prediction": "20",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

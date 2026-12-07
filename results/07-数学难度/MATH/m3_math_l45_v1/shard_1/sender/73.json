@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nThe pages of a book are numbered $1_{}^{}$ through $n_{}^{}$. When the page numbers of the book were added, one of the page numbers was mistakenly added twice, resulting in an incorrect sum of $1986_{}^{}$. What was the number of the page that was added twice?\n</TASK>\n\n<ANALYSIS>\nThe correct sum of the first $n$ natural numbers is given by the formula $S = \\frac{n(n+1)}{2}$. When one page number is added twice, the incorrect sum becomes $S + x = 1986$, where $x$ is the page number that was added twice. Therefore, the correct sum $S$ should be $1986 - x$. \n\nA useful consistency check is to ensure that $1986 - x$ is a triangular number, i.e., it can be expressed as $\\frac{n(n+1)}{2}$ for some integer $n$. This helps narrow down the possible values of $x$. Additionally, since $x$ must be a page number in the book, it must satisfy $1 \\leq x \\leq n$.",
+  "finish_reason": "eos",
+  "tokens": 251,
+  "index": 73,
+  "id": "MATH/train/algebra/1616",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

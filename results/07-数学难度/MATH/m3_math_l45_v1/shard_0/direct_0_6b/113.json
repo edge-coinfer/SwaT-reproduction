@@ -1,0 +1,11 @@
+{
+  "prediction": "We are given the following:\n\n- You worked $ t + 1 $ hours and earned $ 3t - 3 $ dollars per hour.\n- Andrew worked $ 3t - 5 $ hours and earned $ t + 2 $ dollars per hour.\n- At the end of the day, you had earned **two dollars more** than Andrew.\n\nLet’s calculate the total earnings:\n\n- Your earnings: $ (t + 1)(3t - 3) $\n- Andrew’s earnings: $ (3t - 5)(t + 2) $\n\nWe are told that your earnings are **two dollars more** than Andrew’s:\n\n$$\n(t + 1)(3t - 3) = (3t - 5)(t + 2) + 2\n$$\n\nNow solve the equation:\n\n$$\n(t + 1)(3t - 3) = (3t - 5)(t + 2) + 2\n$$\n\nFirst, expand both sides:\n\n- Left side: $ (t + 1)(3t - 3) = 3t^2 - 3t + 3t - 3 = 3t^2 - 3 $\n- Right side: $ (3t - 5)(t + 2) + 2 = 3t^2 + 6t - 5t - 10 + 2 = 3t^2 + t - 8 $\n\nNow set the two expressions equal:\n\n$$\n3t^2 - 3 = 3t^2 + t - 8\n$$\n\nSubtract $ 3t^2 $ from both sides:\n\n$$\n-3 = t - 8\n$$\n\nAdd 8 to both sides:\n\n$$\nt = 5\n$$\n\n### Final Answer:\n#### 5",
+  "finish_reason": "eos",
+  "tokens": 383,
+  "extracted": 5,
+  "correct": true,
+  "gold": 5,
+  "index": 113,
+  "id": "MATH/train/algebra/833",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

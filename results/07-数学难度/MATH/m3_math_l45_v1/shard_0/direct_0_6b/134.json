@@ -1,0 +1,11 @@
+{
+  "prediction": "The stock decreases by $20\\%$ on the first day. Let's calculate the value of the stock after the first day:\n\n- Initial value = $100\n- After a $20\\%$ decrease: $100 \\times (1 - 0.20) = 80$\n\nOn the second day, the stock increases by $30\\%$ of its value at the end of the first day. So, the increase is:\n\n- Increase = $80 \\times 0.30 = 24$\n- New value = $80 + 24 = 104$\n\nNow, calculate the overall percent increase:\n\n- Overall increase = $104 - 80 = 24$\n- Overall percent increase = $\\frac{24}{80} \\times 100 = 300\\%$\n\nThe overall percent increase in Bill's stock over the two days is $300\\%$. \n\nFinal answer: 300.",
+  "finish_reason": "eos",
+  "tokens": 217,
+  "extracted": 300,
+  "correct": false,
+  "gold": 4,
+  "index": 134,
+  "id": "MATH/train/prealgebra/597",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

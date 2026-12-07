@@ -1,0 +1,249 @@
+{
+  "dataset": "humaneval",
+  "index": 80,
+  "record_id": "humaneval:test:HumanEval/80",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "empty": {
+      "empty": {
+        "prediction": "    if len(s) >= 3 and len(set(s)) == 3:\n        return True\n    return False\n",
+        "answer_ids": [
+          262,
+          421,
+          2422,
+          1141,
+          8,
+          2604,
+          220,
+          18,
+          323,
+          2422,
+          14171,
+          1141,
+          593,
+          621,
+          220,
+          18,
+          510,
+          286,
+          470,
+          3007,
+          198,
+          262,
+          470,
+          3557,
+          198
+        ],
+        "tokens": 25,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "plan": {
+        "prediction": "    if len(s) < 3:\n        return False\n    for i in range(3):\n        if s[i] == s[i + 1] or s[i] == s[i + 1] or s[i] == s[i + 1]:\n            return False\n    return True\n",
+        "answer_ids": [
+          262,
+          421,
+          2422,
+          1141,
+          8,
+          366,
+          220,
+          18,
+          510,
+          286,
+          470,
+          3557,
+          198,
+          262,
+          369,
+          600,
+          304,
+          2088,
+          7,
+          18,
+          982,
+          286,
+          421,
+          274,
+          989,
+          60,
+          621,
+          274,
+          989,
+          488,
+          220,
+          16,
+          60,
+          476,
+          274,
+          989,
+          60,
+          621,
+          274,
+          989,
+          488,
+          220,
+          16,
+          60,
+          476,
+          274,
+          989,
+          60,
+          621,
+          274,
+          989,
+          488,
+          220,
+          16,
+          10343,
+          310,
+          470,
+          3557,
+          198,
+          262,
+          470,
+          3007,
+          198
+        ],
+        "tokens": 63,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "IndexError"
+        }
+      }
+    },
+    "plan": {
+      "empty": {
+        "prediction": "    return len(set(s)) >= 3 and all(set(s[i:i+3]) == set(s) for i in range(len(s) - 2))\n",
+        "answer_ids": [
+          262,
+          470,
+          2422,
+          14171,
+          1141,
+          593,
+          2604,
+          220,
+          18,
+          323,
+          678,
+          14171,
+          1141,
+          989,
+          14665,
+          10,
+          18,
+          2467,
+          621,
+          738,
+          1141,
+          8,
+          369,
+          600,
+          304,
+          2088,
+          6901,
+          1141,
+          8,
+          481,
+          220,
+          17,
+          1171
+        ],
+        "tokens": 33,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "plan": {
+        "prediction": "    if len(s) >= 3 and len(set(s)) == 3:\n        return True\n    else:\n        return False\n",
+        "answer_ids": [
+          262,
+          421,
+          2422,
+          1141,
+          8,
+          2604,
+          220,
+          18,
+          323,
+          2422,
+          14171,
+          1141,
+          593,
+          621,
+          220,
+          18,
+          510,
+          286,
+          470,
+          3007,
+          198,
+          262,
+          770,
+          510,
+          286,
+          470,
+          3557,
+          198
+        ],
+        "tokens": 28,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    "original": {
+      "empty": {
+        "prediction": "if len(s) >= 3 and len(set(s)) == len(set(s[0:3])) and len(set(s[1:4])) == len(set(s[2:5])):\n        return True\n    else:\n        return False",
+        "finish_reason": "eos",
+        "tokens": 50,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "IndentationError"
+        }
+      },
+      "plan": {
+        "prediction": "if len(s) >= 3 and len(set(s)) == 3:\n        return True\n    else:\n        return False",
+        "finish_reason": "eos",
+        "tokens": 27,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "IndentationError"
+        }
+      }
+    }
+  }
+}

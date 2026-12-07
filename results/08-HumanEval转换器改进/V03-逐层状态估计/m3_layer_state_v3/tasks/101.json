@@ -1,0 +1,34 @@
+{
+  "task_id": "HumanEval/101",
+  "protocol": "9192c50eea1805f2d7d4c8773782b8815be2b1a1319324896d8fc7b28ea0dbbc",
+  "selected_sha": "67ef7c5e737cfd0fd9fb4d977d09b5d63f9c93752f13a5032d02de5996ddd492",
+  "student": {
+    "answer_ids": [
+      73594,
+      12669,
+      198,
+      750,
+      4244,
+      3904,
+      1141,
+      982,
+      262,
+      470,
+      274,
+      5289,
+      741,
+      73594
+    ],
+    "prediction": "```python\ndef words_string(s):\n    return s.split()\n```",
+    "finish_reason": "eos",
+    "execution": {
+      "pass@1": 0.0,
+      "status": "failed",
+      "exception_type": "AssertionError"
+    }
+  },
+  "original_pass": 0.0,
+  "native_pass": 0.0,
+  "round1_pass": 0.0,
+  "parent_replay": null
+}

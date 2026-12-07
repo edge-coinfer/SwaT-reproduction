@@ -1,0 +1,11 @@
+{
+  "prediction": "We are given the expression:\n\n$$\n\\sqrt{5} + \\frac{1}{\\sqrt{5}} + \\sqrt{7} + \\frac{1}{\\sqrt{7}} = \\dfrac{a\\sqrt{5} + b\\sqrt{7}}{c}\n$$\n\n### Step 1: Combine the terms\n\nFirst, simplify the terms:\n\n$$\n\\sqrt{5} + \\frac{1}{\\sqrt{5}} = \\sqrt{5} + \\frac{\\sqrt{5}}{5} = \\frac{5\\sqrt{5} + \\sqrt{5}}{5} = \\frac{6\\sqrt{5}}{5}\n$$\n\n$$\n\\sqrt{7} + \\frac{1}{\\sqrt{7}} = \\sqrt{7} + \\frac{\\sqrt{7}}{7} = \\frac{7\\sqrt{7} + \\sqrt{7}}{7} = \\frac{8\\sqrt{7}}{7}\n$$\n\nNow add the two simplified expressions:\n\n$$\n\\frac{6\\sqrt{5}}{5} + \\frac{8\\sqrt{7}}{7} = \\frac{6\\sqrt{5} \\cdot 7 + 8\\sqrt{7} \\cdot 5}{35} = \\frac{42\\sqrt{5} + 40\\sqrt{7}}{35}\n$$\n\n### Step 2: Identify $a$, $b$, and $c$\n\nWe have:\n\n$$\n\\frac{a\\sqrt{5} + b\\sqrt{7}}{c} = \\frac{42\\sqrt{5} + 40\\sqrt{7}}{35}\n$$\n\nSo:\n\n- $a = 42$\n- $b = 40$\n- $c = 35$\n\n### Step 3: Compute $a + b + c$\n\n$$\na + b + c = 42 + 40 + 35 = 117\n$$\n\n### Final Answer:\n\n$$\n\\boxed{117}\n$$",
+  "finish_reason": "eos",
+  "tokens": 453,
+  "extracted": 117,
+  "correct": true,
+  "gold": 117,
+  "index": 149,
+  "id": "MATH/train/algebra/820",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

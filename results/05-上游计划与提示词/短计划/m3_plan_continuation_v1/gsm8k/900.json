@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 900,
+  "record_id": "gsm8k:test:00900",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "18",
+        "finish_reason": "eos",
+        "tokens": 2,
+        "metrics": {
+          "parsed_prediction": "18",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Denise read 10 pages yesterday, Daniel read 13 pages yesterday. Today, Denise read 5 more than Daniel read yesterday, so Denise read 13 + 5 = 18 pages. Daniel was not able to read any pages today, so the difference is 18 - 13 = 5. \n\nAnswer: 5",
+        "finish_reason": "eos",
+        "tokens": 74,
+        "metrics": {
+          "parsed_prediction": "5",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

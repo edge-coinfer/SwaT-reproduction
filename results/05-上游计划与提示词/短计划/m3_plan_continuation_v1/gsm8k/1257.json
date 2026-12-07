@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1257,
+  "record_id": "gsm8k:test:01257",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Bob will need 56 popsicle sticks, and each box contains 8 sticks. To find the number of boxes needed, divide 56 by 8, which gives 7. Each box costs $2.00, so 7 boxes cost 7 * $2.00 = $14.00. Therefore, the total cost is $14.00.",
+        "finish_reason": "eos",
+        "tokens": 82,
+        "metrics": {
+          "parsed_prediction": "14.00",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Bob needs 56 popsicle sticks.\n2. Each popsicle stick costs $0.20.\n3. The number of boxes needed is 56 divided by 8, which is 7.\n4. The total cost is 7 boxes multiplied by $0.20 per box, which is $1.40.\n\nAnswer: 140",
+        "finish_reason": "eos",
+        "tokens": 78,
+        "metrics": {
+          "parsed_prediction": "140",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

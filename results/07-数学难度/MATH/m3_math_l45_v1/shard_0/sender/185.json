@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nConsider the function $f(x) = x^2 +2\\sqrt{x}$.  Evaluate $2f(2) - f(8)$.\n</TASK>\n\n<ANALYSIS>\nTo evaluate $2f(2) - f(8)$, first compute $f(2)$ and $f(8)$ using the given function $f(x) = x^2 + 2\\sqrt{x}$. Then multiply $f(2)$ by 2 and subtract $f(8)$ from the result. A useful consistency check is to ensure that the function is properly evaluated at each point and that the operations are performed in the correct order.",
+  "finish_reason": "eos",
+  "tokens": 138,
+  "index": 185,
+  "id": "MATH/train/algebra/851",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

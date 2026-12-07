@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 3441,
+  "record_id": "hotpotqa_bridge:validation:5a775e095542994aec3b72b4",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Titus Lucretius Carusus",
+        "finish_reason": "eos",
+        "tokens": 8,
+        "metrics": {
+          "parsed_prediction": "titus lucretius carusus",
+          "exact_match": 0.0,
+          "f1": 0.5
+        }
+      },
+      "plan": {
+        "prediction": "Titus Lucretius Carus",
+        "finish_reason": "eos",
+        "tokens": 7,
+        "metrics": {
+          "parsed_prediction": "titus lucretius carus",
+          "exact_match": 0.0,
+          "f1": 0.5
+        }
+      }
+    }
+  }
+}

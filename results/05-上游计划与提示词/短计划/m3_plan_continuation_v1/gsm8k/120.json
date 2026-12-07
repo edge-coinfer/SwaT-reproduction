@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 120,
+  "record_id": "gsm8k:test:00120",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Miguel uses 2 pads of paper a week for his drawing.\n2. Each pad contains 30 sheets of paper.\n3. To find the number of sheets used per week, multiply the number of pads by the number of sheets per pad: 2 * 30 = 60 sheets per week.\n4. To find the number of sheets used per month, multiply the weekly sheets by the number of weeks in a month: 60 * 4 = 240 sheets per month.\n\nAnswer: 240",
+        "finish_reason": "eos",
+        "tokens": 112,
+        "metrics": {
+          "parsed_prediction": "240",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Miguel uses 2 pads of paper a week for drawing.\n2. Each pad contains 30 sheets of paper.\n3. To find the number of sheets used per week, multiply the number of pads by the number of sheets per pad: $2 \\times 30 = 60$ sheets per week.\n4. To find the number of sheets used every month, multiply the weekly sheets by the number of weeks in a month: $60 \\times 4 = 240$ sheets.\n\nAnswer: 240",
+        "finish_reason": "eos",
+        "tokens": 113,
+        "metrics": {
+          "parsed_prediction": "240",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

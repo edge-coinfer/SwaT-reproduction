@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 500,
+  "record_id": "gsm8k:test:00500",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Lily found 7 more than David, and David found half of what Bodhi found. Let's solve this step by step:\n\n1. Let the number of insects Bodhi found be $ x $.\n2. David found half of what Bodhi found, so David found $ \\frac{x}{2} $.\n3. Lily found 7 more than David, so Lily found $ \\frac{x}{2} + 7 $.\n\nWe are told that together they found 43 insects. So:\n\n$$\nx + \\frac{x}{2} + 7 = 43\n$$\n\nSimplify the equation:\n\n$$\n\\frac{3x}{2} + 7 = 43\n$$\n\nSubtract 7 from both sides:\n\n$$\n\\frac{3x}{2} = 36\n$$\n\nMultiply both sides by 2:\n\n$$\n3x = 72\n$$\n\nDivide by 3:\n\n$$\nx = 24\n$$\n\nNow, find Lily's insects:\n\n$$\n\\frac{x}{2} + 7 = \\frac{24}{2} + 7 = 12 + 7 = 19\n$$\n\nSo, Lily found 19 insects. \n\nAnswer: 19",
+        "finish_reason": "eos",
+        "tokens": 267,
+        "metrics": {
+          "parsed_prediction": "19",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Lily found 7 more than David, and David found half of what Bodhi found. Let's solve this step by step:\n\n1. Let the number of insects Bodhi found be $ x $.\n2. David found half of what Bodhi found, so David found $ \\frac{x}{2} $.\n3. Lily found 7 more than David, so Lily found $ \\frac{x}{2} + 7 $.\n\nWe are told that together they found 43 insects. So:\n\n$$\nx + \\frac{x}{2} + 7 = 43\n$$\n\nSimplify the equation:\n\n$$\n\\frac{3x}{2} + 7 = 43\n$$\n\nSubtract 7 from both sides:\n\n$$\n\\frac{3x}{2} = 36\n$$\n\nMultiply both sides by 2:\n\n$$\n3x = 72\n$$\n\nDivide by 3:\n\n$$\nx = 24\n$$\n\nNow, find the number of insects Lily found:\n\n$$\n\\frac{x}{2} + 7 = \\frac{24}{2} + 7 = 12 + 7 = 19\n$$\n\nSo, Lily found 19 insects. \n\nFinal answer: 19",
+        "finish_reason": "eos",
+        "tokens": 271,
+        "metrics": {
+          "parsed_prediction": "19",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 747,
+  "record_id": "gsm8k:test:00747",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Calculate the original cost: $500 tomatoes/day * $0.5 = $250/day\n2. Calculate the new cost: $500 tomatoes/day * $0.4 = $200/day\n3. Calculate the savings per day: $250 - $200 = $50/day\n4. Calculate the savings per week: $50/day * 7 days = $350\n5. The answer is 350.",
+        "finish_reason": "eos",
+        "tokens": 105,
+        "metrics": {
+          "parsed_prediction": "350",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The tomato vendor saves $100 per day.  He sells 500 tomatoes a day, so 500 * $0.4 = $200.  He used to sell them for $0.5 each, so 500 * $0.5 = $250.  The difference is $250 - $200 = $50.  He saves $50 per day.  Over a week, that's 50 * 7 = $350.  So the answer is 350.",
+        "finish_reason": "eos",
+        "tokens": 123,
+        "metrics": {
+          "parsed_prediction": "350",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 227,
+  "record_id": "gsm8k:test:00227",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The total cost of the meal is $6.50 + $2.00 + $1.00 + $1.00 + $0.25*2 + $0.25*2 = $6.50 + $2.00 + $1.00 + $1.00 + $0.50 + $0.50 = $11.50. He adds an extra $3.00 for the chips and drink, making it $14.50. He uses a gift card for $5.00, so he still owes $9.50. \n\nAnswer: 9",
+        "finish_reason": "eos",
+        "tokens": 141,
+        "metrics": {
+          "parsed_prediction": "9",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Start with the base burrito: $6.50\n2. Add extra meat: $2.00 → Total: $6.50 + $2.00 = $8.50\n3. Add extra cheese: $1.00 → Total: $8.50 + $1.00 = $9.50\n4. Add avocado: $1.00 → Total: $9.50 + $1.00 = $10.50\n5. Add 2 sauces: $0.25 each → $0.25 × 2 = $0.50 → Total: $10.50 + $0.50 = $11.00\n6. Add $3.00 extra for the upgrade: $11.00 + $3.00 = $14.00\n7. Add $5.00 gift card: $14.00 - $5.00 = $9.00\n\nAnswer: 9",
+        "finish_reason": "eos",
+        "tokens": 229,
+        "metrics": {
+          "parsed_prediction": "9",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

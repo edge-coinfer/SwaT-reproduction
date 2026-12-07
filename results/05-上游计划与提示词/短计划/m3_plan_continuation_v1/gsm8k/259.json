@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 259,
+  "record_id": "gsm8k:test:00259",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Andrea has 8 more apples than Jamal. Jamal has 4 more bananas than apples. Andrea has 52 apples. Let's solve:\n\n1. Let the number of apples be A.\n2. Jamal has 4 more bananas than apples, so Jamal has A + 4 bananas.\n3. Jamal has 8 more apples than Andrea, so Jamal has A + 8 apples.\n4. Jamal has 4 more bananas than apples, so Jamal has (A + 8) + 4 = A + 12 bananas.\n5. Andrea has 52 apples, so A = 52.\n6. Jamal has A + 8 = 52 + 8 = 60 apples.\n7. Jamal has A + 12 = 52 + 12 = 64 bananas.\n8. Total fruits = 52 apples + 64 bananas = 116.\n\nAnswer: 116",
+        "finish_reason": "eos",
+        "tokens": 198,
+        "metrics": {
+          "parsed_prediction": "116",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Andrea has 52 apples.  \nSince she has 8 more apples than Jamal, Jamal has 52 - 8 = 44 apples.  \nSince she has half as many bananas as Jamal, Jamal has 44 * 2 = 88 bananas.  \nSince Jamal has 4 more bananas than apples, 88 - 4 = 84 bananas.  \nTotal fruits = 52 apples + 88 bananas = 140 fruits.  \n\nAnswer: 140",
+        "finish_reason": "eos",
+        "tokens": 108,
+        "metrics": {
+          "parsed_prediction": "140",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nA ''super ball'' is dropped from a window 16 meters above the ground. On each bounce it rises $\\frac34$ the distance of the preceding high point. The ball is caught when it reached the high point after hitting the ground for the third time. To the nearest meter, how far has it travelled?\n</TASK>\n\n<ANALYSIS>\nThe ball is initially dropped from 16 meters. It then bounces up to $\\frac{3}{4}$ of 16 meters, which is 12 meters, and then back down 12 meters. This pattern continues for each bounce. The total distance traveled includes the initial drop, each bounce up and down, and the final high point after the third hit. The key is to calculate the distance for each bounce and sum them up, considering the pattern of $\\frac{3}{4}$ of the previous height. A useful consistency check is to verify that the total distance increases with each bounce and that the pattern of $\\frac{3}{4}$ is consistently applied.",
+  "finish_reason": "eos",
+  "tokens": 217,
+  "index": 163,
+  "id": "MATH/train/algebra/220",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

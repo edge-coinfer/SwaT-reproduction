@@ -1,0 +1,47 @@
+{
+  "id": "2025-dataset-20",
+  "gold": 293,
+  "year": 2025,
+  "signature": "9879bf4d445f9ff4f3497c79254652bf66bf50981bfe97ffdd3df2b1226856fc",
+  "t2t": {
+    "prediction": "#### 105\n\n#### 105",
+    "tokens": 11,
+    "finish_reason": "eos",
+    "sender": {
+      "prediction": "<TASK>\nCircle $\\omega_1$ with radius $6$ centered at point $A$ is internally tangent at point $B$ to circle $\\omega_2$ with radius $15$. Points $C$ and $D$ lie on $\\omega_2$ such that $\\overline{BC}$ is a diameter of $\\omega_2$ and ${\\overline{BC} \\perp \\overline{AD}}$. The rectangle $EFGH$ is inscribed in $\\omega_1$ such that $\\overline{EF} \\perp \\overline{BC}$, $C$ is closer to $\\overline{GH}$ than to $\\overline{EF}$, and $D$ is closer to $\\overline{FG}$ than to $\\overline{EH}$, as shown. Triangles $\\triangle {DGF}$ and $\\triangle {CHG}$ have equal areas. The area of rectangle $EFGH$ is $\\frac{m}{n}$, where $m$ and $n$ are relatively prime positive integers. Find $m+n$.\n</TASK>\n\n<ANALYSIS>\nThe key to solving this problem is understanding the geometric relationships between the circles, the rectangle, and the given conditions about the areas of the triangles. Since $\\omega_1$ is internally tangent to $\\omega_2$ at point $B$, the distance between their centers $A$ and the center of $\\omega_2$ (let's call it $O$) is $15 - 6 = 9$. This means that the center of $\\omega_2$ is 9 units away from $A$.\n\nGiven that $\\overline{BC}$ is a diameter of $\\omega_2$, the length of $\\overline{BC}$ is $2 \\times 15 = 30$. Since $\\overline{BC} \\perp \\overline{AD}$, and $A$ is the center of $\\omega_1$, the line $\\overline{AD}$ is perpendicular to $\\overline{BC}$, and thus $D$ lies on $\\omega_2$ such that $\\overline{AD}$ is perpendicular to $\\overline{BC}$.\n\nThe rectangle $EFGH$ is inscribed in $\\omega_1$, and $\\overline{EF} \\perp \\overline{BC}$. This suggests that the sides of the rectangle are aligned with the directions of $\\overline{BC}$ and $\\overline{AD}$, which are perpendicular. The conditions about the distances of $C$ and $D$ to the sides of the rectangle help determine the orientation and position of the rectangle.\n\nThe fact that triangles $\\triangle DGF$ and $\\triangle CHG$ have equal areas provides a key constraint that can be used to find the dimensions of the rectangle. Since the area of the rectangle is given as a fraction $\\frac{m}{n}$, the problem likely involves coordinate geometry or vector analysis to find the side lengths of the rectangle.\n\nA useful consistency check is to verify that the coordinates of points $E$, $F$, $G$, and $H$ satisfy the conditions of being on $\\omega_1$ and that the areas of the triangles are equal. This can be done by plugging in the coordinates into the area formula and checking the equality.",
+      "tokens": 690,
+      "finish_reason": "eos"
+    },
+    "score": {
+      "extracted": 105,
+      "correct": false,
+      "strict_format": true
+    }
+  },
+  "old_swat": {
+    "prediction": "The area of rectangle $EFGH$ is $\\frac{1}{2} \\times 12 \\times 6 = 36$.",
+    "tokens": 31,
+    "finish_reason": "eos",
+    "sender_generated_tokens": 0,
+    "score": {
+      "extracted": null,
+      "correct": false,
+      "strict_format": false
+    }
+  },
+  "checkpoint_stat": [
+    3033320739,
+    1796028083007004456
+  ],
+  "aime_swat": {
+    "prediction": "Let $x$ be the length of the side of the rectangle $EFGH$ . Then, the area of the rectangle is $x^2$ . The area of the triangle $\\triangle{DGF}$ is $\\frac{1}{2} \\cdot x^2 \\cdot 15$ . The area of the triangle $\\triangle{CHG}$ is $\\frac{1}{2} \\cdot x^2 \\cdot 6$ . The area of the triangle $\\triangle{DGF}$ is $\\frac{1}{2} \\cdot x^2 \\cdot 15$ . The area of the triangle $\\triangle{CHG}$ is $\\frac{1}{2} \\cdot x^2 \\cdot 6$ . The area of the rectangle $EFGH$ is $\\frac{1}{2} \\cdot x^2 \\cdot 15$ . The area of the triangle $\\triangle{DGF}$ is $\\frac{1}{2} \\cdot x^2 \\cdot 15$ . The area of the triangle $\\triangle{CHG}$ is $\\frac{1}{2} \\cdot x^2 \\cdot 6$ . The area of the rectangle $EFGH$ is $\\frac{1}{2} \\cdot x^2 \\cdot 15$ . The area of the triangle $\\triangle{DGF}$ is $\\frac{1}{2} \\cdot x^2 \\cdot 15$ . The area of the triangle $\\triangle{CHG}$ is $\\frac{1}{2} \\cdot x^2 \\cdot 6$ . The area of the rectangle $EFGH$ is $\\frac{1}{2} \\cdot x^2 \\cdot 15$ . The area of the triangle $\\triangle{DGF}$ is $\\frac{1}{2} \\cdot x^2 \\cdot 15$ . The area of the triangle $\\triangle{CHG}$ is $\\frac{1}{2} \\cdot x^2 \\cdot 6$ . The area of the rectangle $EFGH$ is $\\frac{1}{2} \\cdot x^2 \\cdot 15$ . The area of the triangle $\\triangle{DGF}$ is $\\frac{1}{2} \\cdot x^2 \\cdot 15$ . The area of the triangle $\\triangle{CHG}$ is $\\frac{1}{2} \\cdot x^2 \\cdot 6$ . The area of the rectangle $EFGH$ is $\\frac{1}{2} \\cdot x^2 \\cdot 15$ . The area of the triangle $\\triangle{DGF}$ is $\\frac{1}{2} \\cdot x^2 \\cdot 15$ . The area of the triangle $\\triangle{CHG}$ is $\\frac{1}{2} \\cdot x^2 \\cdot 6$ . The area of the rectangle $EFGH$ is $\\frac{1}{2} \\cdot x^2 \\cdot 15$ . The area of the triangle $\\triangle{DGF}$ is $\\frac{1}{2} \\cdot x^2 \\cdot 15$ . The area of the triangle $\\triangle{CHG}$ is $\\frac{1}{2} \\cdot x^2 \\cdot 6$ . The area of the rectangle $EFGH$ is $\\frac{1}{2} \\cdot x^2 \\cdot 15$ . The area of the triangle $\\triangle{DGF}$ is $\\frac{1}{2} \\cdot x^2 \\cdot 15$ . The area of the triangle $\\triangle{CHG}$ is $\\frac{1}{2} \\cdot x^2 \\cdot 6$ . The area of the rectangle $EFGH$ is $\\frac{1}{2} \\cdot x^2 \\cdot 15$ . The area of the triangle $\\triangle{DGF}$ is $\\frac{1}{2} \\cdot x^2 \\cdot 15$ . The area of the triangle $\\triangle{CHG}$ is $\\frac{1}{2} \\cdot x^2 \\cdot 6$ . The area of the rectangle $EFGH$ is $\\frac{1}{2} \\cdot x^2 \\cdot 15$ . The area of the triangle $\\triangle{DGF}$ is $\\frac{1}{2} \\cdot x^2 \\cdot 15$ . The area of the triangle $\\triangle{CHG}$ is $\\frac{1}{2} \\cdot x^2 \\cdot 6$ . The area of the rectangle $EFGH$ is $\\frac{1}{2} \\cdot x^2 \\cdot 15$ . The area of the triangle $\\triangle{DGF}$ is $\\frac{1}{2} \\cdot x^2 \\cdot 15$ . The area of the triangle $\\triangle{CHG}$ is $\\frac{1}{2} \\cdot x^2 \\cdot 6$ . The area of the rectangle $EFGH$ is $\\frac{1}{2} \\cdot x^2 \\cdot 15$ . The area of the triangle $\\triangle{DGF}$ is $\\frac{1}{2} \\cdot x^2 \\cdot 15$ . The area of the triangle $\\triangle{CHG}$ is $\\frac{1}{2} \\cdot x^2 \\cdot 6$ . The area of the rectangle $EFGH$ is $\\frac{1}{2} \\cdot x^2 \\cdot 15$ . The area of the triangle $\\triangle{DGF}$ is $\\frac{1}{2} \\cdot x^2 \\cdot 15$ . The area of the triangle $\\triangle{CHG}$ is $\\frac{1}{2} \\cdot x^2 \\cdot 6$ . The area of the rectangle $EFGH$ is $\\frac{1}{2} \\cdot x^2 \\cdot 15$ . The area of the triangle $\\triangle{DGF}$ is $\\frac{1}{2} \\cdot x^2 \\cdot 15$ . The area of the triangle $\\triangle{CHG}$ is $\\frac{1}{2} \\cdot x^2 \\cdot 6$ . The area of the rectangle $EFGH$ is $\\frac{1}{2} \\cdot x^2 \\cdot 15$ . The area of the triangle $\\triangle{DGF}$ is $\\frac{1}{2} \\cdot x^2 \\cdot 15$ . The area of the triangle $\\triangle{CHG}$ is $\\frac{1}{2} \\cdot x^2 \\cdot 6$ . The area of the rectangle $EFGH$ is $\\frac{1}{2} \\cdot x^2 \\cdot 15$ . The area of the triangle $\\triangle{DGF}$ is $\\frac{1}{2} \\cdot x^2 \\cdot 15$ . The area of the triangle $\\triangle{CHG}$ is $\\frac{1}{2} \\cdot x^2 \\cdot 6$ . The area of the rectangle $EFGH$ is $\\frac{1}{2} \\cdot x^2 \\cdot 15$ . The area of the triangle $\\triangle{DGF}$ is $\\frac{1}{2} \\cdot x^2 \\cdot 15$ . The area of the triangle $\\triangle{CHG}$ is $\\frac{1}{2} \\cdot x^2 \\cdot 6$ . The area of the rectangle $EFGH$ is $\\frac{1}{2} \\cdot x^2 \\cdot 15$ . The area of the triangle $\\triangle{DGF}$ is $\\frac{1}{2} \\cdot x^2 \\cdot 15$ . The area of the triangle $\\triangle{CHG}$ is $\\frac{1}{2} \\cdot x^2 \\cdot 6$ . The area of the rectangle $EFGH$ is $\\frac{1}{2} \\cdot x^2 \\cdot 15$ . The area of the triangle $\\triangle{DGF}$ is $\\frac{1}{2} \\cdot x^2 \\cdot 15$ . The area of the triangle $\\triangle{CHG}$ is $\\frac{1}{2} \\cdot x^2 \\cdot 6$ . The area of the rectangle $EFGH$ is $\\frac{1}{2} \\cdot x^2 \\cdot 15$ . The area of the triangle $\\triangle{DGF}$ is $\\frac{1}{2} \\cdot x^2 \\cdot 15$ . The area of the triangle $\\triangle{CHG}$ is $\\frac{1}{2} \\cdot x^2 \\cdot 6$ . The area of the rectangle $EFGH$ is $\\frac{1}{2} \\cdot x^2 \\cdot 15$ . The area of the triangle $\\triangle{DGF}$ is $\\frac{1}{2} \\cdot x^2 \\cdot 15$ . The area of the triangle $\\triangle{CHG}$ is $\\frac{1}{2} \\cdot x^2 \\cdot 6$ . The area of the rectangle $EFGH$ is $\\frac{1}{2} \\cdot x^2 \\cdot 15$ . The area of the triangle $\\triangle{DGF}$ is $\\frac{1}{2} \\cdot x^2 \\cdot 15$ . The area of the triangle $\\triangle{CHG}$ is",
+    "tokens": 2048,
+    "finish_reason": "cutoff",
+    "sender_generated_tokens": 0,
+    "score": {
+      "extracted": null,
+      "correct": false,
+      "strict_format": false
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "prediction": "To find what percent of $ x $ is equal to $ 40\\% $ of $ 50\\% $ of $ x $, we follow these steps:\n\n1. Calculate $ 50\\% $ of $ x $:\n   $$\n   50\\% \\text{ of } x = 0.5x\n   $$\n\n2. Calculate $ 40\\% $ of $ 50\\% $ of $ x $:\n   $$\n   40\\% \\text{ of } 0.5x = 0.4 \\times 0.5x = 0.2x\n   $$\n\n3. Express the result as a percentage:\n   $$\n   0.2x \\text{ is } 20\\%\n   $$\n\nThus, the answer is:\n#### 20%",
+  "finish_reason": "eos",
+  "tokens": 182,
+  "extracted": null,
+  "correct": false,
+  "gold": 20,
+  "index": 48,
+  "id": "MATH/train/prealgebra/123",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 342,
+  "record_id": "gsm8k:test:00342",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "24 + 2 * 24 + 15 = 75",
+        "finish_reason": "eos",
+        "tokens": 17,
+        "metrics": {
+          "parsed_prediction": "75",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Laurel received 24 baby outfits that her child no longer needed. At her baby shower, she received twice the amount of new baby outfits, which is 24 * 2 = 48. Then, her mom gifted her another 15 baby outfits. Adding these together: 24 + 48 + 15 = 87. \n\nAnswer: 87",
+        "finish_reason": "eos",
+        "tokens": 83,
+        "metrics": {
+          "parsed_prediction": "87",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1059,
+  "record_id": "gsm8k:test:01059",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Calculate the daily food consumption: 3 cats × 2 feeds/day × 60 grams/cat food = 360 grams/day.\n2. Calculate the number of days: 720 grams ÷ 360 grams/day = 2 days.\n\nAnswer: 2",
+        "finish_reason": "eos",
+        "tokens": 61,
+        "metrics": {
+          "parsed_prediction": "2",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Imma feeds her cats twice a day with 60 grams of cat food.\n2. Each feeding provides 60 grams of food.\n3. The total food provided per day is 2 * 60 = 120 grams.\n4. The total food required for 720 grams is 720 / 120 = 6 days.\n\nAnswer: 6",
+        "finish_reason": "eos",
+        "tokens": 84,
+        "metrics": {
+          "parsed_prediction": "6",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

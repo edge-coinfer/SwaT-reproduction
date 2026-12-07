@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 252,
+  "record_id": "gsm8k:test:00252",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Rick killed 15 + 3 = 18 cougars. Rick killed 18 + 3 = 21 cougars. Rick killed 10 + 21 = 31 animals.",
+        "finish_reason": "eos",
+        "tokens": 45,
+        "metrics": {
+          "parsed_prediction": "31",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Rick killed 15 + 3 = 18 cougars. Rick killed 10 + 3 = 13 wolves. Total animals killed: 18 + 13 = 31.",
+        "finish_reason": "eos",
+        "tokens": 45,
+        "metrics": {
+          "parsed_prediction": "31",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1208,
+  "record_id": "gsm8k:test:01208",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Trinity sells magazines at 11/8 of the price she bought the magazines at $72. To find her profit, we first calculate the selling price: $72 * (11/8) = $99. Then, subtract the cost price from the selling price: $99 - $72 = $27. Therefore, her profit is $27.",
+        "finish_reason": "eos",
+        "tokens": 81,
+        "metrics": {
+          "parsed_prediction": "27",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Trinity sells magazines at 11/8 of the price she bought the magazines. If she bought the magazines at $72, then the price she sells them for is $72 * (11/8) = $99. Her profit is the difference between the selling price and the cost price: $99 - $72 = $27. \n\nAnswer: 27",
+        "finish_reason": "eos",
+        "tokens": 83,
+        "metrics": {
+          "parsed_prediction": "27",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

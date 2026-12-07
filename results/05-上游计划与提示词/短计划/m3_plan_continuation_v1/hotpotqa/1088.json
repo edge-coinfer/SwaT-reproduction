@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 1088,
+  "record_id": "hotpotqa_bridge:validation:5a8add4c5542992d82986fb4",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Daniel Andre Sturridge",
+        "finish_reason": "eos",
+        "tokens": 5,
+        "metrics": {
+          "parsed_prediction": "daniel andre sturridge",
+          "exact_match": 0.0,
+          "f1": 0.8
+        }
+      },
+      "plan": {
+        "prediction": "Daniel Andre Sturridge",
+        "finish_reason": "eos",
+        "tokens": 5,
+        "metrics": {
+          "parsed_prediction": "daniel andre sturridge",
+          "exact_match": 0.0,
+          "f1": 0.8
+        }
+      }
+    }
+  }
+}

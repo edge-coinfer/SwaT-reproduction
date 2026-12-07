@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 731,
+  "record_id": "gsm8k:test:00731",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. There are 3 sleeves in a box, and each sleeve makes the base for 8 smores. So, 3 sleeves × 8 smores = 24 smores per box.\n2. There are 9 kids wanting 2 smores apiece, so 9 × 2 = 18 smores needed.\n3. There are 6 adults wanting 1 smore apiece, so 6 × 1 = 6 smores needed.\n4. Total smores needed = 18 + 6 = 24.\n5. Total boxes needed = 24 smores ÷ 24 smores per box = 1 box.\n\nAnswer: 1",
+        "finish_reason": "eos",
+        "tokens": 146,
+        "metrics": {
+          "parsed_prediction": "1",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "1. There are 3 sleeves in a box, and each sleeve makes the base for 8 smores.  \n2. 9 kids want 2 smores apiece, and 6 adults want 1 smore apiece.  \n3. Total smores needed: $9 \\times 2 + 6 \\times 1 = 18 + 6 = 24$.  \n4. Each sleeve makes 8 smores, so total number of sleeves needed: $24 \\div 8 = 3$.  \n5. Since there are 3 sleeves in a box, they need 3 boxes.  \n\nAnswer: 3",
+        "finish_reason": "eos",
+        "tokens": 135,
+        "metrics": {
+          "parsed_prediction": "3",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

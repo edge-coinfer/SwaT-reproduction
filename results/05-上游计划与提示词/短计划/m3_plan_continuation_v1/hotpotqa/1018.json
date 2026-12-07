@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 1018,
+  "record_id": "hotpotqa_bridge:validation:5a85d25b5542996432c570ee",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "BC Dzūkija Alytus",
+        "finish_reason": "eos",
+        "tokens": 9,
+        "metrics": {
+          "parsed_prediction": "bc dzūkija alytus",
+          "exact_match": 0.0,
+          "f1": 0.8
+        }
+      },
+      "plan": {
+        "prediction": "BC Dzūkija",
+        "finish_reason": "eos",
+        "tokens": 6,
+        "metrics": {
+          "parsed_prediction": "bc dzūkija",
+          "exact_match": 1.0,
+          "f1": 1.0
+        }
+      }
+    }
+  }
+}

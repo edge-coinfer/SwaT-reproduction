@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 756,
+  "record_id": "gsm8k:test:00756",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The council met to vote on a new regulation. The vote passed with twice as many votes in favor as there were against it. If there are 33 people on the council, the number of votes in favor of the new regulation is 16.",
+        "finish_reason": "eos",
+        "tokens": 52,
+        "metrics": {
+          "parsed_prediction": "16",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The vote passed with twice as many votes in favor as there were against it. If there are 33 people on the council, the number of votes in favor is 33 * 2 = 66. \n\nAnswer: 66",
+        "finish_reason": "eos",
+        "tokens": 51,
+        "metrics": {
+          "parsed_prediction": "66",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

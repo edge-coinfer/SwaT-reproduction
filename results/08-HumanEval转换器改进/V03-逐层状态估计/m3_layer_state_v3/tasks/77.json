@@ -1,0 +1,47 @@
+{
+  "task_id": "HumanEval/77",
+  "protocol": "9192c50eea1805f2d7d4c8773782b8815be2b1a1319324896d8fc7b28ea0dbbc",
+  "selected_sha": "67ef7c5e737cfd0fd9fb4d977d09b5d63f9c93752f13a5032d02de5996ddd492",
+  "student": {
+    "answer_ids": [
+      73594,
+      12669,
+      198,
+      750,
+      374,
+      45411,
+      2877,
+      982,
+      262,
+      470,
+      264,
+      3070,
+      320,
+      16,
+      14,
+      18,
+      8,
+      621,
+      526,
+      2877,
+      3070,
+      320,
+      16,
+      14,
+      18,
+      1171,
+      73594
+    ],
+    "prediction": "```python\ndef iscube(a):\n    return a ** (1/3) == int(a ** (1/3))\n```",
+    "finish_reason": "eos",
+    "execution": {
+      "pass@1": 0.0,
+      "status": "failed",
+      "exception_type": "TypeError"
+    }
+  },
+  "original_pass": 0.0,
+  "native_pass": 0.0,
+  "round1_pass": 0.0,
+  "parent_replay": null
+}

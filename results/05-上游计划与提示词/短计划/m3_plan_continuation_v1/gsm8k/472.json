@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 472,
+  "record_id": "gsm8k:test:00472",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Let the number of carrot sticks Matt eats be $ x $.\n2. According to the problem, Matt wants to eat 5 cookies in total.\n3. He can have half as many cookies as the number of carrot sticks he eats, plus 2 extra for cleaning his room.\n4. So, the total number of cookies is $ \\frac{x}{2} + 2 $.\n5. We are told that the total number of cookies is 5.\n6. Therefore, $ \\frac{x}{2} + 2 = 5 $.\n7. Solving for $ x $: $ \\frac{x}{2} = 3 $, so $ x = 6 $.\n\nAnswer: 6",
+        "finish_reason": "eos",
+        "tokens": 148,
+        "metrics": {
+          "parsed_prediction": "6",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Let the number of carrot sticks Matt eats be $ x $.\n2. According to the problem, he can have half as many cookies as the number of carrot sticks he eats, plus two extra for cleaning his room.\n3. If Matt wants to eat five cookies in total, then the equation becomes:\n   $$\n   \\frac{x}{2} + 2 = 5\n   $$\n4. Solving the equation:\n   $$\n   \\frac{x}{2} = 3\n   $$\n   $$\n   x = 6\n   $$\n5. Therefore, Matt has to eat 6 carrot sticks.\n\nAnswer: 6",
+        "finish_reason": "eos",
+        "tokens": 136,
+        "metrics": {
+          "parsed_prediction": "6",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

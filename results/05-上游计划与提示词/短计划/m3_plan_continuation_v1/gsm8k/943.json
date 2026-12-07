@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 943,
+  "record_id": "gsm8k:test:00943",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "James gets 10 new CDs. Each CD cost $15. He gets them for 40% off. He decides he doesn't like 5 of them and sells them for $40 each. \n\n1. Calculate the total cost of the CDs before any discounts:  \n   $10 CDs × $15/CD = $150\n\n2. Apply the 40% discount:  \n   $150 × 0.4 = $60\n\n3. Subtract the discounted cost from the total cost:  \n   $150 - $60 = $90\n\n4. Calculate the total money he gets from selling the 5 CDs:  \n   $40 × 5 = $200\n\n5. Subtract the money he gets from the total cost:  \n   $200 - $90 = $110\n\nAnswer: 110",
+        "finish_reason": "eos",
+        "tokens": 191,
+        "metrics": {
+          "parsed_prediction": "110",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "James gets 10 new CDs, each costing $15. He gets them for 40% off, so the total cost is $15 * 10 * 0.6 = $90. He sells 5 of them for $40 each, so he sells $200. The total money he is out is $200 - $90 = $110. \n\nAnswer: 110",
+        "finish_reason": "eos",
+        "tokens": 94,
+        "metrics": {
+          "parsed_prediction": "110",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

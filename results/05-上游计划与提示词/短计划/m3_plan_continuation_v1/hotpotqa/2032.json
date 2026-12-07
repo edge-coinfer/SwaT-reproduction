@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 2032,
+  "record_id": "hotpotqa_bridge:validation:5ab926bc554299131ca42285",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "first boxer to win world titles in four of the lowest weight classes",
+        "finish_reason": "eos",
+        "tokens": 13,
+        "metrics": {
+          "parsed_prediction": "first boxer to win world titles in four of lowest weight classes",
+          "exact_match": 0.0,
+          "f1": 0.7368421052631579
+        }
+      },
+      "plan": {
+        "prediction": "first of two fights",
+        "finish_reason": "eos",
+        "tokens": 4,
+        "metrics": {
+          "parsed_prediction": "first of two fights",
+          "exact_match": 0.0,
+          "f1": 0.0
+        }
+      }
+    }
+  }
+}

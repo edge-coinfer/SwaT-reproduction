@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 226,
+  "record_id": "gsm8k:test:00226",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "# Calculate the percentage chance that a randomly picked card will be a water type\nfire_type = 30\ngrass_type = 20\nwater_type = 40\nloss = 8\ngrass_type += 14\ntotal_cards = fire_type + grass_type + water_type\n\n# Calculate the percentage chance\npercentage = (water_type / total_cards) * 100\nrounded_percentage = round(percentage)\n\n# Output the result\nprint(rounded_percentage)",
+        "finish_reason": "eos",
+        "tokens": 99,
+        "metrics": {
+          "parsed_prediction": "100",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The total number of cards is $30 + 20 + 40 = 90$. James loses 8 cards of water type, so the remaining cards are $90 - 8 = 82$. He buys 14 grass type cards, so the total number of cards becomes $82 + 14 = 96$. The number of water type cards is $30$. The probability that a randomly picked card will be a water type is $30 / 96 = 0.3125$. Rounded to the nearest integer, the answer is 31.",
+        "finish_reason": "eos",
+        "tokens": 128,
+        "metrics": {
+          "parsed_prediction": "31",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

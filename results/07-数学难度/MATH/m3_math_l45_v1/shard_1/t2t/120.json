@@ -1,0 +1,16 @@
+{
+  "prediction": "#### 120\n\n#### 120",
+  "tokens": 11,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nSolve for $p$: $\\frac 56 = \\frac n{72} = \\frac {m+n}{84}= \\frac {p - m}{120}$.\n</TASK>\n\n<ANALYSIS>\nThe task involves solving a system of equations where multiple fractions are equal to the same value, $\\frac{5}{6}$. This implies that each fraction can be set equal to $\\frac{5}{6}$ and solved for the respective variables $n$, $m$, and $p$. \n\nFirst, set $\\frac{n}{72} = \\frac{5}{6}$ and solve for $n$. Then, use the value of $n$ to find $m$ by solving $\\frac{m+n}{84} = \\frac{5}{6}$. Finally, use the value of $m$ to find $p$ by solving $\\frac{p - m}{120} = \\frac{5}{6}$.\n\nA useful consistency check is to ensure that all fractions evaluate to $\\frac{5}{6}$ with the values of $n$, $m$, and $p$ found. This confirms that the solution is consistent across all equations.",
+    "tokens": 252,
+    "finish_reason": "eos"
+  },
+  "extracted": 120,
+  "correct": false,
+  "gold": 110,
+  "index": 120,
+  "id": "MATH/train/prealgebra/1184",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

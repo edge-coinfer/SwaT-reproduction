@@ -1,0 +1,11 @@
+{
+  "prediction": "The parents need to assign 3 children (Laura and her 2 younger brothers) to 20 service providers, with the condition that no child is assigned a provider that another sibling has. \n\n- There are 20 service providers.\n- Laura and her 2 younger brothers are distinct individuals.\n- Each child must be assigned a unique provider.\n\nThe number of ways to assign the 3 children to 20 providers is:\n\n$$\n20 \\times 19 \\times 18 = 6840\n$$\n\n#### 6840",
+  "finish_reason": "eos",
+  "tokens": 117,
+  "extracted": 6840,
+  "correct": true,
+  "gold": 6840,
+  "index": 164,
+  "id": "MATH/train/prealgebra/1191",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

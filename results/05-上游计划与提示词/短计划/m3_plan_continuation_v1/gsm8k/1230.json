@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1230,
+  "record_id": "gsm8k:test:01230",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "# Calculate total money made\nstandard_rate = 80\nreduced_rate = standard_rate * 0.75\nlessons = 4 + 2\ntotal = lessons * reduced_rate\nprint(total)",
+        "finish_reason": "eos",
+        "tokens": 44,
+        "metrics": {
+          "parsed_prediction": "2",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The total amount of money Charlie will make for the day is $120.",
+        "finish_reason": "eos",
+        "tokens": 17,
+        "metrics": {
+          "parsed_prediction": "120",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

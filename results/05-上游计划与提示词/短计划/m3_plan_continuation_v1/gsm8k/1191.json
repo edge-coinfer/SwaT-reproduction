@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1191,
+  "record_id": "gsm8k:test:01191",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The total cost of the cut and color is $40 + $30 * 8 = $40 + $240 = $280.",
+        "finish_reason": "eos",
+        "tokens": 34,
+        "metrics": {
+          "parsed_prediction": "280",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The hair started at 10 inches and ended at 8 inches. The total length cut is 10 - 8 = 2 inches. The cost for the color is $40, and the cost for each inch of haircut is $30. So, the total cost is 2 inches * $30 = $60. Adding the color cost, the total cost is $60 + $40 = $100. \n\nAnswer: 100",
+        "finish_reason": "eos",
+        "tokens": 101,
+        "metrics": {
+          "parsed_prediction": "100",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

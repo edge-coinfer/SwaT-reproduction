@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 7,
+  "record_id": "gsm8k:test:00007",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Start downloading the file at a rate of 2 GB/minute.\n2. After 40% of the download, Windows forces a restart, which takes 20 minutes.\n3. After the restart, the download is forced to start from the beginning, which takes another 20 minutes.\n4. The total time taken is 20 + 20 = 40 minutes.\n\nAnswer: 40",
+        "finish_reason": "eos",
+        "tokens": 88,
+        "metrics": {
+          "parsed_prediction": "40",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The total time to download the file is 20 minutes + 20 minutes = 40 minutes.",
+        "finish_reason": "eos",
+        "tokens": 23,
+        "metrics": {
+          "parsed_prediction": "40",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

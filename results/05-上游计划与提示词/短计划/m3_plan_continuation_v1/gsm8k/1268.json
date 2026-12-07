@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1268,
+  "record_id": "gsm8k:test:01268",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The tower has 4 blue blocks, twice as many yellow blocks, and an unknown number of red blocks. The total number of blocks is 32. \n\nLet's calculate the number of yellow blocks first. Since there are twice as many yellow blocks as blue, and there are 4 blue blocks, there are 4 × 2 = 8 yellow blocks.\n\nNow, the total number of blocks is 4 (blue) + 8 (yellow) + red (unknown) = 32. \n\nSo, the number of red blocks is 32 - 4 - 8 = 16.\n\nThe answer is 16.",
+        "finish_reason": "eos",
+        "tokens": 134,
+        "metrics": {
+          "parsed_prediction": "16",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The tower has 4 blue blocks, twice as many yellow blocks, and an unknown number of red blocks. The total number of blocks is 32.\n\n1. The number of blue blocks is 4.\n2. The number of yellow blocks is twice the number of blue blocks: $ 2 \\times 4 = 8 $.\n3. The number of red blocks is the total number of blocks minus the number of blue and yellow blocks: $ 32 - 4 - 8 = 16 $.\n\nThe answer is 16.",
+        "finish_reason": "eos",
+        "tokens": 115,
+        "metrics": {
+          "parsed_prediction": "16",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

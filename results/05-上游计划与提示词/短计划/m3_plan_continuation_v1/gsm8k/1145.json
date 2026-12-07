@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1145,
+  "record_id": "gsm8k:test:01145",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "# Calculate the number of sunflowers sold\nsunflower_per_day = 12\nbouquet_per_day = 8\ntotal_sunflower_sales = 26 + 56\ntotal_bouquet_sales = 12 * 8\n\n# Calculate the total number of sunflowers sold\ntotal_sunflowers_sold = total_sunflower_sales * sunflower_per_day + total_bouquet_sales * bouquet_per_day\n\n# Output the result\nprint(total_sunflowers_sold)",
+        "finish_reason": "eos",
+        "tokens": 99,
+        "metrics": {
+          "parsed_prediction": "8",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Each bouquet has 12 sunflowers, so the total number of sunflowers is $12 \\times 12 = 144$.\n2. Faraday earned $26 from the sunflower and $56 from the bouquet per day.\n3. The total number of sunflowers sold per day is $26 + 56 = 82$.\n4. The number of sunflowers sold after 3 days is $144 \\div 82 = 1$.\n\nAnswer: 1",
+        "finish_reason": "eos",
+        "tokens": 112,
+        "metrics": {
+          "parsed_prediction": "1",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

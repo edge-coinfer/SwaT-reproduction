@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 4062,
+  "record_id": "hotpotqa_bridge:validation:5ade26db5542997c77aded77",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Sawin Millett was the main proponent of the claim that the chocolate brownie was invented in Bangor.",
+        "finish_reason": "eos",
+        "tokens": 24,
+        "metrics": {
+          "parsed_prediction": "sawin millett was main proponent of claim that chocolate brownie was invented in bangor",
+          "exact_match": 0.0,
+          "f1": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Sawin Millett was the main proponent of the claim that the chocolate brownie was invented in Bangor.",
+        "finish_reason": "eos",
+        "tokens": 24,
+        "metrics": {
+          "parsed_prediction": "sawin millett was main proponent of claim that chocolate brownie was invented in bangor",
+          "exact_match": 0.0,
+          "f1": 0.0
+        }
+      }
+    }
+  }
+}

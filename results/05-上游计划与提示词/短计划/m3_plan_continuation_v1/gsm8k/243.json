@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 243,
+  "record_id": "gsm8k:test:00243",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Jason has a phone plan of 1000 minutes per month. Every day he has a 15-minute call with his boss, and he's had 300 extra minutes of call this month to other people. This month has 30 days.\n\n1. Calculate the total minutes used for calls:  \n   $ 15 \\text{ minutes/day} \\times 30 \\text{ days} = 450 \\text{ minutes} $\n\n2. Add the extra minutes:  \n   $ 450 + 300 = 750 \\text{ minutes} $\n\n3. Subtract from the total minutes:  \n   $ 1000 - 750 = 250 \\text{ minutes} $\n\nAnswer: 250",
+        "finish_reason": "eos",
+        "tokens": 166,
+        "metrics": {
+          "parsed_prediction": "250",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Jason has a phone plan of 1000 minutes per month. Every day he has a 15-minute call with his boss, and he has 300 extra minutes of call this month. The total number of days in a month is 30. \n\n1. Calculate the total minutes used for calls:  \n   $ 15 \\text{ minutes/day} \\times 30 \\text{ days} = 450 \\text{ minutes} $\n\n2. Add the extra minutes:  \n   $ 450 + 300 = 750 \\text{ minutes} $\n\n3. Subtract from the total minutes:  \n   $ 1000 - 750 = 250 \\text{ minutes} $\n\nAnswer: 250",
+        "finish_reason": "eos",
+        "tokens": 168,
+        "metrics": {
+          "parsed_prediction": "250",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

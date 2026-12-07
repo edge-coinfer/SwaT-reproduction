@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 357,
+  "record_id": "gsm8k:test:00357",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Calculate the cost of a round of mini-golf: $5.\n2. Calculate the cost of a ride on the go-karts: $10.\n3. Calculate the total cost for a round of mini-golf and a ride on the go-karts: $5 + $10 = $15.\n4. Calculate the total cost for the party: $15.\n5. Subtract the total cost from the budget: $90 - $15 = $75.\n6. Calculate the number of friends she can invite: $75 / $5 = 15 friends.\n\nAnswer: 15",
+        "finish_reason": "eos",
+        "tokens": 131,
+        "metrics": {
+          "parsed_prediction": "15",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Start with the total budget: $90.\n2. Subtract the cost of a round of mini-golf: $5.\n   $90 - $5 = $85.\n3. Subtract the cost of a ride on a go-kart: $10.\n   $85 - $10 = $75.\n4. Subtract the cost of $5 in arcade tokens.\n   $75 - $5 = $70.\n5. Subtract the cost of $5 in arcade tokens again.\n   $70 - $5 = $65.\n\nAnswer: 15",
+        "finish_reason": "eos",
+        "tokens": 125,
+        "metrics": {
+          "parsed_prediction": "15",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

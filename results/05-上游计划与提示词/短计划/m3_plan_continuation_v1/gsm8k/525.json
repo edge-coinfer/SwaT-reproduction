@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 525,
+  "record_id": "gsm8k:test:00525",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Heather wants to make 3/4 of a cup of oatmeal cookies, 1/2 of a cup of granola, and 1/2 of a cup of snack mix. The total amount of raisins needed is:\n\n$$\n\\frac{3}{4} + \\frac{1}{2} + \\frac{1}{2} = \\frac{3}{4} + 1 = \\frac{7}{4}\n$$\n\nSince the bag of raisins has 27 cups, the number of batches Heather can make is:\n\n$$\n\\frac{27}{\\frac{7}{4}} = \\frac{27 \\times 4}{7} = \\frac{108}{7} \\approx 15\n$$\n\nSo, Heather can make 15 batches of oatmeal cookies, granola, and snack mix.",
+        "finish_reason": "eos",
+        "tokens": 183,
+        "metrics": {
+          "parsed_prediction": "15",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Heather wants to divide the bag of raisins equally among the cookies, granola, and snack mix. Since each batch of oatmeal cookies takes 3/4 of a cup of raisins, and there are 27 cups in the bag, we can calculate the number of batches as follows:\n\n1. Calculate the number of cups per batch: $ \\frac{3}{4} $ cup.\n2. Divide the total cups by the cups per batch: $ \\frac{27}{\\frac{3}{4}} = 36 $.\n\nTherefore, Heather can make 36 batches of oatmeal cookies, granola, and snack mix.",
+        "finish_reason": "eos",
+        "tokens": 136,
+        "metrics": {
+          "parsed_prediction": "36",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "prediction": "#### 12\n\n#### 12",
+  "tokens": 9,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nLet $p$ and $q$ be the two distinct solutions to the equation $$(x-3)(x+3) = 21x - 63.$$If $p > q$, what is the value of $p - q$?\n</TASK>\n\n<ANALYSIS>\nTo solve this problem, start by expanding the left-hand side of the equation and simplifying it to standard quadratic form. This will allow you to find the two solutions $p$ and $q$ using factoring, completing the square, or the quadratic formula. Once you have the solutions, identify which is larger ($p$) and compute the difference $p - q$.\n\nA useful consistency check is to ensure that the quadratic equation is correctly simplified and that the solutions satisfy the original equation. This helps verify that no algebraic errors were made during the process.",
+    "tokens": 178,
+    "finish_reason": "eos"
+  },
+  "extracted": 12,
+  "correct": false,
+  "gold": 15,
+  "index": 143,
+  "id": "MATH/train/algebra/1371",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

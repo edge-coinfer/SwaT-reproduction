@@ -1,0 +1,11 @@
+{
+  "prediction": "1 + 2·3 - 4 + 5  \n1 + 6 - 4 + 5  \n7 - 4 + 5  \n3 + 5  \n#### 8",
+  "finish_reason": "eos",
+  "tokens": 40,
+  "extracted": 8,
+  "correct": true,
+  "gold": 8,
+  "index": 54,
+  "id": "MATH/train/prealgebra/1021",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

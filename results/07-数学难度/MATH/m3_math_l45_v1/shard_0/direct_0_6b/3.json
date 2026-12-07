@@ -1,0 +1,11 @@
+{
+  "prediction": "To maximize the area of the rectangular backyard, we need to use the given fencing of 360 feet. Since the fencing covers three sides of the backyard (the fourth side is bordered by the house), we can assume the fencing is used for two sides of the rectangle and one side is the house.\n\nLet the length of the sides be $ x $ and the width be $ y $. The fencing covers two sides of length $ x $ and one side of width $ y $, so the total fencing used is:\n\n$$\n2x + y = 360\n$$\n\nWe want to maximize the area $ A $ of the rectangle, which is:\n\n$$\nA = x \\cdot y\n$$\n\nFrom the fencing equation, we can express $ y $ in terms of $ x $:\n\n$$\ny = 360 - 2x\n$$\n\nSubstitute this into the area formula:\n\n$$\nA = x(360 - 2x) = 360x - 2x^2\n$$\n\nTo find the maximum area, we take the derivative of $ A $ with respect to $ x $ and set it to zero:\n\n$$\n\\frac{dA}{dx} = 360 - 4x = 0 \\Rightarrow x = 90\n$$\n\nNow substitute $ x = 90 $ back into the fencing equation to find $ y $:\n\n$$\ny = 360 - 2(90) = 360 - 180 = 180\n$$\n\nThe maximum area is:\n\n$$\nA = 90 \\cdot 180 = 16200\n$$\n\n#### 16200",
+  "finish_reason": "eos",
+  "tokens": 362,
+  "extracted": 16200,
+  "correct": true,
+  "gold": 16200,
+  "index": 3,
+  "id": "MATH/train/algebra/1594",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

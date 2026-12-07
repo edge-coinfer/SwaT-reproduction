@@ -1,0 +1,11 @@
+{
+  "prediction": "There are 6 married couples, so there are 12 people at the party. Each person shakes hands with every other person except their spouse. \n\n- Total number of people: 12\n- Each person shakes hands with 11 others (excluding their spouse)\n- Total handshakes: $12 \\times 11 = 132$\n\n#### 132",
+  "finish_reason": "eos",
+  "tokens": 81,
+  "extracted": 132,
+  "correct": false,
+  "gold": 60,
+  "index": 38,
+  "id": "MATH/train/prealgebra/947",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

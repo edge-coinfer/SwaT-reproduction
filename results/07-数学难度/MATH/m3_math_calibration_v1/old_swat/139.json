@@ -1,0 +1,12 @@
+{
+  "prediction": "The value of $(2x + 5)^2$ when $x = 3$ is $ (2(3) + 5)^2 = (6 + 5)^2 = 11^2 = 121 $.",
+  "tokens": 51,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 121,
+  "index": 139,
+  "id": "MATH/train/algebra/69",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

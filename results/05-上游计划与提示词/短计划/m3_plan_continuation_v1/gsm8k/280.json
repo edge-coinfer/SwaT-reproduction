@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 280,
+  "record_id": "gsm8k:test:00280",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "20 * 0.25 + 4 * 0.50 = 5 + 2 = 7",
+        "finish_reason": "eos",
+        "tokens": 26,
+        "metrics": {
+          "parsed_prediction": "7",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Peter purchased 20 popsicles at $0.25 each, which is $20.00. He also purchased 4 ice cream bars at $0.50 each, which is $2.00. Adding these amounts together, he paid a total of $22.00. \n\nAnswer: 22",
+        "finish_reason": "eos",
+        "tokens": 71,
+        "metrics": {
+          "parsed_prediction": "22",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

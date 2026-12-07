@@ -1,0 +1,12 @@
+{
+  "prediction": "1. Start with the given expression: $\\frac{1+\\sqrt{3}}{1-\\sqrt{3}}$.\n2. Multiply the numerator and denominator by the conjugate of the denominator, which is $1+\\sqrt{3}$, to rationalize the denominator.\n3. The result is $\\frac{(1+\\sqrt{3})^2}{(1-\\sqrt{3})(1+\\sqrt{3})}$.\n4. Simplify the denominator: $(1-\\sqrt{3})(1+\\sqrt{3}) = 1 - 3 = -2$.\n5. Expand the numerator: $(1+\\sqrt{3})^2 = 1 + 2\\sqrt{3} + 3 = 4 + 2\\sqrt{3}$.\n6. The expression becomes $\\frac{4 + 2\\sqrt{3}}{-2}$.\n7. Simplify: $-2 - \\sqrt{3}$.\n8. Express the result in the form $A + B\\sqrt{C}$, where $A = -2$, $B = -1$, and $C = 3$.\n9. The final answer is $-2 - \\sqrt{3}$, which corresponds to $A = -2$, $B = -1$, and $C = 3$.\n\nThus, $ABC = -2 - 1\\sqrt{3}$.",
+  "tokens": 291,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 6,
+  "index": 97,
+  "id": "MATH/train/algebra/672",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

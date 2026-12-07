@@ -1,0 +1,11 @@
+{
+  "prediction": "The equation is:\n\n$$\n(x - 5x + 12)^2 + 1 = -|x|\n$$\n\nSimplify the left-hand side:\n\n$$\n(-4x + 12)^2 + 1 = -|x|\n$$\n\n$$\n(12 - 4x)^2 + 1 = -|x|\n$$\n\nNow, note that the right-hand side is $-|x|$, which is always less than or equal to 0. The left-hand side is a square term, which is always non-negative. Therefore, the equation can only hold if both sides are equal to 0.\n\nSet both sides equal to 0:\n\n$$\n(12 - 4x)^2 + 1 = 0\n$$\n\n$$\n(12 - 4x)^2 = -1\n$$\n\nThis equation has no real solutions because the square of a real number cannot be negative.\n\nThus, the number of real solutions is:\n\n#### 0",
+  "finish_reason": "eos",
+  "tokens": 207,
+  "extracted": 0,
+  "correct": true,
+  "gold": 0,
+  "index": 171,
+  "id": "MATH/train/algebra/901",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

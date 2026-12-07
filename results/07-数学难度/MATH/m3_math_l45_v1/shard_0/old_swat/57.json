@@ -1,0 +1,12 @@
+{
+  "prediction": "We are given that the sum of the four positive integers $A$, $B$, $C$, and $D$ is 36. We are also told that:\n\n- $A + 2 = B - 2$\n- $B - 2 = C \\times 2$\n- $C \\times 2 = D \\div 2$\n\nWe can solve these equations step by step.\n\n1. From the first equation: $A + 2 = B - 2$  \n   So, $A = B - 4$\n\n2. From the second equation: $B - 2 = C \\times 2$  \n   So, $C = \\frac{B - 2}{2}$\n\n3. From the third equation: $C \\times 2 = D \\div 2$  \n   So, $D = 4C$\n\nNow substitute $C = \\frac{B - 2}{2}$ into the equation for $D$:\n\n- $D = 4 \\times \\frac{B - 2}{2} = 2(B - 2)$\n\nNow substitute $A = B - 4$ and $D = 2(B - 2)$ into the sum of the four numbers:\n\n- $A + B + C + D = (B - 4) + B + \\frac{B - 2}{2} + 2(B - 2)$\n\nSimplify the expression:\n\n- $A + B + C + D = (B - 4) + B + \\frac{B - 2}{2} + 2B - 4$\n\nCombine like terms:\n\n- $A + B + C + D = 4B - 8$\n\nWe are told that the sum is 36, so:\n\n- $4B - 8 = 36$\n\nSolve for $B$:\n\n- $4B = 44$\n- $B = 11$\n\nNow substitute $B = 11$ into the equations to find $A$, $C$, and $D$:\n\n- $A = B - 4 = 11 - 4 = 7$\n- $C = \\frac{B - 2}{2} = \\frac{11 - 2}{2} = 4.5$\n- $D = 2(B - 2) = 2(11 - 2) = 18$\n\nNow calculate the product $A \\times B \\times C \\times D$:\n\n- $A \\times B \\times C \\times D = 7 \\times 11 \\times 4.5 \\times 18$\n\nCalculate step by step:\n\n- $7 \\times 11 = 77$\n- $4.5 \\times 18 = 81$\n- $77 \\times 81 = 6243$\n\nSo, the product $A \\times B \\times C \\times D$ is 6243.",
+  "tokens": 633,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 6243,
+  "correct": false,
+  "gold": 3840,
+  "index": 57,
+  "id": "MATH/train/algebra/1259",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

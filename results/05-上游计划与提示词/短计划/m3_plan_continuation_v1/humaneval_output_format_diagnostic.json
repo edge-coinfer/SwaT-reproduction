@@ -1,0 +1,5130 @@
+{
+  "tasks": 164,
+  "description": {
+    "p4": "Normalize saved candidate as in official scoring. Only when the prompt+completion fails to compile and adding four spaces to the first line makes it compile, apply that one change. No test outcomes enter this rule. Actual generated initial whitespace is unknown.",
+    "saved_plan": "Apply .strip() to the same saved raw output, then the official frozen normalize_code. The current official plan path preserves the initial whitespace."
+  },
+  "results": {
+    "p4_old": {
+      "official": 46,
+      "diagnostic": 46,
+      "changed": 0,
+      "gained": 0,
+      "lost": 0
+    },
+    "p4_empty": {
+      "official": 0,
+      "diagnostic": 26,
+      "changed": 143,
+      "gained": 26,
+      "lost": 0
+    },
+    "saved_plan_empty": {
+      "official": 40,
+      "diagnostic": 0,
+      "changed": 164,
+      "gained": 0,
+      "lost": 40
+    },
+    "p4_plan": {
+      "official": 5,
+      "diagnostic": 32,
+      "changed": 87,
+      "gained": 27,
+      "lost": 0
+    },
+    "saved_plan_plan": {
+      "official": 43,
+      "diagnostic": 0,
+      "changed": 164,
+      "gained": 0,
+      "lost": 43
+    }
+  },
+  "rows": [
+    {
+      "task_id": "HumanEval/0",
+      "branches": {
+        "p4_old": {
+          "official": 1,
+          "diagnostic": 1,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 1,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 1,
+          "changed": true
+        },
+        "saved_plan_plan": {
+          "official": 1,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/1",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/2",
+      "branches": {
+        "p4_old": {
+          "official": 1,
+          "diagnostic": 1,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 1,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 1,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_plan": {
+          "official": 1,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/3",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 1,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_plan": {
+          "official": 1,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 1
+    },
+    {
+      "task_id": "HumanEval/4",
+      "branches": {
+        "p4_old": {
+          "official": 1,
+          "diagnostic": 1,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 1,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 1,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 1,
+          "changed": true
+        },
+        "saved_plan_plan": {
+          "official": 1,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 1
+    },
+    {
+      "task_id": "HumanEval/5",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/6",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/7",
+      "branches": {
+        "p4_old": {
+          "official": 1,
+          "diagnostic": 1,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 1,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 1,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 1,
+          "changed": true
+        },
+        "saved_plan_plan": {
+          "official": 1,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/8",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 1,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 1,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 1,
+          "changed": true
+        },
+        "saved_plan_plan": {
+          "official": 1,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/9",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/10",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/11",
+      "branches": {
+        "p4_old": {
+          "official": 1,
+          "diagnostic": 1,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "saved_plan_plan": {
+          "official": 1,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/12",
+      "branches": {
+        "p4_old": {
+          "official": 1,
+          "diagnostic": 1,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 1,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 1,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 1,
+          "diagnostic": 1,
+          "changed": false
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/13",
+      "branches": {
+        "p4_old": {
+          "official": 1,
+          "diagnostic": 1,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 1,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_plan": {
+          "official": 1,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/14",
+      "branches": {
+        "p4_old": {
+          "official": 1,
+          "diagnostic": 1,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 1,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 1,
+          "changed": true
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/15",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/16",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_plan": {
+          "official": 1,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/17",
+      "branches": {
+        "p4_old": {
+          "official": 1,
+          "diagnostic": 1,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/18",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 1,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 1,
+          "diagnostic": 1,
+          "changed": false
+        },
+        "saved_plan_plan": {
+          "official": 1,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/19",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/20",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/21",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/22",
+      "branches": {
+        "p4_old": {
+          "official": 1,
+          "diagnostic": 1,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 1,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 1,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 1,
+          "changed": true
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/23",
+      "branches": {
+        "p4_old": {
+          "official": 1,
+          "diagnostic": 1,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 1,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 1,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 1,
+          "changed": true
+        },
+        "saved_plan_plan": {
+          "official": 1,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/24",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/25",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 1,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 1,
+          "changed": true
+        },
+        "saved_plan_plan": {
+          "official": 1,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/26",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/27",
+      "branches": {
+        "p4_old": {
+          "official": 1,
+          "diagnostic": 1,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 1,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 1,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 1,
+          "changed": true
+        },
+        "saved_plan_plan": {
+          "official": 1,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/28",
+      "branches": {
+        "p4_old": {
+          "official": 1,
+          "diagnostic": 1,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 1,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 1,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 1,
+          "changed": true
+        },
+        "saved_plan_plan": {
+          "official": 1,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/29",
+      "branches": {
+        "p4_old": {
+          "official": 1,
+          "diagnostic": 1,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 1,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 1,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 1,
+          "changed": true
+        },
+        "saved_plan_plan": {
+          "official": 1,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 1
+    },
+    {
+      "task_id": "HumanEval/30",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 1,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 1,
+          "changed": true
+        },
+        "saved_plan_plan": {
+          "official": 1,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/31",
+      "branches": {
+        "p4_old": {
+          "official": 1,
+          "diagnostic": 1,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 1,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 1,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 1,
+          "changed": true
+        },
+        "saved_plan_plan": {
+          "official": 1,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/32",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/33",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/34",
+      "branches": {
+        "p4_old": {
+          "official": 1,
+          "diagnostic": 1,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 1,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 1,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 1,
+          "changed": true
+        },
+        "saved_plan_plan": {
+          "official": 1,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/35",
+      "branches": {
+        "p4_old": {
+          "official": 1,
+          "diagnostic": 1,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 1,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 1,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 1,
+          "changed": true
+        },
+        "saved_plan_plan": {
+          "official": 1,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/36",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 1,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/37",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/38",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/39",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/40",
+      "branches": {
+        "p4_old": {
+          "official": 1,
+          "diagnostic": 1,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 1,
+          "changed": true
+        },
+        "saved_plan_plan": {
+          "official": 1,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/41",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 1,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/42",
+      "branches": {
+        "p4_old": {
+          "official": 1,
+          "diagnostic": 1,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 1,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 1,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 1,
+          "changed": true
+        },
+        "saved_plan_plan": {
+          "official": 1,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/43",
+      "branches": {
+        "p4_old": {
+          "official": 1,
+          "diagnostic": 1,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 1,
+          "changed": true
+        },
+        "saved_plan_plan": {
+          "official": 1,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/44",
+      "branches": {
+        "p4_old": {
+          "official": 1,
+          "diagnostic": 1,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/45",
+      "branches": {
+        "p4_old": {
+          "official": 1,
+          "diagnostic": 1,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 1,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 1,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 1,
+          "changed": true
+        },
+        "saved_plan_plan": {
+          "official": 1,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/46",
+      "branches": {
+        "p4_old": {
+          "official": 1,
+          "diagnostic": 1,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/47",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/48",
+      "branches": {
+        "p4_old": {
+          "official": 1,
+          "diagnostic": 1,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 1,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 1,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 1,
+          "changed": true
+        },
+        "saved_plan_plan": {
+          "official": 1,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/49",
+      "branches": {
+        "p4_old": {
+          "official": 1,
+          "diagnostic": 1,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 1,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_plan": {
+          "official": 1,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/50",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/51",
+      "branches": {
+        "p4_old": {
+          "official": 1,
+          "diagnostic": 1,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_plan": {
+          "official": 1,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/52",
+      "branches": {
+        "p4_old": {
+          "official": 1,
+          "diagnostic": 1,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 1,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 1,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 1,
+          "changed": true
+        },
+        "saved_plan_plan": {
+          "official": 1,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/53",
+      "branches": {
+        "p4_old": {
+          "official": 1,
+          "diagnostic": 1,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 1,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 1,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 1,
+          "changed": true
+        },
+        "saved_plan_plan": {
+          "official": 1,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/54",
+      "branches": {
+        "p4_old": {
+          "official": 1,
+          "diagnostic": 1,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/55",
+      "branches": {
+        "p4_old": {
+          "official": 1,
+          "diagnostic": 1,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_plan": {
+          "official": 1,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/56",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 1,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_plan": {
+          "official": 1,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/57",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/58",
+      "branches": {
+        "p4_old": {
+          "official": 1,
+          "diagnostic": 1,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 1,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 1,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 1
+    },
+    {
+      "task_id": "HumanEval/59",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 1,
+          "changed": true
+        },
+        "saved_plan_plan": {
+          "official": 1,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/60",
+      "branches": {
+        "p4_old": {
+          "official": 1,
+          "diagnostic": 1,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 1,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 1,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 1,
+          "diagnostic": 1,
+          "changed": false
+        },
+        "saved_plan_plan": {
+          "official": 1,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/61",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 1,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_plan": {
+          "official": 1,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/62",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/63",
+      "branches": {
+        "p4_old": {
+          "official": 1,
+          "diagnostic": 1,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/64",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/65",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/66",
+      "branches": {
+        "p4_old": {
+          "official": 1,
+          "diagnostic": 1,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 1,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 1,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 1,
+          "changed": true
+        },
+        "saved_plan_plan": {
+          "official": 1,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/67",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/68",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/69",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/70",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/71",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/72",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/73",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/74",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 1
+    },
+    {
+      "task_id": "HumanEval/75",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/76",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/77",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/78",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 1
+    },
+    {
+      "task_id": "HumanEval/79",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 1
+    },
+    {
+      "task_id": "HumanEval/80",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/81",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/82",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/83",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/84",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/85",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 1,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_plan": {
+          "official": 1,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/86",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/87",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "saved_plan_empty": {
+          "official": 1,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/88",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/89",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/90",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_plan": {
+          "official": 1,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/91",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/92",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/93",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/94",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/95",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/96",
+      "branches": {
+        "p4_old": {
+          "official": 1,
+          "diagnostic": 1,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 1,
+          "diagnostic": 1,
+          "changed": false
+        },
+        "saved_plan_plan": {
+          "official": 1,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 1
+    },
+    {
+      "task_id": "HumanEval/97",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 1,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 1,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 1,
+          "changed": true
+        },
+        "saved_plan_plan": {
+          "official": 1,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/98",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/99",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/100",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/101",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/102",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/103",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/104",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/105",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/106",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/107",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 1
+    },
+    {
+      "task_id": "HumanEval/108",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/109",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/110",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/111",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/112",
+      "branches": {
+        "p4_old": {
+          "official": 1,
+          "diagnostic": 1,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/113",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/114",
+      "branches": {
+        "p4_old": {
+          "official": 1,
+          "diagnostic": 1,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 1,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/115",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/116",
+      "branches": {
+        "p4_old": {
+          "official": 1,
+          "diagnostic": 1,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 1,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_plan": {
+          "official": 1,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/117",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/118",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/119",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/120",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/121",
+      "branches": {
+        "p4_old": {
+          "official": 1,
+          "diagnostic": 1,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 1,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 1,
+          "changed": true
+        },
+        "saved_plan_plan": {
+          "official": 1,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 1
+    },
+    {
+      "task_id": "HumanEval/122",
+      "branches": {
+        "p4_old": {
+          "official": 1,
+          "diagnostic": 1,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 1,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 1,
+          "changed": true
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 1
+    },
+    {
+      "task_id": "HumanEval/123",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/124",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/125",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/126",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/127",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "saved_plan_empty": {
+          "official": 1,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/128",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/129",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/130",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/131",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/132",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/133",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/134",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/135",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/136",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/137",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/138",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/139",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/140",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/141",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/142",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/143",
+      "branches": {
+        "p4_old": {
+          "official": 1,
+          "diagnostic": 1,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "saved_plan_plan": {
+          "official": 1,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/144",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/145",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/146",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/147",
+      "branches": {
+        "p4_old": {
+          "official": 1,
+          "diagnostic": 1,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 1
+    },
+    {
+      "task_id": "HumanEval/148",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/149",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/150",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/151",
+      "branches": {
+        "p4_old": {
+          "official": 1,
+          "diagnostic": 1,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "saved_plan_plan": {
+          "official": 1,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/152",
+      "branches": {
+        "p4_old": {
+          "official": 1,
+          "diagnostic": 1,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 1,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_plan": {
+          "official": 1,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/153",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/154",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/155",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "saved_plan_empty": {
+          "official": 1,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/156",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/157",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/158",
+      "branches": {
+        "p4_old": {
+          "official": 1,
+          "diagnostic": 1,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "saved_plan_empty": {
+          "official": 1,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 1,
+          "diagnostic": 1,
+          "changed": false
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/159",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/160",
+      "branches": {
+        "p4_old": {
+          "official": 1,
+          "diagnostic": 1,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/161",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/162",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    },
+    {
+      "task_id": "HumanEval/163",
+      "branches": {
+        "p4_old": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": false
+        },
+        "p4_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_empty": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "p4_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        },
+        "saved_plan_plan": {
+          "official": 0,
+          "diagnostic": 0,
+          "changed": true
+        }
+      },
+      "native_plan": 0
+    }
+  ]
+}

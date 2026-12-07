@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 523,
+  "record_id": "gsm8k:test:00523",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The bakers at the Beverly Hills Bakery baked 200 loaves of bread on Monday morning. They sold 93 loaves in the morning and 39 loaves in the afternoon. A grocery store returned 6 unsold loaves. \n\nThe total loaves baked is 200. The total loaves sold is 93 + 39 = 132. The total loaves returned is 6. \n\nThe loaves left is 200 - 132 - 6 = 62. \n\nAnswer: 62",
+        "finish_reason": "eos",
+        "tokens": 121,
+        "metrics": {
+          "parsed_prediction": "62",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The bakers at the Beverly Hills Bakery baked 200 loaves of bread on Monday morning. They sold 93 loaves in the morning and 39 loaves in the afternoon. A grocery store returned 6 unsold loaves. \n\nTotal loaves sold: 93 + 39 = 132  \nTotal loaves baked: 200  \nTotal loaves sold + returned loaves: 132 + 6 = 138  \nLoaves left: 200 - 138 = 62\n\nAnswer: 62",
+        "finish_reason": "eos",
+        "tokens": 126,
+        "metrics": {
+          "parsed_prediction": "62",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

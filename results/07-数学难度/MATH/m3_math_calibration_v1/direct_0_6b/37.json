@@ -1,0 +1,11 @@
+{
+  "prediction": "26 × 33 + 67 × 26 = 26 × (33 + 67) = 26 × 100 = 2600\n\n#### 2600",
+  "finish_reason": "eos",
+  "tokens": 49,
+  "extracted": 2600,
+  "correct": true,
+  "gold": 2600,
+  "index": 37,
+  "id": "MATH/train/algebra/542",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

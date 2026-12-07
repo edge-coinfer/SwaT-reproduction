@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 480,
+  "record_id": "gsm8k:test:00480",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Ben has 4 blue tubes and 3 yellow tubes. Jasper has half as many blue tubes as Ben, so 4 / 2 = 2 blue tubes. Jasper has three times as many yellow tubes as Ben, so 3 * 3 = 9 yellow tubes. Total tubes Jasper has is 2 + 9 = 11.",
+        "finish_reason": "eos",
+        "tokens": 72,
+        "metrics": {
+          "parsed_prediction": "11",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Ben has 4 blue tubes and 3 yellow tubes. Jasper has half as many blue tubes as Ben, so he has 4 / 2 = 2 blue tubes. Jasper has three times as many yellow tubes as Ben, so he has 3 * 3 = 9 yellow tubes. Total tubes Jasper has is 2 + 9 = 11. \n\nAnswer: 11",
+        "finish_reason": "eos",
+        "tokens": 82,
+        "metrics": {
+          "parsed_prediction": "11",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

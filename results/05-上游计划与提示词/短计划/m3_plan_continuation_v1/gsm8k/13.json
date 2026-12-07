@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 13,
+  "record_id": "gsm8k:test:00013",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Melanie sold a third of her vacuum cleaners at the green house, 2 more to the red house, and half of what was left at the orange house. If Melanie has 5 vacuum cleaners left, then:\n\n- Let the total number of vacuum cleaners she started with be $ x $.\n- She sold $ \\frac{x}{3} $ at the green house.\n- She sold 2 more to the red house, so she had $ \\frac{x}{3} + 2 $ left.\n- Half of what was left at the orange house is $ \\frac{1}{2} \\left( \\frac{x}{3} + 2 \\right) $.\n- She has 5 vacuum cleaners left, so:\n\n$$\n\\frac{1}{2} \\left( \\frac{x}{3} + 2 \\right) = 5\n$$\n\nSolving for $ x $:\n\n$$\n\\frac{x}{3} + 2 = 10\n$$\n\n$$\n\\frac{x}{3} = 8\n$$\n\n$$\nx = 24\n$$\n\nAnswer: 24",
+        "finish_reason": "eos",
+        "tokens": 234,
+        "metrics": {
+          "parsed_prediction": "24",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Let's solve the problem step by step:\n\n1. Let the total number of vacuum cleaners Melanie has be $ x $.\n2. She sold a third of her vacuum cleaners at the green house: $ \\frac{x}{3} $.\n3. She sold 2 more to the red house: $ \\frac{x}{3} + 2 $.\n4. She sold half of what was left at the orange house: $ \\frac{1}{2} \\left( \\frac{x}{3} + 2 \\right) $.\n5. She has 5 vacuum cleaners left: $ \\frac{1}{2} \\left( \\frac{x}{3} + 2 \\right) = 5 $.\n\nSolving the equation:\n$$\n\\frac{1}{2} \\left( \\frac{x}{3} + 2 \\right) = 5\n$$\n$$\n\\frac{x}{3} + 2 = 10\n$$\n$$\n\\frac{x}{3} = 8\n$$\n$$\nx = 24\n$$\n\nAnswer: 24",
+        "finish_reason": "eos",
+        "tokens": 232,
+        "metrics": {
+          "parsed_prediction": "24",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "prediction": "To find the distance between the center of the circle and the point $(13, 7)$, we first rewrite the equation of the circle in standard form:\n\n$$\nx^2 + y^2 = 2x + 4y - 1\n$$\n\nWe complete the square for both $x$ and $y$:\n\n- For $x$: $x^2 - 2x = (x - 1)^2 - 1$\n- For $y$: $y^2 - 4y = (y - 2)^2 - 4$\n\nSubstitute these into the original equation:\n\n$$\n(x - 1)^2 - 1 + (y - 2)^2 - 4 - 1 = 0\n$$\n\nSimplify:\n\n$$\n(x - 1)^2 + (y - 2)^2 - 6 = 0\n$$\n\n$$\n(x - 1)^2 + (y - 2)^2 = 6\n$$\n\nThe center of the circle is at $(1, 2)$, and the point $(13, 7)$ is given. The distance $d$ between the center $(1, 2)$ and the point $(13, 7)$ is:\n\n$$\nd = \\sqrt{(13 - 1)^2 + (7 - 2)^2} = \\sqrt{12^2 + 5^2} = \\sqrt{144 + 25} = \\sqrt{169} = 13\n$$\n\n#### 13",
+  "finish_reason": "eos",
+  "tokens": 330,
+  "extracted": 13,
+  "correct": true,
+  "gold": 13,
+  "index": 13,
+  "id": "MATH/train/algebra/235",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

@@ -1,0 +1,12 @@
+{
+  "prediction": "We are given:\n- $ x + y = 4 $\n- $ x^2 + y^2 = 8 $\n\nWe can use the identity:\n$$\n(x + y)^2 = x^2 + y^2 + 2xy\n$$\n\nSubstitute the given values:\n$$\n4^2 = 8 + 2xy\n$$\n$$\n16 = 8 + 2xy\n$$\n$$\n2xy = 8\n$$\n$$\nxy = 4\n$$\n\nNow, we can find $ x^3 + y^3 $ using the identity:\n$$\nx^3 + y^3 = (x + y)^3 - 3xy(x + y)\n$$\n\nSubstitute the known values:\n$$\nx^3 + y^3 = 4^3 - 3 \\cdot 4 \\cdot 4\n$$\n$$\nx^3 + y^3 = 64 - 48\n$$\n$$\nx^3 + y^3 = 16\n$$\n\nFinal answer: $ \\boxed{16} $",
+  "tokens": 233,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 16,
+  "correct": true,
+  "gold": 16,
+  "index": 51,
+  "id": "MATH/train/algebra/1399",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

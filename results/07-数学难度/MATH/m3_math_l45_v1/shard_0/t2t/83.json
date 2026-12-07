@@ -1,0 +1,16 @@
+{
+  "prediction": "#### 12\n\n#### 12",
+  "tokens": 9,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nReal numbers $a$ and $b$ satisfy the equations $3^a=81^{b+2}$ and $125^b=5^{a-3}$.  What is $ab$?\n</TASK>\n\n<ANALYSIS>\nTo solve this problem, we can start by expressing all terms with the same base. \n\nFor the first equation, $3^a = 81^{b+2}$, note that $81 = 3^4$, so we can rewrite the equation as:\n$$\n3^a = (3^4)^{b+2} = 3^{4(b+2)}\n$$\nThis implies:\n$$\na = 4(b + 2)\n$$\n\nFor the second equation, $125^b = 5^{a-3}$, note that $125 = 5^3$, so we can rewrite the equation as:\n$$\n(5^3)^b = 5^{a-3} = 5^{3b}\n$$\nThis implies:\n$$\n3b = a - 3\n$$\n\nNow we have a system of two equations:\n1. $a = 4(b + 2)$\n2. $3b = a - 3$\n\nWe can substitute the expression for $a$ from the first equation into the second equation to solve for $b$, and then use that to find $a$. \n\nA useful consistency check is to substitute the values of $a$ and $b$ back into the original equations to ensure they are satisfied. This helps verify that the solution is correct.",
+    "tokens": 339,
+    "finish_reason": "eos"
+  },
+  "extracted": 12,
+  "correct": false,
+  "gold": 60,
+  "index": 83,
+  "id": "MATH/train/algebra/1073",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

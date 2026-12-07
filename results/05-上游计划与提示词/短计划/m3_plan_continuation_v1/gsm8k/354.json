@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 354,
+  "record_id": "gsm8k:test:00354",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "80 + 10 * 20 + 5 * 15 = 80 + 200 + 75 = 355. The answer is 355.",
+        "finish_reason": "eos",
+        "tokens": 44,
+        "metrics": {
+          "parsed_prediction": "355",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Calculate the total hours worked:\n   - First job: 20 hours\n   - Second job: 15 hours\n   - Total hours: 20 + 15 = 35 hours\n\n2. Calculate the total earnings from the first job:\n   - $10 per hour × 20 hours = $200\n\n3. Calculate the total earnings from the second job:\n   - $5 per hour × 15 hours = $75\n\n4. Add the earnings from both jobs:\n   - $200 + $75 = $275\n\n5. Subtract the total savings from the total earnings to find the remaining amount needed:\n   - $275 - $80 = $195\n\nAnswer: 195",
+        "finish_reason": "eos",
+        "tokens": 166,
+        "metrics": {
+          "parsed_prediction": "195",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

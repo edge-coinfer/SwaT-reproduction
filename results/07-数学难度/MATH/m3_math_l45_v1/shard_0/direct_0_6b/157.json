@@ -1,0 +1,11 @@
+{
+  "prediction": "To find the $ x $-coordinate of the vertex of the parabola $ y = ax^2 + bx + c $, we use the formula:\n\n$$\nx = -\\frac{b}{2a}\n$$\n\nWe are given three points on the parabola: $(-1, 7)$, $(5, 7)$, and $(6, 10)$. Let's find the values of $ a $, $ b $, and $ c $.\n\n### Step 1: Use the points to form equations\n\nWe know that the parabola passes through the points:\n\n1. $ (-1, 7) \\Rightarrow 7 = a(-1)^2 + b(-1) + c \\Rightarrow 7 = a - b + c $\n2. $ (5, 7) \\Rightarrow 7 = a(5)^2 + b(5) + c \\Rightarrow 7 = 25a + 5b + c $\n3. $ (6, 10) \\Rightarrow 10 = a(6)^2 + b(6) + c \\Rightarrow 10 = 36a + 6b + c $\n\nWe now solve this system of equations.\n\nLet's write the equations:\n\n1. $ a - b + c = 7 $\n2. $ 25a + 5b + c = 7 $\n3. $ 36a + 6b + c = 10 $\n\nSubtract equation (1) from equation (2):\n\n$$\n(25a + 5b + c) - (a - b + c) = 7 - 7 \\Rightarrow 24a + 6b = 0 \\Rightarrow 4a + b = 0 \\Rightarrow b = -4a\n$$\n\nSubstitute $ b = -4a $ into equation (1):\n\n$$\na - (-4a) + c = 7 \\Rightarrow a + 4a + c = 7 \\Rightarrow 5a + c = 7 \\Rightarrow c = 7 - 5a\n$$\n\nNow substitute $ b = -4a $ and $ c = 7 - 5a $ into equation (3):\n\n$$\n36a + 6(-4a) + (7 - 5a) = 10 \\Rightarrow 36a - 24a + 7 - 5a = 10 \\Rightarrow 17a + 7 = 10 \\Rightarrow 17a = 3 \\Rightarrow a = \\frac{3}{17}\n$$\n\nNow find $ b $ and $ c $:\n\n$$\nb = -4a = -4 \\cdot \\frac{3}{17} = -\\frac{12}{17}\n$$\n$$\nc = 7 - 5a = 7 - 5 \\cdot \\frac{3}{17} = \\frac{119 - 15}{17} = \\frac{104}{17}\n$$\n\nNow we can find the vertex $ x $-coordinate:\n\n$$\nx = -\\frac{b}{2a} = -\\frac{-\\frac{12}{17}}{2 \\cdot \\frac{3}{17}} = \\frac{\\frac{12}{17}}{\\frac{6}{17}} = 2\n$$\n\n### Final Answer:\n\n$$\n\\boxed{2}\n$$",
+  "finish_reason": "eos",
+  "tokens": 737,
+  "extracted": 2,
+  "correct": true,
+  "gold": 2,
+  "index": 157,
+  "id": "MATH/train/algebra/1387",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

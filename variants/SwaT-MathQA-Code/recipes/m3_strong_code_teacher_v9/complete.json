@@ -1,0 +1,36 @@
+{
+  "protocol": "a7b33ba43306c41093c7fd749a270e77be5c813467eeed5a70e3fc7ab3c2fa65",
+  "selection": {
+    "rank": [
+      35,
+      12,
+      -0.04514502336138061,
+      -1100
+    ],
+    "step": 1100,
+    "protocol": "a7b33ba43306c41093c7fd749a270e77be5c813467eeed5a70e3fc7ab3c2fa65"
+  },
+  "parent_run": "m3_docstring_distill_v2",
+  "selected_sha": "281fd80071d74e7e5747a1263b1b28b04e0eb762ab4611291dfb3693c9c45455",
+  "strong_labels": {
+    "protocol": "ae1663a7da4748cbbde721287dfe22d1e67e7760e47bc40d5682d3787c295566",
+    "total": 344,
+    "strong": 260,
+    "native": 165,
+    "parent": 180,
+    "distinct_teacher_successes": 69,
+    "patterns": {
+      "strong1_native1_parent1": 135,
+      "strong0_native0_parent0": 72,
+      "strong1_native0_parent0": 69,
+      "strong1_native0_parent1": 34,
+      "strong1_native1_parent0": 22,
+      "strong0_native1_parent1": 7,
+      "strong0_native0_parent1": 4,
+      "strong0_native1_parent0": 1
+    }
+  },
+  "controls": 70,
+  "steps": 1800,
+  "unchanged_parameter_tensors": 709
+}

@@ -1,0 +1,11 @@
+{
+  "prediction": "To find the vertex of the parabola given by the equation $ y = -3x^2 - 30x - 81 $, we use the formula for the vertex of a parabola in standard form $ y = ax^2 + bx + c $, which is $ \\left( -\\frac{b}{2a}, f\\left(-\\frac{b}{2a}\\right) \\right) $.\n\nHere, $ a = -3 $ and $ b = -30 $.\n\n1. Calculate the x-coordinate of the vertex:\n   $$\n   x = -\\frac{-30}{2(-3)} = \\frac{30}{-6} = -5\n   $$\n\n2. Substitute $ x = -5 $ into the original equation to find the y-coordinate $ n $:\n   $$\n   n = -3(-5)^2 - 30(-5) - 81 = -3(25) + 150 - 81 = -75 + 150 - 81 = 0\n   $$\n\nThe vertex is $ (m, n) = (-5, 0) $.\n\n#### 0",
+  "finish_reason": "eos",
+  "tokens": 256,
+  "extracted": 0,
+  "correct": false,
+  "gold": -6,
+  "index": 81,
+  "id": "MATH/train/algebra/1501",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

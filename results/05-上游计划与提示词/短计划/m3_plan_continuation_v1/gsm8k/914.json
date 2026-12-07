@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 914,
+  "record_id": "gsm8k:test:00914",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1000",
+        "finish_reason": "eos",
+        "tokens": 5,
+        "metrics": {
+          "parsed_prediction": "1000",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Jon drives 100 miles a day for 30 days in a month.\n2. Total distance driven = 100 miles/day × 30 days = 3000 miles.\n3. Each tune-up covers 1000 miles.\n4. Number of tune-ups needed = Total distance / Distance per tune-up = 3000 / 1000 = 3.\n\nAnswer: 3",
+        "finish_reason": "eos",
+        "tokens": 93,
+        "metrics": {
+          "parsed_prediction": "3",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

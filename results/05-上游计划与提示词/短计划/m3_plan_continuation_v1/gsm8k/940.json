@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 940,
+  "record_id": "gsm8k:test:00940",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The number of children in the drill is 8 rows × 7 rows = 56 children.",
+        "finish_reason": "eos",
+        "tokens": 21,
+        "metrics": {
+          "parsed_prediction": "56",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The number of children in the drill is 7 rows × 8 students per row = 56 students. However, since there are 7 rows and 5 different schools, the total number of children is 56. \n\nFinal answer: 56",
+        "finish_reason": "eos",
+        "tokens": 54,
+        "metrics": {
+          "parsed_prediction": "56",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

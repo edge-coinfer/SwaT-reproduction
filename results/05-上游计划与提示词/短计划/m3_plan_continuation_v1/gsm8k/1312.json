@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1312,
+  "record_id": "gsm8k:test:01312",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Tom's restaurant gets 6 reservations a night.  They normally order 2 meals that cost $5 each and a $5 bottle of wine.  They are open 2 days a week.  The total number of reservations is 6 * 2 = 12.  The total number of meals is 12 * 2 = 24.  The total number of bottles of wine is 24 * 1 = 24.  The total number of meals and wine is 24 + 24 = 48.  The total number of meals and wine is 48.  The total number of meals and wine is 48.  The total number of meals and wine is 48.  The total number of meals and wine is 48.  The total number of meals and wine is 48.  The total number of meals and wine is 48.  The total number of meals and wine is 48.  The total number of meals and wine is 48.  The total number of meals and wine is 48.  The total number of meals and wine is 48.  The total number of meals and wine is 48.  The total number of meals and wine is 48.  The total number of meals and wine is 48.  The total number of meals and wine is 48.  The total number of meals and wine is 48.  The total number of meals and wine is 48.  The total number of meals and wine is 48.  The total number of meals and wine is 48.  The total number of meals and wine is 48.  The total number of meals and wine is 48.  The total number of meals and wine is 48.  The total number of meals and wine is 48.  The total number of meals and wine is 48.  The total number of meals and wine is 48.  The total number of meals and wine is 48.  The total number of meals and wine is 48.  The total number of meals and wine is 48.  The total number of meals and wine is 48.  The total number of meals and wine is 48.  The total number of meals and wine is 48.  The total number of meals",
+        "finish_reason": "cutoff",
+        "tokens": 512,
+        "metrics": {
+          "parsed_prediction": "48",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Tom's restaurant gets 6 reservations a night. They normally order 2 meals that cost $5 each and a $5 bottle of wine. The total cost for each meal is $5 + $5 = $10. For 2 meals, the cost is 2 * $10 = $20. The total cost for the wine is $5. So, the total cost per night is $20 + $5 = $25. Since they are open 2 days a week, the total cost per week is 2 * $25 = $50. \n\nAnswer: 50",
+        "finish_reason": "eos",
+        "tokens": 127,
+        "metrics": {
+          "parsed_prediction": "50",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

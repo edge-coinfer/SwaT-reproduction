@@ -1,0 +1,11 @@
+{
+  "prediction": "The problem is to find the eleventh number in the list of all positive integers whose digits add up to 11, listed in increasing order.\n\nWe start by listing numbers whose digits sum to 11 and then sort them in increasing order. The numbers are:\n\n- 29\n- 38\n- 47\n- 56\n- 65\n- 74\n- 83\n- 92\n- 109\n- 118\n- 127\n- 136\n- 145\n- 154\n- 163\n- 172\n- 181\n- 190\n\nThe eleventh number in this list is **190**.\n\n#### 190",
+  "finish_reason": "eos",
+  "tokens": 173,
+  "extracted": 190,
+  "correct": false,
+  "gold": 137,
+  "index": 61,
+  "id": "MATH/train/algebra/985",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

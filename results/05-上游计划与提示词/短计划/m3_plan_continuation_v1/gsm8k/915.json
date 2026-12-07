@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 915,
+  "record_id": "gsm8k:test:00915",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Bruce works 5 hours on Tuesday. On Wednesday, he works twice the time on Tuesday, so 5 * 2 = 10 hours. On Thursday, he works 2 hours less than the time on Wednesday, so 10 - 2 = 8 hours. Adding these together: 5 + 10 + 8 = 23 hours.",
+        "finish_reason": "eos",
+        "tokens": 77,
+        "metrics": {
+          "parsed_prediction": "23",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Bruce works 5 hours on Tuesday. On Wednesday, he works twice the time he works on Tuesday, so 5 * 2 = 10 hours. On Thursday, he works 2 hours less than the time he works on Wednesday, so 10 - 2 = 8 hours. Adding these together: 5 + 10 + 8 = 23 hours. \n\nAnswer: 23",
+        "finish_reason": "eos",
+        "tokens": 87,
+        "metrics": {
+          "parsed_prediction": "23",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 271,
+  "record_id": "gsm8k:test:00271",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "John has 2 houses with 3 bedrooms each. Each bedroom has 2 windows each. There are an additional 4 windows in each house not connected to bedrooms. \n\nTotal windows = (2 houses * 3 bedrooms each * 2 windows per bedroom) + (2 houses * 4 windows not connected to bedrooms) \n\nTotal windows = (2 * 3 * 2) + (2 * 4) = 12 + 8 = 20\n\nAnswer: 20",
+        "finish_reason": "eos",
+        "tokens": 103,
+        "metrics": {
+          "parsed_prediction": "20",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Each house has 3 bedrooms, and each bedroom has 2 windows. So, each house has $3 \\times 2 = 6$ windows.\n2. There are 4 additional windows in each house not connected to bedrooms. So, each house has $6 + 4 = 10$ windows.\n3. There are 2 houses, so the total number of windows is $10 \\times 2 = 20$.\n\nAnswer: 20",
+        "finish_reason": "eos",
+        "tokens": 100,
+        "metrics": {
+          "parsed_prediction": "20",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

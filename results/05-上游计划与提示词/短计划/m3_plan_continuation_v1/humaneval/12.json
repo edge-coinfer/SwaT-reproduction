@@ -1,0 +1,229 @@
+{
+  "dataset": "humaneval",
+  "index": 12,
+  "record_id": "humaneval:test:HumanEval/12",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "empty": {
+      "empty": {
+        "prediction": "    longest = None\n    for string in strings:\n        if longest is None or len(string) > len(longest):\n            longest = string\n    return longest\n",
+        "answer_ids": [
+          262,
+          22032,
+          284,
+          2240,
+          198,
+          262,
+          369,
+          914,
+          304,
+          9069,
+          510,
+          286,
+          421,
+          22032,
+          374,
+          2240,
+          476,
+          2422,
+          3609,
+          8,
+          861,
+          2422,
+          12628,
+          477,
+          982,
+          310,
+          22032,
+          284,
+          914,
+          198,
+          262,
+          470,
+          22032,
+          198
+        ],
+        "tokens": 34,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 1.0
+        },
+        "execution": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      },
+      "plan": {
+        "prediction": "    longest = strings[0]\n    for string in strings:\n        if len(string) > len(longest):\n            longest = string\n    return longest\n",
+        "answer_ids": [
+          262,
+          22032,
+          284,
+          9069,
+          58,
+          15,
+          921,
+          262,
+          369,
+          914,
+          304,
+          9069,
+          510,
+          286,
+          421,
+          2422,
+          3609,
+          8,
+          861,
+          2422,
+          12628,
+          477,
+          982,
+          310,
+          22032,
+          284,
+          914,
+          198,
+          262,
+          470,
+          22032,
+          198
+        ],
+        "tokens": 32,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "IndexError"
+        }
+      }
+    },
+    "plan": {
+      "empty": {
+        "prediction": "    longest = None\n    for string in strings:\n        if longest is None or len(string) > len(longest):\n            longest = string\n    return longest\n",
+        "answer_ids": [
+          262,
+          22032,
+          284,
+          2240,
+          198,
+          262,
+          369,
+          914,
+          304,
+          9069,
+          510,
+          286,
+          421,
+          22032,
+          374,
+          2240,
+          476,
+          2422,
+          3609,
+          8,
+          861,
+          2422,
+          12628,
+          477,
+          982,
+          310,
+          22032,
+          284,
+          914,
+          198,
+          262,
+          470,
+          22032,
+          198
+        ],
+        "tokens": 34,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 1.0
+        },
+        "execution": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      },
+      "plan": {
+        "prediction": "    longest = strings[0]\n    for string in strings:\n        if len(string) > len(longest):\n            longest = string\n    return longest\n",
+        "answer_ids": [
+          262,
+          22032,
+          284,
+          9069,
+          58,
+          15,
+          921,
+          262,
+          369,
+          914,
+          304,
+          9069,
+          510,
+          286,
+          421,
+          2422,
+          3609,
+          8,
+          861,
+          2422,
+          12628,
+          477,
+          982,
+          310,
+          22032,
+          284,
+          914,
+          198,
+          262,
+          470,
+          22032,
+          198
+        ],
+        "tokens": 32,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "IndexError"
+        }
+      }
+    },
+    "original": {
+      "empty": {
+        "prediction": "longest = None\n    for string in strings:\n        if longest is None or len(string) > len(longest):\n            longest = string\n    return longest",
+        "finish_reason": "eos",
+        "tokens": 34,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "IndentationError"
+        }
+      },
+      "plan": {
+        "prediction": "def longest(strings: List[str]) -> Optional[str]:\n    if not strings:\n        return None\n    longest = strings[0]\n    for string in strings[1:]:\n        if len(string) > len(longest):\n            longest = string\n    return longest",
+        "finish_reason": "eos",
+        "tokens": 53,
+        "metrics": {
+          "pass_at_1": 1.0
+        },
+        "execution": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "prediction": "We are given the equation:\n\n$$\nab - 6a + 5b = 373\n$$\n\nWe are to find the **minimal possible value of $|a - b|$** where $a$ and $b$ are **positive integers**.\n\n---\n\n### Step 1: Rearrange the equation\n\n$$\nab - 6a + 5b = 373\n$$\n\nAdd 30 to both sides to complete the factoring:\n\n$$\nab - 6a + 5b + 30 = 403\n$$\n\nNow factor the left-hand side:\n\n$$\n(a - 5)(b + 6) = 403\n$$\n\n---\n\n### Step 2: Find all factor pairs of 403\n\nWe factor 403:\n\n- $403 = 1 \\times 403$\n- $403 = 17 \\times 23$\n\nSo the possible factor pairs are:\n\n- $(1, 403)$\n- $(17, 23)$\n\nNow solve for $a$ and $b$ using these pairs.\n\n---\n\n### Step 3: Solve for $a$ and $b$\n\nFrom $(a - 5)(b + 6) = 403$:\n\n#### Case 1: $(a - 5, b + 6) = (1, 403)$\n\n- $a - 5 = 1 \\Rightarrow a = 6$\n- $b + 6 = 403 \\Rightarrow b = 403 - 6 = 397$\n\n#### Case 2: $(a - 5, b + 6) = (17, 23)$\n\n- $a - 5 = 17 \\Rightarrow a = 22$\n- $b + 6 = 23 \\Rightarrow b = 17$\n\n---\n\n### Step 4: Compute $|a - b|$\n\n- In Case 1: $|6 - 397| = 391$\n- In Case 2: $|22 - 17| = 5$\n\nSo the **minimal possible value** of $|a - b|$ is:\n\n$$\n\\boxed{5}\n$$",
+  "finish_reason": "eos",
+  "tokens": 487,
+  "extracted": 5,
+  "correct": false,
+  "gold": 31,
+  "index": 43,
+  "id": "MATH/train/algebra/1291",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

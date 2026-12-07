@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1155,
+  "record_id": "gsm8k:test:01155",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The first song is 5 minutes, and the second is 60% longer. 5 minutes is 300 seconds, and 60% longer is 300 + 180 = 480 seconds. 300 + 480 = 780 seconds. 780 seconds is 13 minutes. 13 minutes is 780 seconds. 780 seconds is 13 minutes. 13 minutes is 780 seconds. 780 seconds is 13 minutes. 13 minutes is 780 seconds. 780 seconds is 13 minutes. 13 minutes is 780 seconds. 780 seconds is 13 minutes. 13 minutes is 780 seconds. 780 seconds is 13 minutes. 13 minutes is 780 seconds. 780 seconds is 13 minutes. 13 minutes is 780 seconds. 780 seconds is 13 minutes. 13 minutes is 780 seconds. 780 seconds is 13 minutes. 13 minutes is 780 seconds. 780 seconds is 13 minutes. 13 minutes is 780 seconds. 780 seconds is 13 minutes. 13 minutes is 780 seconds. 780 seconds is 13 minutes. 13 minutes is 780 seconds. 780 seconds is 13 minutes. 13 minutes is 780 seconds. 780 seconds is 13 minutes. 13 minutes is 780 seconds. 780 seconds is 13 minutes. 13 minutes is 780 seconds. 780 seconds is 13 minutes. 13 minutes is 780 seconds. 780 seconds is 13 minutes. 13 minutes is 780 seconds. 780 seconds is 13 minutes. 13 minutes is 780 seconds. 780 seconds is 13 minutes. 13 minutes is 780 seconds. 780 seconds is 13 minutes. 13 minutes is 780 seconds. 780 seconds",
+        "finish_reason": "cutoff",
+        "tokens": 512,
+        "metrics": {
+          "parsed_prediction": "780",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The first song is 5 minutes, and the second is 60% longer. To find the total time, we calculate the second song's time as $5 + 0.6 \\times 5 = 5 + 3 = 8$ minutes. Adding both songs together, the total time is $5 + 8 = 13$ minutes. Therefore, the total cassette time is 13 minutes.",
+        "finish_reason": "eos",
+        "tokens": 88,
+        "metrics": {
+          "parsed_prediction": "13",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 1459,
+  "record_id": "hotpotqa_bridge:validation:5a84bc5b5542991dd0999dc3",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Ibrium-Sipishishir (Ibrium-Ishar)",
+        "finish_reason": "eos",
+        "tokens": 16,
+        "metrics": {
+          "parsed_prediction": "ibriumsipishishir ibriumishar",
+          "exact_match": 0.0,
+          "f1": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Ib'l-Furat",
+        "finish_reason": "eos",
+        "tokens": 5,
+        "metrics": {
+          "parsed_prediction": "iblfurat",
+          "exact_match": 0.0,
+          "f1": 0.0
+        }
+      }
+    }
+  }
+}

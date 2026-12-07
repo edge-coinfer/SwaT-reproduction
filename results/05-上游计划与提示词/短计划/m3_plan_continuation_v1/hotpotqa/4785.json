@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 4785,
+  "record_id": "hotpotqa_bridge:validation:5a8f533d5542992414482a4c",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "How I Raised, Fold to Play, Cursed, and Won Millions at the World Series of Poker",
+        "finish_reason": "eos",
+        "tokens": 20,
+        "metrics": {
+          "parsed_prediction": "how i raised fold to play cursed and won millions at world series of poker",
+          "exact_match": 0.0,
+          "f1": 0.8000000000000002
+        }
+      },
+      "plan": {
+        "prediction": "How I Raised, Folded, Cursed, and Won Millions at the World Series of Poker",
+        "finish_reason": "eos",
+        "tokens": 19,
+        "metrics": {
+          "parsed_prediction": "how i raised folded cursed and won millions at world series of poker",
+          "exact_match": 0.0,
+          "f1": 0.9285714285714286
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 812,
+  "record_id": "gsm8k:test:00812",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Rose starts by picking 3 flowers with 5 petals each: $3 \\times 5 = 15$ petals.\n2. She then picks 4 flowers with 6 petals each: $4 \\times 6 = 24$ petals.\n3. She adds another 5 flowers with 4 petals each: $5 \\times 4 = 20$ petals.\n4. She picks 6 flowers with 7 petals each: $6 \\times 7 = 42$ petals.\n5. She drops 1 of each flower: $1 \\times 3 + 1 \\times 4 + 1 \\times 5 + 1 \\times 6 = 18$ petals.\n6. The total number of petals is $15 + 24 + 20 + 42 - 18 = 105$.\n\nAnswer: 105",
+        "finish_reason": "eos",
+        "tokens": 192,
+        "metrics": {
+          "parsed_prediction": "105",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Rose starts by picking 3 flowers with 5 petals each, totaling 15 petals. She then picks 4 flowers with 6 petals each, totaling 24 petals. She adds 5 flowers with 4 petals each, totaling 20 petals. Finally, she picks 6 flowers with 7 petals each, totaling 42 petals. She drops 1 of each flower, so she has 15 + 24 + 20 + 42 - 1 - 1 - 1 - 1 = 93 petals. The answer is 93.",
+        "finish_reason": "eos",
+        "tokens": 124,
+        "metrics": {
+          "parsed_prediction": "93",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

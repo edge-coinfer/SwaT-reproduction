@@ -1,0 +1,12 @@
+{
+  "prediction": "Pirate Pete starts with 1 coin and Paul with 0. Then, he gives 1 coin to Paul, making Paul with 1 coin. Then, he gives 2 coins to Paul, making Paul with 2 coins. Then, he gives 3 coins to Paul, making Paul with 3 coins. At this point, all coins are distributed, and Pirate Pete has 4 times as many coins as Paul. So, Pirate Pete has 4 * 3 = 12 coins, and Paul has 3 coins. The total number of coins is 12 + 3 = 15. \n\nAnswer: 15",
+  "tokens": 133,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 15,
+  "correct": false,
+  "gold": 35,
+  "index": 101,
+  "id": "MATH/train/algebra/1046",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

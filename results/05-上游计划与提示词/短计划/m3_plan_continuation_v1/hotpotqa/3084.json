@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 3084,
+  "record_id": "hotpotqa_bridge:validation:5adf1c3f5542993a75d263ec",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Britain\nIreland\nScotland\nManxse\nCornish\nWales",
+        "finish_reason": "eos",
+        "tokens": 17,
+        "metrics": {
+          "parsed_prediction": "britain ireland scotland manxse cornish wales",
+          "exact_match": 0.0,
+          "f1": 0.4
+        }
+      },
+      "plan": {
+        "prediction": "Britain, Ireland, Isle of Man, Scotland, Wales, and Cornwall",
+        "finish_reason": "eos",
+        "tokens": 15,
+        "metrics": {
+          "parsed_prediction": "britain ireland isle of man scotland wales and cornwall",
+          "exact_match": 0.0,
+          "f1": 0.8888888888888888
+        }
+      }
+    }
+  }
+}

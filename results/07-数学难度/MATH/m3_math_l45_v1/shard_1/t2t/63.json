@@ -1,0 +1,16 @@
+{
+  "prediction": "#### 12\n\n#### 12",
+  "tokens": 9,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nWhen the expression $4(x^2-2x+2)-7(x^3-3x+1)$ is fully simplified, what is the sum of the squares of the coefficients of the terms?\n</TASK>\n\n<ANALYSIS>\nTo solve this problem, first expand the expression by distributing the constants 4 and -7 across the parentheses. Then combine like terms to simplify the polynomial. Once simplified, identify the coefficients of each term. Finally, calculate the sum of the squares of these coefficients.\n\nA useful consistency check is to ensure that after simplifying the expression, the degrees of the terms are correct and that the coefficients match the expected values from the expansion. This helps verify that no mistakes were made during the distribution or combination of like terms.\n</ANALYSIS>",
+    "tokens": 161,
+    "finish_reason": "eos"
+  },
+  "extracted": 12,
+  "correct": false,
+  "gold": 235,
+  "index": 63,
+  "id": "MATH/train/algebra/271",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

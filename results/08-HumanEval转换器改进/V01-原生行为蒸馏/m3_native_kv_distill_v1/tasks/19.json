@@ -1,0 +1,50 @@
+{
+  "protocol": "d3e4432f2ce7139dedeeca04dd50fc26764884e01330a4c9d53a6e89d66ed0a3",
+  "step": 720,
+  "task_id": "HumanEval/19",
+  "student": {
+    "answer_ids": [
+      73594,
+      12669,
+      198,
+      750,
+      3378,
+      32964,
+      47207,
+      25,
+      607,
+      8,
+      1464,
+      607,
+      510,
+      262,
+      4210,
+      10231,
+      5109,
+      504,
+      24632,
+      311,
+      7772,
+      14442,
+      262,
+      470,
+      42863,
+      5987,
+      44386,
+      47207,
+      5289,
+      12145,
+      73594
+    ],
+    "prediction": "```python\ndef sort_numbers(numbers: str) -> str:\n    \"\"\"Sort numbers from smallest to largest.\"\"\"\n    return ''.join(sorted(numbers.split()))\n```",
+    "finish_reason": "eos",
+    "execution": {
+      "pass@1": 0.0,
+      "status": "failed",
+      "exception_type": "AssertionError"
+    }
+  },
+  "replay_control": null,
+  "native_pass": 0.0,
+  "original_pass": 0.0
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1087,
+  "record_id": "gsm8k:test:01087",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The farmer makes 5 bales per hour and the truck picks up 3 bales per hour. In a 6-hour day, the total number of bales made is 5 * 6 = 30, and the total number picked up is 3 * 6 = 18. The difference is 30 - 18 = 12. \n\nThe answer is 12.",
+        "finish_reason": "eos",
+        "tokens": 86,
+        "metrics": {
+          "parsed_prediction": "12",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The farmer makes 5 bales per hour, and the truck picks up 3 bales per hour. In a 6-hour day, the total number of bales made is $5 \\times 6 = 30$ and the total number picked up is $3 \\times 6 = 18$. The difference is $30 - 18 = 12$. \n\nThe answer is 12.",
+        "finish_reason": "eos",
+        "tokens": 89,
+        "metrics": {
+          "parsed_prediction": "12",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

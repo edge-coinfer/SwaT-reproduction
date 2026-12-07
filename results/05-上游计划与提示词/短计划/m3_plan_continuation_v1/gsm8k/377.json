@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 377,
+  "record_id": "gsm8k:test:00377",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. On Monday, she sold all the apples picked. She got $56 from selling the apples picked on Monday.\n2. On Tuesday, she picked 12 apples.\n3. On Wednesday, she picked double the number of apples she did the previous day, so 12 * 2 = 24 apples.\n4. Total apples picked over the three days: 12 + 24 = 36.\n\nAnswer: 36",
+        "finish_reason": "eos",
+        "tokens": 95,
+        "metrics": {
+          "parsed_prediction": "36",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. On Monday, Lucy sold all the apples picked. She got $56 from selling the apples picked on Monday.\n2. On Tuesday, she picked 12 apples.\n3. On Wednesday, she picked double the number of apples she did the previous day, so she picked 24 apples.\n4. Total apples picked over the three days: 12 + 24 = 36.\n\nAnswer: 36",
+        "finish_reason": "eos",
+        "tokens": 90,
+        "metrics": {
+          "parsed_prediction": "36",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "prediction": "To determine the number of ways to choose a President and a Vice-President from a group of 5 people, where the President and Vice-President cannot be the same person:\n\n1. Choose the President: There are 5 choices.\n2. Choose the Vice-President: Since the President cannot be the same as the Vice-President, there are 4 remaining choices.\n\nThus, the total number of ways is:\n\n$$\n5 \\times 4 = 20\n$$\n\n#### 20",
+  "finish_reason": "eos",
+  "tokens": 99,
+  "extracted": 20,
+  "correct": true,
+  "gold": 20,
+  "index": 112,
+  "id": "MATH/train/prealgebra/643",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

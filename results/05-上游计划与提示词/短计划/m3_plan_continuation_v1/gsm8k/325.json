@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 325,
+  "record_id": "gsm8k:test:00325",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The number of junior programmers is 2/5 of the total number of employees, which is 100. So, the number of junior programmers is 100 * 2/5 = 40. Each junior programmer is paid $2000 per month, so the total amount paid to junior programmers is 40 * 2000 = $80,000. The total amount paid to senior programmers is $4000 per senior programmer, and there are 100 - 40 = 60 senior programmers. So, the total amount paid to senior programmers is 60 * 4000 = $240,000. The total amount paid to all programmers is $80,000 + $240,000 = $320,000.",
+        "finish_reason": "eos",
+        "tokens": 184,
+        "metrics": {
+          "parsed_prediction": "320000",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The number of junior programmers is $ \\frac{2}{5} \\times 100 = 40 $. Each junior programmer is paid $2000 per month, so the total amount paid to junior programmers is $ 40 \\times 2000 = 80,000 $.\n\nThe number of senior programmers is $ 100 - 40 = 60 $. Each senior programmer is paid $400 more than a junior programmer, so they are paid $ 2000 + 400 = 2400 per month. The total amount paid to senior programmers is $ 60 \\times 2400 = 144,000 $.\n\nThe total amount paid to all programmers per month is $ 80,000 + 144,000 = 224,000 $.\n\nThe answer is 224000.",
+        "finish_reason": "eos",
+        "tokens": 206,
+        "metrics": {
+          "parsed_prediction": "224000",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

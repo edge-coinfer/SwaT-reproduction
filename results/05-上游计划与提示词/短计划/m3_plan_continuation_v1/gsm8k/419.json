@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 419,
+  "record_id": "gsm8k:test:00419",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Stanley's comb fell 4,000 feet to a ledge below. Oliver was at an elevation of 3,000 feet. To reach Stanley's comb, Oliver must climb 1,000 feet.",
+        "finish_reason": "eos",
+        "tokens": 48,
+        "metrics": {
+          "parsed_prediction": "1000",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Stanley's comb fell 4,000 feet to a ledge below. Oliver was at an elevation of 3,000 feet. The difference in elevation is 4,000 - 3,000 = 1,000 feet. Therefore, Oliver must climb 1,000 feet to reach Stanley's comb. \n\nAnswer: 1000",
+        "finish_reason": "eos",
+        "tokens": 84,
+        "metrics": {
+          "parsed_prediction": "1000",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

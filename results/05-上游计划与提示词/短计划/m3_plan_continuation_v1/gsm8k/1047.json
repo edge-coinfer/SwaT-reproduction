@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1047,
+  "record_id": "gsm8k:test:01047",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "19",
+        "finish_reason": "eos",
+        "tokens": 2,
+        "metrics": {
+          "parsed_prediction": "19",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Let the number of tennis balls retrieved in the first set be $ x $.\n2. In the second set, he had to retrieve $ x + 4 $ balls.\n3. In the third set, he retrieved half as many as in the second set, so $ \\frac{x + 4}{2} $.\n4. The total number of balls retrieved is 19, so:\n   $$\n   x + (x + 4) + \\frac{x + 4}{2} = 19\n   $$\n5. Multiply all terms by 2 to eliminate the fraction:\n   $$\n   2x + 2(x + 4) + (x + 4) = 38\n   $$\n6. Simplify:\n   $$\n   2x + 2x + 8 + x + 4 = 38\n   $$\n   $$\n   5x + 12 = 38\n   $$\n7. Solve for $ x $:\n   $$\n   5x = 26\n   $$\n   $$\n   x = 2\n   $$\n\nAnswer: 2",
+        "finish_reason": "eos",
+        "tokens": 246,
+        "metrics": {
+          "parsed_prediction": "2",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

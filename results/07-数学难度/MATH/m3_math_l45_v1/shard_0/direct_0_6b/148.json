@@ -1,0 +1,11 @@
+{
+  "prediction": "To find the sum of the positive odd divisors of $60$, we first factorize $60$ into its prime factors:\n\n$$\n60 = 2^2 \\times 3^1 \\times 5^1\n$$\n\nThe positive odd divisors of $60$ are the divisors of $3 \\times 5 = 15$, since $2^2$ is already factored out. The prime factorization of $15$ is:\n\n$$\n15 = 3^1 \\times 5^1\n$$\n\nThe positive odd divisors of $15$ are:\n\n$$\n1, 3, 5, 15\n$$\n\nNow, we sum these divisors:\n\n$$\n1 + 3 + 5 + 15 = 24\n$$\n\nThus, the sum of the positive odd divisors of $60$ is:\n\n$$\n\\boxed{24}\n$$",
+  "finish_reason": "eos",
+  "tokens": 201,
+  "extracted": 24,
+  "correct": true,
+  "gold": 24,
+  "index": 148,
+  "id": "MATH/train/prealgebra/877",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

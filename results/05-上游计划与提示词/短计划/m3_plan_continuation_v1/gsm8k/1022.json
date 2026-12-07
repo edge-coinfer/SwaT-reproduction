@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1022,
+  "record_id": "gsm8k:test:01022",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Let the number of small stuffed animals she sold be $ x $.\n2. Since she sold twice as many small stuffed animals as large ones, the number of large stuffed animals she sold is $ x / 2 $.\n3. Each small stuffed animal costs $4, so the total earnings from small stuffed animals is $ 4x $.\n4. She earned $120 from the sales, so $ 4x = 120 $.\n5. Solving for $ x $, we get $ x = 30 $.\n\nAnswer: 30",
+        "finish_reason": "eos",
+        "tokens": 120,
+        "metrics": {
+          "parsed_prediction": "30",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Let the number of small stuffed animals she sold be $ x $.\n2. Since she sold twice as many small stuffed animals as large ones, the number of large stuffed animals she sold is $ 2x $.\n3. Each small stuffed animal costs $4, so the total earnings from small stuffed animals is $ 4x $.\n4. She earned $120 from the sales, so $ 4x = 120 $.\n5. Solving for $ x $, we get $ x = 30 $.\n\nAnswer: 30",
+        "finish_reason": "eos",
+        "tokens": 119,
+        "metrics": {
+          "parsed_prediction": "30",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

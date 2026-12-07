@@ -1,0 +1,11 @@
+{
+  "prediction": "We are given the following information:\n\n- A point $(x, y)$ is 12 units from the $x$-axis.\n- The point is 10 units from the point $(1, 6)$.\n- The point is $n$ units from the origin.\n- $x > 1$.\n\n### Step 1: Use the distance from the $x$-axis\n\nThe distance from the $x$-axis is the absolute value of the $y$-coordinate. So:\n\n$$\ny = 12\n$$\n\n### Step 2: Use the distance from the point $(1, 6)$\n\nThe distance from a point $(x, y)$ to $(1, 6)$ is given by the distance formula:\n\n$$\n\\sqrt{(x - 1)^2 + (y - 6)^2} = 10\n$$\n\nSubstitute $y = 12$:\n\n$$\n\\sqrt{(x - 1)^2 + (12 - 6)^2} = 10\n$$\n$$\n\\sqrt{(x - 1)^2 + 36} = 10\n$$\n\nNow square both sides:\n\n$$\n(x - 1)^2 + 36 = 100\n$$\n$$\n(x - 1)^2 = 64\n$$\n$$\nx - 1 = \\pm 8\n$$\n\nSince $x > 1$, we take the positive solution:\n\n$$\nx = 1 + 8 = 9\n$$\n\n### Step 3: Use the distance from the origin\n\nThe distance from the origin $(0, 0)$ to the point $(x, y)$ is:\n\n$$\nn = \\sqrt{x^2 + y^2} = \\sqrt{9^2 + 12^2} = \\sqrt{81 + 144} = \\sqrt{225} = 15\n$$\n\n### Final Answer:\n\n#### 15",
+  "finish_reason": "eos",
+  "tokens": 423,
+  "extracted": 15,
+  "correct": true,
+  "gold": 15,
+  "index": 119,
+  "id": "MATH/train/algebra/433",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

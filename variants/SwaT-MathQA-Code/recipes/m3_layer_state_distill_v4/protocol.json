@@ -1,0 +1,49 @@
+{
+  "seed": 202612023,
+  "steps": [
+    0,
+    160,
+    480,
+    900,
+    1400
+  ],
+  "source_sha": "fb948b61d6789e03fd6e3538d95ec2a9981277df3c63d6e304e523f7c9893cd8",
+  "fit": "9192c50eea1805f2d7d4c8773782b8815be2b1a1319324896d8fc7b28ea0dbbc",
+  "fit_sha": "a0eb404e70b3636764b2dd39f83036f03b6be05bda07908de93162eb843cc19d",
+  "lr": 0.00015,
+  "margin_weight": 0.35,
+  "kv_weight": 0.25,
+  "hybrid_weight": 0.25,
+  "gold_weight": 0.15,
+  "overlap_audit_sha": "5d19cb0e90f798ea054bdb2fda8a0cf32059741fd4d6e327fe1c0b56b795ab57",
+  "excluded_updates": [
+    "codealpaca/train/10141",
+    "codealpaca/train/12006",
+    "codealpaca/train/12280",
+    "codealpaca/train/12392",
+    "codealpaca/train/12631",
+    "codealpaca/train/13349",
+    "codealpaca/train/14926",
+    "codealpaca/train/15546",
+    "codealpaca/train/16163",
+    "codealpaca/train/16324",
+    "codealpaca/train/2121",
+    "codealpaca/train/2329",
+    "codealpaca/train/2511",
+    "codealpaca/train/2613",
+    "codealpaca/train/3453",
+    "codealpaca/train/4417",
+    "codealpaca/train/6358",
+    "codealpaca/train/7221",
+    "codealpaca/train/9436",
+    "mbpp/train/960",
+    "shape/train/792",
+    "shape/train/960"
+  ],
+  "excluded_validation": [
+    "shape/validation/517"
+  ],
+  "optimizer": "Only 27 effective state maps and their biases; fixed parent, frozen pointwise projections, frozen endpoints.",
+  "selection": "Execution count and then native trajectory KL on the 47 MBPP validation tasks without a matching renamed HumanEval reference body. Report all 48 tasks as well.",
+  "objective": "Native KL with extra observations at greedy disagreements and teacher top-1 margin. Alternate cross-source K/V and lower-block interventions in training."
+}

@@ -1,0 +1,182 @@
+{
+  "dataset": "humaneval",
+  "index": 65,
+  "record_id": "humaneval:test:HumanEval/65",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "empty": {
+      "empty": {
+        "prediction": "    digits = list(str(x))\n    for i in range(len(digits)):\n        digits[i] = str(int(digits[i]) % 10)\n    if shift > len(digits):\n        digits = digits[::-1]\n    return ''.join(digits)\n",
+        "answer_ids": [
+          262,
+          18509,
+          284,
+          1140,
+          4199,
+          2075,
+          1171,
+          262,
+          369,
+          600,
+          304,
+          2088,
+          6901,
+          98366,
+          9957,
+          286,
+          18509,
+          989,
+          60,
+          284,
+          607,
+          1548,
+          98366,
+          989,
+          2467,
+          1018,
+          220,
+          16,
+          15,
+          340,
+          262,
+          421,
+          6407,
+          861,
+          2422,
+          98366,
+          982,
+          286,
+          18509,
+          284,
+          18509,
+          62154,
+          16,
+          921,
+          262,
+          470,
+          42863,
+          5987,
+          98366,
+          340
+        ],
+        "tokens": 50,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "plan": {
+        "prediction": "    return str(x) + shift\n",
+        "answer_ids": [
+          262,
+          470,
+          607,
+          2075,
+          8,
+          488,
+          6407,
+          198
+        ],
+        "tokens": 8,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "TypeError"
+        }
+      }
+    },
+    "plan": {
+      "empty": {
+        "prediction": "    return str(x) if shift < len(str(x)) else str(x)[::-1]\n",
+        "answer_ids": [
+          262,
+          470,
+          607,
+          2075,
+          8,
+          421,
+          6407,
+          366,
+          2422,
+          4199,
+          2075,
+          593,
+          770,
+          607,
+          2075,
+          6620,
+          40635,
+          16,
+          921
+        ],
+        "tokens": 19,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "plan": {
+        "prediction": "    return str(x)\n",
+        "answer_ids": [
+          262,
+          470,
+          607,
+          2075,
+          340
+        ],
+        "tokens": 5,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    "original": {
+      "empty": {
+        "prediction": "digits = list(str(x))\n    shift = len(digits) - 1\n    for i in range(len(digits) - 1):\n        digits[i], digits[shift] = digits[shift], digits[i]\n    return ''.join(digits)",
+        "finish_reason": "eos",
+        "tokens": 51,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "IndentationError"
+        }
+      },
+      "plan": {
+        "prediction": "return str(x) + shift\n    if shift > len(str(x)):\n        return str(x)[::-1]",
+        "finish_reason": "eos",
+        "tokens": 24,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "IndentationError"
+        }
+      }
+    }
+  }
+}

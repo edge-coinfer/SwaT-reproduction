@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1086,
+  "record_id": "gsm8k:test:01086",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Marcel's total number of bikes sold is 300. Half of them were Trekking bikes, so 150 Trekking bikes were sold. 15% of the 300 bikes were BMX bikes, so 45 BMX bikes were sold. The rest (300 - 150 - 45 = 105) were MTB bikes. \n\nThe price of each MTB is $500, BMX is half the price of an MTB ($250), and Trekking is $450. \n\nMarcel's total earnings from selling the bikes are:\n- Trekking: 150 * $450 = $67,500\n- BMX: 45 * $250 = $11,250\n- MTB: 105 * $500 = $52,500\n\nTotal earnings: $67,500 + $11,250 + $52,500 = $131,250\n\nAnswer: 131250",
+        "finish_reason": "eos",
+        "tokens": 244,
+        "metrics": {
+          "parsed_prediction": "131250",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Marcel's total number of bikes sold is 300. Half of them were Trekking bikes, so 150 bikes were Trekking. 15% of the 300 bikes were BMX, so 45 bikes were BMX. The rest (300 - 150 - 45 = 105) were MTB. \n\nThe price of MTB is $500, BMX is half the price of MTB ($250), and Trekking is $450. \n\nMarcel's total earnings are:\n- Trekking: 150 bikes * $450 = $67,500\n- BMX: 45 bikes * $250 = $11,250\n- MTB: 105 bikes * $500 = $52,500\n\nTotal earnings: $67,500 + $11,250 + $52,500 = $131,250\n\nAnswer: 131250",
+        "finish_reason": "eos",
+        "tokens": 237,
+        "metrics": {
+          "parsed_prediction": "131250",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

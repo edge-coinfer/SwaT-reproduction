@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 282,
+  "record_id": "gsm8k:test:00282",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. There are 12 team members and 3 coaches, making 15 team members in total.\n2. Each team member brings 2 guests, so 15 * 2 = 30 guests.\n3. Each pizza serves 3 people, so 30 guests / 3 people per pizza = 10 pizzas.\n4. Each pizza costs $15, so 10 pizzas * $15 = $150.\n\nAnswer: 150",
+        "finish_reason": "eos",
+        "tokens": 102,
+        "metrics": {
+          "parsed_prediction": "150",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. There are 12 team members and 3 coaches, making 15 team members in total.\n2. Each team member brings 2 guests, so 15 × 2 = 30 guests.\n3. A pizza serves 3 people, so 30 ÷ 3 = 10 pizzas.\n4. Each pizza costs $15, so 10 × $15 = $150.\n\nAnswer: 150",
+        "finish_reason": "eos",
+        "tokens": 98,
+        "metrics": {
+          "parsed_prediction": "150",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

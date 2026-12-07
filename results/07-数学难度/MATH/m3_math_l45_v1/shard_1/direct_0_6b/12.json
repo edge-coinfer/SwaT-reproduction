@@ -1,0 +1,11 @@
+{
+  "prediction": "To determine how many games will be played, we need to consider that each game eliminates one team from the tournament. Since there are sixteen teams, and each game eliminates one team, the number of games required to determine the winner is equal to the number of teams minus one.\n\n$$\n16 - 1 = 15\n$$\n\nThus, the number of games played is:\n\n#### 15",
+  "finish_reason": "eos",
+  "tokens": 82,
+  "extracted": 15,
+  "correct": true,
+  "gold": 15,
+  "index": 12,
+  "id": "MATH/train/prealgebra/754",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 269,
+  "record_id": "gsm8k:test:00269",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Half of the balls are golf balls, and half of the golf balls are blue. 16 balls in total, so half of 16 is 8. 8 divided by 2 is 4. 4 blue golf balls are there.",
+        "finish_reason": "eos",
+        "tokens": 52,
+        "metrics": {
+          "parsed_prediction": "4",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "1. The juggler can juggle 16 balls.\n2. Half of the balls are golf balls: $16 / 2 = 8$ golf balls.\n3. Half of the golf balls are blue: $8 / 2 = 4$ blue golf balls.\n\nAnswer: 4",
+        "finish_reason": "eos",
+        "tokens": 63,
+        "metrics": {
+          "parsed_prediction": "4",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

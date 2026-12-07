@@ -1,0 +1,11 @@
+{
+  "prediction": "To find the least number of people for which the second caterer is cheaper, we need to compare the total cost of the two caterers.\n\n- **Caterer 1**: Basic fee $100 + 15 \\times n$  \n- **Caterer 2**: Basic fee $200 + 12 \\times n$\n\nWe set up the inequality for the second caterer being cheaper:\n\n$$\n200 + 12n < 100 + 15n\n$$\n\nSubtract $100$ from both sides:\n\n$$\n100 + 12n < 15n\n$$\n\nSubtract $12n$ from both sides:\n\n$$\n100 < 3n\n$$\n\nDivide both sides by $3$:\n\n$$\n\\frac{100}{3} < n\n$$\n\n$$\nn > \\frac{100}{3} \\approx 33.33\n$$\n\nSince $n$ must be an integer, the least number of people for which the second caterer is cheaper is:\n\n#### 34",
+  "finish_reason": "eos",
+  "tokens": 239,
+  "extracted": 34,
+  "correct": true,
+  "gold": 34,
+  "index": 64,
+  "id": "MATH/train/prealgebra/806",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

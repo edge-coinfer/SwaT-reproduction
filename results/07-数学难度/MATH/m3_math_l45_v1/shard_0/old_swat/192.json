@@ -1,0 +1,12 @@
+{
+  "prediction": "The four positive integers that are divisors of each number in the list are 36, 72, 12, and 114. The sum of these four positive integers is 36 + 72 + 12 + 114 = 234.",
+  "tokens": 63,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 12,
+  "index": 192,
+  "id": "MATH/train/prealgebra/617",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

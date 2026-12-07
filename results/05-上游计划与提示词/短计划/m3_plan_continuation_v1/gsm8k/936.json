@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 936,
+  "record_id": "gsm8k:test:00936",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Calculate the time Cameron spends at the hotel: 10 am - 5 pm = 5 hours.\n2. Calculate the cost for 5 hours: 5 * 1000 = 5000.\n3. Calculate the cost for 5 hours with the option of adding 700 per hour: 5 * 700 = 3500.\n4. Subtract the cost with the option of adding from the cost without: 5000 - 3500 = 1500.\n5. The answer is 1500.",
+        "finish_reason": "eos",
+        "tokens": 128,
+        "metrics": {
+          "parsed_prediction": "1500",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Calculate the time Cameron arrives at 5 pm and leaves at 10 am the next morning. This is 12 hours (from 5 pm to 10 am).\n2. Determine the number of additional hours after the 12-hour mark. This is 12 hours (from 10 am to 10 am).\n3. Calculate the total cost: 12 hours * 1600 pesos = 19200 pesos.\n4. Calculate the additional cost: 12 hours * 70 pesos = 840 pesos.\n5. Subtract the additional cost from the total cost to find the savings: 19200 - 840 = 18360 pesos.\n6. The savings is 18360 pesos.\n\nAnswer: 18360",
+        "finish_reason": "eos",
+        "tokens": 179,
+        "metrics": {
+          "parsed_prediction": "18360",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

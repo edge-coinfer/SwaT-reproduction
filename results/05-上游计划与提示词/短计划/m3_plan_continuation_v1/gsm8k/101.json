@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 101,
+  "record_id": "gsm8k:test:00101",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Calculate the total number of pages:\n   - Science: 4 pages\n   - Social Studies: 20 pages\n   - History: 7 pages\n   - Geography: 8 pages\n   - Total: 4 + 20 + 7 + 8 = 39 pages\n\n2. Calculate the average pages per day:\n   - Total pages: 39\n   - Days left: 4\n   - Average pages per day: 39 / 4 = 9.75\n\n3. Round to the nearest whole number:\n   - Average pages per day: 10\n\nAnswer: 10",
+        "finish_reason": "eos",
+        "tokens": 136,
+        "metrics": {
+          "parsed_prediction": "10",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Add up the total number of pages: 4 + 20 + 7 + 8 = 39 pages.\n2. Divide by the number of days: 39 / 4 = 9.75.\n3. Round to the nearest whole number: 10.\n\nAnswer: 10",
+        "finish_reason": "eos",
+        "tokens": 68,
+        "metrics": {
+          "parsed_prediction": "10",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

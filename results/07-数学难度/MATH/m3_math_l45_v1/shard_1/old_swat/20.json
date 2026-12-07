@@ -1,0 +1,12 @@
+{
+  "prediction": "The average age of the girls is 15, and the average age of the boys is 16. There are 20 girls and 15 boys. The total number of people is 20 + 15 + 5 = 40. The total age of the girls is 20 * 15 = 300, and the total age of the boys is 15 * 16 = 240. The total age of all people is 300 + 240 = 540. The average age of the adults is 540 / 40 = 13.5. However, the problem states that the average age of the adults is 13.5, but the answer should be 13.5. \n\nThe average age of the adults is 13.5.",
+  "tokens": 185,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 28,
+  "index": 20,
+  "id": "MATH/train/prealgebra/285",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

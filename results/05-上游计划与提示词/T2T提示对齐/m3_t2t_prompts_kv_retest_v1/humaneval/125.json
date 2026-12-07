@@ -1,0 +1,87 @@
+{
+  "task_id": "HumanEval/125",
+  "manifest": "ed5f43e8ce76b307c19eab9e205781dcc4e6222d5f5ed835114cd4d4305e1760",
+  "source_ids_digest": "8ba5b99a6878979eb9845909895d4f5664cd513ceff950f4397ba1b0db4df47a",
+  "groups": {
+    "prefill_prefill_trained": {
+      "answer_ids": [
+        262,
+        4244,
+        284,
+        7932,
+        5289,
+        741,
+        262,
+        470,
+        4244,
+        198
+      ],
+      "prediction": "    words = txt.split()\n    return words\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 37732352,
+      "transferred_tokens": 329,
+      "execution": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "decode_prefill_trained": {
+      "answer_ids": [
+        262,
+        470,
+        508,
+        1158,
+        369,
+        3409,
+        304,
+        7932,
+        5289,
+        368,
+        421,
+        22262,
+        304,
+        7932,
+        476,
+        22262,
+        537,
+        304,
+        7932,
+        921
+      ],
+      "prediction": "    return [word for word in txt.split() if ',' in txt or ',' not in txt]\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 98402304,
+      "transferred_tokens": 858,
+      "execution": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "decode_decode_trained": {
+      "answer_ids": [
+        262,
+        4244,
+        284,
+        7932,
+        5289,
+        492,
+        21686,
+        262,
+        470,
+        4244,
+        198
+      ],
+      "prediction": "    words = txt.split(' ')\n    return words\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 98402304,
+      "transferred_tokens": 858,
+      "execution": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    }
+  }
+}

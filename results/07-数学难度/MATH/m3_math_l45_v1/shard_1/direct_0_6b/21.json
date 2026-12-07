@@ -1,0 +1,11 @@
+{
+  "prediction": "To find the interest earned after five years, we use the compound interest formula:\n\n$$\nA = P \\left(1 + \\frac{r}{n}\\right)^{nt}\n$$\n\nWhere:\n- $ A $ is the amount of money accumulated after $ t $ years, including interest.\n- $ P $ is the principal amount (initial amount of money).\n- $ r $ is the annual interest rate (decimal).\n- $ n $ is the number of times that interest is compounded per year.\n- $ t $ is the time the money is invested for in years.\n\nGiven:\n- $ P = 1000 $\n- $ r = 1\\% = 0.01 $\n- $ n = 1 $ (compounded annually)\n- $ t = 5 $\n\n$$\nA = 1000 \\left(1 + 0.01\\right)^5 = 1000 \\times 1.05^5\n$$\n\n$$\n1.05^5 \\approx 1.27628\n$$\n\n$$\nA \\approx 1000 \\times 1.27628 = 1276.28\n$$\n\nThe interest earned is:\n\n$$\n1276.28 - 1000 = 276.28\n$$\n\nRounded to the nearest dollar:\n\n$$\n\\boxed{276}\n$$",
+  "finish_reason": "eos",
+  "tokens": 306,
+  "extracted": 276,
+  "correct": false,
+  "gold": 51,
+  "index": 21,
+  "id": "MATH/train/algebra/1718",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 895,
+  "record_id": "gsm8k:test:00895",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Martin's weight is 55 kg. Carl's weight is 16 kg more than Martin's, so 55 + 16 = 71 kg. Christian's weight is 8 kg more than Carl's, so 71 + 8 = 79 kg. Harry is 5 kg less than Christian's weight, so 79 - 5 = 74 kg. The answer is 74.",
+        "finish_reason": "eos",
+        "tokens": 92,
+        "metrics": {
+          "parsed_prediction": "74",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Martin's weight is 55 kg.  \nCarl's weight is 16 kg more than Martin's:  \n55 + 16 = 71 kg.  \n\nChristian's weight is 8 kg more than Carl's:  \n71 + 8 = 79 kg.  \n\nHarry's weight is 5 kg less than Christian's:  \n79 - 5 = 74 kg.  \n\nAnswer: 74",
+        "finish_reason": "eos",
+        "tokens": 92,
+        "metrics": {
+          "parsed_prediction": "74",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

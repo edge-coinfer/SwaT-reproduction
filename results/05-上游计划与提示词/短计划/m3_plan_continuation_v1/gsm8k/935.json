@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 935,
+  "record_id": "gsm8k:test:00935",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Fern will make $1200 * 24 * 30 = $86400 from the Widgeteer 30000 and $1200 * 45 * 30 = $162000 from the WidgetMaster 90000. The difference is $86400 - $162000 = $120000.",
+        "finish_reason": "eos",
+        "tokens": 93,
+        "metrics": {
+          "parsed_prediction": "120000",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Fern will make $1200 from the Widgeteer 3000 and $1200 from the WidgetMaster 9000. The difference is $0.",
+        "finish_reason": "eos",
+        "tokens": 40,
+        "metrics": {
+          "parsed_prediction": "0",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

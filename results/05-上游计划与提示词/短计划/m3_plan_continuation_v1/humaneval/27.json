@@ -1,0 +1,136 @@
+{
+  "dataset": "humaneval",
+  "index": 27,
+  "record_id": "humaneval:test:HumanEval/27",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "empty": {
+      "empty": {
+        "prediction": "    return string.swapcase()\n",
+        "answer_ids": [
+          262,
+          470,
+          914,
+          54537,
+          5638,
+          741
+        ],
+        "tokens": 6,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 1.0
+        },
+        "execution": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      },
+      "plan": {
+        "prediction": "    return string.swapcase()\n",
+        "answer_ids": [
+          262,
+          470,
+          914,
+          54537,
+          5638,
+          741
+        ],
+        "tokens": 6,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 1.0
+        },
+        "execution": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    "plan": {
+      "empty": {
+        "prediction": "    return ''.join([c.upper() if c.islower() else c.lower() for c in string])\n",
+        "answer_ids": [
+          262,
+          470,
+          42863,
+          5987,
+          2561,
+          66,
+          33664,
+          368,
+          421,
+          272,
+          2079,
+          14772,
+          368,
+          770,
+          272,
+          18073,
+          368,
+          369,
+          272,
+          304,
+          914,
+          2546
+        ],
+        "tokens": 22,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 1.0
+        },
+        "execution": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      },
+      "plan": {
+        "prediction": "    return string.swapcase()\n",
+        "answer_ids": [
+          262,
+          470,
+          914,
+          54537,
+          5638,
+          741
+        ],
+        "tokens": 6,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 1.0
+        },
+        "execution": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    "original": {
+      "empty": {
+        "prediction": "return string.swapcase()",
+        "finish_reason": "eos",
+        "tokens": 6,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "SyntaxError"
+        }
+      },
+      "plan": {
+        "prediction": "return string.swapcase()",
+        "finish_reason": "eos",
+        "tokens": 6,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "SyntaxError"
+        }
+      }
+    }
+  }
+}

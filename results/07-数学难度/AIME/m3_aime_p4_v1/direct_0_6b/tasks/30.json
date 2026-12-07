@@ -1,0 +1,16 @@
+{
+  "id": "2023-I-1",
+  "index": 30,
+  "year": 2023,
+  "gold": 191,
+  "signature": "86193d06af4da7b85fb71f5c077580cf4ca88bc1448b3c2b4abc4fadc289d4e3",
+  "prompt_tokens": 131,
+  "prediction": "To solve the problem, we need to determine the probability that every man stands diametrically opposite a woman when five men and nine women are arranged equally spaced around a circle in random order.\n\n### Step 1: Total number of arrangements\nThere are 14 people (5 men + 9 women) and they are arranged in a circle. The number of distinct arrangements is:\n\n$$\n\\frac{14!}{14} = 13!\n$$\n\n### Step 2: Favorable arrangements\nWe want the favorable arrangements where **every man is diametrically opposite a woman**.\n\n- Since there are 5 men and 9 women, and they are arranged in a circle, each man must be opposite a woman.\n- This implies that the arrangement must be such that the positions of the men and women are paired in a way that each man is opposite a woman.\n\nThis is only possible if the number of men and women are equal. Since there are 5 men and 9 women, this is not possible. Therefore, there are **no favorable arrangements**.\n\n### Step 3: Conclusion\nSince no arrangement satisfies the condition, the probability is:\n\n$$\n\\frac{0}{13!} = 0\n$$\n\n### Final Answer:\n$$\n\\boxed{0}\n$$",
+  "tokens": 268,
+  "finish_reason": "eos",
+  "score": {
+    "extracted": null,
+    "correct": false,
+    "strict_format": false
+  }
+}

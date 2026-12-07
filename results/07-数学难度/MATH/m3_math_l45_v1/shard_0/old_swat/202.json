@@ -1,0 +1,12 @@
+{
+  "prediction": "The number of five-letter words that can be formed from a bowl of Acme Vowel Soup is 120.",
+  "tokens": 25,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 3125,
+  "index": 202,
+  "id": "MATH/train/prealgebra/361",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

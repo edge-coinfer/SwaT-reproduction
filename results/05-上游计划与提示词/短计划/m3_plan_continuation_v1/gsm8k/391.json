@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 391,
+  "record_id": "gsm8k:test:00391",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The ratio of popsicles that Betty and Sam have is 5:6. If the total number of popsicles they have together is 165, then the number of popsicles that Sam has more than Betty is 25.",
+        "finish_reason": "eos",
+        "tokens": 49,
+        "metrics": {
+          "parsed_prediction": "25",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The ratio of popsicles that Betty and Sam have is 5:6. If the total number of popsicles they have together is 165, then:\n\n1. The total ratio is 5 + 6 = 11 parts.\n2. Each part is 165 / 11 = 15.\n3. Betty has 5 parts: 5 * 15 = 75.\n4. Sam has 6 parts: 6 * 15 = 90.\n\nSam has 90 popsicles, which is 15 more than Betty.\n\nAnswer: 15",
+        "finish_reason": "eos",
+        "tokens": 129,
+        "metrics": {
+          "parsed_prediction": "15",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

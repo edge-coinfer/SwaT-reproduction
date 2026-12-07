@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1063,
+  "record_id": "gsm8k:test:01063",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "James gets 80 emails a day. 20% of those emails don't require any response.  He responds to the rest of them.  In a 5 day work week, he responds to 80 * 0.8 * 5 = 320 emails.",
+        "finish_reason": "eos",
+        "tokens": 61,
+        "metrics": {
+          "parsed_prediction": "320",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "James gets 80 emails a day. 20% of those emails don't require any response. He responds to the rest of them. \n\n20% of 80 is 16. So, he responds to 80 - 16 = 64 emails per day. \n\nIn a 5-day work week, he responds to 64 * 5 = 320 emails. \n\nAnswer: 320",
+        "finish_reason": "eos",
+        "tokens": 95,
+        "metrics": {
+          "parsed_prediction": "320",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "protocol": "fb03074f78e0df5311fc82cccac7f83c70bc451491cb57d3bbe0235eb397e4b9",
+  "selection": {
+    "protocol": "fb03074f78e0df5311fc82cccac7f83c70bc451491cb57d3bbe0235eb397e4b9",
+    "step": 0,
+    "rank": [
+      34,
+      13,
+      -0.03415038636552968,
+      0
+    ]
+  },
+  "parent_run": "m3_docstring_distill_v2",
+  "selected_sha": "4b0d8b83a6a63eb1e6a7c62f63976a1fe6f08ff02b6ecef048d287417328ccd1",
+  "mutations": {
+    "protocol": "b5919b62d16532ede1e393c313312ef8b80bfe884b927d78d465c058471763c2",
+    "tasks": 344,
+    "with_mutations": 248,
+    "edits": 992,
+    "attempts": 1455,
+    "operations": {
+      "1 to 0": 134,
+      "> to >=": 5,
+      "1 to 2": 132,
+      "> to <": 16,
+      "+ to -": 90,
+      "0 to 1": 111,
+      ">= to <=": 14,
+      "== to !=": 91,
+      "2 to 1": 61,
+      "False to True": 31,
+      "True to False": 36,
+      "/ to //": 17,
+      "* to +": 66,
+      "// to /": 4,
+      "- to +": 43,
+      "max to min": 16,
+      "% to //": 34,
+      "min to max": 8,
+      "!= to ==": 22,
+      "and to or": 16,
+      "<= to <": 5,
+      "<= to >=": 9,
+      "< to >": 13,
+      "all to any": 3,
+      "< to <=": 2,
+      "any to all": 3,
+      ">= to >": 6,
+      "or to and": 4
+    }
+  },
+  "steps": 1900,
+  "controls": 70,
+  "unchanged_parameter_tensors": 709
+}

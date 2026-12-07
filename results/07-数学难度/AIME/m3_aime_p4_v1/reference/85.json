@@ -1,0 +1,36 @@
+{
+  "id": "2024-II-5",
+  "gold": 80,
+  "year": 2024,
+  "signature": "9879bf4d445f9ff4f3497c79254652bf66bf50981bfe97ffdd3df2b1226856fc",
+  "t2t": {
+    "prediction": "#### 120",
+    "tokens": 5,
+    "finish_reason": "eos",
+    "sender": {
+      "prediction": "<TASK>\nLet ABCDEF be a convex equilateral hexagon in which all pairs of opposite sides are parallel. The triangle whose sides are extensions of segments AB, CD, and EF has side lengths 200, 240, and 300. Find the side length of the hexagon.\n</TASK>\n\n<ANALYSIS>\nThis problem involves a special type of convex equilateral hexagon with opposite sides parallel. Such a hexagon is known as a \"parallelogon,\" and in two dimensions, the only such hexagon is the regular hexagon. However, the problem states that the hexagon is equilateral but not necessarily regular, and it has opposite sides parallel.\n\nThe key insight is that the triangle formed by extending the sides AB, CD, and EF is related to the hexagon's geometry. This triangle is called the \"outer triangle\" or \"exterior triangle\" of the hexagon. The side lengths of this triangle (200, 240, and 300) are related to the side length of the hexagon.\n\nA useful consistency check is to note that the triangle formed by the extensions of the opposite sides of the hexagon is similar to the triangle formed by the sides of the hexagon. This is because the hexagon is equilateral and has opposite sides parallel, which implies that the triangle formed by the extensions is similar to the triangle formed by the sides of the hexagon.\n\nThe side length of the hexagon can be found by using the properties of similar triangles and the given side lengths of the triangle formed by the extensions. The side length of the hexagon is proportional to the side lengths of the triangle, and the proportionality factor can be determined from the given side lengths.",
+      "tokens": 358,
+      "finish_reason": "eos"
+    },
+    "score": {
+      "extracted": 120,
+      "correct": false,
+      "strict_format": true
+    }
+  },
+  "old_swat": {
+    "prediction": "The triangle whose sides are extensions of segments AB, CD, and EF has side lengths 200, 240, and 300. The side length of the hexagon is 100.",
+    "tokens": 46,
+    "finish_reason": "eos",
+    "sender_generated_tokens": 0,
+    "score": {
+      "extracted": null,
+      "correct": false,
+      "strict_format": false
+    }
+  },
+  "checkpoint_stat": [
+    3033320675,
+    1795264359211874167
+  ]
+}

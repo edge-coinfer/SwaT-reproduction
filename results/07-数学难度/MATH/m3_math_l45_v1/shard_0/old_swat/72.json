@@ -1,0 +1,12 @@
+{
+  "prediction": "2.5 cents to copy a page.  \nTo find how many pages can be copied for $20, divide the total amount by the cost per page:  \n$20 / $0.25 = 80.  \n\nAnswer: 80",
+  "tokens": 54,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 80,
+  "correct": false,
+  "gold": 800,
+  "index": 72,
+  "id": "MATH/train/prealgebra/240",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

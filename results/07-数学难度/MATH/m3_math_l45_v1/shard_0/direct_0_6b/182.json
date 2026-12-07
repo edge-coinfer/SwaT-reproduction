@@ -1,0 +1,11 @@
+{
+  "prediction": "To solve the problem, we need to find the number of ways to distribute six donuts into four different types, with the condition that each type must be used at least once.\n\nThis is a classic **stars and bars** problem, where we distribute $ n $ identical items into $ k $ distinct groups with each group having at least one item.\n\nThe formula for this is:\n\n$$\n\\binom{n-1}{k-1}\n$$\n\nHere, $ n = 6 $ (total donuts) and $ k = 4 $ (types of donuts). Plugging in the values:\n\n$$\n\\binom{6-1}{4-1} = \\binom{5}{3} = 10\n$$\n\nThus, the number of combinations that satisfy Bill's order requirements is:\n\n#### 10",
+  "finish_reason": "eos",
+  "tokens": 171,
+  "extracted": 10,
+  "correct": true,
+  "gold": 10,
+  "index": 182,
+  "id": "MATH/train/prealgebra/479",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

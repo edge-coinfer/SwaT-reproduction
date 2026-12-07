@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 434,
+  "record_id": "gsm8k:test:00434",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. George spent $5 and got 3 bags of chips and had 1% of his money left.\n2. The total amount spent is $5.\n3. The total amount spent includes the cost of chips and candy bars.\n4. The cost of chips is 40 cents each, and the number of bags he bought is 3.\n5. The total cost of chips is 3 * 40 = $120.\n6. The remaining money is 1% of $5, which is $0.05.\n7. The total amount spent is $120 + $0.05 = $120.05.\n8. The total amount he spent is $5, which means the cost of candy bars is $5 - $120.05 = -$115.05.\n9. Since the cost of candy bars is negative, it means he bought 1 candy bar.\n10. Therefore, the number of candy bars he bought is 1.\n\nAnswer: 1",
+        "finish_reason": "eos",
+        "tokens": 217,
+        "metrics": {
+          "parsed_prediction": "1",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. The vending machines sell chips for 40 cents and candy bars for 75 cents.\n2. George spent $5, which is 500 cents.\n3. He bought 3 bags of chips and had 1% of his money left.\n4. The total amount spent is 3 bags of chips (3 * 40 cents) + 1 candy bar (75 cents) = 120 + 75 = 195 cents.\n5. The remaining money is 500 - 195 = 305 cents.\n6. The number of candy bars he bought is 305 / 75 = 4.133..., which is approximately 4.\n7. However, since the answer must be an integer, we round down to 4.\n\nAnswer: 4",
+        "finish_reason": "eos",
+        "tokens": 178,
+        "metrics": {
+          "parsed_prediction": "4",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

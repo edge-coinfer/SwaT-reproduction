@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 295,
+  "record_id": "gsm8k:test:00295",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "100 + 50 + 20 = 170\n170 + 10 + 10 = 190\n190 + 20 = 210\n\nAnswer: 210",
+        "finish_reason": "eos",
+        "tokens": 53,
+        "metrics": {
+          "parsed_prediction": "210",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "100 pushups  \n50 squats  \n20 dumbbell presses  \n\nTotal: 200 pushups + 50 squats + 20 dumbbell presses = 270",
+        "finish_reason": "eos",
+        "tokens": 43,
+        "metrics": {
+          "parsed_prediction": "270",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

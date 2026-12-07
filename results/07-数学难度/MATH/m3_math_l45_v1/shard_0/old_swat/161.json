@@ -1,0 +1,12 @@
+{
+  "prediction": "We are given the equation $xy + 5x + 4y = -5$. Let's solve this step by step.\n\n1. Start by factoring the left-hand side:\n   $$\n   xy + 5x + 4y = -5\n   $$\n   Add 20 to both sides to complete the factoring:\n   $$\n   xy + 5x + 4y + 20 = 15\n   $$\n   Factor the left-hand side:\n   $$\n   (x + 4)(y + 5) = 15\n   $$\n\n2. Now we need to find integers $x$ and $y$ such that $(x + 4)(y + 5) = 15$. The possible factor pairs of 15 are:\n   - (1, 15)\n   - (3, 5)\n   - (5, 3)\n   - (15, 1)\n\n3. For each factor pair, solve for $x$ and $y$:\n   - If $x + 4 = 1$ and $y + 5 = 15$, then $x = -3$ and $y = 10$\n   - If $x + 4 = 3$ and $y + 5 = 5$, then $x = -1$ and $y = 0$\n   - If $x + 4 = 5$ and $y + 5 = 3$, then $x = 1$ and $y = -2$\n   - If $x + 4 = 15$ and $y + 5 = 1$, then $x = 11$ and $y = -4$\n\n4. Among these, the greatest possible value of $y$ is 10.\n\nFinal answer: 10",
+  "tokens": 393,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 10,
+  "correct": true,
+  "gold": 10,
+  "index": 161,
+  "id": "MATH/train/algebra/1560",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

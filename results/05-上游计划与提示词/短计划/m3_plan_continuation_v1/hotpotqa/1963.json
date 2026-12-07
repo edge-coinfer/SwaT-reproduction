@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 1963,
+  "record_id": "hotpotqa_bridge:validation:5a75e60e55429976ec32bc88",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "José Bispo Clementino dos Santos dos Santos",
+        "finish_reason": "eos",
+        "tokens": 10,
+        "metrics": {
+          "parsed_prediction": "josé bispo clementino dos santos dos santos",
+          "exact_match": 0.0,
+          "f1": 0.8333333333333333
+        }
+      },
+      "plan": {
+        "prediction": "José Bispo Clementino dos Santos",
+        "finish_reason": "eos",
+        "tokens": 8,
+        "metrics": {
+          "parsed_prediction": "josé bispo clementino dos santos",
+          "exact_match": 1.0,
+          "f1": 1.0
+        }
+      }
+    }
+  }
+}

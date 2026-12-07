@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1311,
+  "record_id": "gsm8k:test:01311",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The caretaker needs to buy 3 feet of line for every foot of dock. Right now, there is 200 feet of dock, and he has 6 feet of new line. To find the total line needed, we calculate 3 feet per foot of dock, so 3 * 200 = 600 feet. He already has 6 feet, so he needs 600 - 6 = 594 feet. The answer is 594.",
+        "finish_reason": "eos",
+        "tokens": 104,
+        "metrics": {
+          "parsed_prediction": "594",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The line needs to be bought for 3 feet for every foot of dock. The dock is 200 feet long, so the total line needed is 200 * 3 = 600 feet. The line he has is 6 feet, so he needs to buy 600 - 6 = 594 feet. \n\nAnswer: 594",
+        "finish_reason": "eos",
+        "tokens": 81,
+        "metrics": {
+          "parsed_prediction": "594",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

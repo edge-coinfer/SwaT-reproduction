@@ -1,0 +1,12 @@
+{
+  "prediction": "m = 2, n = 3, p = 4",
+  "tokens": 14,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 24,
+  "index": 63,
+  "id": "MATH/train/algebra/109",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

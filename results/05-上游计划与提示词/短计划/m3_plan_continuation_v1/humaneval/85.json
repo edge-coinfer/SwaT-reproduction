@@ -1,0 +1,260 @@
+{
+  "dataset": "humaneval",
+  "index": 85,
+  "record_id": "humaneval:test:HumanEval/85",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "empty": {
+      "empty": {
+        "prediction": "    res = []\n    for i in range(len(lst)):\n        if i % 2 == 0:\n            res.append(lst[i])\n    return res\n",
+        "answer_ids": [
+          262,
+          592,
+          284,
+          4167,
+          262,
+          369,
+          600,
+          304,
+          2088,
+          6901,
+          46046,
+          9957,
+          286,
+          421,
+          600,
+          1018,
+          220,
+          17,
+          621,
+          220,
+          15,
+          510,
+          310,
+          592,
+          2057,
+          46046,
+          989,
+          2546,
+          262,
+          470,
+          592,
+          198
+        ],
+        "tokens": 32,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "plan": {
+        "prediction": "    res = []\n    for i in range(len(lst)):\n        if i % 2 == 0 and lst[i] % 2 == 0:\n            res.append(lst[i])\n    return res\n",
+        "answer_ids": [
+          262,
+          592,
+          284,
+          4167,
+          262,
+          369,
+          600,
+          304,
+          2088,
+          6901,
+          46046,
+          9957,
+          286,
+          421,
+          600,
+          1018,
+          220,
+          17,
+          621,
+          220,
+          15,
+          323,
+          18845,
+          989,
+          60,
+          1018,
+          220,
+          17,
+          621,
+          220,
+          15,
+          510,
+          310,
+          592,
+          2057,
+          46046,
+          989,
+          2546,
+          262,
+          470,
+          592,
+          198
+        ],
+        "tokens": 42,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    "plan": {
+      "empty": {
+        "prediction": "    res = 0\n    for i in range(len(lst)):\n        if lst[i] % 2 == 0 and i % 2 == 1:\n            res += lst[i]\n    return res\n",
+        "answer_ids": [
+          262,
+          592,
+          284,
+          220,
+          15,
+          198,
+          262,
+          369,
+          600,
+          304,
+          2088,
+          6901,
+          46046,
+          9957,
+          286,
+          421,
+          18845,
+          989,
+          60,
+          1018,
+          220,
+          17,
+          621,
+          220,
+          15,
+          323,
+          600,
+          1018,
+          220,
+          17,
+          621,
+          220,
+          16,
+          510,
+          310,
+          592,
+          1421,
+          18845,
+          989,
+          921,
+          262,
+          470,
+          592,
+          198
+        ],
+        "tokens": 44,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 1.0
+        },
+        "execution": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      },
+      "plan": {
+        "prediction": "    res = 0\n    for i in range(len(lst)):\n        if lst[i] % 2 == 0 and i % 2 == 1:\n            res += lst[i]\n    return res\n",
+        "answer_ids": [
+          262,
+          592,
+          284,
+          220,
+          15,
+          198,
+          262,
+          369,
+          600,
+          304,
+          2088,
+          6901,
+          46046,
+          9957,
+          286,
+          421,
+          18845,
+          989,
+          60,
+          1018,
+          220,
+          17,
+          621,
+          220,
+          15,
+          323,
+          600,
+          1018,
+          220,
+          17,
+          621,
+          220,
+          16,
+          510,
+          310,
+          592,
+          1421,
+          18845,
+          989,
+          921,
+          262,
+          470,
+          592,
+          198
+        ],
+        "tokens": 44,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 1.0
+        },
+        "execution": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    "original": {
+      "empty": {
+        "prediction": "res = []\n    for i in range(0, len(lst)):\n        if i % 2 == 0:\n            res.append(lst[i])\n    return sum(res)",
+        "finish_reason": "eos",
+        "tokens": 36,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "IndentationError"
+        }
+      },
+      "plan": {
+        "prediction": "res = 0\n    for i in range(len(lst)):\n        if i % 2 == 0 and i % 3 == 1:\n            res += lst[i]\n    return res",
+        "finish_reason": "eos",
+        "tokens": 41,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "IndentationError"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,243 @@
+{
+  "dataset": "humaneval",
+  "index": 91,
+  "record_id": "humaneval:test:HumanEval/91",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "empty": {
+      "empty": {
+        "prediction": "    count = 0\n    for sentence in S.split('.'):\n        if sentence[0] == 'I':\n            count += 1\n    return count\n",
+        "answer_ids": [
+          262,
+          1760,
+          284,
+          220,
+          15,
+          198,
+          262,
+          369,
+          11652,
+          304,
+          328,
+          5289,
+          4291,
+          11043,
+          286,
+          421,
+          11652,
+          58,
+          15,
+          60,
+          621,
+          364,
+          40,
+          3646,
+          310,
+          1760,
+          1421,
+          220,
+          16,
+          198,
+          262,
+          470,
+          1760,
+          198
+        ],
+        "tokens": 34,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "plan": {
+        "prediction": "    count = 0\n    for word in S.split('.'):\n        if word[0] == 'I':\n            count += 1\n    return count\n",
+        "answer_ids": [
+          262,
+          1760,
+          284,
+          220,
+          15,
+          198,
+          262,
+          369,
+          3409,
+          304,
+          328,
+          5289,
+          4291,
+          11043,
+          286,
+          421,
+          3409,
+          58,
+          15,
+          60,
+          621,
+          364,
+          40,
+          3646,
+          310,
+          1760,
+          1421,
+          220,
+          16,
+          198,
+          262,
+          470,
+          1760,
+          198
+        ],
+        "tokens": 34,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    "plan": {
+      "empty": {
+        "prediction": "    sentences = S.split('?', '?', '.')\n    count = 0\n    for sentence in sentences:\n        if sentence.startswith('I'):\n            count += 1\n    return count\n",
+        "answer_ids": [
+          262,
+          22870,
+          284,
+          328,
+          5289,
+          492,
+          49634,
+          31067,
+          516,
+          6256,
+          1305,
+          262,
+          1760,
+          284,
+          220,
+          15,
+          198,
+          262,
+          369,
+          11652,
+          304,
+          22870,
+          510,
+          286,
+          421,
+          11652,
+          26157,
+          492,
+          40,
+          11043,
+          310,
+          1760,
+          1421,
+          220,
+          16,
+          198,
+          262,
+          470,
+          1760,
+          198
+        ],
+        "tokens": 40,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "TypeError"
+        }
+      },
+      "plan": {
+        "prediction": "    sentences = S.split('.')\n    count = 0\n    for sentence in sentences:\n        if sentence.startswith('I'):\n            count += 1\n    return count\n",
+        "answer_ids": [
+          262,
+          22870,
+          284,
+          328,
+          5289,
+          98655,
+          262,
+          1760,
+          284,
+          220,
+          15,
+          198,
+          262,
+          369,
+          11652,
+          304,
+          22870,
+          510,
+          286,
+          421,
+          11652,
+          26157,
+          492,
+          40,
+          11043,
+          310,
+          1760,
+          1421,
+          220,
+          16,
+          198,
+          262,
+          470,
+          1760,
+          198
+        ],
+        "tokens": 35,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    "original": {
+      "empty": {
+        "prediction": "count = 0\n    for sentence in S.split('.'):\n        if sentence[0] == 'I':\n            count += 1\n    return count",
+        "finish_reason": "eos",
+        "tokens": 33,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "IndentationError"
+        }
+      },
+      "plan": {
+        "prediction": "count = 0\n    for sentence in S.split('.'):\n        if sentence[0] == 'I':\n            count += 1\n    return count",
+        "finish_reason": "eos",
+        "tokens": 33,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "IndentationError"
+        }
+      }
+    }
+  }
+}

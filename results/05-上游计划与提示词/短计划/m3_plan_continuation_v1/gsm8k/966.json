@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 966,
+  "record_id": "gsm8k:test:00966",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "12 + 4 = 16; 16 - 1 = 15; 15 - 1 = 14; 14 - 1 = 13; 13 - 1 = 12; 12 - 1 = 11; 11 - 1 = 10; 10 - 1 = 9; 9 - 1 = 8; 8 - 1 = 7; 7 - 1 = 6; 6 - 1 = 5; 5 - 1 = 4; 4 - 1 = 3; 3 - 1 = 2; 2 - 1 = 1; 1 - 1 = 0; 0 - 1 = 1; 1 - 1 = 0; 0 - 1 = 1; 1 - 1 = 0; 0 - 1 = 1; 1 - 1 = 0; 0 - 1 = 1; 1 - 1 = 0; 0 - 1 = 1; 1 - 1 = 0; 0 - 1 = 1; 1 - 1 = 0; 0 - 1 = 1; 1 - 1 = 0; 0 - 1 = 1; 1 - 1 = 0; 0 - 1 = 1; 1 - 1 = 0; 0 - 1 = 1; 1 - 1 = 0; 0 - 1 = 1; 1 - 1 = 0; 0 - 1 = 1; 1 - 1 = 0; 0 - 1 = 1; 1 - 1 = 0; 0 - 1 = 1; 1 - 1 = 0; 0 - 1 = 1; 1 - 1 = 0; 0 - 1 = 1; 1 - 1 = 0; 0 - 1 = 1; 1 - 1 = 0; 0 - 1 = 1; 1 - 1 = 0; 0 - 1 = 1; 1 - 1 = 0; 0 -",
+        "finish_reason": "cutoff",
+        "tokens": 512,
+        "metrics": {
+          "parsed_prediction": "0",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Greta made a batch for herself; one dozen cream cheese swirl brownies.  \n2. At her office, they threw her a party and sent her home with 1/2 a dozen brownies.  \n3. When she arrived home, her friends were there to throw her a surprise party and had 4 dozen brownies waiting.  \n4. During the party, 1 1/2 dozen brownies were eaten.  \n5. The total number of brownies eaten is 1 1/2 dozen - 1 1/2 dozen = 0.  \n6. The total number of brownies left is 1 dozen - 1/2 dozen = 1/2 dozen.  \n7. The total number of individual brownies left is 1/2 dozen * 12 = 6.  \n\nAnswer: 6",
+        "finish_reason": "eos",
+        "tokens": 177,
+        "metrics": {
+          "parsed_prediction": "6",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

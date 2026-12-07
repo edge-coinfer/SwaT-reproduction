@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 550,
+  "record_id": "gsm8k:test:00550",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "# Calculate the total cost of the items Daniel wants to buy\ntotal_cost = 5 * 1.50 + 2 * 0.25 + 1 * 12 + 1 * 10\n# Apply the 10% discount\ntotal_cost -= total_cost * 0.10\n# Output the result\nprint(total_cost)  # Output: 12.5",
+        "finish_reason": "eos",
+        "tokens": 87,
+        "metrics": {
+          "parsed_prediction": "12.5",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The shop gives a 10% discount on all the purchased items. Let's calculate the total cost:\n\n- 5 notebooks at $1.50 each: $5 × $1.50 = $7.50\n- 2 pens at $0.25 each: $2 × $0.25 = $0.50\n- 1 calculator at $12 each: $1 × $12 = $12\n- 1 geometry set at $10: $1 × $10 = $10\n\nTotal cost before discount: $7.50 + $0.50 + $12 + $10 = $30\n\nTotal cost after discount: $30 × 0.90 = $27\n\nDaniel has to spend $27 on all the items he wants to buy.",
+        "finish_reason": "eos",
+        "tokens": 182,
+        "metrics": {
+          "parsed_prediction": "27",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "2025-dataset-28",
+  "gold": 104,
+  "year": 2025,
+  "signature": "9879bf4d445f9ff4f3497c79254652bf66bf50981bfe97ffdd3df2b1226856fc",
+  "t2t": {
+    "prediction": "#### 12\n\n#### 12",
+    "tokens": 9,
+    "finish_reason": "eos",
+    "sender": {
+      "prediction": "<TASK>\nLet ${\\triangle ABC}$ be a right triangle with $\\angle A = 90^\\circ$ and $BC = 38.$ There exist points $K$ and $L$ inside the triangle such\n$$AK = AL = BK = CL = KL = 14.$$\nThe area of the quadrilateral $BKLC$ can be expressed as $n\\sqrt3$ for some positive integer $n.$ Find $n.$\n</TASK>\n\n<ANALYSIS>\nThis problem involves a right triangle with specific points inside it that satisfy several equal distance conditions. The key is to use coordinate geometry or geometric constructions to find the positions of points $K$ and $L$ that satisfy the given distances.\n\nFirst, place the triangle in the coordinate plane with $A$ at the origin $(0, 0)$, $B$ at $(a, 0)$, and $C$ at $(0, b)$, since $\\angle A = 90^\\circ$. Then, $BC = \\sqrt{a^2 + b^2} = 38$.\n\nNext, find coordinates for points $K$ and $L$ such that:\n- $AK = AL = 14$\n- $BK = CL = 14$\n- $KL = 14$\n\nThese conditions suggest that $K$ and $L$ lie on the intersection of circles centered at $A$ and $B$ (for $K$) and circles centered at $A$ and $C$ (for $L$), with radius 14. The intersection of these circles will give possible coordinates for $K$ and $L$.\n\nOnce $K$ and $L$ are determined, the area of quadrilateral $BKLC$ can be found using the coordinates of the four points. Since the area is given as $n\\sqrt{3}$, this suggests that the quadrilateral is related to an equilateral triangle or has some symmetry involving $\\sqrt{3}$.\n\nA useful consistency check is to verify that the distances between the points $B$, $K$, $L$, and $C$ match the given values, and that the area formula using coordinates or vectors gives a result that is a multiple of $\\sqrt{3}$. This will help confirm that the solution is consistent with the problem's constraints.",
+      "tokens": 483,
+      "finish_reason": "eos"
+    },
+    "score": {
+      "extracted": 12,
+      "correct": false,
+      "strict_format": true
+    }
+  },
+  "old_swat": {
+    "prediction": "The area of the quadrilateral $BKLC$ can be calculated as follows:\n\n- Since $AK = AL = BK = CL = 14$, the quadrilateral is a square with side length 14.\n- The area of a square is $s^2$, where $s = 14$.\n- Therefore, the area is $14^2 = 196$.\n\nThe area of the quadrilateral $BKLC$ is $196$, which can be expressed as $n\\sqrt{3}$ for some positive integer $n$. Since $196 = 14^2 = 14 \\times 14$, we have $n = 14$.\n\nFinal answer: 14",
+    "tokens": 155,
+    "finish_reason": "eos",
+    "sender_generated_tokens": 0,
+    "score": {
+      "extracted": 14,
+      "correct": false,
+      "strict_format": false
+    }
+  },
+  "checkpoint_stat": [
+    3033320739,
+    1796028083007004456
+  ],
+  "aime_swat": {
+    "prediction": "Let $x$ be the length of the side of the triangle. Then, by the Pythagorean theorem, $x^2 + 38^2 = 38^2$ , so $x = 14$ . Then, by the Pythagorean theorem, $14^2 + 14^2 = 28^2$ , so $28^2 = 14^2 + 14^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28^2 = 28^2$ , so $28",
+    "tokens": 2048,
+    "finish_reason": "cutoff",
+    "sender_generated_tokens": 0,
+    "score": {
+      "extracted": null,
+      "correct": false,
+      "strict_format": false
+    }
+  }
+}

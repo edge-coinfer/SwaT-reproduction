@@ -1,0 +1,11 @@
+{
+  "prediction": "$$\n\\frac{66,\\!666^4}{22,\\!222^4} = \\left( \\frac{66,\\!666}{22,\\!222} \\right)^4 = \\left( \\frac{3}{1} \\right)^4 = 3^4 = 81\n$$\n\n#### 81",
+  "finish_reason": "eos",
+  "tokens": 83,
+  "extracted": 81,
+  "correct": true,
+  "gold": 81,
+  "index": 39,
+  "id": "MATH/train/algebra/865",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

@@ -1,0 +1,259 @@
+{
+  "dataset": "humaneval",
+  "index": 105,
+  "record_id": "humaneval:test:HumanEval/105",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "empty": {
+      "empty": {
+        "prediction": "    arr.sort()\n    res = []\n    for i in range(len(arr)):\n        res.append(arr[i])\n        if i < 9:\n            res.append(str(arr[i]))\n    return res\n",
+        "answer_ids": [
+          262,
+          2890,
+          10614,
+          741,
+          262,
+          592,
+          284,
+          4167,
+          262,
+          369,
+          600,
+          304,
+          2088,
+          6901,
+          10939,
+          9957,
+          286,
+          592,
+          2057,
+          10939,
+          989,
+          2546,
+          286,
+          421,
+          600,
+          366,
+          220,
+          24,
+          510,
+          310,
+          592,
+          2057,
+          4199,
+          10939,
+          989,
+          10907,
+          262,
+          470,
+          592,
+          198
+        ],
+        "tokens": 40,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "plan": {
+        "prediction": "    arr = sorted(arr)\n    res = []\n    for i in range(len(arr)):\n        if 1 <= arr[i] <= 9:\n            res.append(str(arr[i]))\n        else:\n            res.append(\"\")\n    return res\n",
+        "answer_ids": [
+          262,
+          2890,
+          284,
+          10615,
+          10939,
+          340,
+          262,
+          592,
+          284,
+          4167,
+          262,
+          369,
+          600,
+          304,
+          2088,
+          6901,
+          10939,
+          9957,
+          286,
+          421,
+          220,
+          16,
+          2651,
+          2890,
+          989,
+          60,
+          2651,
+          220,
+          24,
+          510,
+          310,
+          592,
+          2057,
+          4199,
+          10939,
+          989,
+          10907,
+          286,
+          770,
+          510,
+          310,
+          592,
+          2057,
+          31764,
+          262,
+          470,
+          592,
+          198
+        ],
+        "tokens": 48,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    "plan": {
+      "empty": {
+        "prediction": "    arr = [num for num in arr if 1 <= num <= 9]\n    arr.sort()\n    arr.reverse()\n    return [word for word in arr]\n",
+        "answer_ids": [
+          262,
+          2890,
+          284,
+          508,
+          2413,
+          369,
+          1629,
+          304,
+          2890,
+          421,
+          220,
+          16,
+          2651,
+          1629,
+          2651,
+          220,
+          24,
+          921,
+          262,
+          2890,
+          10614,
+          741,
+          262,
+          2890,
+          32081,
+          741,
+          262,
+          470,
+          508,
+          1158,
+          369,
+          3409,
+          304,
+          2890,
+          921
+        ],
+        "tokens": 35,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "plan": {
+        "prediction": "    arr = [x for x in arr if 1 <= x <= 9]\n    arr.sort()\n    arr = [word for word in arr]\n    return arr\n",
+        "answer_ids": [
+          262,
+          2890,
+          284,
+          508,
+          87,
+          369,
+          856,
+          304,
+          2890,
+          421,
+          220,
+          16,
+          2651,
+          856,
+          2651,
+          220,
+          24,
+          921,
+          262,
+          2890,
+          10614,
+          741,
+          262,
+          2890,
+          284,
+          508,
+          1158,
+          369,
+          3409,
+          304,
+          2890,
+          921,
+          262,
+          470,
+          2890,
+          198
+        ],
+        "tokens": 36,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    "original": {
+      "empty": {
+        "prediction": "def by_length(arr):\n    res = []\n    for i in range(1, 10):\n        res.append(arr.sort(i))\n    return res",
+        "finish_reason": "eos",
+        "tokens": 32,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "TypeError"
+        }
+      },
+      "plan": {
+        "prediction": "def by_length(arr):\n    arr.sort()\n    res = []\n    for i in range(len(arr)):\n        if 1 <= arr[i] <= 9:\n            res.append(str(arr[i]))\n        else:\n            res.append(\"\")\n    return res",
+        "finish_reason": "eos",
+        "tokens": 50,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    }
+  }
+}

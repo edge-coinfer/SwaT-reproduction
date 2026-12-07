@@ -1,0 +1,12 @@
+{
+  "prediction": "The car is averaging 50 miles per hour.  \nThe time for a 450-mile trip is $ \\frac{450}{50} = 9 $ hours.  \nThe time for a 475-mile trip is $ \\frac{475}{50} = 9.5 $ hours.  \nThe difference in time is $ 9.5 - 9 = 0.5 $ hours.  \nConvert 0.5 hours to minutes: $ 0.5 \\times 60 = 30 $ minutes.  \n\nAnswer: 30",
+  "tokens": 126,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 30,
+  "correct": true,
+  "gold": 30,
+  "index": 4,
+  "id": "MATH/train/prealgebra/1146",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

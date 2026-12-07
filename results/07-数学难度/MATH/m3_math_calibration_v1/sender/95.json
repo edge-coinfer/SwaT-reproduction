@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nFor what real value of $v$ is $\\frac{-21-\\sqrt{301}}{10}$ a root of $5x^2+21x+v$?\n</TASK>\n\n<ANALYSIS>\nTo find the value of $v$, substitute the given root $\\frac{-21-\\sqrt{301}}{10}$ into the quadratic equation $5x^2 + 21x + v = 0$ and solve for $v$. This will involve expanding the equation and simplifying to isolate $v$.\n\nA useful consistency check is to verify that the sum of the roots of the quadratic equation is $-\\frac{21}{5}$, since the coefficient of $x$ is 21 and the leading coefficient is 5. This can help ensure that the value of $v$ is consistent with the properties of the quadratic equation.",
+  "finish_reason": "eos",
+  "tokens": 188,
+  "index": 95,
+  "id": "MATH/train/algebra/1140",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

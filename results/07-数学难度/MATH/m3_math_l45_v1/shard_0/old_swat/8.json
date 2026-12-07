@@ -1,0 +1,12 @@
+{
+  "prediction": "The square has a diagonal of length $10\\sqrt{2}$ centimeters. The area of a square is given by $ \\frac{d^2}{2} $, where $ d $ is the diagonal. \n\n$$\n\\text{Area} = \\frac{(10\\sqrt{2})^2}{2} = \\frac{100 \\times 2}{2} = 100\n$$\n\nThe number of square centimeters in the area of the square is 100.",
+  "tokens": 110,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 100,
+  "index": 8,
+  "id": "MATH/train/prealgebra/821",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

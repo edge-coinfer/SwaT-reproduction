@@ -1,0 +1,12 @@
+{
+  "prediction": "We are given the equation:\n\n$$\n8^{4x-6} = \\left(\\frac{1}{2}\\right)^{x+5}\n$$\n\nFirst, simplify both sides:\n\n$$\n8^{4x-6} = 2^{3(4x-6)} = 2^{12x - 18}\n$$\n\n$$\n\\left(\\frac{1}{2}\\right)^{x+5} = 2^{-(x+5)}\n$$\n\nNow, equate the exponents:\n\n$$\n12x - 18 = -(x + 5)\n$$\n\n$$\n12x - 18 = -x - 5\n$$\n\n$$\n12x + x = -5 + 18\n$$\n\n$$\n13x = 13\n$$\n\n$$\nx = 1\n$$\n\n### Final Answer:\n$$\n\\boxed{1}\n$$",
+  "tokens": 197,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 1,
+  "correct": true,
+  "gold": 1,
+  "index": 29,
+  "id": "MATH/train/algebra/1492",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

@@ -1,0 +1,12 @@
+{
+  "prediction": "The average cost for each pencil is $19.90 + $6.95 = $26.85. To find the average cost in cents, divide by 200: $26.85 / 200 = $0.13725. Rounded to the nearest cent, the average cost is $0.14.",
+  "tokens": 79,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 13,
+  "index": 102,
+  "id": "MATH/train/prealgebra/886",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

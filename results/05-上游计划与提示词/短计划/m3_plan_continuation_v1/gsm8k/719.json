@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 719,
+  "record_id": "gsm8k:test:00719",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "25 * 3 = 75\n25 * 4 = 100\n75 + 100 = 175\nAnswer: 175",
+        "finish_reason": "eos",
+        "tokens": 40,
+        "metrics": {
+          "parsed_prediction": "175",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Calculate the total number of sacks of rice:  \n   $ 20 $ sacks.\n\n2. Subtract the sacks given to the cousin and brother:  \n   $ 20 - 3 - 4 = 13 $ sacks.\n\n3. Multiply the number of sacks by the weight per sack:  \n   $ 13 \\times 25 = 325 $ kilograms.\n\n4. The total weight given to the cousin and brother is:  \n   $ 325 $ kilograms.\n\nAnswer: 325",
+        "finish_reason": "eos",
+        "tokens": 112,
+        "metrics": {
+          "parsed_prediction": "325",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 165,
+  "record_id": "gsm8k:test:00165",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "# Calculate the total cost of the items\ntotal_cost = 1090 + 157 + 74 + 102 = 1323\n\n# Subtract the total cost from the budget\nremaining_money = 1500 - total_cost = 1500 - 1323 = 177\n\n# The answer is 177\nAnswer: 177",
+        "finish_reason": "eos",
+        "tokens": 91,
+        "metrics": {
+          "parsed_prediction": "177",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The total cost of the items is:\n€1090 + €157 + €74 + €102 = €1423\n\nShe has a budget of €1500, so the amount left for her clothing is:\n€1500 - €1423 = €77\n\nAnswer: 77",
+        "finish_reason": "eos",
+        "tokens": 75,
+        "metrics": {
+          "parsed_prediction": "77",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

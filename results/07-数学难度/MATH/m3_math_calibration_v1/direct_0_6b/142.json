@@ -1,0 +1,11 @@
+{
+  "prediction": "4(x + 7) = 4x + 28\n\n#### 28",
+  "finish_reason": "eos",
+  "tokens": 19,
+  "extracted": 28,
+  "correct": false,
+  "gold": 20,
+  "index": 142,
+  "id": "MATH/train/prealgebra/278",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

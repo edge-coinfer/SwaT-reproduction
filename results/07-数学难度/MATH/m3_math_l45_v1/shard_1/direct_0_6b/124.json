@@ -1,0 +1,11 @@
+{
+  "prediction": "To find how many two-digit positive integers have at least one 7 as a digit, we can use the principle of inclusion-exclusion.\n\n### Step 1: Total two-digit numbers\nTwo-digit numbers range from 10 to 99. There are $99 - 10 + 1 = 90$ two-digit numbers.\n\n### Step 2: Count numbers with at least one 7\nWe can calculate the total number of two-digit numbers that have at least one 7 by subtracting from the total the number of two-digit numbers that do **not** have a 7.\n\n- Numbers without a 7:  \n  - First digit: 1-9 excluding 7 → 8 choices  \n  - Second digit: 0-9 excluding 7 → 9 choices  \n  - Total: $8 \\times 9 = 72$\n\n- Numbers with at least one 7:  \n  $90 - 72 = 18$\n\n### Final Answer:\n#### 18",
+  "finish_reason": "eos",
+  "tokens": 213,
+  "extracted": 18,
+  "correct": true,
+  "gold": 18,
+  "index": 124,
+  "id": "MATH/train/prealgebra/895",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

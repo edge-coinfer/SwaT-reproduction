@@ -1,0 +1,12 @@
+{
+  "prediction": "The length of the rectangle is increased by 25%, so the new length is $1.25 \\times \\text{original length}$. The width is decreased to keep the area unchanged, so the new width is $ \\frac{1}{1.25} \\times \\text{original width} $. The difference between the original length and the new length is $0.25 \\times \\text{original length}$. The difference between the original width and the new width is $ \\frac{1}{1.25} - 1 = 0.6667 \\times \\text{original width}$. Therefore, the rectangle's width was decreased by $ \\frac{1}{1.25} - 1 = 0.6667 $, or approximately 66.67%. \n\nFinal answer: 66.67",
+  "tokens": 185,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 20,
+  "index": 86,
+  "id": "MATH/train/prealgebra/118",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nIf $2010a + 2014b = 2018$ and $2012a + 2016b = 2020$, what is the value of $a - b$ ?\n</TASK>\n\n<ANALYSIS>\nTo find the value of $a - b$, we can solve the system of linear equations:\n\n1. $2010a + 2014b = 2018$\n2. $2012a + 2016b = 2020$\n\nA useful method is to eliminate one variable by manipulating the equations. For example, subtract the first equation from the second to eliminate $a$ or $b$. A consistency check is to verify that the coefficients and constants are consistent with the structure of the equations, ensuring that the system has a unique solution.",
+  "finish_reason": "eos",
+  "tokens": 188,
+  "index": 105,
+  "id": "MATH/train/algebra/381",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

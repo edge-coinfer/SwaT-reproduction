@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 866,
+  "record_id": "gsm8k:test:00866",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Sofie has 25 more books than Anne, so Anne has 25 fewer books than Fawn. Let's calculate:\n\nAnne has 12 fewer books than Fawn, so Fawn has 12 more books than Anne. \n\nLet Fawn's books be x. Then Anne has x - 12, and Sofie has x + 25. Together, they have 85 books:\n\nx + (x - 12) + (x + 25) = 85\n\nSimplify:\n\n3x + 13 = 85\n\n3x = 72\n\nx = 24\n\nSo, Fawn has 24 books. \n\nAnswer: 24",
+        "finish_reason": "eos",
+        "tokens": 153,
+        "metrics": {
+          "parsed_prediction": "24",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Let's solve the problem step by step:\n\n1. Let the number of books Anne has be $ A $.\n2. According to the problem, Anne has 12 fewer books than Fawn, so Fawn has $ A + 12 $ books.\n3. Sofie has 25 more books than Anne, so Sofie has $ A + 25 $ books.\n4. Together, they have 85 books. So, the total number of books is:\n   $$\n   A + (A + 12) + (A + 25) = 85\n   $$\n5. Simplify the equation:\n   $$\n   3A + 37 = 85\n   $$\n6. Solve for $ A $:\n   $$\n   3A = 85 - 37 = 48\n   $$\n   $$\n   A = 16\n   $$\n7. Since Fawn has $ A + 12 $ books, Fawn has:\n   $$\n   16 + 12 = 28\n   $$\n\nFinal answer: 28",
+        "finish_reason": "eos",
+        "tokens": 243,
+        "metrics": {
+          "parsed_prediction": "28",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

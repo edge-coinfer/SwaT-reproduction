@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 287,
+  "record_id": "gsm8k:test:00287",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The flag has 3 rows of 8 stars, 2 rows of 6 stars, and the rest are 5-star rows. The total number of rows is 3 + 2 + (total number of 5-star rows). The total number of stars is 3*8 + 2*6 + (total number of 5-star rows)*5. The total number of rows is 3 + 2 + (total number of 5-star rows). The total number of rows is 3 + 2 + (total number of 5-star rows). The total number of rows is 3 + 2 + (total number of 5-star rows). The total number of rows is 3 + 2 + (total number of 5-star rows). The total number of rows is 3 + 2 + (total number of 5-star rows). The total number of rows is 3 + 2 + (total number of 5-star rows). The total number of rows is 3 + 2 + (total number of 5-star rows). The total number of rows is 3 + 2 + (total number of 5-star rows). The total number of rows is 3 + 2 + (total number of 5-star rows). The total number of rows is 3 + 2 + (total number of 5-star rows). The total number of rows is 3 + 2 + (total number of 5-star rows). The total number of rows is 3 + 2 + (total number of 5-star rows). The total number of rows is 3 + 2 + (total number of 5-star rows). The total number of rows is 3 + 2 + (total number of 5-star rows). The total number of rows is 3 + 2 + (total number of 5-star rows). The total number of rows is 3 + 2 + (total number of 5-star rows). The total number of rows is 3 + 2 + (total number of 5-star rows). The total number of rows is 3 + 2 + (total number of 5-star rows). The total number of rows is 3 + 2 + (total number of 5-star rows). The total number of rows is 3 + 2 + (total number of 5-star rows). The total number of rows is 3 + 2 + (total number of",
+        "finish_reason": "cutoff",
+        "tokens": 512,
+        "metrics": {
+          "parsed_prediction": "2",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The flag has 3 rows of 8 stars, 2 rows of 6 stars, and the rest are 5-star rows. The total number of rows is 3 + 2 + (total rows - 5) = 5 + (total rows - 5) = total rows. The total number of stars is 3*8 + 2*6 + (total rows - 5)*5 = 24 + 12 + 5*(total rows - 5) = 36 + 5*(total rows - 5). The total number of stars is also 76. So, 36 + 5*(total rows - 5) = 76. Solving for total rows, we get 5*(total rows - 5) = 40, so total rows = 12. The number of 5-star rows is 12 - 3 - 2 = 7. \n\nAnswer: 7",
+        "finish_reason": "eos",
+        "tokens": 205,
+        "metrics": {
+          "parsed_prediction": "7",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

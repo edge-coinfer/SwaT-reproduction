@@ -1,0 +1,12 @@
+{
+  "prediction": "The least four-digit positive integer, with all different digits, that is divisible by each of its digits is 1234.",
+  "tokens": 27,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 1236,
+  "index": 44,
+  "id": "MATH/train/prealgebra/163",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

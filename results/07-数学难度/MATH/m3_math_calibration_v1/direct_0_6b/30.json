@@ -1,0 +1,11 @@
+{
+  "prediction": "To find the number of multiples of 10 between 11 and 103, we first identify the smallest multiple of 10 greater than 11, which is 20. The largest multiple of 10 less than 103 is 100. \n\nWe then calculate how many multiples of 10 exist in this range. The sequence of multiples of 10 is 20, 30, 40, ..., 100. This is an arithmetic sequence with a common difference of 10.\n\nThe number of terms in this sequence can be calculated using the formula for the nth term of an arithmetic sequence:\n\n$$\na_n = a_1 + (n - 1)d\n$$\n\nHere, $ a_1 = 20 $, $ d = 10 $, and $ a_n = 100 $. Solving for $ n $:\n\n$$\n100 = 20 + (n - 1) \\cdot 10 \\\\\n100 - 20 = (n - 1) \\cdot 10 \\\\\n80 = (n - 1) \\cdot 10 \\\\\nn - 1 = 8 \\\\\nn = 9\n$$\n\nThus, there are 9 multiples of 10 between 11 and 103.\n\n#### NUMBER, 9",
+  "finish_reason": "eos",
+  "tokens": 293,
+  "extracted": null,
+  "correct": false,
+  "gold": 9,
+  "index": 30,
+  "id": "MATH/train/prealgebra/1000",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

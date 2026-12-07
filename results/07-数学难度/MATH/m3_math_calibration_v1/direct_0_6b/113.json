@@ -1,0 +1,11 @@
+{
+  "prediction": "First, calculate Allie's total points:\n\n- Rolls: 5, 4, 1, 2  \n- 5 is not a multiple of 2 → 0  \n- 4 is a multiple of 2 → 2  \n- 1 is not a multiple of 2 → 0  \n- 2 is a multiple of 2 → 2  \n\nTotal points for Allie: $0 + 2 + 0 + 2 = 4$\n\nNext, calculate Betty's total points:\n\n- Rolls: 6, 3, 3, 2  \n- 6 is a multiple of 2 → 2  \n- 3 is not a multiple of 2 → 0  \n- 3 is not a multiple of 2 → 0  \n- 2 is a multiple of 2 → 2  \n\nTotal points for Betty: $2 + 0 + 0 + 2 = 4$\n\nNow, calculate the product of Allie's and Betty's total points:\n\n$$4 \\times 4 = 16$$\n\nFinal answer: 16\n\n#### 16",
+  "finish_reason": "eos",
+  "tokens": 234,
+  "extracted": 16,
+  "correct": false,
+  "gold": 32,
+  "index": 113,
+  "id": "MATH/train/algebra/438",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

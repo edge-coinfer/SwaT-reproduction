@@ -1,0 +1,15 @@
+{
+  "model": "/mnt/hd2/lewis/SwaTReproduction/models/qwen/Qwen3-0.6B",
+  "test_sha256": "a106aa5a7caa05d290232521c683284953e0b76860d143b015d93d2b6ce87bc3",
+  "scorer_sha256": "d221216fe4dd4713f6048fa7a1edf0f47d2e784fb340b6f4356971d622600ff0",
+  "prompt_token_sha256": "652dba2687255189b7059b347386ec9a20fce20120dc4e8f83e5f1d4937046ad",
+  "direct_script_sha256": "9ceb69bfc7196685b0b7561d58333f3fc63e7941d6eff345db8ba2655a3d2aae",
+  "enable_thinking": false,
+  "decoding": "greedy",
+  "max_new_tokens": 2048,
+  "precision": "bfloat16",
+  "attention": "sdpa",
+  "batch_size": 24,
+  "model_config_sha256": "660db3b73d788119c04535e48cf9be5f55bc3100841a718637ae695b442f27dd",
+  "driver_sha256": "af8ea81c39dd5ed3df56145bf89c4ab6d9a42ef18d8b113b06a316758c164df5"
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 631,
+  "record_id": "gsm8k:test:00631",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The price of a gold Jewell is 4/5 times as much as the price of a diamond Jewell. The price of a diamond Jewell is $2000. So, the price of a gold Jewell is $2000 * 4/5 = $1600. The price of a silver Jewell is $400 less than the price of a gold Jewell, so it is $1600 - $400 = $1200. The total price for all three jewels is $1600 + $2000 + $1200 = $4800.",
+        "finish_reason": "eos",
+        "tokens": 139,
+        "metrics": {
+          "parsed_prediction": "4800",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The price of a diamond jewell is $2000. The price of a gold jewell is 4/5 times as much as the diamond jewell, so the price of a gold jewell is $2000 * 4/5 = $1600. The price of a silver jewell is $400 less than the gold jewell, so the price of a silver jewell is $1600 - $400 = $1200. The total price for all three jewels is $2000 (diamond) + $1600 (gold) + $1200 (silver) = $4800. \n\nThe total price for all three jewels is $4800.",
+        "finish_reason": "eos",
+        "tokens": 162,
+        "metrics": {
+          "parsed_prediction": "4800",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

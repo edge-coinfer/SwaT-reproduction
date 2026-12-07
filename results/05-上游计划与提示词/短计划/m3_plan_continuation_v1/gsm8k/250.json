@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 250,
+  "record_id": "gsm8k:test:00250",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The school has 3 classes, each with 20 students. The first class has 15 girls, the second has 12 girls, and the third has 10 girls. The total number of students is 3 * 20 = 60. The school is 50% boys and 50% girls, so there are 30 boys and 30 girls. The first class has 15 girls, the second has 12 girls, and the third has 10 girls. The total number of girls is 15 + 12 + 10 = 37. The number of boys is 30 - 37 = 7. Therefore, the number of boys in the third class is 7. \n\nAnswer: 7",
+        "finish_reason": "eos",
+        "tokens": 168,
+        "metrics": {
+          "parsed_prediction": "7",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The school has 3 classes, each with 20 students. The total number of students is $3 \\times 20 = 60$.\n\nThe school as a whole is 50% boys and 50% girls. The first class has 15 girls, and the second class has 12 girls. The total number of girls is $15 + 12 = 27$.\n\nSince the school is 50% boys and 50% girls, the number of boys is $60 \\times 0.5 = 30$.\n\nThe number of boys in the third class is $30 - 15 - 12 = 3$.\n\nAnswer: 3",
+        "finish_reason": "eos",
+        "tokens": 154,
+        "metrics": {
+          "parsed_prediction": "3",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

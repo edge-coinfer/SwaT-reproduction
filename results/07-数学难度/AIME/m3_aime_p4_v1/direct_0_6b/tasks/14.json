@@ -1,0 +1,16 @@
+{
+  "id": "2022-I-9",
+  "index": 14,
+  "year": 2022,
+  "gold": 247,
+  "signature": "86193d06af4da7b85fb71f5c077580cf4ca88bc1448b3c2b4abc4fadc289d4e3",
+  "prompt_tokens": 245,
+  "prediction": "To solve the problem, we need to determine the probability that an arrangement of 12 blocks (with 2 of each color) is **even**. A block arrangement is even if there is an even number of blocks between each pair of blocks of the same color.\n\nLet’s denote the colors as $ R, B, Y, G, O, P $, and each color appears exactly twice.\n\nWe are arranging 12 blocks in a random order. The total number of possible arrangements is:\n\n$$\n\\frac{12!}{2! \\cdot 2! \\cdot 2! \\cdot 2! \\cdot 2! \\cdot 2!} = \\frac{12!}{2^6}\n$$\n\nNow, we need to count how many of these arrangements result in an even arrangement.\n\n### Key Insight:\nFor an arrangement to be even, the positions of the blocks of the same color must be such that there is an even number of blocks between them. This is only possible if the positions of the blocks of the same color are **not adjacent**.\n\nLet’s denote the positions of the blocks of the same color as $ i_1, i_2, \\dots, i_6 $, where each $ i_j $ is the position of a block of a specific color. For the arrangement to be even, the positions must not be adjacent.\n\nThis is equivalent to counting the number of **non-adjacent** arrangements of 6 blocks (each appearing twice) in a row of 12 positions.\n\nThe number of ways to choose 6 non-adjacent positions out of 12 is:\n\n$$\n\\binom{12 - 6 + 1}{6} = \\binom{7}{6} = 7\n$$\n\nSo, there are 7 valid arrangements where the positions of the blocks of the same color are not adjacent.\n\nTherefore, the probability that the arrangement is even is:\n\n$$\n\\frac{7}{\\frac{12!}{2^6}} = \\frac{7 \\cdot 2^6}{12!}\n$$\n\nNow, simplify:\n\n$$\n\\frac{7 \\cdot 64}{479001600} = \\frac{448}{479001600}\n$$\n\nWe simplify this fraction:\n\n$$\n\\frac{448}{479001600} = \\frac{1}{108000}\n$$\n\nNow, add the numerator and denominator:\n\n$$\n1 + 108000 = 108001\n$$\n\n### Final Answer:\n\n$$\n\\boxed{108001}\n$$",
+  "tokens": 571,
+  "finish_reason": "eos",
+  "score": {
+    "extracted": null,
+    "correct": false,
+    "strict_format": false
+  }
+}

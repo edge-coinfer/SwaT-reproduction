@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 474,
+  "record_id": "gsm8k:test:00474",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. The problem states that three-fourths of students have a desktop computer at home. So, if we let the total number of students be $ x $, then the number of students with a desktop computer is $ \\frac{3}{4}x $.\n\n2. It is given that 20 students do not have desktop computers. Therefore, the number of students with a desktop computer is $ x - 20 $.\n\n3. Since three-fourths of the students have a desktop computer, we can write the equation:\n   $$\n   \\frac{3}{4}x = x - 20\n   $$\n\n4. Solving the equation:\n   $$\n   \\frac{3}{4}x = x - 20\n   $$\n   Multiply both sides by 4 to eliminate the fraction:\n   $$\n   3x = 4x - 80\n   $$\n   Subtract $ 3x $ from both sides:\n   $$\n   0 = x - 80\n   $$\n   Add 80 to both sides:\n   $$\n   x = 80\n   $$\n\n5. Therefore, the total number of students at that grade level is 80.",
+        "finish_reason": "eos",
+        "tokens": 258,
+        "metrics": {
+          "parsed_prediction": "80",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "We are given that three-fourths of students have a desktop computer at home. If 20 students do not have desktop computers, we can find the total number of students at that grade level.\n\n1. Let the total number of students be $ x $.\n2. Since three-fourths of students have a desktop computer, the number of students with a desktop computer is $ \\frac{3}{4}x $.\n3. The number of students without a desktop computer is given as 20.\n4. Therefore, the remaining students (those without a desktop computer) are $ x - \\frac{3}{4}x = \\frac{1}{4}x $.\n5. We are told that the number of students without a desktop computer is 20, so:\n   $$\n   \\frac{1}{4}x = 20\n   $$\n6. Solving for $ x $:\n   $$\n   x = 20 \\times 4 = 80\n   $$\n\nThe total number of students at that grade level is 80.",
+        "finish_reason": "eos",
+        "tokens": 225,
+        "metrics": {
+          "parsed_prediction": "80",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

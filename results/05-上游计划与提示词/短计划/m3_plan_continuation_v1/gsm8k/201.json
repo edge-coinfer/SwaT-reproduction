@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 201,
+  "record_id": "gsm8k:test:00201",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Start with the base salary of $2000 per week.\n2. Add a 5% raise: $2000 * 1.05 = $2100 per week.\n3. Multiply by 52 weeks in a year: $2100 * 52 = $109,200.\n4. Add the $5000 monetary reward: $109,200 + $5000 = $114,200.\n\nAnswer: 114200",
+        "finish_reason": "eos",
+        "tokens": 121,
+        "metrics": {
+          "parsed_prediction": "114200",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Start with the base salary of $2000 per week.\n2. Add a 5% raise: $2000 * 1.05 = $2100 per week.\n3. Multiply by 52 weeks in a year: $2100 * 52 = $109,200.\n4. Add the $5000 monetary reward: $109,200 + $5000 = $114,200.\n\nAnswer: 114200",
+        "finish_reason": "eos",
+        "tokens": 121,
+        "metrics": {
+          "parsed_prediction": "114200",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

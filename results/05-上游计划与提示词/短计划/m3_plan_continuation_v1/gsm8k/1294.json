@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1294,
+  "record_id": "gsm8k:test:01294",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Jake buys 2 T-shirts at $8 each, so 2 * $8 = $16. Then, he buys a pair of shoes at $40 off, so $40. The total is $16 + $40 = $56. The answer is 56.",
+        "finish_reason": "eos",
+        "tokens": 63,
+        "metrics": {
+          "parsed_prediction": "56",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Jake buys 2 T-shirts at $8 each, so the total cost for the T-shirts is $16. Then, he buys a pair of shoes that is 40% off the original price of $40, so the cost for the shoes is $40 - 40% of $40 = $24. The total amount of money Jake spends is $16 + $24 = $40. \n\nThe answer is 40.",
+        "finish_reason": "eos",
+        "tokens": 99,
+        "metrics": {
+          "parsed_prediction": "40",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

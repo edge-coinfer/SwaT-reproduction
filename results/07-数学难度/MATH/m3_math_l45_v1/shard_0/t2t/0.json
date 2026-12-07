@@ -1,0 +1,16 @@
+{
+  "prediction": "#### 15\n\n#### 15",
+  "tokens": 9,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nSolve for $c$: $\\frac{c-23}{2} = \\frac{2c +5}{7}$.\n</TASK>\n\n<ANALYSIS>\nTo solve the equation, first eliminate the denominators by cross-multiplying. This gives $7(c - 23) = 2(2c + 5)$. Expand both sides and simplify to solve for $c$. A useful consistency check is to substitute the value of $c$ back into the original equation to verify that both sides are equal.",
+    "tokens": 113,
+    "finish_reason": "eos"
+  },
+  "extracted": 15,
+  "correct": false,
+  "gold": 57,
+  "index": 0,
+  "id": "MATH/train/prealgebra/195",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

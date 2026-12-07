@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 521,
+  "record_id": "gsm8k:test:00521",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Chris has 100 math problems to complete in total.\n2. On Monday night, he completes 12 problems.\n3. On Tuesday, he completes 3 times as many as on Monday, so 3 × 12 = 36 problems.\n4. On Wednesday, he completes one-quarter of the remaining problems. The remaining problems after Monday and Tuesday are 100 - 12 - 36 = 32. One-quarter of 32 is 8. So he completes 8 problems on Wednesday.\n5. On Thursday, he has 32 - 8 = 24 problems left.\n\nAnswer: 24",
+        "finish_reason": "eos",
+        "tokens": 140,
+        "metrics": {
+          "parsed_prediction": "24",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Chris has 100 math problems to complete in total.\n2. On Monday night, he completes 12 problems.\n3. On Tuesday, he completes 3 times as many as on Monday, so 3 × 12 = 36 problems.\n4. On Wednesday, he completes one-quarter of the remaining problems. The remaining problems after Monday and Tuesday are 100 - 12 - 36 = 32. One-quarter of 32 is 8.\n5. On Thursday, he completes 8 problems.\n\nSo, Chris has 8 problems left to complete on Thursday. \n\nAnswer: 8",
+        "finish_reason": "eos",
+        "tokens": 135,
+        "metrics": {
+          "parsed_prediction": "8",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

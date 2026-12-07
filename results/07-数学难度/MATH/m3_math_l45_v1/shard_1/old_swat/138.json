@@ -1,0 +1,12 @@
+{
+  "prediction": "We are given that the triangle $PQR$ is a right triangle with $\\angle Q = \\angle R$ and $PR = 6\\sqrt{2}$. Since $\\angle Q = \\angle R$, the triangle is isosceles with $PQ = PR$. \n\nLet the legs of the triangle be $PQ = PR = x$. The hypotenuse $QR$ is given as $6\\sqrt{2}$. Using the Pythagorean theorem:\n\n$$\nx^2 + x^2 = (6\\sqrt{2})^2\n$$\n$$\n2x^2 = 72\n$$\n$$\nx^2 = 36\n$$\n$$\nx = 6\n$$\n\nThe area of the triangle is:\n\n$$\n\\frac{1}{2} \\times x \\times x = \\frac{1}{2} \\times 6 \\times 6 = 18\n$$\n\nThe area of the triangle is $18$.",
+  "tokens": 210,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 36,
+  "index": 138,
+  "id": "MATH/train/prealgebra/840",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

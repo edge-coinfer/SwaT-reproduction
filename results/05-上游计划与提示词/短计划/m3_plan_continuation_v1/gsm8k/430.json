@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 430,
+  "record_id": "gsm8k:test:00430",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "120.00 + 20.00 + 5 * 5.00 = 165.00",
+        "finish_reason": "eos",
+        "tokens": 30,
+        "metrics": {
+          "parsed_prediction": "165.00",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Calculate the cost of each item:\n   - Pot and pans: $120.00\n   - Mixing bowls: $20.00\n   - Utensils: $5.00 × 5 = $25.00\n\n2. Add all the costs together:\n   $120.00 + $20.00 + $25.00 = $165.00\n\n3. Apply the 20% discount:\n   $165.00 × 0.20 = $33.00\n\n4. Subtract the discount from the total:\n   $165.00 - $33.00 = $132.00\n\n5. The final answer is $132.00.",
+        "finish_reason": "eos",
+        "tokens": 175,
+        "metrics": {
+          "parsed_prediction": "132.00",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

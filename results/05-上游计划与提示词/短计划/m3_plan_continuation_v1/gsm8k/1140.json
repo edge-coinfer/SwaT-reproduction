@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1140,
+  "record_id": "gsm8k:test:01140",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Let's solve the problem step by step:\n\n1. Gomer ate 5 less than 23 scoops of mashed potatoes.  \n   So, 23 - 5 = 18 scoops.\n\n2. If it takes 3 less than 6 potatoes to make 1 less than 3 scoops of mashed potatoes, we need to calculate the number of potatoes required for 1 less than 3 scoops.  \n   6 - 3 = 3 potatoes.  \n   3 less than 3 is 2 scoops.  \n   So, 3 potatoes make 2 scoops.\n\n3. To make 1 less than 3 scoops (which is 2 scoops), we need 3 potatoes.  \n   Therefore, Gomer ate 3 potatoes.\n\n4. Since Gomer ate 18 scoops, and each scoop requires 3 potatoes, the total number of potatoes is 18 * 3 = 54.\n\nAnswer: 54",
+        "finish_reason": "eos",
+        "tokens": 207,
+        "metrics": {
+          "parsed_prediction": "54",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Let $ x $ be the number of potatoes Gomer ate. According to the problem:\n\n1. Gomer ate 5 less than 23 scoops of mashed potatoes:  \n   $ x = 23 - 5 = 18 $.\n\n2. It takes 3 less than 6 potatoes to make 1 less than 3 scoops of mashed potatoes:  \n   $ x = 6 - 3 = 3 $.\n\n3. The total number of potatoes is 3 less than 6:  \n   $ x = 3 $.\n\n4. The total number of potatoes is 18.  \n   $ x = 18 $.\n\nAnswer: 18",
+        "finish_reason": "eos",
+        "tokens": 144,
+        "metrics": {
+          "parsed_prediction": "18",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

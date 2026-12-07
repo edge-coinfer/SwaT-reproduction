@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nWhat is the value of $n$ such that $10^n = 10^{-5}\\times \\sqrt{\\frac{10^{73}}{0.001}}$?\n</TASK>\n\n<ANALYSIS>\nTo solve for $n$, we can simplify the right-hand side of the equation by working with exponents and properties of square roots. First, note that $0.001 = 10^{-3}$. This allows us to rewrite the fraction inside the square root as $\\frac{10^{73}}{10^{-3}} = 10^{73 + 3} = 10^{76}$. \n\nNext, the square root of $10^{76}$ is $10^{38}$, since $\\sqrt{10^{76}} = 10^{76/2} = 10^{38}$. \n\nNow, the equation becomes $10^n = 10^{-5} \\times 10^{38}$. Using the property of exponents $10^a \\times 10^b = 10^{a+b}$, we combine the exponents: $10^{-5 + 38} = 10^{33}$. \n\nTherefore, $n = 33$.\n\nA useful consistency check is to verify that the exponents add up correctly: $-5 + 38 = 33$, which matches the exponent on the left-hand side. This confirms that the value of $n$ is correct.",
+  "finish_reason": "eos",
+  "tokens": 336,
+  "index": 134,
+  "id": "MATH/train/prealgebra/103",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

@@ -1,0 +1,11 @@
+{
+  "prediction": "Let's solve the problem step by step.\n\nLet $ x $ be the percentage of tax collected for an income of $ x $ thousand dollars. The tax is $ x\\% $ of the income, so the tax amount is:\n\n$$\n\\text{Tax} = \\frac{x}{100} \\times x = \\frac{x^2}{100} \\text{ thousand dollars}\n$$\n\nThe take-home pay is the income minus the tax:\n\n$$\n\\text{Take-home pay} = x \\text{ thousand dollars} - \\frac{x^2}{100} \\text{ thousand dollars}\n$$\n\nWe want to find the income that maximizes the take-home pay. Let's denote the income in thousands of dollars as $ y $. Then:\n\n$$\n\\text{Take-home pay} = y - \\frac{y^2}{100}\n$$\n\nThis is a quadratic function in terms of $ y $, and it opens downward, meaning it has a maximum at its vertex. The vertex of a quadratic $ ay^2 + by + c $ occurs at $ y = -\\frac{b}{2a} $. In this case, the quadratic is:\n\n$$\ny^2 - 100y + 0 = 0\n$$\n\nSo, the maximum take-home pay occurs when:\n\n$$\ny = \\frac{100}{2} = 50\n$$\n\nTherefore, the income that yields the greatest take-home pay is $ 50 $ thousand dollars, or $ 50,000 $ dollars.\n\nFinal answer: 50,000.",
+  "finish_reason": "eos",
+  "tokens": 342,
+  "extracted": 50000,
+  "correct": true,
+  "gold": 50000,
+  "index": 39,
+  "id": "MATH/train/algebra/431",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

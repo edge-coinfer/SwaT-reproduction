@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 769,
+  "record_id": "gsm8k:test:00769",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "15 * 4 + 15 * 2 + 5 * 2 = 60 + 30 + 10 = 100",
+        "finish_reason": "eos",
+        "tokens": 35,
+        "metrics": {
+          "parsed_prediction": "100",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Tanya earns $15 for every hour and an additional $5 per day if she teaches more than 3 classes. \n\nMonday: 4 classes for 5 hours = 4 * 5 = 20 hours. 20 * $15 = $300. \nWednesday: 2 classes for 2 hours = 2 * 2 = 4 hours. 4 * $15 = $60. \n\nTotal earnings: $300 + $60 = $360. \n\nAnswer: 360",
+        "finish_reason": "eos",
+        "tokens": 117,
+        "metrics": {
+          "parsed_prediction": "360",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

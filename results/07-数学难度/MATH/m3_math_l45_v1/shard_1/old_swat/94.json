@@ -1,0 +1,12 @@
+{
+  "prediction": "The sum of the digits of the numbers between 300 and 500 is 16. The numbers are 316, 326, 336, 346, 356, 366, 376, 386, 396, 406, 416, 426, 436, 446, 456, 466, 476, 486, 496, 506.",
+  "tokens": 126,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 13,
+  "index": 94,
+  "id": "MATH/train/prealgebra/854",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

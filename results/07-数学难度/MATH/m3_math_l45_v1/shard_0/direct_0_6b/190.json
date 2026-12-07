@@ -1,0 +1,11 @@
+{
+  "prediction": "To solve the problem, we need to count the number of ways to choose a pair of socks of different colors from the 10 distinguishable socks.\n\n### Step 1: Total number of ways to choose 2 socks from 10\n$$\n\\binom{10}{2} = 45\n$$\n\n### Step 2: Subtract the number of ways to choose 2 socks of the same color\n- There are 4 white socks, 4 brown socks, and 2 blue socks.\n- The number of ways to choose 2 white socks: $\\binom{4}{2} = 6$\n- The number of ways to choose 2 brown socks: $\\binom{4}{2} = 6$\n- The number of ways to choose 2 blue socks: $\\binom{2}{2} = 1$\n\nSo, the total number of ways to choose 2 socks of the same color is:\n$$\n6 + 6 + 1 = 13\n$$\n\n### Step 3: Subtract the same from the total number of ways to choose 2 socks\n$$\n45 - 13 = 32\n$$\n\n### Final Answer:\n$$\n\\boxed{32}\n$$",
+  "finish_reason": "eos",
+  "tokens": 261,
+  "extracted": 32,
+  "correct": true,
+  "gold": 32,
+  "index": 190,
+  "id": "MATH/train/prealgebra/1059",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

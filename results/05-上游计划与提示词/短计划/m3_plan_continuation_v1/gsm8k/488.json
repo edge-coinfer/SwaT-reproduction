@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 488,
+  "record_id": "gsm8k:test:00488",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Jana has 27 puppies. Two thirds of Jana's puppies are Pomeranians, so 2/3 of 27 is 18. One third of the Pomeranians are girls, so 1/3 of 18 is 6. Therefore, the number of girl Pomeranians Jana has is 6.",
+        "finish_reason": "eos",
+        "tokens": 76,
+        "metrics": {
+          "parsed_prediction": "6",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Jana has 27 puppies. Two thirds of Jana's puppies are Pomeranians, so the number of Pomeranians is $ \\frac{2}{3} \\times 27 = 18 $. One third of the Pomeranians are girls, so the number of girl Pomeranians is $ \\frac{1}{3} \\times 18 = 6 $. \n\nAnswer: 6",
+        "finish_reason": "eos",
+        "tokens": 91,
+        "metrics": {
+          "parsed_prediction": "6",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

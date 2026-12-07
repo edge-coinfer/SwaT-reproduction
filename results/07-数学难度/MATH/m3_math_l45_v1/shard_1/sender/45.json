@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nFour positive integers $A$, $B$, $C$ and $D$ have a sum of 64. If $A+3 = B-3 = C \\times 3 = D \\div 3$, what is the value of the product $A \\times B \\times C \\times D$?\n</TASK>\n\n<ANALYSIS>\nWe are given that four integers $A$, $B$, $C$, and $D$ sum to 64, and that they are related by the equation $A+3 = B-3 = C \\times 3 = D \\div 3$. Let's denote this common value as $k$. Therefore, we can express each variable in terms of $k$:\n\n- $A + 3 = k \\Rightarrow A = k - 3$\n- $B - 3 = k \\Rightarrow B = k + 3$\n- $C \\times 3 = k \\Rightarrow C = \\frac{k}{3}$\n- $D \\div 3 = k \\Rightarrow D = 3k$\n\nNow, we substitute these expressions into the sum equation:\n\n$$\nA + B + C + D = (k - 3) + (k + 3) + \\frac{k}{3} + 3k = 64\n$$\n\nSimplify the left-hand side:\n\n$$\nk - 3 + k + 3 + \\frac{k}{3} + 3k = 64\n$$\n\n$$\n(2k + 3k) + \\frac{k}{3} = 64\n$$\n\n$$\n5k + \\frac{k}{3} = 64\n$$\n\nTo combine the terms, find a common denominator:\n\n$$\n\\frac{15k}{3} + \\frac{k}{3} = \\frac{16k}{3} = 64\n$$\n\nSolve for $k$:\n\n$$\n16k = 192 \\Rightarrow k = 12\n$$\n\nNow, substitute $k = 12$ back into the expressions for $A$, $B$, $C$, and $D$:\n\n- $A = 12 - 3 = 9$\n- $B = 12 + 3 = 15$\n- $C = \\frac{12}{3} = 4$\n- $D = 3 \\times 12 = 36$\n\nA useful consistency check is to verify that the sum of these values is indeed 64:\n\n$$\nA + B + C + D = 9 + 15 + 4 + 36 = 64\n$$\n\nThis confirms that the values are consistent with the given conditions.",
+  "finish_reason": "eos",
+  "tokens": 579,
+  "index": 45,
+  "id": "MATH/train/algebra/848",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

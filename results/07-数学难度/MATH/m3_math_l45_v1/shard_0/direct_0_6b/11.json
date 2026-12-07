@@ -1,0 +1,11 @@
+{
+  "prediction": "To find the number of zeros in the expansion of $999,\\!999,\\!999,\\!998^2$, we first calculate the square of the number:\n\n$$\n999,\\!999,\\!999,\\!998^2 = (10^9 - 2)^2 = 10^{18} - 4 \\times 10^9 + 4\n$$\n\nThis gives us:\n\n$$\n999,\\!999,\\!999,\\!998^2 = 10^{18} - 4 \\times 10^9 + 4\n$$\n\nNow, we count the number of zeros in the expansion:\n\n- The term $10^{18}$ has 18 zeros.\n- The term $4 \\times 10^9$ has 9 zeros.\n- The term $4$ has no zeros.\n\nAdding these together, we get:\n\n$$\n18 + 9 + 0 = 27\n$$\n\nThus, the number of zeros in the expansion of $999,\\!999,\\!999,\\!998^2$ is:\n\n#### 27",
+  "finish_reason": "eos",
+  "tokens": 266,
+  "extracted": 27,
+  "correct": false,
+  "gold": 11,
+  "index": 11,
+  "id": "MATH/train/algebra/665",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

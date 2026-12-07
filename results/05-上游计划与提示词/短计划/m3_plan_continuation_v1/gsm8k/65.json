@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 65,
+  "record_id": "gsm8k:test:00065",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Jim spends 2 hours watching TV and then decides to read for half as long. He does this 3 times a week. 2 hours * 3 = 6 hours of TV and reading. 6 hours * 4 weeks = 24 hours.",
+        "finish_reason": "eos",
+        "tokens": 54,
+        "metrics": {
+          "parsed_prediction": "24",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Jim spends 2 hours watching TV and then reads for half as long. He does this 3 times a week.  \nTotal time spent on TV and reading in 4 weeks:  \n2 hours * 3 times/week * 4 weeks = 24 hours.  \nAnswer: 24",
+        "finish_reason": "eos",
+        "tokens": 62,
+        "metrics": {
+          "parsed_prediction": "24",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

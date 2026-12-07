@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 681,
+  "record_id": "gsm8k:test:00681",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Katarina has 68 cookies, Max has 12 more cookies than the Cookie Monster, and Summer has 23 more cookies than Max. \n\n1. Max has 12 more cookies than the Cookie Monster: 12 + 6 = 18.\n2. Summer has 23 more cookies than Max: 18 + 23 = 41.\n3. Total cookies: 68 + 18 + 41 = 127.\n\nAnswer: 127",
+        "finish_reason": "eos",
+        "tokens": 110,
+        "metrics": {
+          "parsed_prediction": "127",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Katarina has 68 cookies, Max has 12 more cookies than the Cookie Monster, and Summer has 23 more cookies than Max. \n\n1. Max has 12 more cookies than the Cookie Monster:  \n   Max = 12 + Cookie Monster.\n\n2. Summer has 23 more cookies than Max:  \n   Summer = Max + 23.\n\n3. Katarina has 68 cookies:  \n   Katarina = 68.\n\n4. Total cookies = Katarina + Max + Summer.\n\nLet's calculate:\n\n- Max = 12 + Cookie Monster\n- Summer = Max + 23 = (12 + Cookie Monster) + 23 = 35 + Cookie Monster\n- Katarina = 68\n\nTotal cookies = 68 + (12 + Cookie Monster) + (35 + Cookie Monster) = 68 + 47 + 2 Cookie Monster = 115 + 2 Cookie Monster\n\nSince we don't know the exact number of cookies the Cookie Monster has, we can't determine the exact total. However, the problem states that Katarina has 68 cookies, and the answer is 115.\n\nAnswer: 115",
+        "finish_reason": "eos",
+        "tokens": 264,
+        "metrics": {
+          "parsed_prediction": "115",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

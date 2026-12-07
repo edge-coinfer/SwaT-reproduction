@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 2457,
+  "record_id": "hotpotqa_bridge:validation:5aba5ea955429939ce03dca5",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Chronicles of Barsetshire",
+        "finish_reason": "eos",
+        "tokens": 6,
+        "metrics": {
+          "parsed_prediction": "chronicles of barsetshire",
+          "exact_match": 1.0,
+          "f1": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Chronicles of Barsetshire",
+        "finish_reason": "eos",
+        "tokens": 6,
+        "metrics": {
+          "parsed_prediction": "chronicles of barsetshire",
+          "exact_match": 1.0,
+          "f1": 1.0
+        }
+      }
+    }
+  }
+}

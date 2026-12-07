@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 737,
+  "record_id": "gsm8k:test:00737",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Calculate the total ounces of water used:\n   - Giant cubes: 3 * 4 = 12 ounces\n   - Medium cubes: 7 * 2 = 14 ounces\n   - Small cubes: 8 * 0.5 = 4 ounces\n   - Total: 12 + 14 + 4 = 30 ounces\n\n2. Subtract the total ounces used from the initial amount:\n   - 32 - 30 = 2 ounces\n\nAnswer: 2",
+        "finish_reason": "eos",
+        "tokens": 109,
+        "metrics": {
+          "parsed_prediction": "2",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Calculate the total ounces of water used for giant cubes:  \n   $ 3 \\times 4 = 12 $ ounces.\n\n2. Calculate the total ounces of water used for medium cubes:  \n   $ 7 \\times 2 = 14 $ ounces.\n\n3. Calculate the total ounces of water used for small cubes:  \n   $ 8 \\times 0.5 = 4 $ ounces.\n\n4. Add the total ounces used:  \n   $ 12 + 14 + 4 = 30 $ ounces.\n\n5. Subtract the total ounces used from the initial amount:  \n   $ 32 - 30 = 2 $ ounces.\n\nAnswer: 2",
+        "finish_reason": "eos",
+        "tokens": 148,
+        "metrics": {
+          "parsed_prediction": "2",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

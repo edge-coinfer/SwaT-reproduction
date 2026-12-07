@@ -1,0 +1,16 @@
+{
+  "id": "2025-dataset-5",
+  "index": 95,
+  "year": 2025,
+  "gold": 504,
+  "signature": "3fb232d76af2d499162e361ab8f14750e6ba11f246189d5a0b2e8cb08fdd1eb7",
+  "prompt_tokens": 156,
+  "prediction": "We are given an isosceles trapezoid with an inscribed circle. This means the trapezoid is **tangential**, and the sum of the lengths of the two parallel sides (the bases) is equal to the sum of the lengths of the two non-parallel sides (the legs).\n\nLet the lengths of the parallel sides be $ r $ and $ s $, with $ r \\neq s $. Let the legs be of length $ x $ each (since it's isosceles).\n\nSince the trapezoid is tangential, we have:\n$$\nr + s = 2x\n$$\n\nThe radius of the inscribed circle is given as $ 3 $, and the area of the trapezoid is $ 72 $.\n\nThe area $ A $ of a trapezoid is given by:\n$$\nA = \\frac{1}{2}(r + s) \\cdot h\n$$\nwhere $ h $ is the height of the trapezoid.\n\nWe are told that the trapezoid has an inscribed circle, so the height $ h $ is equal to twice the radius of the circle:\n$$\nh = 2 \\cdot 3 = 6\n$$\n\nNow substitute into the area formula:\n$$\n72 = \\frac{1}{2}(r + s) \\cdot 6\n$$\n$$\n72 = 3(r + s)\n$$\n$$\nr + s = 24\n$$\n\nWe also know from the tangential trapezoid property that:\n$$\nr + s = 2x\n$$\nSo:\n$$\n2x = 24 \\Rightarrow x = 12\n$$\n\nNow, we want to find $ r^2 + s^2 $. We use the identity:\n$$\n(r + s)^2 = r^2 + s^2 + 2rs\n$$\n$$\n24^2 = r^2 + s^2 + 2rs\n$$\n$$\n576 = r^2 + s^2 + 2rs\n$$\n\nWe also know that the area of the trapezoid is:\n$$\nA = \\frac{1}{2}(r + s) \\cdot h = \\frac{1}{2}(24) \\cdot 6 = 72\n$$\nThis is consistent with the given area.\n\nTo find $ r^2 + s^2 $, we need to find $ rs $. We can use the fact that the trapezoid is isosceles and has an inscribed circle. The legs are each 12, and the height is 6.\n\nWe can use the Pythagorean theorem to find the difference between the bases. Let the trapezoid be symmetric about the vertical axis. The non-parallel sides (legs) are each 12, and the height is 6. The horizontal projection of each leg is:\n$$\n\\sqrt{12^2 - 6^2} = \\sqrt{144 - 36} = \\sqrt{108} = 6\\sqrt{3}\n$$\n\nSo the total horizontal difference between the two bases is:\n$$\n2 \\cdot 6\\sqrt{3} = 12\\sqrt{3}\n$$\n\nThis means:\n$$\nr - s = 12\\sqrt{3}\n$$\n\nNow we have two equations:\n1. $ r + s = 24 $\n2. $ r - s = 12\\sqrt{3} $\n\nSolve this system of equations:\n\nAdd the two equations:\n$$\n(r + s) + (r - s) = 24 + 12\\sqrt{3}\n\\Rightarrow 2r = 24 + 12\\sqrt{3}\n\\Rightarrow r = 12 + 6\\sqrt{3}\n$$\n\nSubtract the second equation from the first:\n$$\n(r + s) - (r - s) = 24 - 12\\sqrt{3}\n\\Rightarrow 2s = 24 - 12\\sqrt{3}\n\\Rightarrow s = 12 - 6\\sqrt{3}\n$$\n\nNow compute $ r^2 + s^2 $:\n$$\nr^2 = (12 + 6\\sqrt{3})^2 = 144 + 144\\sqrt{3} + 108 = 252 + 144\\sqrt{3}\n$$\n$$\ns^2 = (12 - 6\\sqrt{3})^2 = 144 - 144\\sqrt{3} + 108 = 252 - 144\\sqrt{3}\n$$\n$$\nr^2 + s^2 = (252 + 144\\sqrt{3}) + (252 - 144\\sqrt{3}) = 504\n$$\n\n### Final Answer:\n#### 504",
+  "tokens": 1074,
+  "finish_reason": "eos",
+  "score": {
+    "extracted": 504,
+    "correct": true,
+    "strict_format": true
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "prediction": "To solve the equation:\n\n$$\n\\sqrt[5]{x\\sqrt{x^3}} = 3\n$$\n\nFirst, simplify the expression inside the fifth root:\n\n$$\nx\\sqrt{x^3} = x \\cdot x^{3/2} = x^{1 + 3/2} = x^{5/2}\n$$\n\nNow, take the fifth root of both sides:\n\n$$\n\\sqrt[5]{x^{5/2}} = 3\n$$\n\n$$\nx^{5/2 \\cdot 1/5} = 3\n$$\n\n$$\nx^{1/2} = 3\n$$\n\nNow square both sides:\n\n$$\nx = 3^2 = 9\n$$\n\n#### 9",
+  "finish_reason": "eos",
+  "tokens": 158,
+  "extracted": 9,
+  "correct": true,
+  "gold": 9,
+  "index": 45,
+  "id": "MATH/train/algebra/480",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

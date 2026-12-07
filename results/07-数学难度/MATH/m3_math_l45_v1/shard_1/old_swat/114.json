@@ -1,0 +1,12 @@
+{
+  "prediction": "The number of possible pairs is 3 * 3 = 9.",
+  "tokens": 15,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 27,
+  "index": 114,
+  "id": "MATH/train/prealgebra/137",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

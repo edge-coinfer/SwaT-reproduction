@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 349,
+  "record_id": "gsm8k:test:00349",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "4 * 25 = 100\n4 * 20 = 80\n4 * 100 = 400\n100 + 80 + 400 = 580\n\nAnswer: 580",
+        "finish_reason": "eos",
+        "tokens": 57,
+        "metrics": {
+          "parsed_prediction": "580",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "To find out how much Madeline spends on her dog per year, we need to calculate the total number of weeks in a month and then multiply by the cost per week for food, treats, and medicine.\n\n1. There are 4 weeks in a month.\n2. Food costs $25 per week.\n3. Treats cost $20 per month.\n4. Medicine costs $100 per month.\n5. Total cost per month = (25 * 4) + (20 * 4) + (100 * 4) = 100 + 80 + 400 = $580.\n6. Total cost per year = $580 * 12 = $6960.\n\nFinal answer: 6960",
+        "finish_reason": "eos",
+        "tokens": 166,
+        "metrics": {
+          "parsed_prediction": "6960",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

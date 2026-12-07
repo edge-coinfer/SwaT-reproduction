@@ -1,0 +1,11 @@
+{
+  "prediction": "There are 4 representatives from each of 4 companies, so there are $4 \\times 4 = 16$ people in total.\n\nEach person shakes hands with every person except their own company's representatives. Since there are 4 representatives in each company, each person shakes hands with $16 - 4 = 12$ people.\n\nTo find the total number of handshakes, we calculate the total number of handshakes as:\n\n$$\n\\frac{16 \\times 12}{2} = 96\n$$\n\n#### NUMBER, 96",
+  "finish_reason": "eos",
+  "tokens": 121,
+  "extracted": null,
+  "correct": false,
+  "gold": 96,
+  "index": 166,
+  "id": "MATH/train/prealgebra/934",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

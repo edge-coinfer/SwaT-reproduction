@@ -1,0 +1,11 @@
+{
+  "prediction": "The domain of $ h(x) $ is $[-8, 8]$. To find the domain of $ g(x) = h\\left(\\frac{x}{2}\\right) $, we need to determine the values of $ x $ such that $ \\frac{x}{2} $ lies in the domain of $ h $. Since the domain of $ h $ is $[-8, 8]$, the values of $ x $ must satisfy $ \\frac{x}{2} \\in [-8, 8] $, which implies $ x \\in [-16, 16] $.\n\nThe width of the interval $[-16, 16]$ is $ 16 - (-16) = 32 $.\n\n#### 32",
+  "finish_reason": "eos",
+  "tokens": 159,
+  "extracted": 32,
+  "correct": true,
+  "gold": 32,
+  "index": 71,
+  "id": "MATH/train/algebra/1643",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

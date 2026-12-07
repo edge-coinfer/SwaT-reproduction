@@ -1,0 +1,11 @@
+{
+  "prediction": "We are given that point $ P $ lies on the line $ x = -3 $ and is 10 units from the point $ (5, 2) $. We need to find the product of all possible $ y $-coordinates that satisfy these conditions.\n\n### Step 1: Use the distance formula\nThe distance between point $ P = (-3, y) $ and $ (5, 2) $ is given by:\n\n$$\n\\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2} = 10\n$$\n\nSubstitute $ x_1 = -3 $, $ x_2 = 5 $, and $ y_1 = y $, $ y_2 = 2 $:\n\n$$\n\\sqrt{(-3 - 5)^2 + (y - 2)^2} = 10\n$$\n\n$$\n\\sqrt{(-8)^2 + (y - 2)^2} = 10\n$$\n\n$$\n\\sqrt{64 + (y - 2)^2} = 10\n$$\n\nSquare both sides:\n\n$$\n64 + (y - 2)^2 = 100\n$$\n\n$$\n(y - 2)^2 = 36\n$$\n\n$$\ny - 2 = \\pm 6\n$$\n\n$$\ny = 2 \\pm 6\n$$\n\nSo the possible $ y $-coordinates are $ 8 $ and $ -4 $.\n\n### Step 2: Find the product of the $ y $-coordinates\n\n$$\n8 \\times (-4) = -32\n$$\n\n### Final Answer:\n\n$$\n\\boxed{-32}\n$$",
+  "finish_reason": "eos",
+  "tokens": 366,
+  "extracted": -32,
+  "correct": true,
+  "gold": -32,
+  "index": 143,
+  "id": "MATH/train/algebra/1356",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

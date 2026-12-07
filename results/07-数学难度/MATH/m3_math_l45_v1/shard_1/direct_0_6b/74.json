@@ -1,0 +1,11 @@
+{
+  "prediction": "To find the measure of the acute angle formed by the hour and minute hands at 6:48, we can use the formula for the angle between the hour and minute hands:\n\n$$\n\\text{Angle} = \\left| \\frac{30H - 5.5M}{2} \\right|\n$$\n\nWhere:\n- $ H $ is the hour\n- $ M $ is the minutes\n\nFor 6:48:\n- $ H = 6 $\n- $ M = 48 $\n\n$$\n\\text{Angle} = \\left| \\frac{30(6) - 5.5(48)}{2} \\right| = \\left| \\frac{180 - 264}{2} \\right| = \\left| \\frac{-84}{2} \\right| = 42\n$$\n\nThe measure of the acute angle is 42 degrees.\n\n#### 42",
+  "finish_reason": "eos",
+  "tokens": 201,
+  "extracted": 42,
+  "correct": false,
+  "gold": 84,
+  "index": 74,
+  "id": "MATH/train/prealgebra/730",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

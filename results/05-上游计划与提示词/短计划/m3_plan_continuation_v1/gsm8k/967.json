@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 967,
+  "record_id": "gsm8k:test:00967",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Nani is 8 years old. His brother is twice his age, so his brother is 16 years old. Nani's sister is 25% younger than him, so her age is 8 * (1 - 0.25) = 6 years old. The total age of all three is 8 + 16 + 6 = 30.",
+        "finish_reason": "eos",
+        "tokens": 81,
+        "metrics": {
+          "parsed_prediction": "30",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Nani is 8 years old. His brother is twice his age, so his brother is 16 years old. Nani's sister is 25% younger than him, so her age is 16 * (1 - 0.25) = 11 years old. The total age of all three is 8 + 16 + 11 = 35.",
+        "finish_reason": "eos",
+        "tokens": 84,
+        "metrics": {
+          "parsed_prediction": "35",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

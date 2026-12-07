@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 428,
+  "record_id": "gsm8k:test:00428",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. The food caterer was told to prepare 36 guests hot dogs.\n2. He prepared enough for half of the guests to have two hotdogs.\n3. Half of the guests is 18, so 18 guests would have two hotdogs.\n4. However, 40 guests showed up, and everyone wanted a second hotdog.\n5. So, 40 guests - 18 guests = 22 guests did not get a second hotdog.\n6. The answer is 22.\n\nAnswer: 22",
+        "finish_reason": "eos",
+        "tokens": 114,
+        "metrics": {
+          "parsed_prediction": "22",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The problem states that the food caterer was told to prepare gourmet hot dogs for 36 guests. While most people would only eat one hotdog, he prepared enough for half of the guests to be able to have two hotdogs. However, 40 guests showed up, and everyone wanted a second hotdog. The number of guests who did not get a second hotdog is 12.\n\nAnswer: 12",
+        "finish_reason": "eos",
+        "tokens": 87,
+        "metrics": {
+          "parsed_prediction": "12",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

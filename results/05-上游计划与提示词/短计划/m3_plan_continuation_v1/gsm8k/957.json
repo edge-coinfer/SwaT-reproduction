@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 957,
+  "record_id": "gsm8k:test:00957",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Aliya is 3 years old, Shawna is three times as old as Aliya, so Shawna is 9 years old. Shawna's father is five times as old as Shawna, so Shawna's father is 45 years old.",
+        "finish_reason": "eos",
+        "tokens": 53,
+        "metrics": {
+          "parsed_prediction": "45",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Aliya is 3 years old, and Shawna is three times as old as Aliya, so Shawna is 3 × 3 = 9 years old. Shawna's father is five times as old as Shawna, so Shawna's father is 5 × 9 = 45 years old. \n\nAnswer: 45",
+        "finish_reason": "eos",
+        "tokens": 72,
+        "metrics": {
+          "parsed_prediction": "45",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

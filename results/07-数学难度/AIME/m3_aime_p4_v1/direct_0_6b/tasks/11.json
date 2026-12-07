@@ -1,0 +1,16 @@
+{
+  "id": "2022-I-6",
+  "index": 11,
+  "year": 2022,
+  "gold": 228,
+  "signature": "86193d06af4da7b85fb71f5c077580cf4ca88bc1448b3c2b4abc4fadc289d4e3",
+  "prompt_tokens": 137,
+  "prediction": "To solve the problem, we need to find the number of ordered pairs $(a, b)$ such that the sequence:\n\n$$\n3, 4, 5, a, b, 30, 40, 50\n$$\n\nis **strictly increasing** and **no set of four (not necessarily consecutive) terms forms an arithmetic progression**.\n\n---\n\n### Step 1: Check for Strictly Increasing Sequence\n\nWe are given the sequence:\n\n$$\n3, 4, 5, a, b, 30, 40, 50\n$$\n\nFor the sequence to be strictly increasing, we must have:\n\n- $a > 5$\n- $b > a$\n- $30 > 40$ → Not possible, since $30 < 40$, so this is **not** valid.\n\nSo, the sequence is **strictly increasing** only if:\n\n- $a > 5$\n- $b > a$\n\n---\n\n### Step 2: Check for Arithmetic Progression (AP)\n\nWe are to ensure that **no set of four terms forms an arithmetic progression**.\n\nLet’s consider all possible sets of four terms in the sequence and check for APs.\n\n#### Case 1: $3, 4, 5, a$\n\nCheck if this is an AP:\n\n- $4 - 3 = 1$, $5 - 4 = 1$, $a - 5 = 1$ → $a = 6$\n\nSo, if $a = 6$, then the set $\\{3, 4, 5, 6\\}$ is an AP.\n\nSo, this is **not allowed**.\n\n#### Case 2: $3, 4, 5, b$\n\nCheck if this is an AP:\n\n- $4 - 3 = 1$, $5 - 4 = 1$, $b - 5 = 1$ → $b = 6$\n\nSo, if $b = 6$, then the set $\\{3, 4, 5, 6\\}$ is an AP.\n\nSo, this is **not allowed**.\n\n#### Case 3: $3, 4, a, b$\n\nCheck if this is an AP:\n\n- $4 - 3 = 1$, $a - 4 = 1$, $b - a = 1$ → $a = 5$, $b = 6$\n\nSo, if $a = 5$, $b = 6$, then the set $\\{3, 4, 5, 6\\}$ is an AP.\n\nSo, this is **not allowed**.\n\n#### Case 4: $4, 5, a, b$\n\nCheck if this is an AP:\n\n- $5 - 4 = 1$, $a - 5 = 1$, $b - a = 1$ → $a = 6$, $b = 7$\n\nSo, if $a = 6$, $b = 7$, then the set $\\{4, 5, 6, 7\\}$ is an AP.\n\nSo, this is **not allowed**.\n\n#### Case 5: $5, a, b, 30$\n\nCheck if this is an AP:\n\n- $a - 5 = b - a = 30 - b$\n\nSo, $a = 5 + x$, $b = 5 + 2x$, $30 = 5 + 3x$\n\nSolving:\n\n- $x = 10$ → $a = 15$, $b = 20$, $30 = 35$ → Not valid.\n\nSo, this is **not allowed**.\n\n#### Case 6: $5, a, b, 40$\n\nCheck if this is an AP:\n\n- $a - 5 = b - a = 40 - b$\n\nSo, $a = 5 + x$, $b = 5 + 2x$, $40 = 5 + 3x$\n\nSolving:\n\n- $x = 10$ → $a = 15$, $b = 20$, $40 = 45$ → Not valid.\n\nSo, this is **not allowed**.\n\n#### Case 7: $5, a, b, 50$\n\nCheck if this is an AP:\n\n- $a - 5 = b - a = 50 - b$\n\nSo, $a = 5 + x$, $b = 5 + 2x$, $50 = 5 + 3x$\n\nSolving:\n\n- $x = 10$ → $a = 15$, $b = 20$, $50 = 55$ → Not valid.\n\nSo, this is **not allowed**.\n\n---\n\n### Step 3: Count Valid Ordered Pairs $(a, b)$\n\nWe found that:\n\n- $a > 5$\n- $b > a$\n\nAnd we also found that:\n\n- $a = 6$ or $b = 6$ leads to an AP.\n\nSo, the only valid values are:\n\n- $a = 6$, $b = 7$\n- $a = 7$, $b = 6$\n\nSo, there are **2 valid ordered pairs**.\n\n---\n\n### Final Answer:\n\n#### NUMBER = 2\n\n$$\n\\boxed{2}\n$$",
+  "tokens": 1138,
+  "finish_reason": "eos",
+  "score": {
+    "extracted": null,
+    "correct": false,
+    "strict_format": false
+  }
+}

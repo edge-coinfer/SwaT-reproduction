@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1169,
+  "record_id": "gsm8k:test:01169",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Let's solve the problem step by step:\n\n1. **Ronnie was given $5.**\n2. **Rissa was given thrice as much as Ronnie.**  \n   So, Rissa's amount is $5 × 3 = $15.\n3. **After each of them had given an equal amount of money to their little sister, Rissa is left with 4/5 of her money.**  \n   So, Rissa's remaining money is $15 × (4/5) = $12.\n4. **Ronnie's money is left with 1/5 of his original amount.**  \n   So, Ronnie's remaining money is $5 × (1/5) = $1.\n\n**Answer:** 1",
+        "finish_reason": "eos",
+        "tokens": 157,
+        "metrics": {
+          "parsed_prediction": "1",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Ronnie was given $5, and Rissa was given thrice as much, so Rissa was given $15. After each of them gave an equal amount of money to their little sister, Rissa is left with $4/5 of her money. Therefore, Rissa is left with $15 * (4/5) = $12. So, Ronnie's money is $12.",
+        "finish_reason": "eos",
+        "tokens": 85,
+        "metrics": {
+          "parsed_prediction": "12",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

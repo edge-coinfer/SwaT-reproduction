@@ -1,0 +1,11 @@
+{
+  "prediction": "We are given the equations:\n\n1. $5a + 2b = 0$\n2. $a = b - 2$\n\nWe need to find $7b$.\n\nFrom the second equation, we can express $a$ in terms of $b$:\n\n$$\na = b - 2\n$$\n\nSubstitute this into the first equation:\n\n$$\n5(b - 2) + 2b = 0\n$$\n\n$$\n5b - 10 + 2b = 0\n$$\n\n$$\n7b - 10 = 0\n$$\n\n$$\n7b = 10\n$$\n\n$$\n7b = 10\n$$\n\n#### 10",
+  "finish_reason": "eos",
+  "tokens": 151,
+  "extracted": 10,
+  "correct": true,
+  "gold": 10,
+  "index": 65,
+  "id": "MATH/train/algebra/1058",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

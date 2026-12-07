@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 421,
+  "record_id": "gsm8k:test:00421",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Start with 50 cats on the rock.\n2. Four boats carry away 5 cats each, so 4 × 5 = 20 cats are removed.\n3. Subtract the removed cats from the total: 50 - 20 = 30 cats remain.\n4. 3/5 of the remaining cats run after a mouse, so 3/5 × 30 = 18 cats run.\n5. Subtract the 18 cats from the remaining 30: 30 - 18 = 12 cats are left.\n\nAnswer: 12",
+        "finish_reason": "eos",
+        "tokens": 127,
+        "metrics": {
+          "parsed_prediction": "12",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Start with 50 cats on the rock.\n2. Four boats carry away 5 cats each, so 4 × 5 = 20 cats are removed.\n3. Subtract the removed cats from the total: 50 - 20 = 30 cats remain.\n4. 3/5 of the remaining cats run after a mouse, so 3/5 × 30 = 18 cats run away.\n5. Subtract the running cats from the remaining: 30 - 18 = 12 cats are left.\n\nAnswer: 12",
+        "finish_reason": "eos",
+        "tokens": 123,
+        "metrics": {
+          "parsed_prediction": "12",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

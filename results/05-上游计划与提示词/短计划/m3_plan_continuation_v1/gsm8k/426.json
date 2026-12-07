@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 426,
+  "record_id": "gsm8k:test:00426",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The bagel cost $4, the soup cost $4 + 25% = $5.50, and the cake cost half of the bagel, so $2. The total cost is $4 + $5.50 + $2 = $11.50. \n\nAleksandra needed to pay $11.50 for the dinner she ordered.",
+        "finish_reason": "eos",
+        "tokens": 80,
+        "metrics": {
+          "parsed_prediction": "11.50",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The bagel cost $4, the soup was 25% more, so it's $4 + 25% of $4 = $5. The cake is half the price of the bagel, so it's $2. Adding these together: $4 + $5 + $2 = $11. \n\nAleksandra needed to pay $11 for the dinner she ordered. \n\nAnswer: 11",
+        "finish_reason": "eos",
+        "tokens": 89,
+        "metrics": {
+          "parsed_prediction": "11",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

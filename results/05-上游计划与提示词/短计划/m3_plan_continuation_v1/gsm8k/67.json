@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 67,
+  "record_id": "gsm8k:test:00067",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The treasure chest contains 175 diamonds, 35 fewer rubies than diamonds, and twice the number of emeralds than rubies. \n\n1. Number of diamonds = 175\n2. Number of rubies = 175 - 35 = 140\n3. Number of emeralds = 2 * 140 = 280\n\nTotal number of gems = 175 + 140 + 280 = 600\n\nAnswer: 600",
+        "finish_reason": "eos",
+        "tokens": 116,
+        "metrics": {
+          "parsed_prediction": "600",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The number of gems in the chest is 175 + 35 = 210, and 210 + 105 = 315. 315 + 175 = 490. 490 + 35 = 525. 525 + 175 = 700. 700 + 35 = 735. 735 + 175 = 910. 910 + 35 = 945. 945 + 175 = 1120. 1120 + 35 = 1155. 1155 + 175 = 1330. 1330 + 35 = 1365. 1365 + 175 = 1540. 1540 + 35 = 1575. 1575 + 175 = 1750. 1750 + 35 = 1785. 1785 + 175 = 1960. 1960 + 35 = 1995. 1995 + 175 = 2170. 2170 + 35 = 2205. 2205 + 175 = 2380. 2380 + 35 = 2415. 2415 + 175 = 2590. 2590 + 35 = 2625. 2625 + 175 = 2800. 2800 + 35 = 2835. 2835 + 175 = 2910. 2910 + 35 = 2945. 2945 + 175 = 3120. 3120 + 35 = 3155. 3155 + 175 = 3330. 3330 + 3",
+        "finish_reason": "cutoff",
+        "tokens": 512,
+        "metrics": {
+          "parsed_prediction": "3",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

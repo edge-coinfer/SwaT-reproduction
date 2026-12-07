@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1278,
+  "record_id": "gsm8k:test:01278",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Tom found 214 seashells, Nancy found 432 seashells, and Benny found 86 seashells. When they cleaned them, they discovered that 67 were cracked. To find the number of good seashells they found together, we subtract the cracked ones from the total:\n\n214 + 432 + 86 = 732  \n732 - 67 = 665\n\nThe answer is 665.",
+        "finish_reason": "eos",
+        "tokens": 105,
+        "metrics": {
+          "parsed_prediction": "665",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The total number of good seashells found together is 214 + 432 - 67 = 579.",
+        "finish_reason": "eos",
+        "tokens": 30,
+        "metrics": {
+          "parsed_prediction": "579",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

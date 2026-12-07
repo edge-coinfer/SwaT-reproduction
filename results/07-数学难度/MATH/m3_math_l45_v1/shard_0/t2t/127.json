@@ -1,0 +1,16 @@
+{
+  "prediction": "#### 21",
+  "tokens": 4,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nLet \\[f(n) = \\left\\{\n\\begin{array}{cl}\nn^2-2 & \\text{ if }n<0, \\\\\n2n-20 & \\text{ if }n \\geq 0.\n\\end{array}\n\\right.\\]What is the positive difference between the two values of $a$ that satisfy the equation $f(-2)+f(2)+f(a)=0$?\n</TASK>\n\n<ANALYSIS>\nTo solve this problem, we first need to evaluate $f(-2)$ and $f(2)$ using the given piecewise function. \n\nFor $f(-2)$, since $-2 < 0$, we use the first case of the function: $f(-2) = (-2)^2 - 2 = 4 - 2 = 2$.\n\nFor $f(2)$, since $2 \\geq 0$, we use the second case of the function: $f(2) = 2(2) - 20 = 4 - 20 = -16$.\n\nNow, substitute these values into the equation $f(-2) + f(2) + f(a) = 0$:\n\n$$\n2 + (-16) + f(a) = 0\n$$\n\nSimplify:\n\n$$\n-14 + f(a) = 0\n$$\n\nSo, $f(a) = 14$.\n\nNext, we need to find the values of $a$ that satisfy $f(a) = 14$. Since $f(a)$ is defined piecewise, we consider both cases:\n\n1. If $a < 0$, then $f(a) = a^2 - 2 = 14$. Solving this gives $a^2 = 16$, so $a = \\pm 4$. But since $a < 0$, we take $a = -4$.\n\n2. If $a \\geq 0$, then $f(a) = 2a - 20 = 14$. Solving this gives $2a = 34$, so $a = 17$.\n\nThus, the two values of $a$ are $-4$ and $17$. The positive difference between these values is $17 - (-4) = 21$.\n\nA useful consistency check is to verify that both values of $a$ indeed satisfy $f(a) = 14$ and that the sum $f(-2) + f(2) + f(a) = 0$ holds true for both values.",
+    "tokens": 554,
+    "finish_reason": "eos"
+  },
+  "extracted": 21,
+  "correct": true,
+  "gold": 21,
+  "index": 127,
+  "id": "MATH/train/algebra/1287",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

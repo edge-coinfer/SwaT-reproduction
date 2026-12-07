@@ -1,0 +1,249 @@
+{
+  "dataset": "humaneval",
+  "index": 123,
+  "record_id": "humaneval:test:HumanEval/123",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "empty": {
+      "empty": {
+        "prediction": "    res = []\n    for i in range(1, n + 1):\n        if i % 2 == 1:\n            res.append(i)\n    return res\n",
+        "answer_ids": [
+          262,
+          592,
+          284,
+          4167,
+          262,
+          369,
+          600,
+          304,
+          2088,
+          7,
+          16,
+          11,
+          308,
+          488,
+          220,
+          16,
+          982,
+          286,
+          421,
+          600,
+          1018,
+          220,
+          17,
+          621,
+          220,
+          16,
+          510,
+          310,
+          592,
+          2057,
+          1956,
+          340,
+          262,
+          470,
+          592,
+          198
+        ],
+        "tokens": 36,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "plan": {
+        "prediction": "    res = []\n    while n > 0:\n        if n % 2 == 1:\n            res.append(n)\n        n = n // 2\n    return res\n",
+        "answer_ids": [
+          262,
+          592,
+          284,
+          4167,
+          262,
+          1393,
+          308,
+          861,
+          220,
+          15,
+          510,
+          286,
+          421,
+          308,
+          1018,
+          220,
+          17,
+          621,
+          220,
+          16,
+          510,
+          310,
+          592,
+          2057,
+          1445,
+          340,
+          286,
+          308,
+          284,
+          308,
+          442,
+          220,
+          17,
+          198,
+          262,
+          470,
+          592,
+          198
+        ],
+        "tokens": 38,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    "plan": {
+      "empty": {
+        "prediction": "    sequence = []\n    while n != 0:\n        if n % 2 == 1:\n            sequence.append(n)\n        n = n // 2\n    return sorted(sequence)\n",
+        "answer_ids": [
+          262,
+          8500,
+          284,
+          4167,
+          262,
+          1393,
+          308,
+          961,
+          220,
+          15,
+          510,
+          286,
+          421,
+          308,
+          1018,
+          220,
+          17,
+          621,
+          220,
+          16,
+          510,
+          310,
+          8500,
+          2057,
+          1445,
+          340,
+          286,
+          308,
+          284,
+          308,
+          442,
+          220,
+          17,
+          198,
+          262,
+          470,
+          10615,
+          56912,
+          340
+        ],
+        "tokens": 39,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "plan": {
+        "prediction": "    res = []\n    for i in range(1, n + 1):\n        if i % 2 == 1:\n            res.append(i)\n    return res\n",
+        "answer_ids": [
+          262,
+          592,
+          284,
+          4167,
+          262,
+          369,
+          600,
+          304,
+          2088,
+          7,
+          16,
+          11,
+          308,
+          488,
+          220,
+          16,
+          982,
+          286,
+          421,
+          600,
+          1018,
+          220,
+          17,
+          621,
+          220,
+          16,
+          510,
+          310,
+          592,
+          2057,
+          1956,
+          340,
+          262,
+          470,
+          592,
+          198
+        ],
+        "tokens": 36,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    "original": {
+      "empty": {
+        "prediction": "res = []\n    for i in range(1, n + 1):\n        if i % 2 == 1:\n            res.append(i)\n    return res",
+        "finish_reason": "eos",
+        "tokens": 35,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "IndentationError"
+        }
+      },
+      "plan": {
+        "prediction": "def get_odd_collatz(n):\n    res = []\n    while n != 1:\n        if n % 2 == 0:\n            n = n // 2\n        else:\n            n = 3 * n + 1\n        res.append(n)\n    return res",
+        "finish_reason": "eos",
+        "tokens": 58,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    }
+  }
+}

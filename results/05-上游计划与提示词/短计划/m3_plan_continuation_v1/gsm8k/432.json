@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 432,
+  "record_id": "gsm8k:test:00432",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Prince Thaddeus slew 100 dragons.\nPrince Arthur slew 3 quarters as many as Prince Thaddeus, which is 100 * 3/4 = 75 dragons.\nPrince Walter slew twice as many as Prince Arthur, which is 75 * 2 = 150 dragons.\nPrince Bruce slew one-fifth as many as Prince Walter, which is 150 * 1/5 = 30 dragons.\n\nAnswer: 30",
+        "finish_reason": "eos",
+        "tokens": 103,
+        "metrics": {
+          "parsed_prediction": "30",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Prince Thaddeus slew 100 dragons.\nPrince Arthur slew 3 quarters as many as Prince Thaddeus, which is 75 dragons.\nPrince Walter slew twice as many as Prince Arthur, which is 150 dragons.\nPrince Bruce slew one-fifth as many as Prince Walter, which is 30 dragons.\n\nAnswer: 30",
+        "finish_reason": "eos",
+        "tokens": 76,
+        "metrics": {
+          "parsed_prediction": "30",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

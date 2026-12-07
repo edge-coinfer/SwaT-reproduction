@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 343,
+  "record_id": "gsm8k:test:00343",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Tyson runs 5000 meters every day.\n2. His coach wants him to run 1/5 more meters per day.\n3. To find the total distance he covered in a month, we first calculate the daily distance: 5000 + (1/5)*5000 = 5000 + 1000 = 6000 meters/day.\n4. In a month, there are 30 days.\n5. Total distance = 6000 meters/day * 30 days = 180,000 meters.\n6. The answer is 180,000 meters.",
+        "finish_reason": "eos",
+        "tokens": 142,
+        "metrics": {
+          "parsed_prediction": "180000",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Tyson runs 5000 meters every day.\n2. His coach wants him to run 1/5 more meters per day.\n3. If he took the coach's advice, he would run $5000 + (1/5 \\times 5000) = 5000 + 1000 = 6000$ meters per day.\n4. If he trained for a month (30 days), the total distance he covered would be $6000 \\times 30 = 180000$ meters.\n5. However, the problem states that the answer is 180000 meters, so the final answer is 180000.",
+        "finish_reason": "eos",
+        "tokens": 158,
+        "metrics": {
+          "parsed_prediction": "180000",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

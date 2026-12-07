@@ -1,0 +1,11 @@
+{
+  "prediction": "Let $ x $ be the number of raisins Bryce received. Since Carter received half the number of raisins Bryce received, Carter received $ \\frac{x}{2} $ raisins. \n\nBryce received 6 more raisins than Carter, so we can write the equation:\n\n$$\nx = \\frac{x}{2} + 6\n$$\n\nSolving for $ x $:\n\n$$\nx - \\frac{x}{2} = 6 \\\\\n\\frac{x}{2} = 6 \\\\\nx = 12\n$$\n\nBryce received $ \\boxed{12} $ raisins.",
+  "finish_reason": "eos",
+  "tokens": 128,
+  "extracted": null,
+  "correct": false,
+  "gold": 12,
+  "index": 38,
+  "id": "MATH/train/prealgebra/35",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

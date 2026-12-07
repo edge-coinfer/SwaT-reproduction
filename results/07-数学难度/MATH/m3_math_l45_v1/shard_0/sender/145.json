@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nBao was given $\\$1,\\!000$ for his birthday. He decided to invest the money in a bank account that earns $10\\%$ interest, compounded annually. In dollars, how much total interest will Bao have earned 3 years later?\n</TASK>\n\n<ANALYSIS>\nThe problem involves compound interest, where the interest is calculated on the initial principal and the accumulated interest from previous periods. The formula for compound interest is:\n\n$$ A = P(1 + r)^t $$\n\nWhere:\n- $ A $ is the amount of money accumulated after t years, including interest.\n- $ P $ is the principal amount ($\\$1,\\!000$).\n- $ r $ is the annual interest rate (10% or 0.10).\n- $ t $ is the time the money is invested for in years (3 years).\n\nTo find the total interest earned, we need to calculate the amount after 3 years and subtract the principal. The total interest is $ A - P $.\n\nA useful consistency check is to verify that the amount after each year follows the compound interest pattern. For example, after 1 year, the amount should be $ \\$1,\\!000 \\times 1.10 = \\$1,\\!100 $. After 2 years, it should be $ \\$1,\\!100 \\times 1.10 = \\$1,\\!210 $, and after 3 years, it should be $ \\$1,\\!210 \\times 1.10 = \\$1,\\!331 $. The total interest earned would then be $ \\$1,\\!331 - \\$1,\\!000 = \\$331 $.\n</ANALYSIS>",
+  "finish_reason": "eos",
+  "tokens": 373,
+  "index": 145,
+  "id": "MATH/train/algebra/1547",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nThe lines $-2x + y = k$ and $0.5x + y = 14$ intersect when $x = -8.4$. What is the value of $k$?\n</TASK>\n\n<ANALYSIS>\nTo find the value of $k$, we can use the fact that the lines intersect at $x = -8.4$. At the point of intersection, both equations are satisfied by the same $x$ and $y$ values. Therefore, we can substitute $x = -8.4$ into both equations and solve for $y$ in each case. Since the $y$-values must be equal at the intersection point, we can use this to find $k$.\n\nA useful consistency check is to verify that the same $y$-value is obtained from both equations when $x = -8.4$, and that this $y$-value satisfies both equations with the found value of $k$. This ensures that the solution is consistent across both equations.",
+  "finish_reason": "eos",
+  "tokens": 212,
+  "index": 17,
+  "id": "MATH/train/algebra/119",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

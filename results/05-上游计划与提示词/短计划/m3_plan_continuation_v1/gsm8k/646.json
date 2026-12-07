@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 646,
+  "record_id": "gsm8k:test:00646",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Alisa and Stanley biked a total of 12 miles per hour for 4.5 hours and 10 miles per hour for 2.5 hours. \n\nCalculating the total distance:\n- Alisa: 12 miles/hour * 4.5 hours = 54 miles\n- Stanley: 10 miles/hour * 2.5 hours = 25 miles\n\nTotal distance: 54 + 25 = 79 miles\n\nAnswer: 79",
+        "finish_reason": "eos",
+        "tokens": 106,
+        "metrics": {
+          "parsed_prediction": "79",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Alisa and Stanley biked a total of 12 miles per hour for 4.5 hours and 10 miles per hour for 2.5 hours. \n\nCalculating the total distance:\n- Alisa: $12 \\, \\text{mph} \\times 4.5 \\, \\text{hours} = 54 \\, \\text{miles}$\n- Stanley: $10 \\, \\text{mph} \\times 2.5 \\, \\text{hours} = 25 \\, \\text{miles}$\n\nTotal distance: $54 + 25 = 79$ miles.\n\nAnswer: 79",
+        "finish_reason": "eos",
+        "tokens": 143,
+        "metrics": {
+          "parsed_prediction": "79",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

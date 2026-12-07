@@ -1,0 +1,12 @@
+{
+  "prediction": "We are given that $x \\diamondsuit y = 3x + 5y$ for all $x$ and $y$. To find $2 \\diamondsuit 7$, we substitute $x = 2$ and $y = 7$ into the equation:\n\n$$\n2 \\diamondsuit 7 = 3(2) + 5(7) = 6 + 35 = 41\n$$\n\nThe value of $2 \\diamondsuit 7$ is 41.",
+  "tokens": 107,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 41,
+  "index": 117,
+  "id": "MATH/train/algebra/537",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

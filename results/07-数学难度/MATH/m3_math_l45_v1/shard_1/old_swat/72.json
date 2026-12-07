@@ -1,0 +1,12 @@
+{
+  "prediction": "The diagonals of a rhombus are 10 inches and 24 inches. The perimeter of a rhombus is calculated by multiplying the length of one side by 4. Since the diagonals are 10 and 24 inches, the length of one side can be found using the formula for the diagonals of a rhombus: $ \\frac{1}{2} \\times \\sqrt{d_1^2 + d_2^2} $. Plugging in the values, we get $ \\frac{1}{2} \\times \\sqrt{10^2 + 24^2} = \\frac{1}{2} \\times \\sqrt{100 + 576} = \\frac{1}{2} \\times \\sqrt{676} = \\frac{1}{2} \\times 26 = 13 $. Therefore, the perimeter of the rhombus is $ 4 \\times 13 = 52 $ inches.",
+  "tokens": 214,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 52,
+  "index": 72,
+  "id": "MATH/train/prealgebra/953",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

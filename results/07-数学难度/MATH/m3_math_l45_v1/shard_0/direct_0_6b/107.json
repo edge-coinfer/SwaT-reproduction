@@ -1,0 +1,11 @@
+{
+  "prediction": "We are given the polynomial $ x^2 - 5x + t $, and we are told that it has **only positive integer roots**. Let the roots be $ r $ and $ s $, where $ r $ and $ s $ are positive integers.\n\nUsing Vieta's formulas, we know:\n\n- The sum of the roots is $ r + s = 5 $\n- The product of the roots is $ rs = t $\n\nWe need to find all possible pairs of positive integers $ (r, s) $ such that $ r + s = 5 $, and then compute $ t = rs $ for each pair. Finally, we find the **average of all distinct values of $ t $**.\n\n### Step 1: Find all positive integer pairs $ (r, s) $ such that $ r + s = 5 $\n\nThe possible pairs are:\n\n- $ (1, 4) $\n- $ (2, 3) $\n\n### Step 2: Compute $ t $ for each pair\n\n- For $ (1, 4) $: $ t = 1 \\cdot 4 = 4 $\n- For $ (2, 3) $: $ t = 2 \\cdot 3 = 6 $\n\n### Step 3: Find the average of all distinct values of $ t $\n\nThe distinct values of $ t $ are $ 4 $ and $ 6 $. The average is:\n\n$$\n\\frac{4 + 6}{2} = \\frac{10}{2} = 5\n$$\n\n### Final Answer:\n\n#### 5",
+  "finish_reason": "eos",
+  "tokens": 330,
+  "extracted": 5,
+  "correct": true,
+  "gold": 5,
+  "index": 107,
+  "id": "MATH/train/algebra/373",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

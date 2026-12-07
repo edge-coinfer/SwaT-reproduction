@@ -1,0 +1,11 @@
+{
+  "prediction": "A regular polygon has $ n $ sides, and the number of diagonals is given by the formula:\n\n$$\n\\frac{n(n - 3)}{2}\n$$\n\nWe are told that the total number of diagonals is 9. Plugging this into the formula:\n\n$$\n\\frac{n(n - 3)}{2} = 9\n$$\n\nMultiply both sides by 2:\n\n$$\nn(n - 3) = 18\n$$\n\nExpand and solve the quadratic equation:\n\n$$\nn^2 - 3n - 18 = 0\n$$\n\nSolving this quadratic equation using the quadratic formula:\n\n$$\nn = \\frac{3 \\pm \\sqrt{9 + 72}}{2} = \\frac{3 \\pm \\sqrt{81}}{2} = \\frac{3 \\pm 9}{2}\n$$\n\n$$\nn = \\frac{12}{2} = 6 \\quad \\text{or} \\quad n = \\frac{-6}{2} = -3\n$$\n\nSince the number of sides must be a positive integer, we take $ n = 6 $.\n\n#### 6",
+  "finish_reason": "eos",
+  "tokens": 248,
+  "extracted": 6,
+  "correct": true,
+  "gold": 6,
+  "index": 185,
+  "id": "MATH/train/algebra/1437",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

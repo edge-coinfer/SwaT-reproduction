@@ -1,0 +1,16 @@
+{
+  "id": "2023-II-5",
+  "index": 55,
+  "year": 2023,
+  "gold": 719,
+  "signature": "86193d06af4da7b85fb71f5c077580cf4ca88bc1448b3c2b4abc4fadc289d4e3",
+  "prompt_tokens": 184,
+  "prediction": "Let $ S $ be the set of all positive rational numbers $ r $ such that when $ r $ and $ 55r $ are written as fractions in lowest terms, the sum of the numerator and denominator of one fraction is the same as the sum of the numerator and denominator of the other fraction.\n\nLet $ r = \\frac{a}{b} $, where $ a, b $ are coprime positive integers. Then $ 55r = \\frac{55a}{b} $, and when written in lowest terms, the numerator and denominator of $ r $ are $ a $ and $ b $, and those of $ 55r $ are $ 55a $ and $ b $.\n\nThe sum of the numerator and denominator of $ r $ is $ a + b $, and the sum of the numerator and denominator of $ 55r $ is $ 55a + b $.\n\nWe are told that these sums are equal:\n\n$$\na + b = 55a + b\n$$\n\nSubtracting $ b $ from both sides:\n\n$$\na = 55a\n$$\n\n$$\na - 55a = 0 \\Rightarrow -54a = 0 \\Rightarrow a = 0\n$$\n\nThis is not possible since $ a $ must be a positive integer. Therefore, there are no such positive rational numbers $ r $.\n\nThe sum of all elements of $ S $ is 0, which can be expressed as $ \\frac{0}{1} $.\n\n$$\n\\boxed{0}\n$$",
+  "tokens": 331,
+  "finish_reason": "eos",
+  "score": {
+    "extracted": null,
+    "correct": false,
+    "strict_format": false
+  }
+}

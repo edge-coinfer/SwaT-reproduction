@@ -1,0 +1,256 @@
+{
+  "dataset": "humaneval",
+  "index": 72,
+  "record_id": "humaneval:test:HumanEval/72",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "empty": {
+      "empty": {
+        "prediction": "    if len(q) == 0:\n        return False\n    if len(q) == 1:\n        return True\n    if sum(q) <= max(w):\n        return True\n    return False\n",
+        "answer_ids": [
+          262,
+          421,
+          2422,
+          10583,
+          8,
+          621,
+          220,
+          15,
+          510,
+          286,
+          470,
+          3557,
+          198,
+          262,
+          421,
+          2422,
+          10583,
+          8,
+          621,
+          220,
+          16,
+          510,
+          286,
+          470,
+          3007,
+          198,
+          262,
+          421,
+          2629,
+          10583,
+          8,
+          2651,
+          1932,
+          3622,
+          982,
+          286,
+          470,
+          3007,
+          198,
+          262,
+          470,
+          3557,
+          198
+        ],
+        "tokens": 43,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "TypeError"
+        }
+      },
+      "plan": {
+        "prediction": "    if len(q) == 0:\n        return False\n    if len(q) == 1:\n        return True\n    if q[0] == q[-1]:\n        return will_it_fly(q[1:-1], w)\n    return False\n",
+        "answer_ids": [
+          262,
+          421,
+          2422,
+          10583,
+          8,
+          621,
+          220,
+          15,
+          510,
+          286,
+          470,
+          3557,
+          198,
+          262,
+          421,
+          2422,
+          10583,
+          8,
+          621,
+          220,
+          16,
+          510,
+          286,
+          470,
+          3007,
+          198,
+          262,
+          421,
+          2804,
+          58,
+          15,
+          60,
+          621,
+          2804,
+          7609,
+          16,
+          10343,
+          286,
+          470,
+          686,
+          14631,
+          761,
+          398,
+          10583,
+          58,
+          16,
+          10944,
+          16,
+          1125,
+          289,
+          340,
+          262,
+          470,
+          3557,
+          198
+        ],
+        "tokens": 55,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    "plan": {
+      "empty": {
+        "prediction": "    if len(q) == 0:\n        return True\n    if q == q[::-1]:\n        return True\n    return False\n",
+        "answer_ids": [
+          262,
+          421,
+          2422,
+          10583,
+          8,
+          621,
+          220,
+          15,
+          510,
+          286,
+          470,
+          3007,
+          198,
+          262,
+          421,
+          2804,
+          621,
+          2804,
+          62154,
+          16,
+          10343,
+          286,
+          470,
+          3007,
+          198,
+          262,
+          470,
+          3557,
+          198
+        ],
+        "tokens": 29,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "plan": {
+        "prediction": "    if len(q) == 0:\n        return False\n    if q == q[::-1]:\n        return True\n    return False\n",
+        "answer_ids": [
+          262,
+          421,
+          2422,
+          10583,
+          8,
+          621,
+          220,
+          15,
+          510,
+          286,
+          470,
+          3557,
+          198,
+          262,
+          421,
+          2804,
+          621,
+          2804,
+          62154,
+          16,
+          10343,
+          286,
+          470,
+          3007,
+          198,
+          262,
+          470,
+          3557,
+          198
+        ],
+        "tokens": 29,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    "original": {
+      "empty": {
+        "prediction": "if len(q) % 2 == 0 and sum(q) <= max(w):\n        return True\n    else:\n        return False",
+        "finish_reason": "eos",
+        "tokens": 29,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "IndentationError"
+        }
+      },
+      "plan": {
+        "prediction": "if len(q) == 0:\n        return False\n    if len(q) == 1:\n        return True\n    if q[0] == q[1]:\n        return will_it_fly(q[2:], w)\n    return False",
+        "finish_reason": "eos",
+        "tokens": 52,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "IndentationError"
+        }
+      }
+    }
+  }
+}

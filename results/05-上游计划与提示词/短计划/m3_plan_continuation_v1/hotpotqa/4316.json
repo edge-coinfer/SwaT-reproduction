@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 4316,
+  "record_id": "hotpotqa_bridge:validation:5abece075542997ec76fd36d",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "John Bingham, 7th Earl of Lucan",
+        "finish_reason": "eos",
+        "tokens": 11,
+        "metrics": {
+          "parsed_prediction": "john bingham 7th earl of lucan",
+          "exact_match": 1.0,
+          "f1": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Lady Elizabeth Sarah McCorquodale",
+        "finish_reason": "eos",
+        "tokens": 8,
+        "metrics": {
+          "parsed_prediction": "lady elizabeth sarah mccorquodale",
+          "exact_match": 0.0,
+          "f1": 0.0
+        }
+      }
+    }
+  }
+}

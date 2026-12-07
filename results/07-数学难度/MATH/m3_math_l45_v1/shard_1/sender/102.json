@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nAn assortment of 200 pencils is sold through a catalog for $19.90. Shipping is an additional $6.95. Including the charges for both the pencils and the shipping, what is the average cost, in cents, for each pencil? Express your answer rounded to the nearest whole number.\n</TASK>\n\n<ANALYSIS>\nTo find the average cost per pencil in cents, first calculate the total cost (pencils + shipping), convert that total to cents, and then divide by the number of pencils (200). A useful consistency check is to ensure that the total cost in cents is a reasonable number for 200 pencils. For example, if the total cost is around $26.85, that would be 2685 cents, and dividing by 200 would give an average of about 13.425 cents per pencil, which rounds to 13 cents. This is a reasonable estimate given the prices provided.\n</ANALYSIS>",
+  "finish_reason": "eos",
+  "tokens": 214,
+  "index": 102,
+  "id": "MATH/train/prealgebra/886",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

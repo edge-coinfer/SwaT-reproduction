@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 464,
+  "record_id": "gsm8k:test:00464",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1",
+        "finish_reason": "eos",
+        "tokens": 1,
+        "metrics": {
+          "parsed_prediction": "1",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Start off in first place.\n2. Fall back 5 spots: 1st → 6th.\n3. Move ahead 2 spots: 6th → 4th.\n4. Fall behind 3 spots: 4th → 7th.\n5. Jump ahead 1 spot: 7th → 8th.\n\nAnswer: 8",
+        "finish_reason": "eos",
+        "tokens": 76,
+        "metrics": {
+          "parsed_prediction": "8",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nLet $f(x)=x^3+3$ and $g(x) = 2x^2 + 2x +1$. What is $g(f(-2))$?\n</TASK>\n\n<ANALYSIS>\nTo find $g(f(-2))$, first compute $f(-2)$ by substituting $x = -2$ into $f(x)$. Then, use the result as the input for $g(x)$. A useful consistency check is to verify that the intermediate value $f(-2)$ is correctly calculated before plugging it into $g(x)$. Ensure that all arithmetic operations are performed carefully, especially with negative numbers and exponents.",
+  "finish_reason": "eos",
+  "tokens": 141,
+  "index": 27,
+  "id": "MATH/train/algebra/14",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

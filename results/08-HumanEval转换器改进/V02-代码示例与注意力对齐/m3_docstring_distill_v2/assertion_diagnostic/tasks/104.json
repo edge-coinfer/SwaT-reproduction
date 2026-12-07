@@ -1,0 +1,62 @@
+{
+  "task": "HumanEval/104",
+  "function": "unique_digits",
+  "assertions": 4,
+  "passed": 1,
+  "failed": 3,
+  "full_exception": "AssertionError",
+  "finish_reason": "eos",
+  "rows": [
+    {
+      "line": 4,
+      "condition": "assert candidate([15, 33, 1422, 1]) == [1, 15, 33]",
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "converted": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    {
+      "line": 5,
+      "condition": "assert candidate([152, 323, 1422, 10]) == []",
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "converted": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    {
+      "line": 6,
+      "condition": "assert candidate([12345, 2033, 111, 151]) == [111, 151]",
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "converted": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    {
+      "line": 7,
+      "condition": "assert candidate([135, 103, 31]) == [31, 135]",
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "converted": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    }
+  ]
+}

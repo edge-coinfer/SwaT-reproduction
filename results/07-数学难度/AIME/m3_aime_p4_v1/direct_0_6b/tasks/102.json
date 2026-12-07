@@ -1,0 +1,16 @@
+{
+  "id": "2025-dataset-12",
+  "index": 102,
+  "year": 2025,
+  "gold": 204,
+  "signature": "86193d06af4da7b85fb71f5c077580cf4ca88bc1448b3c2b4abc4fadc289d4e3",
+  "prompt_tokens": 154,
+  "prediction": "To solve the problem, we need to determine the expected number of regions formed by 27 line segments drawn in the disk, where each segment connects two points selected from different quadrants.\n\n---\n\n### Step 1: Understand the setup\n\n- The disk is divided into **4 quadrants** by two perpendicular diameters.\n- Each line segment connects **two points** selected from **different quadrants**.\n- There are **27** such segments.\n\n---\n\n### Step 2: Total number of ways to choose two points from different quadrants\n\n- There are 4 quadrants.\n- Each point can be in any quadrant.\n- The number of ways to choose two points from different quadrants is:\n\n$$\n4 \\times 3 = 12\n$$\n\nThis is because for each point, there are 3 other points in the other quadrant.\n\n---\n\n### Step 3: Total number of line segments\n\n- There are 27 line segments, each connecting two points from different quadrants.\n\n---\n\n### Step 4: Use the principle of inclusion-exclusion to find the expected number of regions\n\nLet $ R $ be the total number of regions formed by the 27 segments.\n\nWe can use the formula for the expected number of regions formed by $ n $ line segments in a circle divided into $ k $ quadrants:\n\n$$\nR = \\frac{n(n - 1)}{2} + \\frac{k(k - 1)}{2}\n$$\n\nHere:\n- $ n = 27 $\n- $ k = 4 $\n\n$$\nR = \\frac{27 \\cdot 26}{2} + \\frac{4 \\cdot 3}{2} = 351 + 6 = 357\n$$\n\n---\n\n### Final Answer:\n\n$$\n\\boxed{357}\n$$",
+  "tokens": 379,
+  "finish_reason": "eos",
+  "score": {
+    "extracted": null,
+    "correct": false,
+    "strict_format": false
+  }
+}

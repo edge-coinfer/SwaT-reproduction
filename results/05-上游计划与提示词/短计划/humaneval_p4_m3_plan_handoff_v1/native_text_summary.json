@@ -1,0 +1,28 @@
+{
+  "tasks": 164,
+  "native_empty_passed": 9,
+  "native_plan_passed": 12,
+  "native_plan_minus_empty": {
+    "delta_pp": 1.8292682926829267,
+    "ci95_pp": [
+      -2.4390243902439024,
+      6.097560975609756
+    ]
+  },
+  "native_gain_minus_cache_gain": {
+    "delta_pp": -2.4390243902439024,
+    "ci95_pp": [
+      -10.365853658536585,
+      5.487804878048781
+    ]
+  },
+  "native_plan_minus_converted_plan": {
+    "delta_pp": -18.29268292682927,
+    "ci95_pp": [
+      -25.609756097560975,
+      -11.585365853658537
+    ]
+  },
+  "native_plan_gains": 8,
+  "native_plan_losses": 5
+}

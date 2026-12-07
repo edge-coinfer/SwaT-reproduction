@@ -1,0 +1,16 @@
+{
+  "id": "2025-dataset-8",
+  "index": 98,
+  "year": 2025,
+  "gold": 62,
+  "signature": "86193d06af4da7b85fb71f5c077580cf4ca88bc1448b3c2b4abc4fadc289d4e3",
+  "prompt_tokens": 180,
+  "prediction": "The original parabola is $ y = x^2 - 4 $, and it is rotated $ 60^\\circ $ counterclockwise around the origin. The image of the parabola after rotation is given by the equation:\n\n$$\ny = x^2 - 4 \\cos(60^\\circ) - 2x \\sin(60^\\circ)\n$$\n\nSince $ \\cos(60^\\circ) = \\frac{1}{2} $ and $ \\sin(60^\\circ) = \\frac{\\sqrt{3}}{2} $, the rotated equation becomes:\n\n$$\ny = x^2 - 4 \\cdot \\frac{1}{2} - 2x \\cdot \\frac{\\sqrt{3}}{2} = x^2 - 2 - x\\sqrt{3}\n$$\n\nWe now solve the system of equations:\n\n1. $ y = x^2 - 4 $\n2. $ y = x^2 - 2 - x\\sqrt{3} $\n\nSet the two expressions for $ y $ equal:\n\n$$\nx^2 - 4 = x^2 - 2 - x\\sqrt{3}\n$$\n\nSimplify:\n\n$$\n-4 = -2 - x\\sqrt{3}\n$$\n\n$$\n-2 = -x\\sqrt{3}\n$$\n\n$$\nx = \\frac{2}{\\sqrt{3}} = \\frac{2\\sqrt{3}}{3}\n$$\n\nNow substitute $ x = \\frac{2\\sqrt{3}}{3} $ into the original equation $ y = x^2 - 4 $:\n\n$$\ny = \\left( \\frac{2\\sqrt{3}}{3} \\right)^2 - 4 = \\frac{4 \\cdot 3}{9} - 4 = \\frac{12}{9} - 4 = \\frac{4}{3} - 4 = -\\frac{8}{3}\n$$\n\nThe point of intersection is $ \\left( \\frac{2\\sqrt{3}}{3}, -\\frac{8}{3} \\right) $, which has $ y $-coordinate $ -\\frac{8}{3} $.\n\nSince $ a = 8 $, $ b = 3 $, and $ c = 3 $, and $ a $ and $ c $ are relatively prime, we have:\n\n$$\na + b + c = 8 + 3 + 3 = \\boxed{14}\n$$",
+  "tokens": 538,
+  "finish_reason": "eos",
+  "score": {
+    "extracted": null,
+    "correct": false,
+    "strict_format": false
+  }
+}

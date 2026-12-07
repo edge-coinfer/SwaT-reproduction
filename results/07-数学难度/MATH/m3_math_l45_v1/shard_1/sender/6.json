@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nA pizza parlor has six different toppings. How many different one- and two-topping pizzas can you order?\n</TASK>\n\n<ANALYSIS>\nTo solve this problem, we need to calculate the number of one-topping pizzas and the number of two-topping pizzas separately, then add them together.\n\nFor one-topping pizzas, since there are six different toppings, there are simply 6 one-topping pizzas.\n\nFor two-topping pizzas, we need to choose 2 toppings out of the 6 available. This is a combination problem because the order of the toppings does not matter. The formula for combinations is C(n, k) = n! / (k!(n-k)!), where n is the total number of items, and k is the number of items to choose.\n\nSo, the number of two-topping pizzas is C(6, 2).\n\nA useful consistency check is to ensure that the number of two-topping pizzas is a valid combination value. For example, C(6, 2) = 15, which is a reasonable number for combinations of 6 items taken 2 at a time. This check helps verify that the approach is correct.",
+  "finish_reason": "eos",
+  "tokens": 244,
+  "index": 6,
+  "id": "MATH/train/prealgebra/273",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

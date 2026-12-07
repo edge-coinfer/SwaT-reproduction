@@ -1,0 +1,12 @@
+{
+  "prediction": "Leigh walked 40 yards south, 60 yards west, 10 yards north, and 20 yards east. The total distance from point A to point B is 40 + 60 + 10 + 20 = 130 yards. \n\nThe length of $\\overline{AB}$ is 130 yards. \n\nAnswer: 130",
+  "tokens": 84,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 130,
+  "correct": false,
+  "gold": 50,
+  "index": 160,
+  "id": "MATH/train/prealgebra/612",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

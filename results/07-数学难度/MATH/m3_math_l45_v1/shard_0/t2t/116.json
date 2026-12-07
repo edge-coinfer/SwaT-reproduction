@@ -1,0 +1,16 @@
+{
+  "prediction": "#### 100",
+  "tokens": 5,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nWhat is the length of the diagonal of a square with side length $50\\sqrt{2}$ cm? Express your answer in simplest form.\n</TASK>\n\n<ANALYSIS>\nTo find the length of the diagonal of a square, we use the Pythagorean theorem. For a square with side length $ s $, the diagonal $ d $ is given by $ d = s\\sqrt{2} $. Here, the side length is $ 50\\sqrt{2} $, so the diagonal will be $ 50\\sqrt{2} \\times \\sqrt{2} $. Simplifying this expression will give the answer in simplest form.\n\nA useful consistency check is to note that multiplying $ \\sqrt{2} \\times \\sqrt{2} $ gives 2, so the diagonal should be $ 50 \\times 2 = 100 $ cm. This check confirms that the calculation is correct.",
+    "tokens": 196,
+    "finish_reason": "eos"
+  },
+  "extracted": 100,
+  "correct": true,
+  "gold": 100,
+  "index": 116,
+  "id": "MATH/train/prealgebra/121",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

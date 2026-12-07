@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 324,
+  "record_id": "gsm8k:test:00324",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The problem states that 5 people come in with old records and leave with 7 new records between them. To find out how many old records were brought in, we need to calculate the total number of records brought in and subtract the number of new records.\n\n1. The total number of records brought in is 5 (people) * 2 (old records per person) = 10 old records.\n2. The total number of new records is 7 (given).\n3. The number of old records brought in is 10 (total brought in) - 7 (new records) = 3.\n\nAnswer: 3",
+        "finish_reason": "eos",
+        "tokens": 130,
+        "metrics": {
+          "parsed_prediction": "3",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The problem states that 5 people come in with old records and leave with 7 new records between them. To find out how many old records were brought in, we need to calculate the total number of records brought in and subtract the number of new records they left with.\n\n1. The total number of records brought in is 5 (people) * 2 (old records per person) = 10 old records.\n2. The total number of new records left is 7.\n3. Therefore, the number of old records brought in is 10 - 7 = 3.\n\nAnswer: 3",
+        "finish_reason": "eos",
+        "tokens": 125,
+        "metrics": {
+          "parsed_prediction": "3",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

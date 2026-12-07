@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1014,
+  "record_id": "gsm8k:test:01014",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Calculate the total cost of the fruits already purchased:\n   - 3 peaches: $3 * $0.5 = $1.5\n   - 4 pears: $4 * $0.75 = $3.0\n   - 2 kiwis: $2 * $1 = $2.0\n   - 5 apples: $5 * $0.75 = $3.75\n\n   Total cost: $1.5 + $3.0 + $2.0 + $3.75 = $9.25\n\n2. Subtract the total cost from the total amount earned ($10):\n   - $10 - $9.25 = $0.75\n\n3. Since plums cost $0.25 each, divide $0.75 by $0.25 to find the number of plums:\n   - $0.75 / $0.25 = 3\n\nAnswer: 3",
+        "finish_reason": "eos",
+        "tokens": 210,
+        "metrics": {
+          "parsed_prediction": "3",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Calculate the total cost of the fruits already purchased:\n   - Peaches: $0.5 × 3 = $1.50\n   - Pears: $0.75 × 4 = $3.00\n   - Kiwis: $1 × 2 = $2.00\n   - Apples: $0.25 × 5 = $1.25\n\n2. Add the costs of the fruits to the total:\n   $1.50 + $3.00 + $2.00 + $1.25 = $7.75\n\n3. Subtract the total cost from the initial amount of $10:\n   $10 - $7.75 = $2.25\n\n4. Divide the remaining amount by the price per plum ($0.25) to find the number of plums:\n   $2.25 ÷ $0.25 = 9\n\nAnswer: 9",
+        "finish_reason": "eos",
+        "tokens": 209,
+        "metrics": {
+          "parsed_prediction": "9",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

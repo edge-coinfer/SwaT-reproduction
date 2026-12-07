@@ -1,0 +1,11 @@
+{
+  "prediction": "Let the roots of the equation $x^2 + px + m = 0$ be $r$ and $s$. Then, the roots of the equation $x^2 + mx + n = 0$ are $2r$ and $2s$.\n\nUsing Vieta's formulas for the first equation:\n- Sum of roots: $r + s = -p$\n- Product of roots: $rs = m$\n\nFor the second equation:\n- Sum of roots: $2r + 2s = m$\n- Product of roots: $4rs = n$\n\nFrom the first equation, $m = -p - r - s$. Substituting into the second equation:\n$$\n4rs = n\n$$\n\nWe now have:\n- $m = -p - r - s$\n- $n = 4rs$\n\nWe need to find $n/p$. Let's express $n/p$ in terms of $m$ and $p$:\n\n$$\n\\frac{n}{p} = \\frac{4rs}{p}\n$$\n\nFrom the first equation, $m = -p - r - s$, so $r + s = p - m$. Let's denote $r + s = p - m$ and $rs = m$. Then:\n\n$$\n\\frac{n}{p} = \\frac{4rs}{p} = \\frac{4m}{p}\n$$\n\nSince $m = -p - r - s$, we can substitute $m$ into the expression:\n\n$$\n\\frac{n}{p} = \\frac{4(-p - r - s)}{p} = \\frac{-4p - 4r - 4s}{p}\n$$\n\nBut this seems complex. Instead, let's use the relationship between the roots. Since the roots of the second equation are twice those of the first, we can use the fact that:\n\n$$\n\\frac{n}{p} = \\frac{4rs}{p}\n$$\n\nWe also know from Vieta's formulas that $rs = m$, so:\n\n$$\n\\frac{n}{p} = \\frac{4m}{p}\n$$\n\nNow, we need to find the value of $n/p$. Let's assume specific values for $m$ and $p$ that satisfy the conditions. Let's choose $m = 1$ and $p = 2$. Then:\n\n- $r + s = -2$\n- $rs = 1$\n\nSolving the quadratic equation $x^2 + 2x + 1 = 0$, we get $(x + 1)^2 = 0$, so the roots are both $-1$. Then the roots of the second equation are $2(-1) = -2$ and $2(-1) = -2$, so $n = -2$ and $p = 2$. Therefore:\n\n$$\n\\frac{n}{p} = \\frac{-2}{2} = -1\n$$\n\nFinal answer:\n\n- #### -1",
+  "finish_reason": "eos",
+  "tokens": 626,
+  "extracted": -1,
+  "correct": false,
+  "gold": 8,
+  "index": 59,
+  "id": "MATH/train/algebra/1032",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

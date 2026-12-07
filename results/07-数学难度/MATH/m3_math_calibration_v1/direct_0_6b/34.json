@@ -1,0 +1,11 @@
+{
+  "prediction": "To find how many positive 3-digit numbers are divisible by 7, we need to consider the range of 3-digit numbers. The smallest 3-digit number is 100 and the largest is 999.\n\nWe can use the formula for the number of multiples of a number within a range:\n\n$$\n\\text{Number of multiples} = \\left\\lfloor \\frac{\\text{Maximum number} - \\text{Minimum number}}{\\text{Divisor}} \\right\\rfloor + 1\n$$\n\nHere, the divisor is 7, the minimum number is 100, and the maximum number is 999.\n\n$$\n\\text{Number of multiples} = \\left\\lfloor \\frac{999 - 100}{7} \\right\\rfloor + 1 = \\left\\lfloor \\frac{899}{7} \\right\\rfloor + 1 = 128 + 1 = 129\n$$\n\nThe final answer is:\n\n#### 129",
+  "finish_reason": "eos",
+  "tokens": 224,
+  "extracted": 129,
+  "correct": false,
+  "gold": 128,
+  "index": 34,
+  "id": "MATH/train/prealgebra/1190",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

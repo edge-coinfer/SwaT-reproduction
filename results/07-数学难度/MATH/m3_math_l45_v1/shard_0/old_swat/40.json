@@ -1,0 +1,12 @@
+{
+  "prediction": "The arithmetic mean of nine numbers is 54, so the sum of the nine numbers is $9 \\times 54 = 486$. If two numbers $u$ and $v$ are added to the list, the mean of the eleven-member list becomes 66, so the sum of the eleven numbers is $11 \\times 66 = 726$. The difference between the two sums is $726 - 486 = 240$. Since the mean of the eleven numbers is 66, the sum of the two numbers $u$ and $v$ is $240$. Therefore, the mean of $u$ and $v$ is $240 / 2 = 120$. \n\nThe answer is 120.",
+  "tokens": 170,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 120,
+  "correct": true,
+  "gold": 120,
+  "index": 40,
+  "id": "MATH/train/prealgebra/342",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

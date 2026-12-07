@@ -1,0 +1,16 @@
+{
+  "prediction": "#### 31",
+  "tokens": 4,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nA particular triangle has sides of length 14 cm, 8 cm and 9 cm. In centimeters, what is the perimeter of the triangle?\n</TASK>\n\n<ANALYSIS>\nTo find the perimeter of a triangle, you add the lengths of all three sides. The given side lengths are 14 cm, 8 cm, and 9 cm. A useful consistency check is to ensure that the sum of any two sides is greater than the third side, which confirms that the given lengths can form a valid triangle. This is known as the triangle inequality theorem. However, since the question only asks for the perimeter, we can directly add the side lengths to find the answer.\n</ANALYSIS>",
+    "tokens": 149,
+    "finish_reason": "eos"
+  },
+  "extracted": 31,
+  "correct": true,
+  "gold": 31,
+  "index": 144,
+  "id": "MATH/train/prealgebra/1011",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1117,
+  "record_id": "gsm8k:test:01117",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The light blinks 255 times in 5 minutes. To find out how long it will take to blink 459 times, we can calculate the time per blink and then multiply by the number of blinks. \n\nTime per blink = 5 minutes / 255 blinks = 0.0196 minutes per blink.\n\nTotal time = 459 blinks * 0.0196 minutes per blink = 9 minutes.\n\nAnswer: 9",
+        "finish_reason": "eos",
+        "tokens": 103,
+        "metrics": {
+          "parsed_prediction": "9",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The light blinks 255 times in 5 minutes. To find out how long it will take to blink 459 times, we can calculate the time per blink and then multiply by the number of blinks. \n\nTime per blink = 5 minutes / 255 blinks = 0.0196 minutes per blink.\n\nTotal time = 459 blinks * 0.0196 minutes per blink = 9 minutes.\n\nAnswer: 9",
+        "finish_reason": "eos",
+        "tokens": 103,
+        "metrics": {
+          "parsed_prediction": "9",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

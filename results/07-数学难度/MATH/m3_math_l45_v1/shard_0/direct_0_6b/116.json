@@ -1,0 +1,11 @@
+{
+  "prediction": "The length of the diagonal of a square is given by the formula $ d = s\\sqrt{2} $, where $ s $ is the side length.\n\nGiven the side length $ s = 50\\sqrt{2} $ cm:\n\n$$\nd = 50\\sqrt{2} \\times \\sqrt{2} = 50 \\times 2 = 100 \\text{ cm}\n$$\n\nThe length of the diagonal is $ 100 $ cm.\n\n#### 100",
+  "finish_reason": "eos",
+  "tokens": 109,
+  "extracted": 100,
+  "correct": true,
+  "gold": 100,
+  "index": 116,
+  "id": "MATH/train/prealgebra/121",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

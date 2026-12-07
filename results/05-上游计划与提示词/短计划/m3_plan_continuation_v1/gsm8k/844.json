@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 844,
+  "record_id": "gsm8k:test:00844",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Jack collected 60 dishes. Since he collected half times as many dishes as socks, the number of socks is 60 * 2 = 120. The total number of dishes is 60 + 120 = 180. The total number of socks and dishes together is 120 + 180 = 300.",
+        "finish_reason": "eos",
+        "tokens": 79,
+        "metrics": {
+          "parsed_prediction": "300",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Jack collected 60 dishes.  \nSince Jack collected half times as many dishes as socks, the number of socks is 60 × 2 = 120.  \n\nTotal number of socks and dishes together is 120 + 60 = 180.  \n\nAnswer: 180",
+        "finish_reason": "eos",
+        "tokens": 66,
+        "metrics": {
+          "parsed_prediction": "180",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

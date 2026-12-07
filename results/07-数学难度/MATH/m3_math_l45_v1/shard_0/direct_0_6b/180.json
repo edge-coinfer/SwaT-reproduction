@@ -1,0 +1,11 @@
+{
+  "prediction": "A 4-digit palindrome reads the same forwards and backwards. For a number to be a palindrome, the first digit must equal the fourth digit, and the second digit must equal the third digit.\n\n- The first digit (thousands place) can be from 1 to 9 (since it cannot be 0).\n- The second digit (hundreds place) can be from 0 to 9.\n- The third digit (tens place) must equal the second digit.\n- The fourth digit (ones place) must equal the first digit.\n\nSo, the number of 4-digit palindromes is:\n\n$$\n9 \\times 10 \\times 1 = 90\n$$\n\nFinal answer: 90 NUMBER.",
+  "finish_reason": "eos",
+  "tokens": 152,
+  "extracted": null,
+  "correct": false,
+  "gold": 90,
+  "index": 180,
+  "id": "MATH/train/prealgebra/762",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

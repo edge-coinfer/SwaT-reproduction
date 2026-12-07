@@ -1,0 +1,11 @@
+{
+  "prediction": "To find the greatest common factor (GCF) of 2835 and 8960, we can use the Euclidean algorithm.\n\n1. Divide 8960 by 2835:\n   $$\n   8960 \\div 2835 = 3 \\text{ remainder } 1305\n   $$\n\n2. Now divide 2835 by 1305:\n   $$\n   2835 \\div 1305 = 2 \\text{ remainder } 225\n   $$\n\n3. Divide 1305 by 225:\n   $$\n   1305 \\div 225 = 5 \\text{ remainder } 0\n   $$\n\nSince the remainder is now 0, the GCF is the last non-zero remainder, which is 225.\n\n#### 225",
+  "finish_reason": "eos",
+  "tokens": 200,
+  "extracted": 225,
+  "correct": false,
+  "gold": 35,
+  "index": 156,
+  "id": "MATH/train/prealgebra/497",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

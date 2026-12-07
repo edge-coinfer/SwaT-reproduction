@@ -1,0 +1,12 @@
+{
+  "prediction": "The average monthly rainfall in Mathborough in 2003 was $41.5\\text{ mm}$. In 2004, the average monthly rainfall was $2\\text{ mm} more than in 2003, so the average monthly rainfall in 2004 was $41.5 + 2 = 43.5\\text{ mm}$. \n\nThe total amount of rain that fell in Mathborough in 2004 is $43.5 \\times 12 = 522\\text{ mm}$.\n\nAnswer: 522",
+  "tokens": 130,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 522,
+  "correct": true,
+  "gold": 522,
+  "index": 126,
+  "id": "MATH/train/prealgebra/506",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 3642,
+  "record_id": "hotpotqa_bridge:validation:5ac3a364554299391541385d",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "American astronaut",
+        "finish_reason": "eos",
+        "tokens": 2,
+        "metrics": {
+          "parsed_prediction": "american astronaut",
+          "exact_match": 0.0,
+          "f1": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "established on October 1, 1969 under the National Space Development Agency of Japan",
+        "finish_reason": "eos",
+        "tokens": 20,
+        "metrics": {
+          "parsed_prediction": "established on october 1 1969 under national space development agency of japan",
+          "exact_match": 0.0,
+          "f1": 0.0
+        }
+      }
+    }
+  }
+}

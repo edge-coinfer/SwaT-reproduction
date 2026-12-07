@@ -1,0 +1,234 @@
+{
+  "dataset": "humaneval",
+  "index": 4,
+  "record_id": "humaneval:test:HumanEval/4",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "empty": {
+      "empty": {
+        "prediction": "    mean = sum(numbers) / len(numbers)\n    deviation = 0\n    for x in numbers:\n        deviation += abs(x - mean)\n    return deviation / len(numbers)\n",
+        "answer_ids": [
+          262,
+          3076,
+          284,
+          2629,
+          47207,
+          8,
+          608,
+          2422,
+          47207,
+          340,
+          262,
+          37564,
+          284,
+          220,
+          15,
+          198,
+          262,
+          369,
+          856,
+          304,
+          5109,
+          510,
+          286,
+          37564,
+          1421,
+          3647,
+          2075,
+          481,
+          3076,
+          340,
+          262,
+          470,
+          37564,
+          608,
+          2422,
+          47207,
+          340
+        ],
+        "tokens": 37,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 1.0
+        },
+        "execution": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      },
+      "plan": {
+        "prediction": "    mean = sum(numbers) / len(numbers)\n    deviation = 0\n    for num in numbers:\n        deviation += abs(num - mean)\n    return deviation / len(numbers)\n",
+        "answer_ids": [
+          262,
+          3076,
+          284,
+          2629,
+          47207,
+          8,
+          608,
+          2422,
+          47207,
+          340,
+          262,
+          37564,
+          284,
+          220,
+          15,
+          198,
+          262,
+          369,
+          1629,
+          304,
+          5109,
+          510,
+          286,
+          37564,
+          1421,
+          3647,
+          8068,
+          481,
+          3076,
+          340,
+          262,
+          470,
+          37564,
+          608,
+          2422,
+          47207,
+          340
+        ],
+        "tokens": 37,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 1.0
+        },
+        "execution": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    "plan": {
+      "empty": {
+        "prediction": "    mean = sum(numbers) / len(numbers)\n    return sum(abs(x - mean) for x in numbers) / len(numbers)\n",
+        "answer_ids": [
+          262,
+          3076,
+          284,
+          2629,
+          47207,
+          8,
+          608,
+          2422,
+          47207,
+          340,
+          262,
+          470,
+          2629,
+          30523,
+          2075,
+          481,
+          3076,
+          8,
+          369,
+          856,
+          304,
+          5109,
+          8,
+          608,
+          2422,
+          47207,
+          340
+        ],
+        "tokens": 27,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 1.0
+        },
+        "execution": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      },
+      "plan": {
+        "prediction": "    mean = sum(numbers) / len(numbers)\n    deviation = 0\n    for num in numbers:\n        deviation += abs(num - mean)\n    return deviation / len(numbers)\n",
+        "answer_ids": [
+          262,
+          3076,
+          284,
+          2629,
+          47207,
+          8,
+          608,
+          2422,
+          47207,
+          340,
+          262,
+          37564,
+          284,
+          220,
+          15,
+          198,
+          262,
+          369,
+          1629,
+          304,
+          5109,
+          510,
+          286,
+          37564,
+          1421,
+          3647,
+          8068,
+          481,
+          3076,
+          340,
+          262,
+          470,
+          37564,
+          608,
+          2422,
+          47207,
+          340
+        ],
+        "tokens": 37,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 1.0
+        },
+        "execution": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    "original": {
+      "empty": {
+        "prediction": "mean = sum(numbers) / len(numbers)\n    deviation = 0\n    for x in numbers:\n        deviation += abs(x - mean)\n    return deviation / len(numbers)",
+        "finish_reason": "eos",
+        "tokens": 37,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "IndentationError"
+        }
+      },
+      "plan": {
+        "prediction": "mean = sum(numbers) / len(numbers)\n    deviation = 0\n    for num in numbers:\n        deviation += abs(num - mean)\n    return deviation / len(numbers)",
+        "finish_reason": "eos",
+        "tokens": 37,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "IndentationError"
+        }
+      }
+    }
+  }
+}

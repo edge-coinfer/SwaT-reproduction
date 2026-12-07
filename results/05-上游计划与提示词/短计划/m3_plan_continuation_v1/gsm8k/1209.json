@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1209,
+  "record_id": "gsm8k:test:01209",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The dehumidifier removes 1 liter of water per day on the low setting, 2 liters per day on the medium setting, and 4 liters per day on the high setting. \n\nBrian tested the device for 3 days on the low setting, then 3 days on the medium setting, and then 5 days on the high setting. \n\nTotal water removed = (1 liter/day * 3 days) + (2 liters/day * 3 days) + (4 liters/day * 5 days) = 3 + 6 + 20 = 29 liters.\n\nAnswer: 29",
+        "finish_reason": "eos",
+        "tokens": 127,
+        "metrics": {
+          "parsed_prediction": "29",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The dehumidifier removes water at a rate of 1 liter per day on the low setting, 2 liters per day on the medium setting, and 4 liters per day on the high setting. \n\nBrian tested the device for 3 days on the low setting, 3 days on the medium setting, and 5 days on the high setting. \n\nTotal water removed = (1 liter/day * 3 days) + (2 liters/day * 3 days) + (4 liters/day * 5 days) = 3 + 6 + 20 = 29 liters.\n\nAnswer: 29",
+        "finish_reason": "eos",
+        "tokens": 128,
+        "metrics": {
+          "parsed_prediction": "29",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

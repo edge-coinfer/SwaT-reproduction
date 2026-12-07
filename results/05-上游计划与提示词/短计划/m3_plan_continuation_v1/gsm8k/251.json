@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 251,
+  "record_id": "gsm8k:test:00251",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Travis had 61 apps on his tablet. He deleted 9 apps he didn't use anymore and downloaded 18 more. So, 61 - 9 + 18 = 60. The answer is 60.",
+        "finish_reason": "eos",
+        "tokens": 52,
+        "metrics": {
+          "parsed_prediction": "60",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Travis had 61 apps on his tablet. He deleted 9 apps he didn't use anymore and downloaded 18 more. The total number of apps is 61 - 9 + 18 = 60.",
+        "finish_reason": "eos",
+        "tokens": 49,
+        "metrics": {
+          "parsed_prediction": "60",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

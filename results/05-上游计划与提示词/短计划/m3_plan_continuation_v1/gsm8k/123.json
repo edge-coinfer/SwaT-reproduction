@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 123,
+  "record_id": "gsm8k:test:00123",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Calculate the distance Rosie can run in the first 3 hours:  \n   $ 10 \\, \\text{miles/hour} \\times 3 \\, \\text{hours} = 30 \\, \\text{miles} $.\n\n2. Calculate the distance Rosie can run in the next 4 hours (since 7 - 3 = 4):  \n   $ 5 \\, \\text{miles/hour} \\times 4 \\, \\text{hours} = 20 \\, \\text{miles} $.\n\n3. Add the two distances together:  \n   $ 30 \\, \\text{miles} + 20 \\, \\text{miles} = 50 \\, \\text{miles} $.\n\nAnswer: 50",
+        "finish_reason": "eos",
+        "tokens": 174,
+        "metrics": {
+          "parsed_prediction": "50",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Rosie can run 10 miles per hour for 3 hours.\n2. In 3 hours, she runs $10 \\times 3 = 30$ miles.\n3. After that, she runs 5 miles per hour for the remaining 4 hours.\n4. In 4 hours, she runs $5 \\times 4 = 20$ miles.\n5. Total miles in 7 hours: $30 + 20 = 50$.\n\nAnswer: 50",
+        "finish_reason": "eos",
+        "tokens": 107,
+        "metrics": {
+          "parsed_prediction": "50",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "prediction": "The number of gallons of coffee is inversely proportional to the number of hours of sleep. On Monday, the mathematician drank 2 gallons of coffee when he got 9 hours of sleep. On Tuesday, he got 6 hours of sleep. Since the number of gallons is inversely proportional to the number of hours of sleep, we can calculate the number of gallons on Tuesday as follows:\n\n$$\n\\text{Gallons on Tuesday} = \\frac{2}{6} = \\frac{1}{3}\n$$\n\nThus, the number of gallons of coffee he drank on Tuesday is $\\frac{1}{3}$.\n\n#### $\\frac{1}{3}$",
+  "finish_reason": "eos",
+  "tokens": 137,
+  "extracted": null,
+  "correct": false,
+  "gold": 3,
+  "index": 33,
+  "id": "MATH/train/algebra/976",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

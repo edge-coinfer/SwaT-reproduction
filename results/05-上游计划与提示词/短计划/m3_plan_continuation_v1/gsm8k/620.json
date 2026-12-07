@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 620,
+  "record_id": "gsm8k:test:00620",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The total number of times both DVDs can be played before they break is 1000.",
+        "finish_reason": "eos",
+        "tokens": 20,
+        "metrics": {
+          "parsed_prediction": "1000",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The total number of times both DVDs can be played before they break is 1000 + 135 = 1135.",
+        "finish_reason": "eos",
+        "tokens": 31,
+        "metrics": {
+          "parsed_prediction": "1135",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

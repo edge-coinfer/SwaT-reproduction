@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 813,
+  "record_id": "gsm8k:test:00813",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The bag has 35 marshmallows. Each S'more uses one marshmallow. John makes 9 S'mores, DeSean makes 9 S'mores, and they dropped 3 marshmallows. \n\nTotal marshmallows used: 9 + 9 = 18. \n\nMarshmallows left: 35 - 18 - 3 = 14. \n\nEach kid can have 14 marshmallows. \n\nAnswer: 14",
+        "finish_reason": "eos",
+        "tokens": 101,
+        "metrics": {
+          "parsed_prediction": "14",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The bag has 35 marshmallows. Each S'more uses one marshmallow. John makes 9 S'mores, DeSean makes 9 S'mores, and they drop 3 marshmallows. \n\nTotal marshmallows used: 9 + 9 = 18. \n\nMarshmallows left: 35 - 18 - 3 = 14. \n\nEach kid can have 14 / 2 = 7 S'mores. \n\nAnswer: 7",
+        "finish_reason": "eos",
+        "tokens": 106,
+        "metrics": {
+          "parsed_prediction": "7",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

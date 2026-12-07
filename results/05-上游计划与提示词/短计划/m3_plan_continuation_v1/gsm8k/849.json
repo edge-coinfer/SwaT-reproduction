@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 849,
+  "record_id": "gsm8k:test:00849",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The farmer has 900 eggs, and each tray holds 30 eggs. To find out how much he will earn, we first calculate the number of trays needed: 900 eggs ÷ 30 eggs per tray = 30 trays. Then, we multiply the number of trays by the price per tray: 30 trays × $2.5 per tray = $75. \n\nThe final answer is 75.",
+        "finish_reason": "eos",
+        "tokens": 94,
+        "metrics": {
+          "parsed_prediction": "75",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The farmer has 900 eggs, and each tray holds 30 eggs. To find out how many trays he needs, we divide the total number of eggs by the number of eggs per tray:\n\n$$\n\\frac{900}{30} = 30\n$$\n\nThe farmer sells the eggs for $2.5 per tray. To find the total earnings, we multiply the number of trays by the price per tray:\n\n$$\n30 \\times 2.5 = 75\n$$\n\nThe farmer will earn $75.",
+        "finish_reason": "eos",
+        "tokens": 117,
+        "metrics": {
+          "parsed_prediction": "75",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

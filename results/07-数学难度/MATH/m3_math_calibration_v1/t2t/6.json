@@ -1,0 +1,16 @@
+{
+  "prediction": "#### 2×2 - 3×1 = 4 - 3 = 1",
+  "tokens": 19,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nIf $x = 2$ and $y = 1,$ what is the value of $2\\times x - 3 \\times y?$\n</TASK>\n\n<ANALYSIS>\nTo solve this, substitute the given values of $x = 2$ and $y = 1$ into the expression $2 \\times x - 3 \\times y$. This involves performing the multiplications first and then subtracting the results. A useful consistency check is to verify that the operations are performed in the correct order (multiplication before subtraction) and that the substitutions are done accurately.",
+    "tokens": 124,
+    "finish_reason": "eos"
+  },
+  "extracted": null,
+  "correct": false,
+  "gold": 1,
+  "index": 6,
+  "id": "MATH/train/prealgebra/298",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

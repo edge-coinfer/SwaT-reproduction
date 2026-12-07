@@ -1,0 +1,16 @@
+{
+  "id": "2022-II-11",
+  "index": 17,
+  "year": 2022,
+  "gold": 180,
+  "signature": "86193d06af4da7b85fb71f5c077580cf4ca88bc1448b3c2b4abc4fadc289d4e3",
+  "prompt_tokens": 145,
+  "prediction": "Let $AB = 2$, $AD = 7$, and $CD = 3$. The bisectors of the acute angles $\\angle DAB$ and $\\angle ADC$ intersect at the midpoint of $\\overline{BC}$. We are to find the square of the area of quadrilateral $ABCD$.\n\nLet the coordinates of the points be as follows:\n\n- Let $A = (0, 0)$\n- Let $B = (2, 0)$\n- Let $D = (x, y)$\n- Let $C = (c, d)$\n\nSince $AD = 7$, we have:\n$$\n\\sqrt{x^2 + y^2} = 7 \\Rightarrow x^2 + y^2 = 49\n$$\n\nSince $CD = 3$, we have:\n$$\n\\sqrt{(c - x)^2 + (d - y)^2} = 3 \\Rightarrow (c - x)^2 + (d - y)^2 = 9\n$$\n\nLet the midpoint of $\\overline{BC}$ be $M = \\left(\\frac{2 + c}{2}, \\frac{0 + d}{2}\\right)$. The coordinates of the intersection point of the bisectors of $\\angle DAB$ and $\\angle ADC$ are $M$.\n\nUsing the angle bisector theorem, the ratio of the adjacent sides is equal to the ratio of the segments created on the opposite side. This gives us the relationship between the coordinates of $B$, $C$, and the point $M$.\n\nLet the coordinates of $M$ be $\\left(\\frac{2 + c}{2}, \\frac{d}{2}\\right)$. Since $M$ lies on the angle bisector of $\\angle DAB$, the ratio of the distances from $A$ to $B$ and $A$ to $D$ is equal to the ratio of the distances from $M$ to $B$ and $M$ to $D$.\n\nThis leads to the equation:\n$$\n\\frac{2}{7} = \\frac{\\frac{2 + c}{2} - 0}{\\frac{d}{2} - 0} \\Rightarrow \\frac{2}{7} = \\frac{2 + c}{d}\n$$\n\nSolving for $c$:\n$$\n\\frac{2 + c}{d} = \\frac{2}{7} \\Rightarrow d = 7(2 + c)\n$$\n\nNow, using the equation for $CD = 3$:\n$$\n(c - x)^2 + (d - y)^2 = 9\n$$\n\nSubstituting $d = 7(2 + c)$, we get:\n$$\n(c - x)^2 + (7(2 + c) - y)^2 = 9\n$$\n\nWe also know that $x^2 + y^2 = 49$. Let’s assume $x = 0$, $y = 7$, so that $AD = 7$. Then $x^2 + y^2 = 0 + 49 = 49$, which satisfies the equation.\n\nNow, substituting $x = 0$, $y = 7$, and $d = 7(2 + c)$, we get:\n$$\n(c - 0)^2 + (7(2 + c) - 7)^2 = 9\n$$\n$$\nc^2 + (7c)^2 = 9\n$$\n$$\nc^2 + 49c^2 = 9\n$$\n$$\n50c^2 = 9 \\Rightarrow c^2 = \\frac{9}{50}\n$$\n\nNow, we can find the area of quadrilateral $ABCD$. Using the coordinates of $A = (0, 0)$, $B = (2, 0)$, $C = (c, d)$, and $D = (0, 7)$, the area is:\n$$\n\\text{Area} = \\frac{1}{2} \\left| x_1(y_2 - y_3) + x_2(y_3 - y_1) + x_3(y_1 - y_2) + x_4(y_2 - y_3) \\right|\n$$\n\nSubstituting the coordinates:\n$$\n\\text{Area} = \\frac{1}{2} \\left| 0(0 - 7) + 2(7 - 0) + c(0 - 0) + 0(0 - 7) \\right|\n$$\n$$\n\\text{Area} = \\frac{1}{2} \\left| 0 + 14 + 0 + 0 \\right| = \\frac{1}{2} \\cdot 14 = 7\n$$\n\nThe square of the area is:\n$$\n7^2 = 49\n$$\n\n#### 49",
+  "tokens": 1050,
+  "finish_reason": "eos",
+  "score": {
+    "extracted": 49,
+    "correct": false,
+    "strict_format": true
+  }
+}

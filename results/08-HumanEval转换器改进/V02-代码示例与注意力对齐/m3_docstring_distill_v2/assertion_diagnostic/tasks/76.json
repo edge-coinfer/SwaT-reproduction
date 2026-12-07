@@ -1,0 +1,136 @@
+{
+  "task": "HumanEval/76",
+  "function": "is_simple_power",
+  "assertions": 10,
+  "passed": 5,
+  "failed": 5,
+  "full_exception": "AssertionError",
+  "finish_reason": "eos",
+  "rows": [
+    {
+      "line": 4,
+      "condition": "assert candidate(16, 2) == True, 'This prints if this assert fails 1 (good for debugging!)'",
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "converted": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    {
+      "line": 5,
+      "condition": "assert candidate(143214, 16) == False, 'This prints if this assert fails 1 (good for debugging!)'",
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "converted": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    {
+      "line": 6,
+      "condition": "assert candidate(4, 2) == True, 'This prints if this assert fails 1 (good for debugging!)'",
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "converted": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    {
+      "line": 7,
+      "condition": "assert candidate(9, 3) == True, 'This prints if this assert fails 1 (good for debugging!)'",
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "converted": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    {
+      "line": 8,
+      "condition": "assert candidate(16, 4) == True, 'This prints if this assert fails 1 (good for debugging!)'",
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "converted": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    {
+      "line": 9,
+      "condition": "assert candidate(24, 2) == False, 'This prints if this assert fails 1 (good for debugging!)'",
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "converted": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    {
+      "line": 10,
+      "condition": "assert candidate(128, 4) == False, 'This prints if this assert fails 1 (good for debugging!)'",
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "converted": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    {
+      "line": 11,
+      "condition": "assert candidate(12, 6) == False, 'This prints if this assert fails 1 (good for debugging!)'",
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "converted": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    {
+      "line": 14,
+      "condition": "assert candidate(1, 1) == True, 'This prints if this assert fails 2 (also good for debugging!)'",
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "converted": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    {
+      "line": 15,
+      "condition": "assert candidate(1, 12) == True, 'This prints if this assert fails 2 (also good for debugging!)'",
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "converted": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    }
+  ]
+}

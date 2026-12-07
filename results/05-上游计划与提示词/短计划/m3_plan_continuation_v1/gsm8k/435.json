@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 435,
+  "record_id": "gsm8k:test:00435",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Ray had 25 lollipops. He kept 5 lollipops and shared the remaining equally with his four friends. The remaining lollipops are 25 - 5 = 20. Dividing 20 by 4 gives 5. So, each of his friends received 5 lollipops.",
+        "finish_reason": "eos",
+        "tokens": 72,
+        "metrics": {
+          "parsed_prediction": "5",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Ray had 25 lollipops. He kept 5 lollipops and shared the remaining equally with his four friends. The remaining lollipops are 25 - 5 = 20. Dividing 20 by 4 gives 5. So, each of his friends received 5 lollipops.",
+        "finish_reason": "eos",
+        "tokens": 72,
+        "metrics": {
+          "parsed_prediction": "5",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

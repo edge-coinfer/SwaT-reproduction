@@ -1,0 +1,16 @@
+{
+  "prediction": "#### 14\n\n#### 14",
+  "tokens": 9,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nLet $a$ and $b$ be the solutions of the equation $2x^2+6x-14=0$. What is the value of $(2a-3)(4b-6)$?\n</TASK>\n\n<ANALYSIS>\nTo solve this problem, we can use the properties of quadratic equations. First, we note that $a$ and $b$ are the roots of the quadratic equation $2x^2 + 6x - 14 = 0$. By Vieta's formulas, the sum of the roots $a + b = -\\frac{6}{2} = -3$, and the product of the roots $ab = \\frac{-14}{2} = -7$.\n\nThe expression $(2a - 3)(4b - 6)$ can be expanded and simplified using these relationships. A useful consistency check is to verify that the expression is symmetric in a way that allows us to use the known sum and product of the roots without explicitly solving for $a$ and $b$. This approach avoids the need to compute the actual roots and leverages the properties of quadratic equations.",
+    "tokens": 238,
+    "finish_reason": "eos"
+  },
+  "extracted": 14,
+  "correct": false,
+  "gold": -2,
+  "index": 187,
+  "id": "MATH/train/algebra/1240",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

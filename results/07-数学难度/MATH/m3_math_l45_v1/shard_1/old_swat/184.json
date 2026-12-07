@@ -1,0 +1,12 @@
+{
+  "prediction": "The median of the set of numbers is five less than the mean. The mean is $ \\frac{12 + 38 + 45 + x + 14}{5} $. The median is $ \\frac{12 + 38 + 45 + x + 14}{5} - 5 $. The median is also $ \\frac{12 + 38 + 45 + x + 14}{5} $. Solving for $ x $, we find that $ x = 12 $.",
+  "tokens": 116,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": -14,
+  "index": 184,
+  "id": "MATH/train/prealgebra/15",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

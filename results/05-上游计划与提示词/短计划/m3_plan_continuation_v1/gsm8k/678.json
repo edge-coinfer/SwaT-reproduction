@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 678,
+  "record_id": "gsm8k:test:00678",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Karen earns twice what Lorie earns, so she earns $10 * 2 = $20 per hour. Karen works 3 hours per day, so she earns $20 * 3 = $60 per day. In two days, Karen earns $60 * 2 = $120.",
+        "finish_reason": "eos",
+        "tokens": 66,
+        "metrics": {
+          "parsed_prediction": "120",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Karen earns twice what Lorie earns, so she earns $10 * 2 = $20 per hour. Karen works 3 hours per day, so her daily earnings are $20 * 3 = $60. In two days, Karen earns $60 * 2 = $120.",
+        "finish_reason": "eos",
+        "tokens": 66,
+        "metrics": {
+          "parsed_prediction": "120",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

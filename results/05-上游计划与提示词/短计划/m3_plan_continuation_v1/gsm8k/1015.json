@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1015,
+  "record_id": "gsm8k:test:01015",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "15 * 60 = 900 pieces\n900 / 10 = 90 pieces\n\nAnswer: 90",
+        "finish_reason": "eos",
+        "tokens": 31,
+        "metrics": {
+          "parsed_prediction": "90",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Anne's total number of sweets is $15 \\times 60 = 900$ pieces. She gave two packs to her friends, so she gave away $2 \\times 60 = 120$ pieces. The remaining sweets are $900 - 120 = 780$ pieces. She gave these equally to her 10 friends, so each friend received $780 \\div 10 = 78$ pieces. \n\nAnswer: 78",
+        "finish_reason": "eos",
+        "tokens": 108,
+        "metrics": {
+          "parsed_prediction": "78",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

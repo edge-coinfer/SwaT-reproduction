@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 609,
+  "record_id": "gsm8k:test:00609",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1/4 pound of butter to make 1 dozen croissants.  \nHe wants to make 4 dozen a day for a week.  \n4 dozen = 4 * 12 = 48 croissants.  \n48 croissants * 1/4 pound = 12 pounds of butter.  \nAnswer: 12",
+        "finish_reason": "eos",
+        "tokens": 73,
+        "metrics": {
+          "parsed_prediction": "12",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. The problem states that it takes 1/4 pound of butter to make 1 dozen croissants.\n2. To make 4 dozen croissants, we need to multiply the butter amount by 4.\n3. Therefore, the total amount of butter needed is (1/4 pound) * 4 dozen = 1 pound.\n4. Since the task specifies making 4 dozen a day for a week, we need to multiply by 7 days.\n5. So, the total amount of butter needed is 1 pound * 7 = 7 pounds.\n\nAnswer: 7",
+        "finish_reason": "eos",
+        "tokens": 123,
+        "metrics": {
+          "parsed_prediction": "7",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

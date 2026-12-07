@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 3823,
+  "record_id": "hotpotqa_bridge:validation:5ae644cc55429908198fa568",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "In the Company of Men",
+        "finish_reason": "eos",
+        "tokens": 5,
+        "metrics": {
+          "parsed_prediction": "in company of men",
+          "exact_match": 0.0,
+          "f1": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Independent Spirit Award for Best Female Lead",
+        "finish_reason": "eos",
+        "tokens": 7,
+        "metrics": {
+          "parsed_prediction": "independent spirit award for best female lead",
+          "exact_match": 0.0,
+          "f1": 0.6
+        }
+      }
+    }
+  }
+}

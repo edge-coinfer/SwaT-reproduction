@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1028,
+  "record_id": "gsm8k:test:01028",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "10000",
+        "finish_reason": "eos",
+        "tokens": 6,
+        "metrics": {
+          "parsed_prediction": "10000",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Tom buys a bedroom set for $3000.\n2. He sells his old bedroom for $1000, which is used to pay for part of the bedroom set.\n3. He has to pay 10% a month for the bedroom set.\n4. The total cost of the bedroom set is $3000, and he uses $1000 to pay for part of it.\n5. The remaining cost is $2000.\n6. He pays 10% a month for the bedroom set, so he pays $2000 / 10% = $2000 / 0.10 = $20000.\n\nAnswer: 20000",
+        "finish_reason": "eos",
+        "tokens": 156,
+        "metrics": {
+          "parsed_prediction": "20000",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

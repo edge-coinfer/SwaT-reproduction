@@ -1,0 +1,11 @@
+{
+  "prediction": "To find the mean of the other two numbers, we first calculate the total sum of all six numbers and then subtract the sum of the four numbers that have a mean of 2008.\n\n1. Calculate the sum of all six numbers:\n   $$\n   1867 + 1993 + 2019 + 2025 + 2109 + 2121 = 12,000\n   $$\n\n2. Calculate the sum of the four numbers that have a mean of 2008:\n   $$\n   4 \\times 2008 = 8032\n   $$\n\n3. Subtract the sum of the four numbers from the total sum:\n   $$\n   12,000 - 8032 = 3,968\n   $$\n\n4. The mean of the other two numbers is:\n   $$\n   \\frac{3,968}{2} = 1984\n   $$\n\nThe mean (average) of the other two numbers is:\n#### 1984",
+  "finish_reason": "eos",
+  "tokens": 240,
+  "extracted": 1984,
+  "correct": false,
+  "gold": 2051,
+  "index": 150,
+  "id": "MATH/train/prealgebra/1044",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

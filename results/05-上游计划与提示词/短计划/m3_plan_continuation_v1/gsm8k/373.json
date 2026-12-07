@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 373,
+  "record_id": "gsm8k:test:00373",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "# Calculate the total amount of money spent on functioning pieces of equipment\ntotal = 400000\nfaulty_pieces = 0.4 * total\nremaining_pieces = total - faulty_pieces\ntotal_spent = remaining_pieces * 100\n\n# Output the result\nprint(total_spent)",
+        "finish_reason": "eos",
+        "tokens": 65,
+        "metrics": {
+          "parsed_prediction": "100",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The company returned 40% of the faulty pieces to the seller. The total number of faulty pieces is 40% of $400,000, which is $160,000. The total amount of money spent on functioning pieces is $400,000 minus $160,000, which is $240,000. \n\nThe answer is 240000.",
+        "finish_reason": "eos",
+        "tokens": 98,
+        "metrics": {
+          "parsed_prediction": "240000",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

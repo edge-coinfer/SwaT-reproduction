@@ -1,0 +1,11 @@
+{
+  "prediction": "We are given the product $(3x^2 - 5x + 4)(7 - 2x)$ and asked to express it in the form $ax^3 + bx^2 + cx + d$, where $a, b, c, d$ are real numbers, and then find $8a + 4b + 2c + d$.\n\n### Step 1: Multiply the two polynomials\n\nWe multiply the terms:\n\n$$\n(3x^2 - 5x + 4)(7 - 2x) = 3x^2 \\cdot 7 + 3x^2 \\cdot (-2x) - 5x \\cdot 7 + (-5x) \\cdot (-2x) + 4 \\cdot 7 + 4 \\cdot (-2x)\n$$\n\n$$\n= 21x^2 - 6x^3 - 35x + 10x^2 + 28 - 8x\n$$\n\n### Step 2: Combine like terms\n\n$$\n-6x^3 + (21x^2 + 10x^2) + (-35x - 8x) + 28\n$$\n\n$$\n= -6x^3 + 31x^2 - 43x + 28\n$$\n\nSo, the product is:\n\n$$\n-6x^3 + 31x^2 - 43x + 28\n$$\n\n### Step 3: Compute $8a + 4b + 2c + d$\n\nWe have:\n\n- $a = -6$\n- $b = 31$\n- $c = -43$\n- $d = 28$\n\nNow compute:\n\n$$\n8a + 4b + 2c + d = 8(-6) + 4(31) + 2(-43) + 28\n$$\n\n$$\n= -48 + 124 - 86 + 28\n$$\n\n$$\n= (124 - 48) + (-86 + 28)\n$$\n\n$$\n= 76 - 58 = 18\n$$\n\n### Final Answer:\n\n$$\n\\boxed{18}\n$$",
+  "finish_reason": "eos",
+  "tokens": 491,
+  "extracted": 18,
+  "correct": true,
+  "gold": 18,
+  "index": 153,
+  "id": "MATH/train/algebra/1085",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 358,
+  "record_id": "gsm8k:test:00358",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Marisa saves 4 lollipops worth 25 cents each, which is 4 * 25 = 100 cents. She saves the change in her piggy bank for 5 days. So, she saves 100 cents * 5 = 500 cents. Converting cents to dollars, 500 cents is 5 dollars. \n\nFinal answer: 5",
+        "finish_reason": "eos",
+        "tokens": 86,
+        "metrics": {
+          "parsed_prediction": "5",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Marisa saves 5 cents per day. She buys 4 lollipops worth 25 cents each, so she spends 4 * 25 = 100 cents. She saves the change, so she saves 100 cents. She saves for 5 days, so she saves 5 * 100 = 500 cents. 500 cents is 50 dollars. \n\nAnswer: 50",
+        "finish_reason": "eos",
+        "tokens": 95,
+        "metrics": {
+          "parsed_prediction": "50",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

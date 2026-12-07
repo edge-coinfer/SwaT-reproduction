@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 210,
+  "record_id": "gsm8k:test:00210",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Sara wants to buy a jacket and 2 pairs of shoes. The jacket costs $30 and each pair of shoes costs $20. Total cost = $30 + 2 * $20 = $30 + $40 = $70.\n2. Sara babysits the neighbor's kids 4 times, earning $5 each time. Total earnings from babysitting = 4 * $5 = $20.\n3. Her parents pay her $4 each time she mows the lawn. Total earnings from mowing the lawn = 4 * $4 = $16.\n4. Sara already had $10 saved before starting babysitting. Total savings = $10 + $20 + $16 = $46.\n5. Sara needs $70 - $46 = $24 to afford the jacket and shoes. She needs to mow the lawn 24 times before she can afford the jacket and shoes.\n\nAnswer: 24",
+        "finish_reason": "eos",
+        "tokens": 206,
+        "metrics": {
+          "parsed_prediction": "24",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Sara wants to buy a jacket and 2 pairs of shoes. The jacket costs $30 and each pair of shoes costs $20. Total cost = $30 + 2 * $20 = $30 + $40 = $70.\n2. Sara babysits the neighbor's kids 4 times, earning $5 each time. Total earnings from babysitting = 4 * $5 = $20.\n3. Her parents pay her $4 each time she mows the lawn. Total earnings from mowing the lawn = 4 * $4 = $16.\n4. Sara already had $10 saved before starting babysitting. Total savings before babysitting = $10.\n5. Total amount Sara needs to save = $70 (jacket and shoes) - $10 (saved before) = $60.\n6. Sara needs to earn $60 from babysitting and mowing the lawn. She earns $20 from babysitting and $16 from mowing the lawn. Total earnings = $20 + $16 = $36.\n7. Sara needs to earn $60 - $36 = $24 more. She needs to mow the lawn 24 / $4 = 6 times.\n\nAnswer: 6",
+        "finish_reason": "eos",
+        "tokens": 273,
+        "metrics": {
+          "parsed_prediction": "6",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

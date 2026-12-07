@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1172,
+  "record_id": "gsm8k:test:01172",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "3 * 4 * 5 = 60",
+        "finish_reason": "eos",
+        "tokens": 11,
+        "metrics": {
+          "parsed_prediction": "60",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The problem states that on Monday, Alice counts just 3 puffs of clouds. Each day after that, she sees double the number of clouds as the day before. At the end of the week, how many clouds will she have counted?\n\nWe can solve this step by step:\n\n- Monday: 3 clouds\n- Tuesday: 3 * 2 = 6 clouds\n- Wednesday: 6 * 2 = 12 clouds\n- Thursday: 12 * 2 = 24 clouds\n- Friday: 24 * 2 = 48 clouds\n\nAdding these together: 3 + 6 + 12 + 24 + 48 = 93 clouds\n\nThe answer is 93.",
+        "finish_reason": "eos",
+        "tokens": 155,
+        "metrics": {
+          "parsed_prediction": "93",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

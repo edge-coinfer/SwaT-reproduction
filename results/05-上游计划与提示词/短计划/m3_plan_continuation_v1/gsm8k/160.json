@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 160,
+  "record_id": "gsm8k:test:00160",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The tank’s water depth on Wednesday is two-thirds of what it was on Tuesday. On Monday, the depth is 17 feet. On Tuesday, the depth is 7 feet more than Monday, so 17 + 7 = 24 feet. On Wednesday, the depth is two-thirds of Tuesday's depth, so 24 * (2/3) = 16 feet. \n\nThe tank’s water depth on Wednesday is 16 feet.",
+        "finish_reason": "eos",
+        "tokens": 97,
+        "metrics": {
+          "parsed_prediction": "16",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The tank's water depth on Monday was 17 feet. On Tuesday, it had 7 feet more, so 17 + 7 = 24 feet. On Wednesday, it was two-thirds of what it was on Tuesday, so 24 * (2/3) = 16 feet. \n\nThe tank’s water depth on Wednesday is 16 feet.",
+        "finish_reason": "eos",
+        "tokens": 80,
+        "metrics": {
+          "parsed_prediction": "16",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "prediction": "The sum of the decimal equivalents for the fractions $\\frac{1}{7}$ and $\\frac{1}{3}$ is $\\frac{10}{21}$. The 20th digit after the decimal point is 1.",
+  "tokens": 49,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 7,
+  "index": 68,
+  "id": "MATH/train/prealgebra/621",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

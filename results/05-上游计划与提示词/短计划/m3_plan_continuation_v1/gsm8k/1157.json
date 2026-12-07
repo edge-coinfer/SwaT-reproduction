@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1157,
+  "record_id": "gsm8k:test:01157",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Isabel is 7 feet tall, and Ned is two feet shorter than Isabel, so Ned is 7 - 2 = 5 feet tall. Carl is one foot taller than Ned, so Carl is 5 + 1 = 6 feet tall. His cane is half as long as he is tall, so the length of the cane is 6 / 2 = 3 feet. \n\nAnswer: 3",
+        "finish_reason": "eos",
+        "tokens": 86,
+        "metrics": {
+          "parsed_prediction": "3",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Isabel is 7 feet tall.  \nNed is two feet shorter than Isabel, so Ned is 7 - 2 = 5 feet tall.  \nCarl is one foot taller than Ned, so Carl is 5 + 1 = 6 feet tall.  \nCarl's cane is half as long as he is tall, so his cane is 6 / 2 = 3 feet long.  \n\nAnswer: 3",
+        "finish_reason": "eos",
+        "tokens": 88,
+        "metrics": {
+          "parsed_prediction": "3",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

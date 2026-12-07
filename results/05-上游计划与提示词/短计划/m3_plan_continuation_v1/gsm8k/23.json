@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 23,
+  "record_id": "gsm8k:test:00023",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The candle melts by 2 centimeters every hour that it burns. After burning from 1:00 PM to 5:00 PM, the total time is 4 hours. Therefore, the candle will be 4 * 2 = 8 centimeters shorter.",
+        "finish_reason": "eos",
+        "tokens": 57,
+        "metrics": {
+          "parsed_prediction": "8",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The candle melts by 2 centimeters every hour. From 1:00 PM to 5:00 PM, there are 4 hours of burning. \n\n4 hours × 2 cm/hour = 8 cm.\n\nThe candle will be 8 centimeters shorter after burning from 1:00 PM to 5:00 PM. \n\nAnswer: 8",
+        "finish_reason": "eos",
+        "tokens": 79,
+        "metrics": {
+          "parsed_prediction": "8",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

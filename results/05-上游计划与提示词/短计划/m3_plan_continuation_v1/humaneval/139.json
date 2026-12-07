@@ -1,0 +1,212 @@
+{
+  "dataset": "humaneval",
+  "index": 139,
+  "record_id": "humaneval:test:HumanEval/139",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "empty": {
+      "empty": {
+        "prediction": "    factorial = 1\n    for i in range(1, n + 1):\n        factorial *= i\n    return factorial\n",
+        "answer_ids": [
+          262,
+          52962,
+          284,
+          220,
+          16,
+          198,
+          262,
+          369,
+          600,
+          304,
+          2088,
+          7,
+          16,
+          11,
+          308,
+          488,
+          220,
+          16,
+          982,
+          286,
+          52962,
+          11404,
+          600,
+          198,
+          262,
+          470,
+          52962,
+          198
+        ],
+        "tokens": 28,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "plan": {
+        "prediction": "    factorial = 1\n    for i in range(1, n + 1):\n        factorial *= i\n    return factorial\n",
+        "answer_ids": [
+          262,
+          52962,
+          284,
+          220,
+          16,
+          198,
+          262,
+          369,
+          600,
+          304,
+          2088,
+          7,
+          16,
+          11,
+          308,
+          488,
+          220,
+          16,
+          982,
+          286,
+          52962,
+          11404,
+          600,
+          198,
+          262,
+          470,
+          52962,
+          198
+        ],
+        "tokens": 28,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    "plan": {
+      "empty": {
+        "prediction": "    factorial = 1\n    for i in range(1, n + 1):\n        factorial *= i\n    return factorial\n",
+        "answer_ids": [
+          262,
+          52962,
+          284,
+          220,
+          16,
+          198,
+          262,
+          369,
+          600,
+          304,
+          2088,
+          7,
+          16,
+          11,
+          308,
+          488,
+          220,
+          16,
+          982,
+          286,
+          52962,
+          11404,
+          600,
+          198,
+          262,
+          470,
+          52962,
+          198
+        ],
+        "tokens": 28,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "plan": {
+        "prediction": "    factorial = 1\n    for i in range(1, n + 1):\n        factorial *= i\n    return factorial\n",
+        "answer_ids": [
+          262,
+          52962,
+          284,
+          220,
+          16,
+          198,
+          262,
+          369,
+          600,
+          304,
+          2088,
+          7,
+          16,
+          11,
+          308,
+          488,
+          220,
+          16,
+          982,
+          286,
+          52962,
+          11404,
+          600,
+          198,
+          262,
+          470,
+          52962,
+          198
+        ],
+        "tokens": 28,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    "original": {
+      "empty": {
+        "prediction": "factorial = 1\n    for i in range(1, n + 1):\n        factorial *= i\n    return factorial",
+        "finish_reason": "eos",
+        "tokens": 28,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "IndentationError"
+        }
+      },
+      "plan": {
+        "prediction": "if n == 0:\n        return 1\n    else:\n        return n * special_factorial(n - 1) + n * special_factorial(n - 2) + n * special_factorial(n - 3) + n * special_factorial(n - 4) + n * special_factorial(n - 5) + n * special_factorial(n - 6) + n * special_factorial(n - 7) + n * special_factorial(n - 8) + n * special_factorial(n - 9) + n * special_factorial(n - 10) + n * special_factorial(n - 11) + n * special_factorial(n - 12) + n * special_factorial(n - 13) + n * special_factorial(n - 14) + n * special_factorial(n - 15) + n * special_factorial(n - 16) + n * special_factorial(n - 17) + n * special_factorial(n - 18) + n * special_factorial(n - 19) + n * special_factorial(n - 20) + n * special_factorial(n - 21) + n * special_factorial(n - 22) + n * special_factorial(n - 23) + n * special_factorial(n - 24) + n * special_factorial(n - 25) + n * special_factorial(n - 26) + n * special_factorial(n - 27) + n * special_factorial(n - 28) + n * special_factorial(n - 29) + n * special_factorial(n - 30) + n * special_factorial(n - 31) + n * special_factorial(n - 32) + n * special_factorial(n - 33) + n * special_factorial(n - 34) + n * special_factorial(n - 35) + n * special_factorial(n - 36) + n * special_factorial(n - 37) + n * special_factorial(n - 38) + n * special_factorial(n - 39) + n * special_factorial(n - 40) + n * special_factorial(n - 41) + n * special_factorial(n - 42) +",
+        "finish_reason": "cutoff",
+        "tokens": 512,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "IndentationError"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1184,
+  "record_id": "gsm8k:test:01184",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The order cost is $18 per unit, and the order contains 850 kg of coal delivered in 50 kg bags. The total number of bags is 850 / 50 = 17. The total cost is 17 * $18 = $306.",
+        "finish_reason": "eos",
+        "tokens": 65,
+        "metrics": {
+          "parsed_prediction": "306",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Calculate the number of bags: $850 \\, \\text{kg} / 50 \\, \\text{kg/bag} = 17 \\, \\text{bags}$.\n2. Calculate the cost: $17 \\, \\text{bags} \\times \\$18/\\text{unit} = \\$306$.\n\nAnswer: 306",
+        "finish_reason": "eos",
+        "tokens": 83,
+        "metrics": {
+          "parsed_prediction": "306",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

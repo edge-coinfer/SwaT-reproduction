@@ -1,0 +1,80 @@
+{
+  "task_id": "HumanEval/10",
+  "manifest": "ed5f43e8ce76b307c19eab9e205781dcc4e6222d5f5ed835114cd4d4305e1760",
+  "source_ids_digest": "3b59837c25990c53030fb7929c4d6f87f5476a3094b962f589317df3d96e96fc",
+  "groups": {
+    "prefill_prefill_trained": {
+      "answer_ids": [
+        262,
+        470,
+        914,
+        621,
+        914,
+        62154,
+        16,
+        921
+      ],
+      "prediction": "    return string == string[::-1]\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 37847040,
+      "transferred_tokens": 330,
+      "execution": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "decode_prefill_trained": {
+      "answer_ids": [
+        262,
+        22032,
+        6333,
+        5743,
+        284,
+        22032,
+        13974,
+        3609,
+        340,
+        262,
+        470,
+        22032,
+        6333,
+        5743,
+        488,
+        9931,
+        28918,
+        340
+      ],
+      "prediction": "    longest_postfix = longest_prefix(string)\n    return longest_postfix + reverse(prefix)\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 91406336,
+      "transferred_tokens": 797,
+      "execution": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "NameError"
+      }
+    },
+    "decode_decode_trained": {
+      "answer_ids": [
+        262,
+        470,
+        914,
+        621,
+        914,
+        62154,
+        16,
+        921
+      ],
+      "prediction": "    return string == string[::-1]\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 91406336,
+      "transferred_tokens": 797,
+      "execution": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    }
+  }
+}

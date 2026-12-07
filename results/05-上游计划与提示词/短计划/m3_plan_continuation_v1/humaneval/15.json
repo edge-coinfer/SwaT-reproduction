@@ -1,0 +1,161 @@
+{
+  "dataset": "humaneval",
+  "index": 15,
+  "record_id": "humaneval:test:HumanEval/15",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "empty": {
+      "empty": {
+        "prediction": "    return ''.join(str(i) for i in range(n + 1))\n",
+        "answer_ids": [
+          262,
+          470,
+          42863,
+          5987,
+          4199,
+          1956,
+          8,
+          369,
+          600,
+          304,
+          2088,
+          1445,
+          488,
+          220,
+          16,
+          1171
+        ],
+        "tokens": 16,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "plan": {
+        "prediction": "    return ''.join(str(i) for i in range(n))\n",
+        "answer_ids": [
+          262,
+          470,
+          42863,
+          5987,
+          4199,
+          1956,
+          8,
+          369,
+          600,
+          304,
+          2088,
+          1445,
+          1171
+        ],
+        "tokens": 13,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    "plan": {
+      "empty": {
+        "prediction": "    return ''.join(str(i) for i in range(n + 1))\n",
+        "answer_ids": [
+          262,
+          470,
+          42863,
+          5987,
+          4199,
+          1956,
+          8,
+          369,
+          600,
+          304,
+          2088,
+          1445,
+          488,
+          220,
+          16,
+          1171
+        ],
+        "tokens": 16,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "plan": {
+        "prediction": "    return ''.join(str(i) for i in range(n + 1))\n",
+        "answer_ids": [
+          262,
+          470,
+          42863,
+          5987,
+          4199,
+          1956,
+          8,
+          369,
+          600,
+          304,
+          2088,
+          1445,
+          488,
+          220,
+          16,
+          1171
+        ],
+        "tokens": 16,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    "original": {
+      "empty": {
+        "prediction": "return ''.join(str(i) for i in range(n))",
+        "finish_reason": "eos",
+        "tokens": 13,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "SyntaxError"
+        }
+      },
+      "plan": {
+        "prediction": "return string_sequence(n)",
+        "finish_reason": "eos",
+        "tokens": 6,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "SyntaxError"
+        }
+      }
+    }
+  }
+}

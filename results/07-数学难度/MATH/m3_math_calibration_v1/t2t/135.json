@@ -1,0 +1,16 @@
+{
+  "prediction": "#### 320\n\nThe cost of a burger is 320 cents.",
+  "tokens": 18,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nAlice buys three burgers and two sodas for $3.20$, and Bill buys two burgers and a soda for $2.00$. How many cents does a burger cost?\n</TASK>\n\n<ANALYSIS>\nWe can set up a system of equations to represent the problem. Let the cost of a burger be $ b $ cents and the cost of a soda be $ s $ cents. From the information given:\n\n1. $ 3b + 2s = 320 $ (since $3.20 is 320 cents)\n2. $ 2b + s = 200 $\n\nWe can solve this system of equations to find the value of $ b $, the cost of a burger in cents. A useful consistency check is to ensure that the values of $ b $ and $ s $ are positive and make sense in the context of the problem.",
+    "tokens": 188,
+    "finish_reason": "eos"
+  },
+  "extracted": null,
+  "correct": false,
+  "gold": 80,
+  "index": 135,
+  "id": "MATH/train/algebra/1332",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

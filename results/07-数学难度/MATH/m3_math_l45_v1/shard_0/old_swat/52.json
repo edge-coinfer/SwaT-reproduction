@@ -1,0 +1,12 @@
+{
+  "prediction": "The ratio of the length to its width is 4:3. Let the length be 4x and the width be 3x. The perimeter of the rectangle is 56 meters, so:\n\n$$\n2(4x + 3x) = 56\n$$\n\n$$\n14x = 56\n$$\n\n$$\nx = 4\n$$\n\nThe length is 4x = 16 meters. The diagonal of the rectangle is:\n\n$$\n\\sqrt{(16)^2 + (3 \\times 4)^2} = \\sqrt{256 + 144} = \\sqrt{400} = 20\n$$\n\nThe length of the diagonal is 20 meters.",
+  "tokens": 158,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 20,
+  "index": 52,
+  "id": "MATH/train/prealgebra/14",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

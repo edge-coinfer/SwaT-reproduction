@@ -1,0 +1,11 @@
+{
+  "prediction": "To solve the problem, we are given the quadratic equation $ x^2 - nx + m = 0 $, and we are told that the roots are consecutive positive integers. Let the roots be $ a $ and $ a+1 $, where $ a $ is a positive integer.\n\nUsing the fact that the sum of the roots of a quadratic equation $ x^2 - nx + m = 0 $ is $ n $, we have:\n\n$$\na + (a+1) = n \\Rightarrow 2a + 1 = n\n$$\n\nAlso, the product of the roots is $ m $, so:\n\n$$\na(a+1) = m\n$$\n\nWe are to find how many positive integers $ n < 100 $ have such a corresponding $ m $.\n\nFrom the first equation, $ n = 2a + 1 $, and since $ n < 100 $, we have:\n\n$$\n2a + 1 < 100 \\Rightarrow 2a < 99 \\Rightarrow a < 49.5\n$$\n\nSince $ a $ must be a positive integer, $ a \\leq 49 $.\n\nNow, $ n = 2a + 1 $, so the possible values of $ n $ are:\n\n$$\nn = 2a + 1 \\text{ for } a = 1, 2, \\ldots, 49\n$$\n\nThis gives us $ 49 $ values of $ n $.\n\n### Final Answer:\n#### 49",
+  "finish_reason": "eos",
+  "tokens": 327,
+  "extracted": 49,
+  "correct": false,
+  "gold": 32,
+  "index": 23,
+  "id": "MATH/train/algebra/749",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

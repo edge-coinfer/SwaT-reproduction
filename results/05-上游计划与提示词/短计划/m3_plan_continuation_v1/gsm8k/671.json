@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 671,
+  "record_id": "gsm8k:test:00671",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Adam paid $15 and bought 7 candies of type A and 10 candies of type B. The total cost is $0.5 * 7 + $0.75 * 10 = $3.50 + $7.50 = $11. The change is $15 - $11 = $4.",
+        "finish_reason": "eos",
+        "tokens": 74,
+        "metrics": {
+          "parsed_prediction": "4",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Adam paid $15, and he bought 7 candies of type A and 10 candies of type B. The cost of each candy is $0.5 for type A and $0.75 for type B. \n\nThe total cost of the candies is:\n- 7 candies * $0.5 = $3.50\n- 10 candies * $0.75 = $7.50\n\nTotal cost = $3.50 + $7.50 = $11.00\n\nAdam paid $15, so the change he received is:\n$15 - $11.00 = $4.00\n\nAnswer: 4",
+        "finish_reason": "eos",
+        "tokens": 146,
+        "metrics": {
+          "parsed_prediction": "4",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

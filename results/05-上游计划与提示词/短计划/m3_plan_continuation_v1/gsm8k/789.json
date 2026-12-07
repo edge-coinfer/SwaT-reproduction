@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 789,
+  "record_id": "gsm8k:test:00789",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Let's solve the problem step by step:\n\n1. The house's temperature falls below 32 degrees if the pipes freeze.\n2. Every log of wood burns the house up by 5 degrees.\n3. The day's temperature is 45 degrees, and the night's temperature is 33 degrees colder than the day's.\n4. The difference between the night and day temperatures is 12 degrees.\n5. Each log burns 5 degrees, so the total heating increase is 12 * 5 = 60 degrees.\n6. To prevent the pipes from freezing, the house needs to be heated by at least 60 degrees.\n\nAnswer: 12",
+        "finish_reason": "eos",
+        "tokens": 140,
+        "metrics": {
+          "parsed_prediction": "12",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. The house's temperature starts at 32 degrees.\n2. The temperature drops by 33 degrees during the night compared to the day, so the night temperature is 32 - 33 = -1 degree.\n3. The temperature during the day is 45 degrees.\n4. The temperature during the night is -1 degree.\n5. The temperature during the day is 45 degrees.\n6. The temperature during the night is -1 degree.\n7. The temperature during the day is 45 degrees.\n8. The temperature during the night is -1 degree.\n9. The temperature during the day is 45 degrees.\n10. The temperature during the night is -1 degree.\n11. The temperature during the day is 45 degrees.\n12. The temperature during the night is -1 degree.\n13. The temperature during the day is 45 degrees.\n14. The temperature during the night is -1 degree.\n15. The temperature during the day is 45 degrees.\n16. The temperature during the night is -1 degree.\n17. The temperature during the day is 45 degrees.\n18. The temperature during the night is -1 degree.\n19. The temperature during the day is 45 degrees.\n20. The temperature during the night is -1 degree.\n21. The temperature during the day is 45 degrees.\n22. The temperature during the night is -1 degree.\n23. The temperature during the day is 45 degrees.\n24. The temperature during the night is -1 degree.\n25. The temperature during the day is 45 degrees.\n26. The temperature during the night is -1 degree.\n27. The temperature during the day is 45 degrees.\n28. The temperature during the night is -1 degree.\n29. The temperature during the day is 45 degrees.\n30. The temperature during the night is -1 degree.\n31. The temperature during the day is 45 degrees.\n32. The temperature during the night is -1 degree.\n33. The temperature during the day is 45 degrees.\n34. The temperature during the night is -1 degree.\n35. The temperature during the day is 45 degrees.\n36. The temperature during the night is -1 degree.\n37. The temperature during the day is 45",
+        "finish_reason": "cutoff",
+        "tokens": 512,
+        "metrics": {
+          "parsed_prediction": "45",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

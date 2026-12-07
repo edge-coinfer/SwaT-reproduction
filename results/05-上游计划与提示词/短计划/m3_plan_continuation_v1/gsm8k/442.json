@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 442,
+  "record_id": "gsm8k:test:00442",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Marcus's house is 40 degrees.\n2. Every hour, the oven raises the temperature by 5 degrees. So, after 3 hours, the temperature is 40 + 3*5 = 40 + 15 = 55 degrees.\n3. The window is open for 30 minutes, which is 0.5 hours. The temperature cools down by 5 degrees per 10 minutes. So, 0.5 hours * 5 degrees per hour = 2.5 degrees.\n4. The house cools down by 2 degrees every 10 minutes. So, 0.5 hours * 2 degrees per hour = 1 degree.\n5. The final temperature is 55 - 1 = 54 degrees.\n\nAnswer: 54",
+        "finish_reason": "eos",
+        "tokens": 171,
+        "metrics": {
+          "parsed_prediction": "54",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Marcus's house is 40 degrees.\n2. Every hour, the oven raises the temperature by 5 degrees. So, after 3 hours, the temperature is 40 + 3*5 = 40 + 15 = 55 degrees.\n3. The window is open for 30 minutes, which is 0.5 hours. Every 10 minutes, the temperature drops by 2 degrees. So, after 0.5 hours, the temperature drops by 0.5*2 = 1 degree.\n4. The final temperature is 55 - 1 = 54 degrees.\n\nAnswer: 54",
+        "finish_reason": "eos",
+        "tokens": 139,
+        "metrics": {
+          "parsed_prediction": "54",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

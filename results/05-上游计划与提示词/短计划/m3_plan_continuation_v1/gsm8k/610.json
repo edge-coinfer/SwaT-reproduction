@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 610,
+  "record_id": "gsm8k:test:00610",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The cost to repave Lewis' street is $194 per meter. Monica's street is 150 meters long, so the cost is 194 * 150 = $29,100. Lewis' street is 490 meters long, so the cost is 194 * 490 = $95,660. The difference is $95,660 - $29,100 = $66,560. The answer is 66560.",
+        "finish_reason": "eos",
+        "tokens": 119,
+        "metrics": {
+          "parsed_prediction": "66560",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The cost to repave Lewis' street is $194 per meter. Monica's street is 150 meters long, so the cost is $194 * 150 = $29,100. Lewis' street is 490 meters long, so the cost is $194 * 490 = $95,660. The difference is $95,660 - $29,100 = $66,560. Therefore, the answer is 66560.",
+        "finish_reason": "eos",
+        "tokens": 121,
+        "metrics": {
+          "parsed_prediction": "66560",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

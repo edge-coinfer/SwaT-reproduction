@@ -1,0 +1,12 @@
+{
+  "prediction": "The company has to pay $500 in maintenance fees each day and then pay each worker $15 per hour. Each worker makes 5 widgets per hour, which are sold at $3.10 each. \n\n1. Calculate the total cost of maintenance and wages:\n   - Maintenance fees: $500\n   - Wages: $15 per hour × 8 hours = $120\n\n2. Calculate the total revenue from widgets:\n   - Widgets per hour: 5\n   - Revenue per widget: $3.10\n   - Total revenue: $5 × 8 × $3.10 = $126\n\n3. Calculate the profit:\n   - Total revenue: $126\n   - Total cost: $500 + $120 = $620\n   - Profit: $126 - $620 = -$494\n\nThe company has to hire 2 workers to make a profit in an 8-hour workday. \n\nAnswer: 2",
+  "tokens": 219,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 2,
+  "correct": false,
+  "gold": 126,
+  "index": 74,
+  "id": "MATH/train/prealgebra/346",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

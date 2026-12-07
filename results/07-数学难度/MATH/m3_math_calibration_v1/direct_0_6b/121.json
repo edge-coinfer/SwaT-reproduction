@@ -1,0 +1,11 @@
+{
+  "prediction": "55² - 45² = (55 - 45)(55 + 45) = 10 × 100 = 1000\n\n#### 1000",
+  "finish_reason": "eos",
+  "tokens": 46,
+  "extracted": 1000,
+  "correct": true,
+  "gold": 1000,
+  "index": 121,
+  "id": "MATH/train/algebra/239",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

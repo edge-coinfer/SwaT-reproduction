@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 316,
+  "record_id": "gsm8k:test:00316",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Let's solve the problem step by step:\n\n1. **Calculate the number of marbles Solomon added to the store:**\n   - Solomon added 20 marbles from his friend Johanna.\n   - The store had 50 marbles initially.\n   - So, the total marbles in the store is $20 + 50 = 70$ marbles.\n\n2. **Calculate the number of marbles given by his father:**\n   - His father gave him $ \\frac{2}{5} \\times 20 = 8 $ marbles.\n\n3. **Calculate the total number of marbles in the store:**\n   - Total marbles = marbles added + marbles given by father\n   - Total marbles = $70 + 8 = 78$ marbles.\n\n4. **Calculate the total weight of marbles:**\n   - Each marble weighs 2kgs.\n   - Total weight = $78 \\times 2 = 156$ kgs.\n\n5. **Answer:**\n   $$\n   \\boxed{156}\n   $$",
+        "finish_reason": "eos",
+        "tokens": 233,
+        "metrics": {
+          "parsed_prediction": "156",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Let's solve the problem step by step:\n\n1. **Determine the number of marbles Solomon initially has:**\n   - Solomon bought 20 marbles from his friend Johanna.\n   - The store had 50 marbles.\n   - Total marbles in the store: $20 + 50 = 70$ marbles.\n\n2. **Calculate the number of marbles given by his father:**\n   - His father gave him $ \\frac{2}{5} \\times 20 = 8 $ marbles.\n\n3. **Find the total number of marbles in the store:**\n   - Initial marbles: 70\n   - Marbles given by father: 8\n   - Total marbles: $70 + 8 = 78$ marbles.\n\n4. **Calculate the total weight of the marbles:**\n   - Each marble weighs 2kgs.\n   - Total weight: $78 \\times 2 = 156$ kgs.\n\n5. **Final answer:**\n   - The total weight of marbles Solomon has in the store is 156 kgs.\n\nAnswer: 156",
+        "finish_reason": "eos",
+        "tokens": 249,
+        "metrics": {
+          "parsed_prediction": "156",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

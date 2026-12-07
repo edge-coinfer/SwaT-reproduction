@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 991,
+  "record_id": "gsm8k:test:00991",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Let's solve the problem step by step:\n\n1. The comet Halley orbits the sun every 75 years.\n2. Bill's dad saw the comet when he was 30 years old.\n3. Bill saw the comet a second time when he was three times the age his father was when he saw the comet.\n4. Let's denote the age of Bill when he saw the comet for the first time as $ x $.\n5. Since Bill saw the comet a second time when he was three times the age his father was when he saw the comet, his father's age at that time was $ 3x $.\n6. The comet's orbital period is 75 years, so the time between Bill's first and second sightings is 75 years.\n7. Therefore, $ x + 75 = 3x $, which simplifies to $ 75 = 2x $, so $ x = 37.5 $.\n8. However, since ages are whole numbers, we round to the nearest whole number, which would be 38.\n\nFinal answer: 38",
+        "finish_reason": "eos",
+        "tokens": 230,
+        "metrics": {
+          "parsed_prediction": "38",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Let $ x $ be the age Bill was when he saw the comet for the first time. Then, Bill saw the comet a second time when he was $ 3x $ years old. Since the comet takes 75 years to orbit, Bill's father was $ 3x - x = 2x $ years old when he saw the comet. The comet takes 75 years to orbit, so Bill's father was $ 2x = 30 $ years old when he saw the comet. Therefore, $ x = 15 $. \n\nBill was 15 years old when he saw the comet for the first time. \n\nAnswer: 15",
+        "finish_reason": "eos",
+        "tokens": 138,
+        "metrics": {
+          "parsed_prediction": "15",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

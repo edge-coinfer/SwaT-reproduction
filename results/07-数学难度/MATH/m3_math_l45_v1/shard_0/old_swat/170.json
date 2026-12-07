@@ -1,0 +1,12 @@
+{
+  "prediction": "The problem is solved as follows:\n\n1. There are 8 sprinters in the Olympic 100-meter finals.\n2. Three of the sprinters are Americans.\n3. The gold medal goes to first place, silver to second, and bronze to third.\n4. At most one American gets a medal.\n\nWe need to find the number of ways to award the medals such that at most one American gets a medal.\n\n- The total number of ways to award the medals is $ 8 \\times 7 \\times 6 = 336 $.\n- Since at most one American can get a medal, we need to subtract the cases where more than one American gets a medal.\n\n- The number of ways where two Americans get a medal is $ \\binom{3}{2} \\times 6 \\times 5 = 3 \\times 30 = 90 $.\n- The number of ways where all three Americans get a medal is $ \\binom{3}{3} \\times 6 \\times 5 \\times 4 = 1 \\times 120 = 120 $.\n\nSo, the number of ways where at most one American gets a medal is:\n\n$$\n336 - 90 = 246\n$$\n\nFinal answer: 246",
+  "tokens": 274,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 246,
+  "correct": false,
+  "gold": 240,
+  "index": 170,
+  "id": "MATH/train/prealgebra/170",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

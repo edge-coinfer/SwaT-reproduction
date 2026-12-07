@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 228,
+  "record_id": "gsm8k:test:00228",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Kalinda can add 4 pieces per minute, and her mom can add half as many, which is 2 pieces per minute. The total number of pieces needed is 360. The time required is 360 / (4 + 2) = 360 / 6 = 60 hours.",
+        "finish_reason": "eos",
+        "tokens": 68,
+        "metrics": {
+          "parsed_prediction": "60",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Kalinda can add 4 pieces per minute.\n2. Her mom can place half as many pieces per minute as Kalinda, so she can place 2 pieces per minute.\n3. The total number of pieces needed is 360.\n4. The time required is calculated by dividing the total number of pieces by the rate of addition.\n5. The time required is 180 minutes.\n6. Convert minutes to hours: 180 / 60 = 3 hours.\n\nAnswer: 3",
+        "finish_reason": "eos",
+        "tokens": 108,
+        "metrics": {
+          "parsed_prediction": "3",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "prediction": "2f(2) - f(8) = 2(2² + 2√2) - (8² + 2√8)  \n= 2(4 + 2√2) - (64 + 2*2√2)  \n= 8 + 4√2 - 64 - 4√2  \n= -56  \n\n#### -56",
+  "finish_reason": "eos",
+  "tokens": 84,
+  "extracted": -56,
+  "correct": true,
+  "gold": -56,
+  "index": 185,
+  "id": "MATH/train/algebra/851",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

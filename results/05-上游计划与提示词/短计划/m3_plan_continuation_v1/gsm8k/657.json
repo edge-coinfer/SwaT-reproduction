@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 657,
+  "record_id": "gsm8k:test:00657",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "James pays $5000 a month to rent a hanger.  He also spends twice as much on fuel per month, which is $10,000.  The total cost for the first year is $5000 * 12 + $10,000 * 12 = $72,000.  The answer is 72000.",
+        "finish_reason": "eos",
+        "tokens": 87,
+        "metrics": {
+          "parsed_prediction": "72000",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "James pays $5000 a month to rent a hanger and $2500 a month to fuel the plane.  \nFor the first year, there are 12 months.  \nTotal cost = 5000 * 12 + 2500 * 12 = 120,000 + 30,000 = 150,000.  \nAnswer: 150,000",
+        "finish_reason": "eos",
+        "tokens": 101,
+        "metrics": {
+          "parsed_prediction": "150000",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

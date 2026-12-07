@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 289,
+  "record_id": "gsm8k:test:00289",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The car in the fast lane traveled at 60 miles/hour, and the car in the slow lane at half that speed, which is 30 miles/hour. The total distance covered by the car in the fast lane is 480 miles. To find the time taken by the slow lane, we can use the formula: time = distance / speed. \n\nTime taken by the slow lane = 480 miles / 30 miles/hour = 16 hours.\n\nThe answer is 16.",
+        "finish_reason": "eos",
+        "tokens": 109,
+        "metrics": {
+          "parsed_prediction": "16",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The car in the fast lane is traveling at 60 miles/hour, and the car in the slow lane is traveling at half that speed, which is 30 miles/hour. The total distance the car in the fast lane traveled is 480 miles. \n\nTo find the time taken by the slow lane, we can use the formula: \n\nTime = Distance / Speed\n\nFor the fast lane: \nTime = 480 miles / 60 miles/hour = 8 hours\n\nFor the slow lane: \nTime = 480 miles / 30 miles/hour = 16 hours\n\nThe answer is 16.",
+        "finish_reason": "eos",
+        "tokens": 138,
+        "metrics": {
+          "parsed_prediction": "16",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

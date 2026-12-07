@@ -1,0 +1,17 @@
+﻿area,metric,exclude_native_control_flips,native_positive,converted_same_rule_correct,converted_flip,converted_control_flip,native_ids,converted_flip_ids
+analysis,code,False,1,1,1,0,85B,85B
+analysis,code,True,1,1,1,0,85B,85B
+analysis,direct,False,1,1,1,0,79B,79B
+analysis,direct,True,1,1,1,0,79B,79B
+analysis,witness,False,0,0,0,0,,
+analysis,witness,True,0,0,0,0,,
+analysis,execution,False,0,0,0,0,,
+analysis,execution,True,0,0,0,0,,
+all_mentions,code,False,11,11,11,0,30A 30B 15A 15B 79A 79B 96A 96B 85B 24A 24B,30A 30B 15A 15B 79A 79B 96A 96B 85B 24A 24B
+all_mentions,code,True,11,11,11,0,30A 30B 15A 15B 79A 79B 96A 96B 85B 24A 24B,30A 30B 15A 15B 79A 79B 96A 96B 85B 24A 24B
+all_mentions,direct,False,4,4,4,0,15A 15B 79A 79B,15A 15B 79A 79B
+all_mentions,direct,True,4,4,4,0,15A 15B 79A 79B,15A 15B 79A 79B
+all_mentions,witness,False,11,10,9,0,30A 30B 79A 79B 96A 96B 85A 85B 24A 153A 153B,30A 30B 96A 96B 85A 85B 24A 153A 153B
+all_mentions,witness,True,11,10,9,0,30A 30B 79A 79B 96A 96B 85A 85B 24A 153A 153B,30A 30B 96A 96B 85A 85B 24A 153A 153B
+all_mentions,execution,False,9,7,7,0,30A 30B 79A 79B 96A 96B 85A 85B 24A,30A 30B 96A 96B 85A 85B 24A
+all_mentions,execution,True,9,7,7,0,30A 30B 79A 79B 96A 96B 85A 85B 24A,30A 30B 96A 96B 85A 85B 24A

@@ -1,0 +1,11 @@
+{
+  "prediction": "To solve the problem, we need to determine the number of ways to award the 8 sprinters in the Olympic 100-meter finals, given that **at most one American** gets a medal.\n\n### Step 1: Total number of ways to award medals without restrictions\nThere are 8 sprinters, and 3 medals are awarded. The number of ways to assign the medals is:\n\n$$\n8 \\times 7 \\times 6 = 336\n$$\n\n### Step 2: Subtract the cases where more than one American gets a medal\nWe need to subtract the cases where **two or more Americans** receive medals.\n\n- **Two Americans** can receive the medals in $ \\binom{3}{2} = 3 $ ways.\n- **Three Americans** can receive the medals in $ \\binom{3}{3} = 1 $ way.\n\nSo, the total number of invalid cases (where more than one American gets a medal) is:\n\n$$\n3 + 1 = 4\n$$\n\n### Step 3: Subtract invalid cases from total\n$$\n336 - 4 = 332\n$$\n\n### Final Answer:\n$$\n\\boxed{332}\n$$",
+  "finish_reason": "eos",
+  "tokens": 256,
+  "extracted": 332,
+  "correct": false,
+  "gold": 240,
+  "index": 170,
+  "id": "MATH/train/prealgebra/170",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

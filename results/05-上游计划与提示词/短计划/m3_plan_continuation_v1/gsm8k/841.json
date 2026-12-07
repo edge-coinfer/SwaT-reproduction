@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 841,
+  "record_id": "gsm8k:test:00841",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Gabriel has $5000 from working on weekends and $200 from his brother to help him. He wants to buy a car for $10000 and a phone for $800. The total amount he has is $5000 + $200 = $5200. The amount he still needs is $10000 + $800 - $5200 = $4600. \n\nAnswer: 4600",
+        "finish_reason": "eos",
+        "tokens": 107,
+        "metrics": {
+          "parsed_prediction": "4600",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Gabriel has $5000 from working on weekends and $200 from his brother to help him. He needs $10000 for the car and $800 for the phone. \n\nGabriel has $5000 + $200 = $5200. \n\nHe still needs $10000 - $5200 = $4800. \n\nGabriel still needs $4800. \n\nAnswer: 4800",
+        "finish_reason": "eos",
+        "tokens": 107,
+        "metrics": {
+          "parsed_prediction": "4800",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

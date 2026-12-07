@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1275,
+  "record_id": "gsm8k:test:01275",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The force to move the car is 1% of the total weight. The total weight is 1200 pounds (car) + 250 pounds (luggage) + 750 pounds (children) = 4500 pounds. 1% of 4500 is 45. So, the force he needs to push the car is 45.",
+        "finish_reason": "eos",
+        "tokens": 84,
+        "metrics": {
+          "parsed_prediction": "45",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The force to move the car is 1% of the total weight. The total weight is 1200 pounds (car) + 250 pounds (luggage) + 750 pounds (children) = 4500 pounds. 1% of 4500 is 45. So, he needs to push the car with a force of 45 pounds.",
+        "finish_reason": "eos",
+        "tokens": 86,
+        "metrics": {
+          "parsed_prediction": "45",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

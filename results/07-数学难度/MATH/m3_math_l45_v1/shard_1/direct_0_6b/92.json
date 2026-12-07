@@ -1,0 +1,11 @@
+{
+  "prediction": "The least common multiple (LCM) of 1332 and 888 can be found by first determining the greatest common divisor (GCD) of these two numbers, and then using the formula:\n\n$$\n\\text{LCM}(a, b) = \\frac{a \\times b}{\\text{GCD}(a, b)}\n$$\n\nFirst, we find the GCD of 1332 and 888. Using the Euclidean algorithm:\n\n$$\n1332 \\div 888 = 1 \\text{ remainder } 444\n$$\n$$\n888 \\div 444 = 2 \\text{ remainder } 0\n$$\n\nSo, the GCD is 444.\n\nNow, calculate the LCM:\n\n$$\n\\text{LCM}(1332, 888) = \\frac{1332 \\times 888}{444}\n$$\n\nSimplify the expression:\n\n$$\n\\frac{1332 \\times 888}{444} = \\frac{1332}{444} \\times 888 = 3 \\times 888 = 2664\n$$\n\nThe least common multiple of 1332 and 888 is:\n\n#### 2664",
+  "finish_reason": "eos",
+  "tokens": 295,
+  "extracted": 2664,
+  "correct": true,
+  "gold": 2664,
+  "index": 92,
+  "id": "MATH/train/prealgebra/566",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

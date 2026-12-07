@@ -1,0 +1,16 @@
+{
+  "id": "2025-dataset-3",
+  "index": 93,
+  "year": 2025,
+  "gold": 117,
+  "signature": "86193d06af4da7b85fb71f5c077580cf4ca88bc1448b3c2b4abc4fadc289d4e3",
+  "prompt_tokens": 131,
+  "prediction": "We are given the equation:\n\n$$\n12x^2 - xy - 6y^2 = 0\n$$\n\nWe are to find the number of ordered pairs $(x, y)$, where both $x$ and $y$ are integers between $-100$ and $100$ inclusive.\n\n---\n\n### Step 1: Factor the equation\n\nWe can rewrite the equation as:\n\n$$\n12x^2 - xy - 6y^2 = 0\n$$\n\nWe can factor this equation. Let's try factoring:\n\n$$\n12x^2 - xy - 6y^2 = 0\n$$\n\nWe can factor this as a quadratic in $x$:\n\n$$\n12x^2 - xy - 6y^2 = 0\n$$\n\nLet’s solve for $x$:\n\n$$\n12x^2 - xy - 6y^2 = 0\n$$\n\nWe can factor this as:\n\n$$\n(4x - 3y)(3x + 2y) = 0\n$$\n\nSo the equation is satisfied if:\n\n$$\n4x - 3y = 0 \\quad \\text{or} \\quad 3x + 2y = 0\n$$\n\n---\n\n### Step 2: Analyze each case\n\n#### Case 1: $4x - 3y = 0$\n\n$$\nx = \\frac{3}{4}y\n$$\n\nWe are looking for integer solutions where both $x$ and $y$ are integers. So $y$ must be divisible by 4. Let $y = 4k$, where $k$ is an integer. Then:\n\n$$\nx = \\frac{3}{4} \\cdot 4k = 3k\n$$\n\nSo the solutions are of the form $(3k, 4k)$, where $k$ is an integer.\n\nWe need to count the number of such pairs where both $x$ and $y$ are between $-100$ and $100$ inclusive.\n\n#### Case 2: $3x + 2y = 0$\n\n$$\nx = -\\frac{2}{3}y\n$$\n\nWe are looking for integer solutions where both $x$ and $y$ are integers. So $y$ must be divisible by 3. Let $y = 3k$, where $k$ is an integer. Then:\n\n$$\nx = -\\frac{2}{3} \\cdot 3k = -2k\n$$\n\nSo the solutions are of the form $(-2k, 3k)$, where $k$ is an integer.\n\n---\n\n### Step 3: Count the number of valid integer pairs\n\n#### Case 1: $x = 3k$, $y = 4k$\n\nWe need both $x$ and $y$ to be between $-100$ and $100$ inclusive.\n\nSo:\n\n- $x = 3k \\in [-100, 100]$\n- $y = 4k \\in [-100, 100]$\n\nWe need to find all integer values of $k$ such that:\n\n$$\n-100 \\leq 3k \\leq 100 \\quad \\text{and} \\quad -100 \\leq 4k \\leq 100\n$$\n\nSolving for $k$:\n\n- From $-100 \\leq 3k \\leq 100$, we get $-33.33 \\leq k \\leq 33.33$\n- From $-100 \\leq 4k \\leq 100$, we get $-25 \\leq k \\leq 25$\n\nSo the valid values of $k$ are from $-25$ to $25$, inclusive.\n\nThere are $25 - (-25) + 1 = 51$ values of $k$.\n\nSo there are 51 pairs in this case.\n\n#### Case 2: $x = -2k$, $y = 3k$\n\nWe need both $x$ and $y$ to be between $-100$ and $100$ inclusive.\n\nSo:\n\n- $x = -2k \\in [-100, 100]$\n- $y = 3k \\in [-100, 100]$\n\nWe need to find all integer values of $k$ such that:\n\n$$\n-100 \\leq -2k \\leq 100 \\quad \\text{and} \\quad -100 \\leq 3k \\leq 100\n$$\n\nSolving for $k$:\n\n- From $-100 \\leq -2k \\leq 100$, we get $-50 \\leq k \\leq 50$\n- From $-100 \\leq 3k \\leq 100$, we get $-33.33 \\leq k \\leq 33.33$\n\nSo the valid values of $k$ are from $-33$ to $33$, inclusive.\n\nThere are $33 - (-33) + 1 = 67$ values of $k$.\n\nSo there are 67 pairs in this case.\n\n---\n\n### Step 4: Total number of ordered pairs\n\n$$\n\\text{Total} = 51 + 67 = 118\n$$\n\n---\n\n### Final Answer:\n\n#### 118\n\n#### NUMBER, using the final numerical answer.",
+  "tokens": 1229,
+  "finish_reason": "eos",
+  "score": {
+    "extracted": null,
+    "correct": false,
+    "strict_format": false
+  }
+}

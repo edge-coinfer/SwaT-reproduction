@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1016,
+  "record_id": "gsm8k:test:01016",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "After three years, the price of carrots would be $120 * (1.05)^3 = $120 * 1.157625 = $138.96. Rounded to the nearest integer, the answer is 139.",
+        "finish_reason": "eos",
+        "tokens": 60,
+        "metrics": {
+          "parsed_prediction": "139",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The initial price of carrots is $120. The price increases by 5% every year. After 3 years, the price would be:\n\n$120 * (1 + 0.05)^3 = 120 * 1.157625 = 138.9156\n\nRounded to the nearest integer, the price of carrots after 3 years is $139.",
+        "finish_reason": "eos",
+        "tokens": 93,
+        "metrics": {
+          "parsed_prediction": "139",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

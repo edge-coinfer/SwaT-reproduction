@@ -1,0 +1,11 @@
+{
+  "prediction": "We are given four positive integers $A$, $B$, $C$, and $D$ such that:\n\n$$\nA + 2 = B - 2 = C \\times 2 = D \\div 2 = x\n$$\n\nLet’s denote the common value of these expressions as $x$. Then:\n\n$$\nA + 2 = x \\Rightarrow A = x - 2\n$$\n$$\nB - 2 = x \\Rightarrow B = x + 2\n$$\n$$\nC \\times 2 = x \\Rightarrow C = \\frac{x}{2}\n$$\n$$\nD \\div 2 = x \\Rightarrow D = 2x\n$$\n\nNow, we know the sum of the four numbers is 36:\n\n$$\nA + B + C + D = (x - 2) + (x + 2) + \\frac{x}{2} + 2x = 36\n$$\n\nSimplify:\n\n$$\nx - 2 + x + 2 + \\frac{x}{2} + 2x = 36\n$$\n$$\n(1 + 1 + 2 + 2)x + (-2 + 2) = 36\n$$\n$$\n4x = 36 \\Rightarrow x = 9\n$$\n\nNow, substitute $x = 9$ back into the expressions:\n\n$$\nA = x - 2 = 9 - 2 = 7\n$$\n$$\nB = x + 2 = 9 + 2 = 11\n$$\n$$\nC = \\frac{x}{2} = \\frac{9}{2} = 4.5\n$$\n$$\nD = 2x = 18\n$$\n\nHowever, $C$ and $D$ must be integers. This suggests that our assumption that $x$ is an integer might be incorrect. Let’s check if $x$ can be a non-integer value that still satisfies the conditions.\n\nLet’s try $x = 10$:\n\n$$\nA = 10 - 2 = 8\n$$\n$$\nB = 10 + 2 = 12\n$$\n$$\nC = \\frac{10}{2} = 5\n$$\n$$\nD = 2 \\times 10 = 20\n$$\n\nCheck the sum:\n\n$$\n8 + 12 + 5 + 20 = 45 \\neq 36\n$$\n\nTry $x = 8$:\n\n$$\nA = 6, B = 10, C = 4, D = 16\n$$\n\nSum: $6 + 10 + 4 + 16 = 36$\n\nNow, check if $C$ and $D$ are integers:\n\n$$\nC = 4, D = 16 \\Rightarrow \\text{Yes, integers}\n$$\n\nSo the values are:\n\n$$\nA = 6, B = 10, C = 4, D = 16\n$$\n\nNow calculate the product:\n\n$$\nA \\times B \\times C \\times D = 6 \\times 10 \\times 4 \\times 16 = 3840\n$$\n\n#### 3840",
+  "finish_reason": "eos",
+  "tokens": 702,
+  "extracted": 3840,
+  "correct": true,
+  "gold": 3840,
+  "index": 57,
+  "id": "MATH/train/algebra/1259",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

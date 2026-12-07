@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1115,
+  "record_id": "gsm8k:test:01115",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Anna had a budget of $16 and spent $4. She also bought 2 books, and both books cost the same amount of money. If Anna has $2 left in her budget, how much did each of the books cost?\n\n1. Total budget: $16\n2. Already spent: $4\n3. Remaining budget: $16 - $4 = $12\n4. She bought 2 books, each costing the same amount. Let the cost of each book be $x.\n5. Total cost of books: 2 * x = $12\n6. Solve for x: x = $12 / 2 = $6\n\nAnswer: 6",
+        "finish_reason": "eos",
+        "tokens": 144,
+        "metrics": {
+          "parsed_prediction": "6",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Anna had a budget of $16 and spent $4, leaving $12 in her budget. She bought 2 books, and both cost the same amount. The total cost of the books is $12, so each book costs $6. \n\nAnswer: 6",
+        "finish_reason": "eos",
+        "tokens": 57,
+        "metrics": {
+          "parsed_prediction": "6",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "prediction": "We are given that the quadratic $ ax^2 + bx + c $ can be expressed in the form $ 2(x - 4)^2 + 8 $. To find $ h $, we first expand the given form:\n\n$$\n2(x - 4)^2 + 8 = 2(x^2 - 8x + 16) + 8 = 2x^2 - 16x + 32 + 8 = 2x^2 - 16x + 40\n$$\n\nThis gives us the original quadratic $ ax^2 + bx + c = 2x^2 - 16x + 40 $.\n\nNow, we are asked to express the quadratic $ 3ax^2 + 3bx + 3c $ in the form $ n(x - h)^2 + k $. Let's factor out the 3 from the quadratic:\n\n$$\n3(ax^2 + bx + c) = 3(2x^2 - 16x + 40)\n$$\n\nSo, the new quadratic is $ 3(2x^2 - 16x + 40) = 6x^2 - 48x + 120 $.\n\nWe are told that this quadratic can be expressed in the form $ n(x - h)^2 + k $. Let's expand $ n(x - h)^2 + k $:\n\n$$\nn(x - h)^2 + k = n(x^2 - 2hx + h^2) + k = nx^2 - 2nhx + nh^2 + k\n$$\n\nComparing this with the expanded form $ 6x^2 - 48x + 120 $, we get:\n\n- $ n = 6 $\n- $ -2nh = -48 \\Rightarrow nh = 24 $\n- $ nh^2 + k = 120 $\n\nWe already know $ n = 6 $, so:\n\n$$\n6h^2 + k = 120\n$$\n\nWe also know $ nh = 24 \\Rightarrow h = \\frac{24}{n} = \\frac{24}{6} = 4 $\n\nThus, $ h = 4 $.\n\n$$\n\\boxed{4}\n$$",
+  "finish_reason": "eos",
+  "tokens": 489,
+  "extracted": 4,
+  "correct": true,
+  "gold": 4,
+  "index": 87,
+  "id": "MATH/train/algebra/1037",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

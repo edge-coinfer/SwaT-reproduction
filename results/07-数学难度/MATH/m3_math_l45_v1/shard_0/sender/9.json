@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nWhat is the positive difference of the solutions of $\\dfrac{r^2-3r-17}{r+4}=2r+7$?\n</TASK>\n\n<ANALYSIS>\nTo solve this equation, first eliminate the denominator by multiplying both sides by $r + 4$, assuming $r \\neq -4$. This gives a quadratic equation. Solve the quadratic to find the two solutions. The positive difference between the solutions can be found using the formula $|r_1 - r_2|$, where $r_1$ and $r_2$ are the roots of the quadratic. A useful consistency check is to ensure that the original equation is not undefined for the solutions (i.e., $r \\neq -4$). Also, verify that the quadratic equation derived from the original equation is correct by expanding and simplifying both sides.",
+  "finish_reason": "eos",
+  "tokens": 182,
+  "index": 9,
+  "id": "MATH/train/algebra/599",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

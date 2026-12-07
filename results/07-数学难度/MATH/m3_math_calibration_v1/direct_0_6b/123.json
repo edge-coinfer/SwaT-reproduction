@@ -1,0 +1,11 @@
+{
+  "prediction": "$$\n\\left\\lceil\\sqrt{140}\\right\\rceil = 12\n$$\n\n#### 12",
+  "finish_reason": "eos",
+  "tokens": 28,
+  "extracted": 12,
+  "correct": true,
+  "gold": 12,
+  "index": 123,
+  "id": "MATH/train/algebra/114",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

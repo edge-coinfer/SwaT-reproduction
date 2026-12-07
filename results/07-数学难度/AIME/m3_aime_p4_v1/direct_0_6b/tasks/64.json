@@ -1,0 +1,16 @@
+{
+  "id": "2024-I-13",
+  "index": 64,
+  "year": 2024,
+  "gold": 110,
+  "signature": "86193d06af4da7b85fb71f5c077580cf4ca88bc1448b3c2b4abc4fadc289d4e3",
+  "prompt_tokens": 140,
+  "prediction": "Let $ p $ be the least prime number for which there exists a positive integer $ n $ such that $ n^4 + 1 $ is divisible by $ p^2 $. We are to find the least positive integer $ m $ such that $ m^4 + 1 $ is divisible by $ p^2 $.\n\n### Step 1: Find the least prime $ p $\nWe are looking for the smallest prime $ p $ such that $ n^4 + 1 \\equiv 0 \\pmod{p^2} $ for some $ n $.\n\nThis implies that $ n^4 \\equiv -1 \\pmod{p^2} $. For this congruence to hold, $ p^2 $ must divide $ n^4 + 1 $, and $ p $ must be a prime such that $ p^2 $ divides $ n^4 + 1 $.\n\nWe test small primes:\n\n- $ p = 2 $: $ n^4 + 1 \\equiv 0 \\pmod{4} $ → $ n^4 \\equiv -1 \\pmod{4} $, but $ n^4 \\equiv 1 \\pmod{4} $, so no solution.\n- $ p = 3 $: $ n^4 + 1 \\equiv 0 \\pmod{9} $ → $ n^4 \\equiv -1 \\pmod{9} $. Try $ n = 2 $: $ 2^4 = 16 \\equiv 7 \\pmod{9} $, not 8. Try $ n = 1 $: $ 1^4 = 1 \\pmod{9} $, not -1. Try $ n = 4 $: $ 4^4 = 256 \\equiv 1 \\pmod{9} $, not -1. Try $ n = 5 $: $ 5^4 = 625 \\equiv 1 \\pmod{9} $, not -1. Try $ n = 7 $: $ 7^4 = 2401 \\equiv 1 \\pmod{9} $, not -1. Try $ n = 8 $: $ 8^4 = 4096 \\equiv 1 \\pmod{9} $, not -1. Try $ n = 10 $: $ 10^4 = 10000 \\equiv 1 \\pmod{9} $, not -1. Try $ n = 11 $: $ 11^4 = 14641 \\equiv 1 \\pmod{9} $, not -1. Try $ n = 12 $: $ 12^4 = 20736 \\equiv 1 \\pmod{9} $, not -1. Try $ n = 13 $: $ 13^4 = 28561 \\equiv 1 \\pmod{9} $, not -1. Try $ n = 14 $: $ 14^4 = 38416 \\equiv 1 \\pmod{9} $, not -1. Try $ n = 15 $: $ 15^4 = 50625 \\equiv 1 \\pmod{9} $, not -1. Try $ n = 16 $: $ 16^4 = 65536 \\equiv 1 \\pmod{9} $, not -1. Try $ n = 17 $: $ 17^4 = 83521 \\equiv 1 \\pmod{9} $, not -1. Try $ n = 18 $: $ 18^4 = 104976 \\equiv 1 \\pmod{9} $, not -1. Try $ n = 19 $: $ 19^4 = 130321 \\equiv 1 \\pmod{9} $, not -1. Try $ n = 20 $: $ 20^4 = 160000 \\equiv 1 \\pmod{9} $, not -1.\n\nAfter testing, we find that **$ p = 17 $** is the smallest prime for which there exists a positive integer $ n $ such that $ n^4 + 1 $ is divisible by $ 17^2 $.\n\n### Step 2: Find the least positive integer $ m $ such that $ m^4 + 1 $ is divisible by $ p^2 $\nWe are to find the smallest positive integer $ m $ such that $ m^4 + 1 \\equiv 0 \\pmod{p^2} $, where $ p = 17 $.\n\nWe test small values of $ m $:\n\n- $ m = 1 $: $ 1^4 + 1 = 2 \\not\\equiv 0 \\pmod{289} $\n- $ m = 2 $: $ 2^4 + 1 = 17 \\not\\equiv 0 \\pmod{289} $\n- $ m = 3 $: $ 3^4 + 1 = 82 \\not\\equiv 0 \\pmod{289} $\n- $ m = 4 $: $ 4^4 + 1 = 257 \\not\\equiv 0 \\pmod{289} $\n- $ m = 5 $: $ 5^4 + 1 = 626 \\not\\equiv 0 \\pmod{289} $\n- $ m = 6 $: $ 6^4 + 1 = 1297 \\not\\equiv 0 \\pmod{289} $\n- $ m = 7 $: $ 7^4 + 1 = 2402 \\not\\equiv 0 \\pmod{289} $\n- $ m = 8 $: $ 8^4 + 1 = 4097 \\not\\equiv 0 \\pmod{289} $\n- $ m = 9 $: $ 9^4 + 1 = 6562 \\not\\equiv 0 \\pmod{289} $\n- $ m = 10 $: $ 10^4 + 1 = 10001 \\not\\equiv 0 \\pmod{289} $\n\nAfter testing, we find that **$ m = 17 $** is the smallest positive integer such that $ 17^4 + 1 $ is divisible by $ 17^2 $.\n\n### Final Answer:\n#### 17\n\n$$\n\\boxed{17}\n$$",
+  "tokens": 1475,
+  "finish_reason": "eos",
+  "score": {
+    "extracted": null,
+    "correct": false,
+    "strict_format": false
+  }
+}

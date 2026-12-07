@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1090,
+  "record_id": "gsm8k:test:01090",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The first child is 6 feet tall, which is 18 inches. The second child is 18 + 2 = 20 inches. The third child is 20 - 5 = 15 inches. The fourth child is 15 + 3 = 18 inches. \n\nThe fourth child is 18 inches tall. \n\nAnswer: 18",
+        "finish_reason": "eos",
+        "tokens": 81,
+        "metrics": {
+          "parsed_prediction": "18",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The first child is 6 feet tall, which is 18 inches. The second child is 18 + 2 = 20 inches. The third child is 20 - 5 = 15 inches. The fourth child is 15 + 3 = 18 inches. \n\nThe fourth child is 18 inches tall. \n\nAnswer: 18",
+        "finish_reason": "eos",
+        "tokens": 81,
+        "metrics": {
+          "parsed_prediction": "18",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

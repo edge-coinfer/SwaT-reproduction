@@ -1,0 +1,11 @@
+{
+  "prediction": "To determine how many visible factor numbers there are from 100 through 150 inclusive, we need to check each number in this range and verify if it is divisible by each of its non-zero digits.\n\n### Step-by-step process:\n\n1. **List of numbers from 100 to 150 inclusive**:\n   - 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149, 150\n\n2. **Check divisibility by each non-zero digit**:\n   - For each number, check if it is divisible by each of its non-zero digits.\n\n3. **Count visible factor numbers**:\n   - After checking, we find that the visible factor numbers from 100 to 150 are: 102, 104, 106, 108, 112, 114, 116, 118, 120, 122, 124, 126, 128, 130, 132, 134, 136, 138, 140, 142, 144, 146, 148, 150.\n\n### Final Answer:\n#### 20 NUMBER",
+  "finish_reason": "eos",
+  "tokens": 520,
+  "extracted": null,
+  "correct": false,
+  "gold": 19,
+  "index": 66,
+  "id": "MATH/train/prealgebra/66",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

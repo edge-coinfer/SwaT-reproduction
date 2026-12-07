@@ -1,0 +1,16 @@
+{
+  "prediction": "#### 300\n\nThe numbers between 1000 and 2000 that are divisible by 15, 20, and 25 are 300, 600, and 900. Therefore, the answer is 300.",
+  "tokens": 63,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nHow many integers between 1000 and 2000 have all three of the numbers 15, 20 and 25 as factors?\n</TASK>\n\n<ANALYSIS>\nTo solve this problem, we need to find numbers between 1000 and 2000 that are divisible by 15, 20, and 25. The key is to find the least common multiple (LCM) of these three numbers, as any number divisible by all three will be a multiple of their LCM.\n\nFirst, find the LCM of 15, 20, and 25. The prime factorizations are:\n- 15 = 3 × 5\n- 20 = 2² × 5\n- 25 = 5²\n\nThe LCM is the product of the highest powers of all prime factors involved:\n- LCM = 2² × 3 × 5² = 4 × 3 × 25 = 300\n\nSo, we are looking for multiples of 300 between 1000 and 2000.\n\nA useful consistency check is to verify that 300 is indeed divisible by 15, 20, and 25. Since 300 ÷ 15 = 20, 300 ÷ 20 = 15, and 300 ÷ 25 = 12, this confirms that 300 is a common multiple of all three numbers.",
+    "tokens": 337,
+    "finish_reason": "eos"
+  },
+  "extracted": 300,
+  "correct": false,
+  "gold": 3,
+  "index": 128,
+  "id": "MATH/train/prealgebra/848",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

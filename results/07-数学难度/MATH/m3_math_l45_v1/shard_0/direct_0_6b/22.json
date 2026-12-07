@@ -1,0 +1,11 @@
+{
+  "prediction": "To find the value of $ a $ for which the equation $ 3(2x - a) = 2(3x + 12) $ has infinitely many solutions, we need to ensure that the two sides of the equation are identical for all values of $ x $, which means the coefficients of $ x $ and the constant terms must be equal.\n\n1. Expand both sides of the equation:\n   $$\n   3(2x - a) = 6x - 3a\n   $$\n   $$\n   2(3x + 12) = 6x + 24\n   $$\n\n2. Set the two expressions equal to each other:\n   $$\n   6x - 3a = 6x + 24\n   $$\n\n3. Subtract $ 6x $ from both sides:\n   $$\n   -3a = 24\n   $$\n\n4. Solve for $ a $:\n   $$\n   a = -8\n   $$\n\nThe value of $ a $ is $ -8 $, and the equation has infinitely many solutions.\n\n#### -8",
+  "finish_reason": "eos",
+  "tokens": 238,
+  "extracted": -8,
+  "correct": true,
+  "gold": -8,
+  "index": 22,
+  "id": "MATH/train/prealgebra/924",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

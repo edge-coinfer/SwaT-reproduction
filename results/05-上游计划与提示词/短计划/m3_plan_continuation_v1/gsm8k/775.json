@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 775,
+  "record_id": "gsm8k:test:00775",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The total number of wheels needed is:\n- 57 cars × 4 wheels per car = 228 wheels\n- 73 motorcycles × 2 wheels per motorcycle = 146 wheels\n\nTotal wheels needed: 228 + 146 = 374 wheels\n\nHenry has a box with 650 wheels. The number of wheels left is:\n650 - 374 = 276 wheels\n\nAnswer: 276",
+        "finish_reason": "eos",
+        "tokens": 103,
+        "metrics": {
+          "parsed_prediction": "276",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "To solve the problem, we need to calculate the total number of wheels Henry needs and then subtract the number of wheels he has in his box.\n\n1. **Calculate the total wheels needed:**\n   - Each car requires 4 wheels, and there are 57 cars.\n   - Each motorcycle requires 2 wheels, and there are 73 motorcycles.\n   - Total wheels needed = (57 × 4) + (73 × 2)\n   - Total wheels needed = 228 + 146 = 374 wheels.\n\n2. **Calculate the number of wheels left:**\n   - Henry has a box with 650 wheels.\n   - Wheels left = Total wheels needed - Wheels in box\n   - Wheels left = 374 - 650 = 276 wheels.\n\n3. **Answer:**\n   - The number of wheels left is 276.",
+        "finish_reason": "eos",
+        "tokens": 193,
+        "metrics": {
+          "parsed_prediction": "276",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

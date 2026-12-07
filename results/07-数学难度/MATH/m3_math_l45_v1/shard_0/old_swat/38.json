@@ -1,0 +1,12 @@
+{
+  "prediction": "There are 6 married couples at the party. At the start of the party, every person shakes hands once with every other person except his or her spouse. \n\n- There are 6 couples, so there are 6 spouses.\n- Each person shakes hands with 6 - 1 = 5 other people.\n- Total number of handshakes = 6 couples × 5 handshakes per couple = 30.\n\nFinal answer: 30",
+  "tokens": 94,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 30,
+  "correct": false,
+  "gold": 60,
+  "index": 38,
+  "id": "MATH/train/prealgebra/947",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

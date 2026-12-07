@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 6,
+  "record_id": "gsm8k:test:00006",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "We are given that:\n\n- Seattle has 20 sheep.\n- Charleston has 4 times as many sheep as Seattle: $4 \\times 20 = 80$ sheep.\n- Toulouse has twice as many sheep as Charleston: $2 \\times 80 = 160$ sheep.\n\nAdding these together: $20 + 80 + 160 = 260$.\n\nFinal answer: 260",
+        "finish_reason": "eos",
+        "tokens": 95,
+        "metrics": {
+          "parsed_prediction": "260",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "We are given that:\n\n- Seattle has 20 sheep.\n- Charleston has 4 times as many sheep as Seattle: $ 4 \\times 20 = 80 $ sheep.\n- Toulouse has twice as many sheep as Charleston: $ 2 \\times 80 = 160 $ sheep.\n\nAdding these together:  \n$ 160 + 80 + 20 = 260 $.\n\nThe final answer is:  \n**260**.",
+        "finish_reason": "eos",
+        "tokens": 104,
+        "metrics": {
+          "parsed_prediction": "260",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

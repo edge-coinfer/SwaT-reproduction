@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 47,
+  "record_id": "gsm8k:test:00047",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "John buys twice as many red ties as blue ties.  The red ties cost 50% more than blue ties.  He spent $200 on blue ties that cost $40 each.  The cost of blue ties is $40 each, so the cost of red ties is $40 * 1.5 = $60 each.  He buys twice as many red ties as blue ties, so the number of red ties is 2 * 20 = 40.  The total cost of ties is 40 * $60 + 20 * $40 = $2400.  The answer is 2400.",
+        "finish_reason": "eos",
+        "tokens": 144,
+        "metrics": {
+          "parsed_prediction": "2400",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "John buys twice as many red ties as blue ties. The red ties cost 50% more than blue ties. He spent $200 on blue ties that cost $40 each. \n\n1. Calculate the cost of blue ties: $40 each × 2 = $80.\n2. Calculate the cost of red ties: $80 × 1.5 = $120.\n3. Total cost on ties: $120 + $80 = $200.\n\nAnswer: 200",
+        "finish_reason": "eos",
+        "tokens": 112,
+        "metrics": {
+          "parsed_prediction": "200",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

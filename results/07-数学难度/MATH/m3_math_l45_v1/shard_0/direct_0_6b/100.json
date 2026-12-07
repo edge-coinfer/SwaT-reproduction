@@ -1,0 +1,11 @@
+{
+  "prediction": "The number of ways four people can sit in a row of five chairs is calculated by arranging four people in five chairs. This is a permutation problem where the order matters. The formula for permutations of $ n $ items taken $ r $ at a time is:\n\n$$\nP(n, r) = \\frac{n!}{(n - r)!}\n$$\n\nHere, $ n = 5 $ and $ r = 4 $:\n\n$$\nP(5, 4) = \\frac{5!}{(5 - 4)!} = \\frac{5!}{1!} = 5 \\times 4 \\times 3 \\times 2 \\times 1 = 120\n$$\n\n#### 120",
+  "finish_reason": "eos",
+  "tokens": 154,
+  "extracted": 120,
+  "correct": true,
+  "gold": 120,
+  "index": 100,
+  "id": "MATH/train/prealgebra/266",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

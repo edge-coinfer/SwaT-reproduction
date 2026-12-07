@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1132,
+  "record_id": "gsm8k:test:01132",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Valerie earns $5000 per month, 1/2 of what her brother earns. Let's calculate the brother's salary. If their mother earns twice their combined salary, then:\n\nValerie's salary = $5000  \nBrother's salary = 2 * (Valerie's salary) = 2 * $5000 = $10,000  \nCombined salary = $5000 + $10,000 = $15,000  \nMother's salary = 2 * $15,000 = $30,000  \n\nTotal amount of money they all have together = $30,000 + $15,000 = $45,000  \n\nAnswer: 45000",
+        "finish_reason": "eos",
+        "tokens": 172,
+        "metrics": {
+          "parsed_prediction": "45000",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Valerie earns $5000 per month, and her brother earns half of what she earns, so his salary is $2500. Their mother earns twice the combined salary, so her salary is $2 * (5000 + 2500) = $20000. The total amount of money they all have together is $5000 + $2500 + $20000 = $30000.",
+        "finish_reason": "eos",
+        "tokens": 102,
+        "metrics": {
+          "parsed_prediction": "30000",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

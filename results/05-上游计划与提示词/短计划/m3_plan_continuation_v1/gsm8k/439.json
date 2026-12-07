@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 439,
+  "record_id": "gsm8k:test:00439",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Let’s solve the problem step by step:\n\n1. **Define variables:**\n   - Let $ x $ be the time Bernadette leaves before Wayne.\n   - The drive from Bernadette’s apartment to the theater takes 4 minutes.\n   - The drive from Wayne’s hotel to the theater takes 4 minutes.\n   - The drive from Bernadette’s apartment to Wayne’s hotel takes 4 minutes × 4 = 16 minutes.\n\n2. **Set up the equation:**\n   - Wayne arrives at the theater in 4 minutes.\n   - Bernadette arrives at the theater in $ x + 16 $ minutes.\n   - Since Bernadette arrives 5 minutes before Wayne, we have:\n     $$\n     x + 16 = 4 + 5\n     $$\n     $$\n     x = 4 - 16 = -12\n     $$\n\n3. **Conclusion:**\n   - Bernadette should leave 12 minutes before Wayne to get to the theater first.\n\nAnswer: 12",
+        "finish_reason": "eos",
+        "tokens": 219,
+        "metrics": {
+          "parsed_prediction": "12",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Let’s solve the problem step by step:\n\n1. **Define the variables:**\n   - Let $ x $ be the time it takes Wayne to be driven to the theater.\n   - Since it takes Wayne 4 minutes to be driven to the theater, $ x = 4 $.\n\n2. **Calculate the time it takes Bernadette to reach the theater:**\n   - The drive from Bernadette’s apartment to the theater takes **4 times as long** as the drive from Wayne’s hotel to the theater.\n   - So, the time for Bernadette is $ 4 \\times 4 = 16 $ minutes.\n\n3. **Determine how much earlier Bernadette should leave than Wayne:**\n   - Bernadette leaves 16 minutes before Wayne arrives at the theater.\n\n**Answer:** 16",
+        "finish_reason": "eos",
+        "tokens": 172,
+        "metrics": {
+          "parsed_prediction": "16",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

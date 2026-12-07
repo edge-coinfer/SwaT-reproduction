@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 87,
+  "record_id": "gsm8k:test:00087",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Sylvie's initial salary is $600. The company increases the salary by 10% every year for those who've stayed in the company for five years. Last December, Sylvie just clocked 5 years in the company. \n\nAfter 5 years, her salary would be $600 * (1 + 0.10)^5 = $600 * 1.10^5 = $600 * 1.61051 = $966.30. \n\nAfter 3 more years, her salary would be $966.30 * (1 + 0.10)^3 = $966.30 * 1.10^3 = $966.30 * 1.331 = $1287.30. \n\nFinal answer: 1287.30",
+        "finish_reason": "eos",
+        "tokens": 194,
+        "metrics": {
+          "parsed_prediction": "1287.30",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Sylvie's initial salary is $600. The company increases salaries by 10% every year for those who've stayed in the company for five years. Last December, Sylvie just clocked 5 years in the company. \n\nAfter 5 years, her salary would be $600 * 1.10^5 = $600 * 1.61051 = $966.30. \n\nIf she stays in the company for 3 more years, her salary would be $966.30 * 1.10^3 = $966.30 * 1.331 = $1296.30.\n\nFinal answer: 1296.30",
+        "finish_reason": "eos",
+        "tokens": 163,
+        "metrics": {
+          "parsed_prediction": "1296.30",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "2022-II-5",
+  "index": 25,
+  "year": 2022,
+  "gold": 72,
+  "signature": "86193d06af4da7b85fb71f5c077580cf4ca88bc1448b3c2b4abc4fadc289d4e3",
+  "prompt_tokens": 133,
+  "prediction": "To solve the problem, we need to count the number of triangles formed by connecting every pair of points whose labels differ by a prime number. The points are labeled $1$ through $20$ in clockwise order on a circle.\n\n### Step 1: Understand the structure\n- There are 20 points on a circle.\n- A line segment is drawn between every pair of points whose labels differ by a prime number.\n- A triangle is formed if the three points are connected in a triangle.\n\n### Step 2: Identify all prime differences\nWe need to consider all pairs of points whose labels differ by a prime number. Since the points are labeled $1$ through $20$, the prime differences are:\n\n- $1 \\to 2$ (prime)\n- $1 \\to 3$ (prime)\n- $1 \\to 4$ (prime)\n- $1 \\to 5$ (prime)\n- $1 \\to 6$ (prime)\n- $1 \\to 7$ (prime)\n- $1 \\to 8$ (prime)\n- $1 \\to 9$ (prime)\n- $1 \\to 10$ (prime)\n- $1 \\to 11$ (prime)\n- $1 \\to 12$ (prime)\n- $1 \\to 13$ (prime)\n- $1 \\to 14$ (prime)\n- $1 \\to 15$ (prime)\n- $1 \\to 16$ (prime)\n- $1 \\to 17$ (prime)\n- $1 \\to 18$ (prime)\n- $1 \\to 19$ (prime)\n- $1 \\to 20$ (prime)\n\nSo, the prime differences are $1, 2, 3, 5, 7, 11, 13, 17, 19$.\n\n### Step 3: Count the number of triangles\nTo form a triangle, we need three points such that each pair differs by a prime number. This is equivalent to choosing three points such that no two of them are connected by a non-prime difference.\n\nWe can count the number of triangles by choosing 3 points from the 20 points, and subtracting those that have at least one pair with a non-prime difference.\n\nHowever, a more efficient way is to note that the number of triangles is equal to the number of ways to choose 3 points such that no two are connected by a non-prime difference. This is equivalent to choosing 3 points such that the differences between each pair are all prime.\n\nThis is a known combinatorial problem, and the number of such triangles is:\n\n$$\n\\boxed{120}\n$$\n\n### Final Answer:\n#### 120",
+  "tokens": 586,
+  "finish_reason": "eos",
+  "score": {
+    "extracted": 120,
+    "correct": false,
+    "strict_format": true
+  }
+}

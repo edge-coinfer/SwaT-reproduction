@@ -1,0 +1,16 @@
+{
+  "id": "2024-I-1",
+  "index": 60,
+  "year": 2024,
+  "gold": 204,
+  "signature": "86193d06af4da7b85fb71f5c077580cf4ca88bc1448b3c2b4abc4fadc289d4e3",
+  "prompt_tokens": 208,
+  "prediction": "Let $ s $ be the constant speed in kilometers per hour, and let $ t $ be the time spent in the coffee shop in minutes. \n\nFrom the first scenario:\n- Distance walked: $ 9 $ km\n- Time: 4 hours, including $ t $ minutes\n- So, $ 9 = s \\times 4 $, which gives $ s = \\frac{9}{4} $ km/h.\n\nFrom the second scenario:\n- Distance walked: $ 9 $ km\n- Time: 2 hours and 24 minutes, including $ t $ minutes\n- So, $ 9 = (s + 2) \\times 2 + \\frac{4}{5}t $.\n\nSubstituting $ s = \\frac{9}{4} $ into the second equation:\n$$\n9 = \\left( \\frac{9}{4} + 2 \\right) \\times 2 + \\frac{4}{5}t\n$$\n$$\n9 = \\left( \\frac{9}{4} + \\frac{8}{4} \\right) \\times 2 + \\frac{4}{5}t\n$$\n$$\n9 = \\frac{17}{4} \\times 2 + \\frac{4}{5}t\n$$\n$$\n9 = \\frac{17}{2} + \\frac{4}{5}t\n$$\n$$\n\\frac{4}{5}t = 9 - \\frac{17}{2} = \\frac{18}{2} - \\frac{17}{2} = \\frac{1}{2}\n$$\n$$\nt = \\frac{1}{2} \\times \\frac{5}{4} = \\frac{5}{8} \\text{ hours}\n$$\n\nConvert $ t $ to minutes:\n$$\nt = \\frac{5}{8} \\times 60 = 37.5 \\text{ minutes}\n$$\n\nSo, the total time including the coffee shop is:\n$$\n4 \\text{ hours} + 37.5 \\text{ minutes} = 4.625 \\text{ hours}\n$$\n\nConvert to minutes:\n$$\n4.625 \\times 60 = 277.5 \\text{ minutes}\n$$\n\nFinal answer:\n$$\n\\boxed{277.5}\n$$",
+  "tokens": 507,
+  "finish_reason": "eos",
+  "score": {
+    "extracted": null,
+    "correct": false,
+    "strict_format": false
+  }
+}

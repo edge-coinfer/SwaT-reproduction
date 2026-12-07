@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 370,
+  "record_id": "gsm8k:test:00370",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The total cost is $400. Ethan saves 20% after considering the materials cost. So, the total cost is 400 - (20% of 400) = 400 - 80 = 320.",
+        "finish_reason": "eos",
+        "tokens": 57,
+        "metrics": {
+          "parsed_prediction": "320",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The total cost of the hand-painted wallpaper is $400. After considering the materials cost, the DIY will save 20%. The total cost of the DIY will be $400 - 20% of $400 = $320. Therefore, the total cost of the DIY will be $320.",
+        "finish_reason": "eos",
+        "tokens": 72,
+        "metrics": {
+          "parsed_prediction": "320",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

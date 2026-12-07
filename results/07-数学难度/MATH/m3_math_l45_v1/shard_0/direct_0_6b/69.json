@@ -1,0 +1,11 @@
+{
+  "prediction": "We start with the quadratic $ x^2 - 20x + 36 $ and rewrite it in the form $ (x + b)^2 + c $.\n\n1. Expand $ (x + b)^2 $:  \n   $ (x + b)^2 = x^2 + 2bx + b^2 $\n\n2. Compare with the original quadratic:  \n   $ x^2 - 20x + 36 = (x + b)^2 + c $\n\n   So,  \n   $ x^2 - 20x + 36 = x^2 + 2bx + b^2 + c $\n\n3. Equating coefficients:  \n   - Coefficient of $ x $: $ 2b = -20 \\Rightarrow b = -10 $\n   - Constant term: $ b^2 + c = 36 \\Rightarrow (-10)^2 + c = 36 \\Rightarrow 100 + c = 36 \\Rightarrow c = -64 $\n\n4. Therefore, $ b + c = -10 + (-64) = -74 $\n\n#### -74",
+  "finish_reason": "eos",
+  "tokens": 242,
+  "extracted": -74,
+  "correct": true,
+  "gold": -74,
+  "index": 69,
+  "id": "MATH/train/algebra/173",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

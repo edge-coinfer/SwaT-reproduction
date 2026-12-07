@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 393,
+  "record_id": "gsm8k:test:00393",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Carol spends 4 hours writing a song, half that much time recording it, and 90 minutes editing it. \n\n- Writing: 4 hours = 240 minutes\n- Recording: 4 hours = 240 minutes\n- Editing: 90 minutes\n\nTotal time: 240 + 240 + 90 = 570 minutes\n\nPercentage of time spent editing: (90 / 570) * 100 = 15.3846...\n\nSince the answer must be an integer, we round to the nearest whole number.\n\nAnswer: 15",
+        "finish_reason": "eos",
+        "tokens": 133,
+        "metrics": {
+          "parsed_prediction": "15",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Carol spends 4 hours writing a song.\n2. She spends half that much time recording it, which is 2 hours.\n3. She spends 90 minutes editing it.\n4. To find the percentage of her total work time she spent editing, we add up the time spent recording and editing: 2 hours + 90 minutes = 2 hours 90 minutes.\n5. Convert 2 hours 90 minutes to minutes: 2 * 60 + 90 = 180 + 90 = 270 minutes.\n6. Total work time is 4 hours + 2 hours + 90 minutes = 6 hours + 90 minutes = 6 hours 90 minutes.\n7. Convert 6 hours 90 minutes to minutes: 6 * 60 + 90 = 360 + 90 = 450 minutes.\n8. The percentage of her total work time she spent editing is (270 / 450) * 100 = 60%.\n\nAnswer: 60",
+        "finish_reason": "eos",
+        "tokens": 233,
+        "metrics": {
+          "parsed_prediction": "60",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 645,
+  "record_id": "gsm8k:test:00645",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The bag of flour is divided into 8 portions of 2 kilograms each. The total amount of flour is 8 * 2 = 16 kilograms. Before it was divided into portions, the total amount of flour was 16 * 3 = 48 kilograms. \n\nAnswer: 48",
+        "finish_reason": "eos",
+        "tokens": 64,
+        "metrics": {
+          "parsed_prediction": "48",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The bag of flour is divided into 8 portions of 2 kilograms each, so the total amount of flour is $8 \\times 2 = 16$ kilograms. Before it was divided into portions, it was in 3 bags, so the total amount of flour is $3 \\times 16 = 48$ kilograms. \n\nAnswer: 48",
+        "finish_reason": "eos",
+        "tokens": 77,
+        "metrics": {
+          "parsed_prediction": "48",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

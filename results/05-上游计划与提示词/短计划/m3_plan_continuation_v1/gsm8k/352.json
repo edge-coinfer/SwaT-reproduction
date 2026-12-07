@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 352,
+  "record_id": "gsm8k:test:00352",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Andrea had $36 in the beginning. She spent $11 on the sweater and gave her brother $4. So, she saved $36 - $11 - $4 = $19. The answer is 19.",
+        "finish_reason": "eos",
+        "tokens": 51,
+        "metrics": {
+          "parsed_prediction": "19",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Andrea had $36 in the beginning.\n2. She spent $11 on the sweater.\n3. She gave her brother $4.\n4. The total amount spent is $11 + $4 = $15.\n5. The amount she saved is $36 - $15 = $21.\n\nAnswer: 21",
+        "finish_reason": "eos",
+        "tokens": 73,
+        "metrics": {
+          "parsed_prediction": "21",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

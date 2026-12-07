@@ -1,0 +1,77 @@
+{
+  "task_id": "HumanEval/54",
+  "manifest": "ed5f43e8ce76b307c19eab9e205781dcc4e6222d5f5ed835114cd4d4305e1760",
+  "source_ids_digest": "b304ccd2e85a3de8782d883038884a1a904d0a30ae183287b1388aea4d8b1a55",
+  "groups": {
+    "prefill_prefill_trained": {
+      "answer_ids": [
+        262,
+        470,
+        10615,
+        1141,
+        15,
+        8,
+        621,
+        10615,
+        1141,
+        16,
+        340
+      ],
+      "prediction": "    return sorted(s0) == sorted(s1)\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 37617664,
+      "transferred_tokens": 328,
+      "execution": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "decode_prefill_trained": {
+      "answer_ids": [
+        262,
+        470,
+        738,
+        1141,
+        15,
+        8,
+        621,
+        738,
+        1141,
+        16,
+        340
+      ],
+      "prediction": "    return set(s0) == set(s1)\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 101154816,
+      "transferred_tokens": 882,
+      "execution": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "decode_decode_trained": {
+      "answer_ids": [
+        262,
+        470,
+        738,
+        1141,
+        15,
+        8,
+        621,
+        738,
+        1141,
+        16,
+        340
+      ],
+      "prediction": "    return set(s0) == set(s1)\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 101154816,
+      "transferred_tokens": 882,
+      "execution": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    }
+  }
+}

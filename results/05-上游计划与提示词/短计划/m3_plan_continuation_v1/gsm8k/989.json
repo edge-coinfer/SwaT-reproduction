@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 989,
+  "record_id": "gsm8k:test:00989",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Emily can peel 6 shrimp a minute, so to peel 90 shrimp, it will take 90 / 6 = 15 minutes.\n2. She can saute 30 shrimp in 10 minutes, so to saute 90 shrimp, it will take 90 / 30 = 3 minutes.\n3. Total time = 15 + 3 = 18 minutes.\n\nAnswer: 18",
+        "finish_reason": "eos",
+        "tokens": 96,
+        "metrics": {
+          "parsed_prediction": "18",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Emily can peel 6 shrimp a minute.\n2. She can saute 30 shrimp in 10 minutes.\n3. To peel and cook 90 shrimp, she needs to calculate the time required for both tasks.\n\nFirst, calculate the time required to peel 90 shrimp:\n- 90 shrimp / 6 shrimp per minute = 15 minutes.\n\nThen, calculate the time required to saute 90 shrimp:\n- 90 shrimp / 30 shrimp per 10 minutes = 3 minutes.\n\nAdd the two times together: 15 + 3 = 18 minutes.\n\nAnswer: 18",
+        "finish_reason": "eos",
+        "tokens": 136,
+        "metrics": {
+          "parsed_prediction": "18",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

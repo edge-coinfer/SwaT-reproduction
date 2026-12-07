@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1256,
+  "record_id": "gsm8k:test:01256",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "half_distance = 200 / 2 = 100\ntime_on_land = 100 / 20 = 5\ntime_in_water = 100 / 10 = 10\ntotal_time = 5 + 10 = 15\nAnswer: 15",
+        "finish_reason": "eos",
+        "tokens": 68,
+        "metrics": {
+          "parsed_prediction": "15",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "To solve the problem, we need to calculate the time it takes for Phineas to return home, considering that half of the distance is on land and half is in water.\n\n1. **Distance on land**: The problem states that half of the distance is on land. Let's assume the total distance is $ D $. Then, the distance on land is $ \\frac{D}{2} $, and the distance in water is $ \\frac{D}{2} $.\n\n2. **Time on land**: Phineas hops at 20 yards per minute. So, the time to cover the land distance is $ \\frac{\\frac{D}{2}}{20} = \\frac{D}{40} $ minutes.\n\n3. **Time in water**: Phineas swims at 10 yards per minute. So, the time to cover the water distance is $ \\frac{\\frac{D}{2}}{10} = \\frac{D}{20} $ minutes.\n\n4. **Total time**: Add the time on land and the time in water: $ \\frac{D}{40} + \\frac{D}{20} = \\frac{D}{40} + \\frac{2D}{40} = \\frac{3D}{40} $ minutes.\n\nSince the problem does not provide specific values for $ D $, we can assume that the total distance is 40 yards (a common assumption for such problems). Therefore, the total time is $ \\frac{3 \\times 40}{40} = 3 $ minutes.\n\nFinal answer: 3",
+        "finish_reason": "eos",
+        "tokens": 339,
+        "metrics": {
+          "parsed_prediction": "3",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 171,
+  "record_id": "gsm8k:test:00171",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Jake sees 80 spiders with 8 legs each = 80 * 8 = 640 legs\nJake sees 90 insects with 6 legs each = 90 * 6 = 540 legs\nJake sees 3 rare mutant invertebrates with 10 legs each = 3 * 10 = 30 legs\nTotal legs = 640 + 540 + 30 = 1170 legs\n\nAnswer: 1170",
+        "finish_reason": "eos",
+        "tokens": 109,
+        "metrics": {
+          "parsed_prediction": "1170",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Jake sees 80 spiders with 8 legs each = 80 × 8 = 640 legs  \n90 insects with 6 legs each = 90 × 6 = 540 legs  \n3 rare mutant invertebrates with 10 legs each = 3 × 10 = 30 legs  \n\nTotal legs = 640 + 540 + 30 = 1110 legs  \n\nAnswer: 1110",
+        "finish_reason": "eos",
+        "tokens": 103,
+        "metrics": {
+          "parsed_prediction": "1110",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

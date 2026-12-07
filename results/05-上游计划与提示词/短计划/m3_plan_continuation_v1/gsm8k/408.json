@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 408,
+  "record_id": "gsm8k:test:00408",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Toby's book is 45 pages long, and it averages 200 words per page. Toby can read at a rate of 300 words per minute. It takes 10 minutes to get to the airport. He has to leave as soon as he finishes the book, which takes 60 minutes. \n\nFirst, calculate the total number of words in the book:  \n45 pages × 200 words/page = 9000 words.\n\nNext, calculate the time Toby will take to read the book:  \n9000 words × (1 minute/300 words) = 30 minutes.\n\nThen, calculate the total time Toby will take to get to the airport and leave:  \n30 minutes + 10 minutes = 40 minutes.\n\nFinally, calculate how many minutes early Toby will be at the airport:  \n60 minutes - 40 minutes = 20 minutes.\n\nAnswer: 20",
+        "finish_reason": "eos",
+        "tokens": 201,
+        "metrics": {
+          "parsed_prediction": "20",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Calculate the total number of words in the book:  \n   45 pages × 200 words/page = 9000 words.\n\n2. Calculate the total number of words Toby can read in 60 minutes:  \n   300 words/minute × 60 minutes = 18,000 words.\n\n3. Calculate the number of minutes Toby can read the book:  \n   9000 words ÷ 300 words/minute = 30 minutes.\n\n4. Calculate the number of minutes Toby needs to leave:  \n   60 minutes - 30 minutes = 30 minutes.\n\n5. Calculate the number of minutes early Toby will be at the airport:  \n   30 minutes.\n\nAnswer: 30",
+        "finish_reason": "eos",
+        "tokens": 166,
+        "metrics": {
+          "parsed_prediction": "30",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "prediction": "#### 22",
+  "tokens": 4,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nIn the line $4x+7y+c=0$, the sum of the $x$- and $y$- intercepts is $22$. Find $c$.\n</TASK>\n\n<ANALYSIS>\nTo solve this problem, first find the $x$- and $y$-intercepts of the line $4x + 7y + c = 0$. The $x$-intercept occurs when $y = 0$, so substitute $y = 0$ into the equation and solve for $x$. The $y$-intercept occurs when $x = 0$, so substitute $x = 0$ into the equation and solve for $y$. Once you have both intercepts, add them together and set the sum equal to 22. This will give you an equation in terms of $c$, which you can solve for.\n\nA useful consistency check is to ensure that the values of $c$ you find result in the sum of the intercepts being exactly 22, as required by the problem. This helps verify that your solution is correct.",
+    "tokens": 231,
+    "finish_reason": "eos"
+  },
+  "extracted": 22,
+  "correct": false,
+  "gold": -56,
+  "index": 47,
+  "id": "MATH/train/algebra/168",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

@@ -1,0 +1,11 @@
+{
+  "prediction": "$$\n\\frac{\\sqrt{507}}{\\sqrt{48}} - \\frac{\\sqrt{175}}{\\sqrt{112}} = \\sqrt{\\frac{507}{48}} - \\sqrt{\\frac{175}{112}} = \\sqrt{10.765625} - \\sqrt{1.5625} = 3.2816 - 1.25 = 2.0316\n$$\n\n#### 2.0316",
+  "finish_reason": "eos",
+  "tokens": 119,
+  "extracted": null,
+  "correct": false,
+  "gold": 2,
+  "index": 38,
+  "id": "MATH/train/prealgebra/336",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

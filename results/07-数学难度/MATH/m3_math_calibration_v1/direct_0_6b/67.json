@@ -1,0 +1,11 @@
+{
+  "prediction": "$16^{7/4}$ can be simplified as follows:\n\n$$\n16^{7/4} = \\left(16^{1/4}\\right)^7\n$$\n\nFirst, calculate $16^{1/4}$:\n\n$$\n16^{1/4} = \\sqrt[4]{16} = 2\n$$\n\nNow raise this to the 7th power:\n\n$$\n2^7 = 128\n$$\n\nSo the final answer is:\n\n#### 128",
+  "finish_reason": "eos",
+  "tokens": 110,
+  "extracted": 128,
+  "correct": true,
+  "gold": 128,
+  "index": 67,
+  "id": "MATH/train/algebra/580",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

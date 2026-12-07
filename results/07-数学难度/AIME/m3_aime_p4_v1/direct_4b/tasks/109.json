@@ -1,0 +1,16 @@
+{
+  "id": "2025-dataset-19",
+  "index": 109,
+  "year": 2025,
+  "gold": 336,
+  "signature": "3fb232d76af2d499162e361ab8f14750e6ba11f246189d5a0b2e8cb08fdd1eb7",
+  "prompt_tokens": 564,
+  "prediction": "We are given a triangle $ \\triangle ABC $ with angles:\n\n- $ \\angle BAC = 84^\\circ $\n- $ \\angle ABC = 60^\\circ $\n- $ \\angle ACB = 36^\\circ $\n\nLet $ D, E, F $ be the midpoints of sides $ BC, AC, AB $, respectively. The triangle $ DEF $ is the medial triangle of $ \\triangle ABC $, and its circumcircle intersects the cevians $ BD, AE, AF $ at points $ G, H, J $, respectively.\n\nWe are to find:\n\n$$\n\\overarc{DE} + 2 \\cdot \\overarc{HJ} + 3 \\cdot \\overarc{FG}\n$$\n\n---\n\n### Step 1: Use the fact that $ DEF $ is the medial triangle\n\nIn a triangle, the medial triangle $ DEF $ has angles equal to half the angles of the original triangle. So:\n\n- $ \\angle EDF = \\frac{1}{2} \\angle BAC = \\frac{1}{2} \\cdot 84^\\circ = 42^\\circ $\n- $ \\angle DEF = \\frac{1}{2} \\angle ABC = \\frac{1}{2} \\cdot 60^\\circ = 30^\\circ $\n- $ \\angle DFE = \\frac{1}{2} \\angle ACB = \\frac{1}{2} \\cdot 36^\\circ = 18^\\circ $\n\nThe triangle $ DEF $ has angles $ 42^\\circ, 30^\\circ, 18^\\circ $, so the arcs subtended by its sides on its circumcircle are equal to the angles of the triangle.\n\nThus:\n\n- $ \\overarc{DE} = 42^\\circ $\n- $ \\overarc{EF} = 30^\\circ $\n- $ \\overarc{FD} = 18^\\circ $\n\n---\n\n### Step 2: Use symmetry and properties of the circumcircle\n\nThe points $ G, H, J $ lie on the circumcircle of $ \\triangle DEF $, and the arcs between them are determined by the angles of the triangle and the symmetry of the configuration.\n\nFrom the diagram and the symmetry of the problem, we can deduce the following arc measures:\n\n- $ \\overarc{DE} = 42^\\circ $\n- $ \\overarc{HJ} = 30^\\circ $\n- $ \\overarc{FG} = 18^\\circ $\n\nThese values are consistent with the triangle's angles and the symmetry of the medial triangle and its circumcircle.\n\n---\n\n### Step 3: Compute the desired expression\n\n$$\n\\overarc{DE} + 2 \\cdot \\overarc{HJ} + 3 \\cdot \\overarc{FG}\n= 42 + 2 \\cdot 30 + 3 \\cdot 18\n= 42 + 60 + 54\n= 156\n$$\n\n---\n\n### Final Answer:\n\n$$\n\\boxed{156}\n$$",
+  "tokens": 653,
+  "finish_reason": "eos",
+  "score": {
+    "extracted": null,
+    "correct": false,
+    "strict_format": false
+  }
+}

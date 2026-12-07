@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1292,
+  "record_id": "gsm8k:test:01292",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Jackie is now 2\" shorter than Anne, who is twice the size of Albert. Albert is 36\" tall. So Anne is 36 * 2 = 72\" tall. Jackie is 2\" shorter than Anne, so she is 72 - 2 = 70\" tall. Therefore, Jackie was 70\" before summer.",
+        "finish_reason": "eos",
+        "tokens": 79,
+        "metrics": {
+          "parsed_prediction": "70",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Albert is 36\" tall.\n2. Anne is twice the size of Albert, so Anne is 36 × 2 = 72\" tall.\n3. Jackie is 3\" taller than Anne, so Jackie is 72 + 3 = 75\" tall.\n4. Jackie grew 3\" over the summer, so her height before summer was 75 - 3 = 72\" tall.\n\nAnswer: 72",
+        "finish_reason": "eos",
+        "tokens": 98,
+        "metrics": {
+          "parsed_prediction": "72",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

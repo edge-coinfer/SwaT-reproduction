@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 585,
+  "record_id": "gsm8k:test:00585",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "John earned $10 for each hour he worked. Jill worked 2 hours on Saturday and 1 hour on Sunday. John worked twice as long as Jill on Saturday and three times as long as Jill on Sunday. \n\nCalculating John's earnings:\n- Saturday: 2 hours * $10 = $20\n- Sunday: 3 hours * $10 = $30\n\nTotal for John: $20 + $30 = $50\n\nCalculating Jill's earnings:\n- Saturday: 2 hours * $10 = $20\n- Sunday: 1 hour * $10 = $10\n\nTotal for Jill: $20 + $10 = $30\n\nDifference: $50 - $30 = $20\n\nAnswer: 20",
+        "finish_reason": "eos",
+        "tokens": 168,
+        "metrics": {
+          "parsed_prediction": "20",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "John earned $10 per hour for 2 hours on Saturday and 1 hour on Sunday.  \nJohn earned $10 * 2 = $20 for Saturday.  \nJohn earned $10 * 3 = $30 for Sunday.  \nTotal earnings for John: $20 + $30 = $50.  \n\nJill earned $10 per hour for 2 hours on Saturday and 1 hour on Sunday.  \nJill earned $10 * 2 = $20 for Saturday.  \nJill earned $10 * 1 = $10 for Sunday.  \nTotal earnings for Jill: $20 + $10 = $30.  \n\nDifference in earnings: $50 - $30 = $20.  \n\nAnswer: 20",
+        "finish_reason": "eos",
+        "tokens": 167,
+        "metrics": {
+          "parsed_prediction": "20",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

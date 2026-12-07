@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 186,
+  "record_id": "gsm8k:test:00186",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Calculate the total number of rats in the hamsters and rabbits.\n   - Hamsters: 10 cages × 1 rat per cage = 10 rats\n   - Rabbits: 20 pieces × 1 rat per piece = 20 rats\n   - Total rats: 10 + 20 = 30 rats\n\n2. Calculate the total number of pieces of straw distributed.\n   - Rats: 30 rats × 6 pieces per rat = 180 pieces\n   - Hamsters: 10 × 5 pieces = 50 pieces\n   - Rabbits: 20 × 5 pieces = 100 pieces\n   - Total straw: 180 + 50 + 100 = 330 pieces\n\n3. Calculate the number of rats in each cage.\n   - 330 pieces / 10 cages = 33 rats per cage\n\nAnswer: 3",
+        "finish_reason": "eos",
+        "tokens": 206,
+        "metrics": {
+          "parsed_prediction": "3",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Calculate the total number of rats in each cage:\n   - Rats in each cage: 10 cages × 6 pieces of straw per rat = 60 pieces of straw\n   - Rats in each cage: 10 cages × 5 pieces of straw per hamster = 50 pieces of straw\n   - Rats in each cage: 10 cages × 20 pieces of straw per rabbit = 200 pieces of straw\n\n2. Add the total number of pieces of straw:\n   - Total straw: 60 + 50 + 200 = 310 pieces of straw\n\n3. Divide the total number of pieces of straw by the number of rats in each cage to find the number of rats in each cage:\n   - Number of rats in each cage: 310 ÷ 60 = 5\n\nAnswer: 5",
+        "finish_reason": "eos",
+        "tokens": 190,
+        "metrics": {
+          "parsed_prediction": "5",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "prediction": "The area of the floor is 225 square feet. Each tile is 6 inches by 6 inches, which is equivalent to $ \\frac{6}{12} = 0.5 $ feet per inch. \n\nTo find the number of tiles in each row, we divide the area by the area of one tile:\n\n$$\n\\frac{225 \\text{ square feet}}{0.5 \\text{ square feet per tile}} = 450 \\text{ tiles}\n$$\n\nThe number of tiles in each row is $ \\boxed{450} $.",
+  "finish_reason": "eos",
+  "tokens": 124,
+  "extracted": 450,
+  "correct": false,
+  "gold": 30,
+  "index": 129,
+  "id": "MATH/train/algebra/497",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

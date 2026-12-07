@@ -1,0 +1,11 @@
+{
+  "prediction": "1-0.\\overline{9} = 1 - 0.999999... = 0.000000... = 0.0\n\n#### 0.0",
+  "finish_reason": "eos",
+  "tokens": 45,
+  "extracted": 0,
+  "correct": true,
+  "gold": 0,
+  "index": 32,
+  "id": "MATH/train/prealgebra/930",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 606,
+  "record_id": "gsm8k:test:00606",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Calculate the number of rotations per mile: 725 rotations/mile.\n2. Calculate the total number of rotations for 400 miles: 400 * 725 = 290,000 rotations.\n3. Calculate the number of years required to replace the tire: 290,000 / 10,440,000 = 0.27 years.\n4. Convert years to months: 0.27 * 12 = 3.24 months.\n5. Convert months to years: 3.24 / 12 = 0.27 years.\n\nAnswer: 12",
+        "finish_reason": "eos",
+        "tokens": 147,
+        "metrics": {
+          "parsed_prediction": "12",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Jeremy drives 400 miles a month.\n2. Each tire rotates 725 times per 2 miles.\n3. Total rotations per month = 400 miles × 725 rotations/2 miles = 148,000 rotations.\n4. Each tire can undergo 10,440,000 rotations.\n5. Number of years before replacement = 148,000 rotations / 10,440,000 rotations/tire/year = 0.14 years.\n6. Convert 0.14 years to years: 0.14 × 365 = 51 years.\n\nAnswer: 51",
+        "finish_reason": "eos",
+        "tokens": 152,
+        "metrics": {
+          "parsed_prediction": "51",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

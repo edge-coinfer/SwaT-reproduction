@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nAn 8.5-meter ladder is leaning against a vertical wall. How many meters is its base from the wall if the ladder reaches 7.5 meters up the wall?\n</TASK>\n\n<ANALYSIS>\nThis problem involves a right triangle where the ladder forms the hypotenuse, the wall is one leg, and the ground is the other leg. The Pythagorean theorem can be used to find the distance from the base of the ladder to the wall. The theorem states that in a right-angled triangle, the square of the hypotenuse is equal to the sum of the squares of the other two sides. The consistency check would involve verifying that the calculated distance, when combined with the height on the wall, satisfies the Pythagorean theorem with the ladder's length as the hypotenuse.\n</ANALYSIS>",
+  "finish_reason": "eos",
+  "tokens": 172,
+  "index": 104,
+  "id": "MATH/train/prealgebra/884",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

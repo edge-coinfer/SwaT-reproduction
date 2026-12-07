@@ -1,0 +1,12 @@
+{
+  "prediction": "Solve for $ p $:  \n$$\n\\frac{5}{6} = \\frac{n}{72} = \\frac{m+n}{84} = \\frac{p - m}{120}\n$$\n\nStart with the first equation:  \n$$\n\\frac{5}{6} = \\frac{n}{72}\n$$  \nMultiply both sides by 72:  \n$$\nn = \\frac{5 \\times 72}{6} = 60\n$$\n\nNow substitute $ n = 60 $ into the second equation:  \n$$\n\\frac{5}{6} = \\frac{60}{72}\n$$  \nThis is true, so the value of $ n $ is 60.\n\nNow substitute $ n = 60 $ into the third equation:  \n$$\n\\frac{5}{6} = \\frac{m + 60}{84}\n$$  \nMultiply both sides by 84:  \n$$\nm + 60 = \\frac{5 \\times 84}{6} = 70\n$$  \nSubtract 60:  \n$$\nm = 10\n$$\n\nNow substitute $ m = 10 $ into the fourth equation:  \n$$\n\\frac{5}{6} = \\frac{p - 10}{120}\n$$  \nMultiply both sides by 120:  \n$$\np - 10 = \\frac{5 \\times 120}{6} = 100\n$$  \nAdd 10:  \n$$\np = 110\n$$\n\nFinal answer: $ p = 110 $",
+  "tokens": 358,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 110,
+  "correct": true,
+  "gold": 110,
+  "index": 120,
+  "id": "MATH/train/prealgebra/1184",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

@@ -1,0 +1,12 @@
+{
+  "prediction": "The lines $-2x + y = k$ and $0.5x + y = 14$ intersect when $x = -8.4$. To find $k$, substitute $x = -8.4$ into one of the equations. Using the second equation:\n\n$$\n0.5(-8.4) + y = 14\n$$\n$$\n-4.2 + y = 14\n$$\n$$\ny = 18.2\n$$\n\nNow substitute $x = -8.4$ and $y = 18.2$ into the first equation:\n\n$$\n-2(-8.4) + 18.2 = k\n$$\n$$\n16.8 + 18.2 = k\n$$\n$$\nk = 35\n$$\n\nThe value of $k$ is 35.",
+  "tokens": 188,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 35,
+  "index": 17,
+  "id": "MATH/train/algebra/119",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

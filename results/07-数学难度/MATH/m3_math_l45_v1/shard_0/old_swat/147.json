@@ -1,0 +1,12 @@
+{
+  "prediction": "The difference between two perfect squares is 133. Let the squares be $ x^2 $ and $ y^2 $, so $ x^2 - y^2 = 133 $. Factoring, we get $ (x - y)(x + y) = 133 $. The factors of 133 are 1 and 133, 7 and 19. Since $ x > y $, we take the factors in ascending order: 7 and 19. Adding them gives $ 7 + 19 = 26 $. Therefore, the smallest possible sum of the two perfect squares is 26.",
+  "tokens": 140,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 205,
+  "index": 147,
+  "id": "MATH/train/algebra/267",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

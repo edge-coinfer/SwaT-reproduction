@@ -1,0 +1,11 @@
+{
+  "prediction": "The total number of people surveyed is 100. \n\n- 60 people believe fuchsia is \"kinda pink.\"\n- 27 people believe fuchsia is \"kinda pink\" and \"purply.\"\n- 17 people believe fuchsia is neither \"kinda pink\" nor \"purply.\"\n\nTo find how many people believe fuchsia is \"purply,\" we add the number of people who believe it is \"kinda pink\" and \"purply\" to the number of people who believe it is neither \"kinda pink\" nor \"purply.\"\n\n$$\n60 + 27 + 17 = 104\n$$\n\nSince this exceeds the total number of people surveyed (100), we must have made a mistake in the calculation. Let's recalculate:\n\n- 60 people believe \"kinda pink.\"\n- 27 people believe both \"kinda pink\" and \"purply.\"\n- 17 people believe neither.\n\nSo, the number of people who believe fuchsia is \"purply\" is:\n\n$$\n60 + 27 = 87\n$$\n\nThus, the final answer is:\n\n#### 87",
+  "finish_reason": "eos",
+  "tokens": 247,
+  "extracted": 87,
+  "correct": false,
+  "gold": 50,
+  "index": 194,
+  "id": "MATH/train/prealgebra/10",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

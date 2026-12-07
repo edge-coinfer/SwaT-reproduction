@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1264,
+  "record_id": "gsm8k:test:01264",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Start with 0.\n2. Add 20 kernels in the first 30 seconds: 0 + 20 = 20.\n3. Add 3 times that amount in the next 30 seconds: 20 + 60 = 80.\n4. Add 4 times the initial rate in the next 30 seconds: 80 + 120 = 200.\n5. Add 1/4 of the kernels that popped in the final 30 seconds: 200 + 50 = 250.\n6. The final answer is 250.\n\nAnswer: 250",
+        "finish_reason": "eos",
+        "tokens": 143,
+        "metrics": {
+          "parsed_prediction": "250",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Start with 0 pieces of popcorn.\n2. Add 2 pieces in the first 30 seconds: 0 + 2 = 2.\n3. Add 3 times that amount in the next 30 seconds: 2 + 6 = 8.\n4. Add 4 times the initial rate in the next 30 seconds: 8 + 12 = 20.\n5. Add 1/4 of the number of pieces that popped in the final 30 seconds: 20 + 5 = 25.\n6. The final answer is 25.\n\nAnswer: 25",
+        "finish_reason": "eos",
+        "tokens": 134,
+        "metrics": {
+          "parsed_prediction": "25",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

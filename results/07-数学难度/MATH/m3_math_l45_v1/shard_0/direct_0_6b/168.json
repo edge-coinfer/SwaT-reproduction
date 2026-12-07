@@ -1,0 +1,11 @@
+{
+  "prediction": "The number of distinct sequences possible when flipping a coin eight times is $2^8 = 256$. \n\n#### 256",
+  "finish_reason": "eos",
+  "tokens": 29,
+  "extracted": 256,
+  "correct": true,
+  "gold": 256,
+  "index": 168,
+  "id": "MATH/train/prealgebra/198",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

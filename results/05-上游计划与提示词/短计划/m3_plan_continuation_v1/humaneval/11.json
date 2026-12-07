@@ -1,0 +1,204 @@
+{
+  "dataset": "humaneval",
+  "index": 11,
+  "record_id": "humaneval:test:HumanEval/11",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "empty": {
+      "empty": {
+        "prediction": "    return ''.join([str(1 if a[i] == str(0) else 0) for i in range(len(a))])\n",
+        "answer_ids": [
+          262,
+          470,
+          42863,
+          5987,
+          2561,
+          495,
+          7,
+          16,
+          421,
+          264,
+          989,
+          60,
+          621,
+          607,
+          7,
+          15,
+          8,
+          770,
+          220,
+          15,
+          8,
+          369,
+          600,
+          304,
+          2088,
+          6901,
+          2877,
+          593,
+          2546
+        ],
+        "tokens": 29,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "plan": {
+        "prediction": "    return ''.join([str(1 if a[i] == b[i] else 0) for i in range(len(a))])\n",
+        "answer_ids": [
+          262,
+          470,
+          42863,
+          5987,
+          2561,
+          495,
+          7,
+          16,
+          421,
+          264,
+          989,
+          60,
+          621,
+          293,
+          989,
+          60,
+          770,
+          220,
+          15,
+          8,
+          369,
+          600,
+          304,
+          2088,
+          6901,
+          2877,
+          593,
+          2546
+        ],
+        "tokens": 28,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    "plan": {
+      "empty": {
+        "prediction": "    return str(int(a, 2) ^ int(b, 2))\n",
+        "answer_ids": [
+          262,
+          470,
+          607,
+          1548,
+          2877,
+          11,
+          220,
+          17,
+          8,
+          6306,
+          526,
+          1883,
+          11,
+          220,
+          17,
+          1171
+        ],
+        "tokens": 16,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "plan": {
+        "prediction": "    xor_result = \"\"\n    for i in range(len(a)):\n        xor_result += str(int(a[i]) ^ int(b[i]))\n    return xor_result\n",
+        "answer_ids": [
+          262,
+          53941,
+          5287,
+          284,
+          8389,
+          262,
+          369,
+          600,
+          304,
+          2088,
+          6901,
+          2877,
+          9957,
+          286,
+          53941,
+          5287,
+          1421,
+          607,
+          1548,
+          2877,
+          989,
+          2467,
+          6306,
+          526,
+          1883,
+          989,
+          10907,
+          262,
+          470,
+          53941,
+          5287,
+          198
+        ],
+        "tokens": 32,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 1.0
+        },
+        "execution": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    "original": {
+      "empty": {
+        "prediction": "return ''.join([bin(a ^ b)[2:] for i in range(2)])",
+        "finish_reason": "eos",
+        "tokens": 19,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "SyntaxError"
+        }
+      },
+      "plan": {
+        "prediction": "return ''.join([str(int(a[i] ^ int(b[i])) for i in range(len(a))])\n    if len(a) > len(b):\n        return ''.join([str(int(a[i] ^ int(b[i])) for i in range(len(a) - len(b)))]\n    else:\n        return ''.join([str(int(a[i] ^ int(b[i])) for i in range(len(b)))]",
+        "finish_reason": "eos",
+        "tokens": 85,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "SyntaxError"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "prediction": "The triangle has vertices at coordinates (2,2), (5,6), and (6,2). The longest side is between (2,2) and (5,6), which has a length of 3 units. \n\nAnswer: 3",
+  "tokens": 52,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 3,
+  "correct": false,
+  "gold": 5,
+  "index": 81,
+  "id": "MATH/train/algebra/1228",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

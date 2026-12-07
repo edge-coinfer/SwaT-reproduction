@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 17,
+  "record_id": "gsm8k:test:00017",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "# Calculate the total hours Jill works\ntotal_hours = 50 * 35 + 15 * 35\n\n# Calculate the total salary\ntotal_salary = total_hours * 20 + total_hours * 30\n\n# Output the result\nprint(total_salary)",
+        "finish_reason": "eos",
+        "tokens": 59,
+        "metrics": {
+          "parsed_prediction": "30",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Jill's annual salary is calculated as follows:\n\n- **Hourly wage as a teacher**: $20 per hour\n- **Hourly wage as a cheerleading coach**: $30 per hour\n- **Hours per week as a teacher**: 35 hours\n- **Hours per week as a cheerleading coach**: 15 hours\n- **Number of weeks in a year**: 52\n\n**Total hours per year**:\n$$ 35 \\text{ hours/week} \\times 52 \\text{ weeks/year} + 15 \\text{ hours/week} \\times 52 \\text{ weeks/year} = 1820 \\text{ hours/year} $$\n\n**Total annual salary**:\n$$ 1820 \\text{ hours/year} \\times 20 \\text{ dollars/hour} + 1820 \\text{ hours/year} \\times 30 \\text{ dollars/hour} = 1820 \\times 50 = 91000 $$\n\n**Answer**: 91000",
+        "finish_reason": "eos",
+        "tokens": 233,
+        "metrics": {
+          "parsed_prediction": "91000",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

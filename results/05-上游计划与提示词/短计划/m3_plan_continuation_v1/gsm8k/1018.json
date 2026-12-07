@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1018,
+  "record_id": "gsm8k:test:01018",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "James spends 18 pages reading, and he reads 18 pages in 10 minutes. Therefore, the total time spent reading is 18 pages * 10 minutes per page = 180 minutes.",
+        "finish_reason": "eos",
+        "tokens": 47,
+        "metrics": {
+          "parsed_prediction": "180",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "James reads 18 pages of his book and then decides to go to sleep. It takes him 10 minutes to read 3 pages before bed. Therefore, the total time he spends reading is 18 pages × 10 minutes per 3 pages = 60 minutes. \n\nAnswer: 60",
+        "finish_reason": "eos",
+        "tokens": 66,
+        "metrics": {
+          "parsed_prediction": "60",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

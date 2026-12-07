@@ -1,0 +1,11 @@
+{
+  "prediction": "We are given the function:\n\n$$\nf(n) = \n\\begin{cases}\nn^2 - 2 & \\text{if } n < 0, \\\\\n2n - 20 & \\text{if } n \\geq 0.\n\\end{cases}\n$$\n\nWe are to find the positive difference between the two values of $ a $ that satisfy the equation:\n\n$$\nf(-2) + f(2) + f(a) = 0\n$$\n\n### Step 1: Compute $ f(-2) $\n\nSince $ -2 < 0 $, we use the first case:\n\n$$\nf(-2) = (-2)^2 - 2 = 4 - 2 = 2\n$$\n\n### Step 2: Compute $ f(2) $\n\nSince $ 2 \\geq 0 $, we use the second case:\n\n$$\nf(2) = 2(2) - 20 = 4 - 20 = -16\n$$\n\n### Step 3: Set up the equation\n\n$$\nf(-2) + f(2) + f(a) = 0 \\Rightarrow 2 + (-16) + f(a) = 0\n$$\n\n$$\n-14 + f(a) = 0 \\Rightarrow f(a) = 14\n$$\n\n### Step 4: Solve for $ a $\n\nWe now solve for $ a $ in the case $ f(a) = 14 $:\n\n- If $ a < 0 $, then $ f(a) = a^2 - 2 = 14 \\Rightarrow a^2 = 16 \\Rightarrow a = \\pm 4 $\n- If $ a \\geq 0 $, then $ f(a) = 2a - 20 = 14 \\Rightarrow 2a = 34 \\Rightarrow a = 17 $\n\nSo the two values of $ a $ are $ -4 $ and $ 17 $.\n\n### Step 5: Find the positive difference\n\n$$\n| -4 - 17 | = | -21 | = 21\n$$\n\n### Final Answer:\n\n$$\n\\boxed{21}\n$$",
+  "finish_reason": "eos",
+  "tokens": 470,
+  "extracted": 21,
+  "correct": true,
+  "gold": 21,
+  "index": 127,
+  "id": "MATH/train/algebra/1287",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

@@ -1,0 +1,24 @@
+{
+  "seed": 20261202,
+  "steps": [
+    0,
+    120,
+    360,
+    720,
+    1350
+  ],
+  "initializer": "/mnt/hd2/lewis/SwaT-MathQA-Code/outputs/m3_t2t_prompt_continuation_v1/checkpoint-1350/prefill/renderer.pt",
+  "initializer_sha": "d8fa14ca4dc4250ac62ed93a8552544bb3a03fa09e9472fd24b9d3bc5d026f10",
+  "data_digest": "14fe0de3233402e70047fdbc02fe1a9199397a018c35d780073bf28b13d3876c",
+  "source_sha": "04bc9e8dc75eb888b262781f41ec0ad6529c98aece601d0f85bd1fdd6a608903",
+  "frozen_models": [
+    "Qwen3-4B",
+    "Qwen3-0.6B"
+  ],
+  "training": "three native greedy paths per one reference-body path. Full-vocabulary native KL at answer decisions, suffix and hidden/KV matching.",
+  "learning_rate": 8e-06,
+  "kv_weight": 0.2,
+  "hidden_weight": 0.05,
+  "validation": "MBPP reference-runnable functions passed first, mean native trajectory KL second, earlier step third. HumanEval never used for gradient or checkpoint selection.",
+  "evaluation": "Historical M3 P4 upstream tokens, exact incremental replay, complete converted cache only, same 512-token greedy decoder and isolated scorer."
+}

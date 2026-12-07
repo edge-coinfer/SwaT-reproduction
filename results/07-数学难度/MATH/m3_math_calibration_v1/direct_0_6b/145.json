@@ -1,0 +1,11 @@
+{
+  "prediction": "The expression $\\frac{x-3}{4x}$ is equal to zero when the numerator is zero, because a fraction is zero only when the numerator is zero and the denominator is not zero. \n\nSo, we set the numerator equal to zero:\n\n$$\nx - 3 = 0\n$$\n\nSolving for $x$, we get:\n\n$$\nx = 3\n$$\n\nThe value of $x$ is $3$.\n\n#### 3",
+  "finish_reason": "eos",
+  "tokens": 94,
+  "extracted": 3,
+  "correct": true,
+  "gold": 3,
+  "index": 145,
+  "id": "MATH/train/algebra/772",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

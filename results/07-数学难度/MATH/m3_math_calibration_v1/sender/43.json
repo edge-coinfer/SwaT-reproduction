@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\n$361+2(19)(6)+36=x$. Solve for $x$.\n</TASK>\n\n<ANALYSIS>\nThis expression involves addition and multiplication. First, calculate the product $2(19)(6)$, then add the results of $361$ and $36$ to that product. A useful consistency check is to verify that the intermediate steps (like the product) are computed correctly, as errors here can propagate through the calculation. Additionally, ensure that the order of operations is respected, particularly the multiplication before addition.",
+  "finish_reason": "eos",
+  "tokens": 119,
+  "index": 43,
+  "id": "MATH/train/algebra/503",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

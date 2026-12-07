@@ -1,0 +1,11 @@
+{
+  "prediction": "Solving the equation:\n\n$$\n2^x + 6 = 3 \\cdot 2^x - 26\n$$\n\nFirst, subtract $2^x$ from both sides:\n\n$$\n6 = 2 \\cdot 2^x - 26\n$$\n\nThen add 26 to both sides:\n\n$$\n32 = 2 \\cdot 2^x\n$$\n\nDivide both sides by 2:\n\n$$\n16 = 2^x\n$$\n\nNow, solve for $x$:\n\n$$\nx = 4\n$$\n\n#### 4",
+  "finish_reason": "eos",
+  "tokens": 125,
+  "extracted": 4,
+  "correct": true,
+  "gold": 4,
+  "index": 129,
+  "id": "MATH/train/algebra/1512",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 541,
+  "record_id": "gsm8k:test:00541",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Let the amount he saves in the first half be $x$. Then, he saves $2x$ in the second half. The total monthly saving is $x + 2x = 3x = 1125$. Solving for $x$, we get $x = 375$. Therefore, he saves $2x = 750$ for each day in the second half of the month.",
+        "finish_reason": "eos",
+        "tokens": 88,
+        "metrics": {
+          "parsed_prediction": "750",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "To solve the problem, we need to determine how much Elvis saves for each day in the second half of the month, given that he wants to save twice as much daily in the second half as he saves in the first half.\n\n1. Let the amount he saves in the first half of the month be $ x $.\n2. Then, the amount he saves in the second half of the month is $ 2x $.\n3. The total monthly saving target is $ 1125 $, so we can set up the equation:\n   $$\n   x + 2x = 1125\n   $$\n4. Simplifying the equation:\n   $$\n   3x = 1125\n   $$\n5. Solving for $ x $:\n   $$\n   x = \\frac{1125}{3} = 375\n   $$\n6. Therefore, the amount he saves in the second half of the month is $ 2x = 750 $.\n\nThe answer is $ 750 $.",
+        "finish_reason": "eos",
+        "tokens": 224,
+        "metrics": {
+          "parsed_prediction": "750",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

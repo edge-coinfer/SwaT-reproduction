@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nWhat is the value of $3 \\times (7 - 5) - 5$?\n</TASK>\n\n<ANALYSIS>\nThe expression involves order of operations. First, evaluate the expression inside the parentheses: $7 - 5 = 2$. Then multiply by 3: $3 \\times 2 = 6$. Finally, subtract 5: $6 - 5 = 1$. A useful consistency check is to verify that the parentheses are evaluated first, and that multiplication is performed before subtraction. This ensures the correct sequence of operations.",
+  "finish_reason": "eos",
+  "tokens": 117,
+  "index": 66,
+  "id": "MATH/train/prealgebra/158",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

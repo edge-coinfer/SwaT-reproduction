@@ -1,0 +1,11 @@
+{
+  "prediction": "To find the minimum number of shirts for which a customer saves money by using Acme, we need to compare the total cost for each company.\n\nLet $ x $ be the number of shirts.\n\n- **Acme T-shirt Company**:\n  - Set-up fee: $ 50 $\n  - Cost per shirt: $ 9 $\n  - Total cost: $ 50 + 9x $\n\n- **Beta T-shirt Company**:\n  - No set-up fee\n  - Cost per shirt: $ 14 $\n  - Total cost: $ 14x $\n\nWe need to find the smallest $ x $ such that:\n$$\n50 + 9x < 14x\n$$\n\nSolving the inequality:\n$$\n50 < 5x\n$$\n$$\nx > 10\n$$\n\nSo, the minimum number of shirts is $ 11 $.\n\n#### NUMBER, exactly in the form: 11\n\n**Answer:** 11",
+  "finish_reason": "eos",
+  "tokens": 206,
+  "extracted": 11,
+  "correct": true,
+  "gold": 11,
+  "index": 52,
+  "id": "MATH/train/prealgebra/296",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

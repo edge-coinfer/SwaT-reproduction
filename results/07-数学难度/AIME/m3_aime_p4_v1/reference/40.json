@@ -1,0 +1,36 @@
+{
+  "id": "2023-I-5",
+  "gold": 106,
+  "year": 2023,
+  "signature": "9879bf4d445f9ff4f3497c79254652bf66bf50981bfe97ffdd3df2b1226856fc",
+  "t2t": {
+    "prediction": "#### 120\n\n#### 120",
+    "tokens": 11,
+    "finish_reason": "eos",
+    "sender": {
+      "prediction": "<TASK>\nLet $P$ be a point on the circle circumscribing square $ABCD$ that satisfies $PA \\cdot PC = 56$ and $PB \\cdot PD = 90.$ Find the area of $ABCD.$\n</TASK>\n\n<ANALYSIS>\nThis problem involves a square inscribed in a circle, with a point $P$ on the circle. The key is to use properties of cyclic quadrilaterals and the power of a point theorem. Since $ABCD$ is a square, its diagonals are equal and intersect at the center of the circle. The point $P$ lies on the circumcircle, so the power of point $P$ with respect to the circle is zero. However, the given products $PA \\cdot PC$ and $PB \\cdot PD$ suggest that we should consider the power of point $P$ with respect to the square's circumcircle.\n\nA useful consistency check is to note that for a square, the diagonals are perpendicular and equal in length. If we let the side length of the square be $s$, then the diagonal is $s\\sqrt{2}$, and the radius of the circumcircle is half the diagonal, i.e., $\\frac{s\\sqrt{2}}{2} = \\frac{s}{\\sqrt{2}}$.\n\nWe can use coordinate geometry or complex numbers to model the square and the point $P$ on the circle, and then use the given products to set up equations. The area of the square is $s^2$, so the goal is to find $s$ using the given conditions.",
+      "tokens": 333,
+      "finish_reason": "eos"
+    },
+    "score": {
+      "extracted": 120,
+      "correct": false,
+      "strict_format": true
+    }
+  },
+  "old_swat": {
+    "prediction": "The area of square $ABCD$ is $16$.",
+    "tokens": 13,
+    "finish_reason": "eos",
+    "sender_generated_tokens": 0,
+    "score": {
+      "extracted": null,
+      "correct": false,
+      "strict_format": false
+    }
+  },
+  "checkpoint_stat": [
+    3033320675,
+    1795264359211874167
+  ]
+}

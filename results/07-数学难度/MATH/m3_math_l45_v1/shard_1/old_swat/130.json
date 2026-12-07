@@ -1,0 +1,12 @@
+{
+  "prediction": "The new page number and old page number share the same units digit for 12 pages.",
+  "tokens": 19,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 11,
+  "index": 130,
+  "id": "MATH/train/prealgebra/329",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

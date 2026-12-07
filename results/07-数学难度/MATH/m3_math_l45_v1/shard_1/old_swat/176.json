@@ -1,0 +1,12 @@
+{
+  "prediction": "The greatest common divisor of 9,009 and 14,014 is 1.",
+  "tokens": 23,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 1001,
+  "index": 176,
+  "id": "MATH/train/prealgebra/936",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

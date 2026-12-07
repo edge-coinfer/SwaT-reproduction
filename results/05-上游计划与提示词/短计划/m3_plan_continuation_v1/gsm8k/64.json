@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 64,
+  "record_id": "gsm8k:test:00064",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Sophia's tank holds 12 gallons of gas.\n2. She traveled 100 miles since last filling her tank.\n3. She needed to put in 4 gallons of gas to fill it up again.\n4. The owner's manual says her tank holds 12 gallons of gas.\n5. The total gas used is 4 gallons.\n6. The total gas used is 4 gallons.\n7. The total gas used is 4 gallons.\n8. The total gas used is 4 gallons.\n9. The total gas used is 4 gallons.\n10. The total gas used is 4 gallons.\n11. The total gas used is 4 gallons.\n12. The total gas used is 4 gallons.\n13. The total gas used is 4 gallons.\n14. The total gas used is 4 gallons.\n15. The total gas used is 4 gallons.\n16. The total gas used is 4 gallons.\n17. The total gas used is 4 gallons.\n18. The total gas used is 4 gallons.\n19. The total gas used is 4 gallons.\n20. The total gas used is 4 gallons.\n21. The total gas used is 4 gallons.\n22. The total gas used is 4 gallons.\n23. The total gas used is 4 gallons.\n24. The total gas used is 4 gallons.\n25. The total gas used is 4 gallons.\n26. The total gas used is 4 gallons.\n27. The total gas used is 4 gallons.\n28. The total gas used is 4 gallons.\n29. The total gas used is 4 gallons.\n30. The total gas used is 4 gallons.\n31. The total gas used is 4 gallons.\n32. The total gas used is 4 gallons.\n33. The total gas used is 4 gallons.\n34. The total gas used is 4 gallons.\n35. The total gas used is 4 gallons.\n36. The total gas used is 4 gallons.\n37. The total gas used is 4 gallons.\n38. The total gas used is 4 gallons.\n39. The total gas used is 4 gallons.\n40. The total gas used is 4 gallons.\n41. The total gas used is 4 gallons.\n42. The total gas used is 4",
+        "finish_reason": "cutoff",
+        "tokens": 512,
+        "metrics": {
+          "parsed_prediction": "4",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Sophia's tank holds 12 gallons of gas.\n2. She has traveled 100 miles since last filling her tank.\n3. She needed to put in 4 gallons of gas to fill it up again.\n4. The owner's manual says her tank holds 12 gallons.\n5. The total gas used is 4 gallons.\n6. The total distance she can drive is 100 miles.\n\nAnswer: 120",
+        "finish_reason": "eos",
+        "tokens": 94,
+        "metrics": {
+          "parsed_prediction": "120",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

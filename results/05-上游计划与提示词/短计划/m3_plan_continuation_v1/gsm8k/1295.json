@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1295,
+  "record_id": "gsm8k:test:01295",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Ryan's allowance is $6 each week he completes his chores. He did his chores for 3 weeks, so he earned $18. He bought ice cream cones for himself and 3 friends at $1.25 each, so he spent $1.25 * 4 = $5. Now, they want to go to the movies and tickets cost $6.50 each. So, the total cost for tickets is $6.50 * 4 = $26. Ryan has $18 left after his expenses, so he can buy 2 movie tickets.",
+        "finish_reason": "eos",
+        "tokens": 122,
+        "metrics": {
+          "parsed_prediction": "2",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Ryan's allowance is $6 each week he completes his chores. He did his chores for 3 weeks, so he earned $6 × 3 = $18. He bought ice cream cones for himself and 3 friends at $1.25 each, so he spent $1.25 × 4 = $5. Now, they want to go to the movies and tickets cost $6.50 each. So, the total cost for tickets is $6.50 × 2 = $13. Ryan can buy 2 movie tickets. \n\nAnswer: 2",
+        "finish_reason": "eos",
+        "tokens": 122,
+        "metrics": {
+          "parsed_prediction": "2",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

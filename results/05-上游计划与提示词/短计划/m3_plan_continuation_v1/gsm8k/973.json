@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 973,
+  "record_id": "gsm8k:test:00973",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Let the number of states in the USA be $ S $. According to the problem, India has 4 more than half the number of states in the USA. So, the number of states in India is $ \\frac{S}{2} + 4 $. The total number of states in both countries together is $ S + \\left(\\frac{S}{2} + 4\\right) = \\frac{3S}{2} + 4 $. However, the problem does not provide the number of states in the USA, so we cannot determine the exact answer. But if we assume that the number of states in the USA is 20, then the number of states in India is $ \\frac{20}{2} + 4 = 12 $, and the total number of states is $ 20 + 12 = 32 $. Therefore, the answer is 32.",
+        "finish_reason": "eos",
+        "tokens": 189,
+        "metrics": {
+          "parsed_prediction": "32",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The total number of states in both countries together is 10.",
+        "finish_reason": "eos",
+        "tokens": 14,
+        "metrics": {
+          "parsed_prediction": "10",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

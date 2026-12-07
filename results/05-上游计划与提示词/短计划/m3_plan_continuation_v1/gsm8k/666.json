@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 666,
+  "record_id": "gsm8k:test:00666",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Rayna has $60 more than Kassidy, and Kassidy has 3/4 times as much money as Aurelia. If Arelia has $120, then:\n\n- Aurelia has $120.\n- Kassidy has $120 × 3/4 = $90.\n- Rayna has $90 + $60 = $150.\n\nAdding their money together: $150 + $90 + $120 = $360.\n\nSharing equally among them: $360 ÷ 3 = $120.\n\nEach person would have $120.",
+        "finish_reason": "eos",
+        "tokens": 138,
+        "metrics": {
+          "parsed_prediction": "120",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Rayna has $60 more than Kassidy, and Kassidy has 3/4 times as much money as Aurelia. If Arelia has $120, then:\n\n- Kassidy has $120 × 3/4 = $90\n- Rayna has $60 + $90 = $150\n\nAdding their money together: $150 + $90 = $240\n\nSharing equally among Rayna, Kassidy, and Arelia: $240 ÷ 3 = $80\n\nEach person would have $80.",
+        "finish_reason": "eos",
+        "tokens": 132,
+        "metrics": {
+          "parsed_prediction": "80",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

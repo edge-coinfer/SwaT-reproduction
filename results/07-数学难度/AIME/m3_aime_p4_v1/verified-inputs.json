@@ -1,0 +1,19 @@
+{
+  "held_out": 120,
+  "test_sha256": "a106aa5a7caa05d290232521c683284953e0b76860d143b015d93d2b6ce87bc3",
+  "train_sha256": "004f8f20839d3a6f2b506ebbc71df771062d8f8f57951faef3a7ea33a56483ef",
+  "evaluator_sha256": "d221216fe4dd4713f6048fa7a1edf0f47d2e784fb340b6f4356971d622600ff0",
+  "prompts_sha256": "7cf8e435d5c4f89eb56ef8c9d78abe3fe83ed92bee98e504e7a3b0443ff9fe6e",
+  "swat_generator_sha256": "2bacc58cae69389f90822cfae9c6d39b117f5abce8606c6aa1c12acce60e12d6",
+  "old_checkpoint": [
+    "/mnt/hd2/lewis/SwaT-MathQA-Code/outputs/m3_qwen3_4b_to_qwen3_0.6b/stage2_balanced_mqc/exit-checkpoint-24000/renderer.pt",
+    3033320675,
+    1795264359211874167
+  ],
+  "sender_limit": 4096,
+  "receiver_limit": 2048,
+  "models": [
+    "/mnt/hd2/lewis/SwaTReproduction/models/qwen/Qwen3-4B",
+    "/mnt/hd2/lewis/SwaTReproduction/models/qwen/Qwen3-0.6B"
+  ]
+}

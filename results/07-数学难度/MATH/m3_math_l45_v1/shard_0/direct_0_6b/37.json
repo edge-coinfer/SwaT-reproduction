@@ -1,0 +1,11 @@
+{
+  "prediction": "Solving the equation $|y - 6| + 2y = 9$:\n\n1. Consider the absolute value expression $|y - 6|$. This expression is equal to $y - 6$ when $y \\geq 6$, and $-(y - 6)$ when $y < 6$.\n\n2. Case 1: $y \\geq 6$\n   $$\n   |y - 6| + 2y = y - 6 + 2y = 3y - 6 = 9\n   $$\n   $$\n   3y = 15 \\Rightarrow y = 5\n   $$\n   But $y = 5 < 6$, so this case is invalid.\n\n3. Case 2: $y < 6$\n   $$\n   |y - 6| + 2y = -(y - 6) + 2y = -y + 6 + 2y = y + 6 = 9\n   $$\n   $$\n   y = 3\n   $$\n\n4. Check the solution: $y = 3$ satisfies the original equation.\n\nFinal answer: 3\n\n#### 3",
+  "finish_reason": "eos",
+  "tokens": 257,
+  "extracted": 3,
+  "correct": true,
+  "gold": 3,
+  "index": 37,
+  "id": "MATH/train/algebra/58",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

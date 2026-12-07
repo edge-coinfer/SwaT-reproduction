@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 750,
+  "record_id": "gsm8k:test:00750",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Calculate the number of chairs rented during weekdays:  \n   60 chairs/day × 15 weekdays/week = 900 chairs.\n\n2. Calculate the number of chairs rented during weekends:  \n   100 chairs/day × 2 weekend days/week = 200 chairs.\n\n3. Total chairs rented in 2 weeks:  \n   900 + 200 = 1100 chairs.\n\nAnswer: 1100",
+        "finish_reason": "eos",
+        "tokens": 101,
+        "metrics": {
+          "parsed_prediction": "1100",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Calculate the number of chairs rented during weekdays:  \n   60 chairs/day × 15 weekdays/week = 900 chairs.\n\n2. Calculate the number of chairs rented during weekends:  \n   100 chairs/day × 2 weekend days/week = 200 chairs.\n\n3. Add the chairs rented during weekdays and weekends:  \n   900 + 200 = 1100 chairs.\n\nAnswer: 1100",
+        "finish_reason": "eos",
+        "tokens": 102,
+        "metrics": {
+          "parsed_prediction": "1100",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

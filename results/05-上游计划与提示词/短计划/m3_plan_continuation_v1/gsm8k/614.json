@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 614,
+  "record_id": "gsm8k:test:00614",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Gary does laundry twice a week. Each load uses 20 gallons of water, and a gallon costs $0.15. In a year, there are 52 weeks. So, the total cost is 20 gallons/week * 52 weeks * $0.15/gallon = $1560.",
+        "finish_reason": "eos",
+        "tokens": 70,
+        "metrics": {
+          "parsed_prediction": "1560",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Gary does laundry twice a week. Each load uses 20 gallons of water, and a gallon costs $0.15. \n\n1. Calculate the total gallons used per week:  \n   $ 2 \\text{ loads/week} \\times 20 \\text{ gallons/load} = 40 \\text{ gallons/week} $\n\n2. Calculate the total cost per week:  \n   $ 40 \\text{ gallons/week} \\times 0.15 \\text{ dollars/gallon} = 6 \\text{ dollars/week} $\n\n3. Calculate the total cost in a year:  \n   $ 6 \\text{ dollars/week} \\times 52 \\text{ weeks/year} = 312 \\text{ dollars/year} $\n\nAnswer: 312",
+        "finish_reason": "eos",
+        "tokens": 171,
+        "metrics": {
+          "parsed_prediction": "312",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

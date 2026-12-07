@@ -1,0 +1,16 @@
+{
+  "prediction": "#### 14",
+  "tokens": 4,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nA particular convex polygon with seven sides has exactly one right angle. How many diagonals does this seven-sided polygon have?\n</TASK>\n\n<ANALYSIS>\nThe question asks about the number of diagonals in a seven-sided convex polygon, regardless of the specific angles. The presence of exactly one right angle is a detail that may be relevant to other properties of the polygon (such as its area or specific configurations), but it does not affect the total number of diagonals.\n\nTo determine the number of diagonals in a convex polygon with $ n $ sides, we use the formula:\n\n$$\n\\text{Number of diagonals} = \\frac{n(n - 3)}{2}\n$$\n\nThis formula works because each vertex connects to $ n - 3 $ other vertices via diagonals (excluding itself and its two adjacent vertices), and each diagonal is counted twice in this process.\n\nFor a heptagon ($ n = 7 $):\n\n$$\n\\text{Number of diagonals} = \\frac{7(7 - 3)}{2} = \\frac{7 \\times 4}{2} = 14\n$$\n\nUseful consistency check: For a triangle ($ n = 3 $), the formula gives $ \\frac{3(3 - 3)}{2} = 0 $, which is correct since a triangle has no diagonals. For a quadrilateral ($ n = 4 $), the formula gives $ \\frac{4(4 - 3)}{2} = 2 $, which is also correct. Thus, the formula is consistent and applies to the heptagon as well.",
+    "tokens": 339,
+    "finish_reason": "eos"
+  },
+  "extracted": 14,
+  "correct": true,
+  "gold": 14,
+  "index": 162,
+  "id": "MATH/train/prealgebra/935",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

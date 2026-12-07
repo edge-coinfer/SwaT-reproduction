@@ -1,0 +1,11 @@
+{
+  "prediction": "To solve the problem, we need to determine the last page that Chandra should read so that the total time spent by both Chandra and Bob is the same.\n\nLet the last page that Chandra reads be $ x $. Then, Bob will read from page $ x + 1 $ to page 760, which is a total of $ 760 - x $ pages.\n\nChandra reads from page 1 to page $ x $, which is a total of $ x $ pages.\n\nThe time taken by Chandra to read $ x $ pages is $ x \\times 30 $ seconds.\n\nThe time taken by Bob to read $ 760 - x $ pages is $ (760 - x) \\times 45 $ seconds.\n\nSince the time spent by both is the same, we set up the equation:\n\n$$\nx \\times 30 = (760 - x) \\times 45\n$$\n\nSolving for $ x $:\n\n$$\n30x = 45(760 - x)\n$$\n$$\n30x = 33600 - 45x\n$$\n$$\n30x + 45x = 33600\n$$\n$$\n75x = 33600\n$$\n$$\nx = \\frac{33600}{75} = 448\n$$\n\nThe last page that Chandra should read is $ 448 $.\n\n#### 448",
+  "finish_reason": "eos",
+  "tokens": 324,
+  "extracted": 448,
+  "correct": false,
+  "gold": 456,
+  "index": 122,
+  "id": "MATH/train/prealgebra/94",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

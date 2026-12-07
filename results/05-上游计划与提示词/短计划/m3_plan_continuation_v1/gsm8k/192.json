@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 192,
+  "record_id": "gsm8k:test:00192",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Tom plants 10 trees a year and chops down 2 trees a year. He starts with 50 trees. After 10 years, 30% of the trees die. \n\n1. Calculate the total trees planted and chopped down in 10 years:\n   - Trees planted: 10 trees/year × 10 years = 100 trees\n   - Trees chopped down: 2 trees/year × 10 years = 20 trees\n\n2. Total trees after planting and chopping down: 100 - 20 = 80 trees\n\n3. 30% of the trees die: 80 × 0.3 = 24 trees\n\n4. Trees left: 80 - 24 = 56 trees\n\nAnswer: 56",
+        "finish_reason": "eos",
+        "tokens": 172,
+        "metrics": {
+          "parsed_prediction": "56",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Tom plants 10 trees a year and chops down 2 trees a year. He starts with 50 trees. After 10 years, he has 50 - 10 - 2*10 = 20 trees. After 10 years, 30% of the trees die, so 20 * 0.3 = 6 trees die. He has 20 - 6 = 14 trees left. \n\nAnswer: 14",
+        "finish_reason": "eos",
+        "tokens": 103,
+        "metrics": {
+          "parsed_prediction": "14",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

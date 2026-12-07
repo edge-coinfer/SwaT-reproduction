@@ -1,0 +1,11 @@
+{
+  "prediction": "Let's solve the problem step by step:\n\n1. Let the price of 1 apple be $ a $.\n2. The price of 1 banana is $ 4a $ (since 4 bananas cost $ 4a $).\n3. The price of 1 cucumber is $ 3 \\times 4a = 12a $.\n\nNow, Tyler wants to buy cucumbers for the price of 16 apples. Since 1 apple costs $ a $, 16 apples cost $ 16a $.\n\nWe need to find out how many cucumbers Tyler can buy for $ 16a $:\n\n$$\n\\frac{16a}{12a} = \\frac{16}{12} = \\frac{4}{3}\n$$\n\nSo, Tyler can buy $ \\frac{4}{3} $ cucumbers.\n\n#### $ \\frac{4}{3} $",
+  "finish_reason": "eos",
+  "tokens": 194,
+  "extracted": null,
+  "correct": false,
+  "gold": 12,
+  "index": 109,
+  "id": "MATH/train/algebra/486",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

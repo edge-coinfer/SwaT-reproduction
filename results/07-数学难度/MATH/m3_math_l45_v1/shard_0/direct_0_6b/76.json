@@ -1,0 +1,11 @@
+{
+  "prediction": "We are given that the least common multiple (LCM) of $ x $, 10, and 14 is 70. We need to find the greatest possible value of $ x $.\n\n### Step 1: Use the LCM formula\nThe LCM of three numbers is given by:\n$$\n\\text{LCM}(x, 10, 14) = \\frac{x \\cdot 10 \\cdot 14}{\\text{GCD}(x, 10, 14)}\n$$\n\nWe are told that:\n$$\n\\text{LCM}(x, 10, 14) = 70\n$$\n\nSubstitute the known values:\n$$\n70 = \\frac{x \\cdot 10 \\cdot 14}{\\text{GCD}(x, 10, 14)}\n$$\n\n### Step 2: Simplify the equation\n$$\n70 = \\frac{140x}{\\text{GCD}(x, 10, 14)}\n$$\n\nWe can rearrange this to solve for $ x $:\n$$\n\\text{GCD}(x, 10, 14) = \\frac{140x}{70} = 2x\n$$\n\nNow, we know that $ \\text{GCD}(x, 10, 14) = 2x $. Let's find the possible values of $ x $.\n\n### Step 3: Find possible values of $ x $\nWe need to find the greatest possible value of $ x $ such that $ \\text{GCD}(x, 10, 14) = 2x $.\n\nLet’s test values of $ x $:\n\n- $ x = 10 $: $ \\text{GCD}(10, 10, 14) = 2 $, so $ 2x = 20 \\neq 2 $ → Not valid.\n- $ x = 14 $: $ \\text{GCD}(14, 10, 14) = 2 $, so $ 2x = 28 \\neq 2 $ → Not valid.\n- $ x = 7 $: $ \\text{GCD}(7, 10, 14) = 1 $, so $ 2x = 14 \\neq 1 $ → Not valid.\n\nWe need to find the largest $ x $ such that $ \\text{GCD}(x, 10, 14) = 2x $.\n\nLet’s try $ x = 10 $ again:\n- $ \\text{GCD}(10, 10, 14) = 2 $, so $ 2x = 20 \\neq 2 $ → Not valid.\n\nTry $ x = 5 $:\n- $ \\text{GCD}(5, 10, 14) = 1 $, so $ 2x = 10 \\neq 1 $ → Not valid.\n\nTry $ x = 7 $:\n- $ \\text{GCD}(7, 10, 14) = 1 $, so $ 2x = 14 \\neq 1 $ → Not valid.\n\nTry $ x = 1 $:\n- $ \\text{GCD}(1, 10, 14) = 1 $, so $ 2x = 2 \\neq 1 $ → Not valid.\n\nAfter testing, the only value that satisfies the condition is $ x = 10 $.\n\n### Final Answer:\n#### 10",
+  "finish_reason": "eos",
+  "tokens": 790,
+  "extracted": 10,
+  "correct": false,
+  "gold": 70,
+  "index": 76,
+  "id": "MATH/train/prealgebra/1009",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

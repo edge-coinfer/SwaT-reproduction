@@ -6,11 +6,12 @@
 - `reproduction/current/` 下的统一协议 evaluator、无 AM 队列和两档 AM 队列；
 - 显存友好的流式 head pairing 实现（`receiver-chunk=1` 可在 3090 上运行）；
 - `variants/SwaT-Code/` 的代码数据特化配置与脚本；
+- MathQA-Code 混合训练、后续转换器实现、计划与机制实验及其逐题输出；
 - 固定提示词、正式结果、实验计划与跨方法对比文档。
 
 已完成的原始 renderer、AM Query Transfer 和 SwaT-Code renderer 已剥离 Adam 状态后
 通过 Git LFS 纳入 `weights/`；推理张量和 dtype 均保持不变。模型、Hugging Face
-数据、可恢复训练状态和逐样本结果仍按用途列在 `migration/external_assets.json`。
+数据及可恢复训练状态按用途列在 `migration/external_assets.json`。
 
 克隆后执行：
 
@@ -19,6 +20,8 @@ git lfs install
 git lfs pull
 python tools/verify_included_weights.py
 ```
+
+归档的逐题记录与条件合计可直接从 [results](results/README.md) 读取。外部资产清单也保留了原始运行目录的位置，以便恢复历史布局。
 
 ## 迁移流程
 
@@ -30,6 +33,8 @@ bash tools/create_code_bundle.sh /path/to/export
 
 Git bundle 只包含 LFS 指针，不包含权重实体；完整离线迁移还需复制 `weights/`，
 或者在有网络时从 GitHub 执行 `git lfs pull`。
+
+SwaT 后续训练和复评的外部输入及启动命令见 [复评说明](reproduction/replay/README.md)。新脚本位于 [MathQA-Code](variants/SwaT-MathQA-Code/scripts/)，模型映射位于 [实验权重表](weights/experiments.json)。
 
 按 manifest 复制资产到 `recommended_path` 后：
 

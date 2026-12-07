@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 627,
+  "record_id": "gsm8k:test:00627",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "# Calculate the total number of cars towed that week\ncars_towed = 10 * 3 + 4 * 4\ntotal_cars = cars_towed\nprint(total_cars)",
+        "finish_reason": "eos",
+        "tokens": 42,
+        "metrics": {
+          "parsed_prediction": "4",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The total number of cars it towed that week is 10 + 10 + 4 = 24.",
+        "finish_reason": "eos",
+        "tokens": 26,
+        "metrics": {
+          "parsed_prediction": "24",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "dataset": "humaneval",
+  "index": 120,
+  "record_id": "humaneval:test:HumanEval/120",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "empty": {
+      "empty": {
+        "prediction": "    return sorted(arr, key=lambda x: x[k])\n",
+        "answer_ids": [
+          262,
+          470,
+          10615,
+          10939,
+          11,
+          1376,
+          27504,
+          856,
+          25,
+          856,
+          6732,
+          2546
+        ],
+        "tokens": 12,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "TypeError"
+        }
+      },
+      "plan": {
+        "prediction": "    return sorted(arr, key=lambda x: x[k])\n",
+        "answer_ids": [
+          262,
+          470,
+          10615,
+          10939,
+          11,
+          1376,
+          27504,
+          856,
+          25,
+          856,
+          6732,
+          2546
+        ],
+        "tokens": 12,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "TypeError"
+        }
+      }
+    },
+    "plan": {
+      "empty": {
+        "prediction": "    return sorted(arr)[:k]\n",
+        "answer_ids": [
+          262,
+          470,
+          10615,
+          10939,
+          84562,
+          74,
+          921
+        ],
+        "tokens": 7,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "plan": {
+        "prediction": "    return sorted(arr, key=lambda x: x[k])\n",
+        "answer_ids": [
+          262,
+          470,
+          10615,
+          10939,
+          11,
+          1376,
+          27504,
+          856,
+          25,
+          856,
+          6732,
+          2546
+        ],
+        "tokens": 12,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "TypeError"
+        }
+      }
+    },
+    "original": {
+      "empty": {
+        "prediction": "return sorted(arr, key=lambda x: x[k])",
+        "finish_reason": "eos",
+        "tokens": 12,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "SyntaxError"
+        }
+      },
+      "plan": {
+        "prediction": "return sorted(arr, key=lambda x: x[k])",
+        "finish_reason": "eos",
+        "tokens": 12,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "SyntaxError"
+        }
+      }
+    }
+  }
+}

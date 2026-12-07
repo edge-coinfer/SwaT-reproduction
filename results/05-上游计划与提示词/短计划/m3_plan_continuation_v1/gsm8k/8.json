@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 8,
+  "record_id": "gsm8k:test:00008",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "John drives for 3 hours at 60 mph, covering 180 miles. He then turns around and spends the next 2 hours in standstill traffic, so he spends 2 hours driving at 0 mph. He spends the next 0.5 hours driving at 30 mph, covering 15 miles. Finally, he spends the remaining 4 hours driving at 80 mph, covering 320 miles. \n\nTotal distance from home: 180 + 0 + 15 + 320 = 515 miles. \n\nAnswer: 515",
+        "finish_reason": "eos",
+        "tokens": 128,
+        "metrics": {
+          "parsed_prediction": "515",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Calculate the distance John drives at 60 mph for 3 hours:  \n   $ 3 \\times 60 = 180 $ miles.\n\n2. Turn around and drive at 60 mph for 3 hours:  \n   $ 3 \\times 60 = 180 $ miles.\n\n3. Turn around and drive at 30 mph for 2 hours:  \n   $ 2 \\times 30 = 60 $ miles.\n\n4. Drive at 80 mph for the remaining 4 hours:  \n   $ 4 \\times 80 = 320 $ miles.\n\n5. Add all distances together:  \n   $ 180 + 180 + 60 + 320 = 740 $ miles.\n\nAnswer: 740",
+        "finish_reason": "eos",
+        "tokens": 177,
+        "metrics": {
+          "parsed_prediction": "740",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

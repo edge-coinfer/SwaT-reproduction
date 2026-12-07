@@ -1,0 +1,53 @@
+{
+  "task_id": "HumanEval/42",
+  "protocol": "f634a3e9a42bed61b98cfabb1fd773266829190dfe0ce41d96cd312e450caa3c",
+  "selected_sha": "e3af1dc03cb4f74afdc9ff5101f7b806461d6ee319f76be722ec852e341872c1",
+  "student": {
+    "answer_ids": [
+      73594,
+      12669,
+      198,
+      750,
+      66826,
+      2019,
+      2333,
+      25,
+      1140,
+      982,
+      262,
+      4210,
+      5598,
+      1140,
+      448,
+      5424,
+      87819,
+      553,
+      220,
+      16,
+      14442,
+      262,
+      470,
+      508,
+      87,
+      488,
+      220,
+      16,
+      369,
+      856,
+      304,
+      326,
+      921,
+      73594
+    ],
+    "prediction": "```python\ndef incr_list(l: list):\n    \"\"\"Return list with elements incremented by 1.\"\"\"\n    return [x + 1 for x in l]\n```",
+    "finish_reason": "eos",
+    "execution": {
+      "pass@1": 1.0,
+      "status": "passed"
+    }
+  },
+  "original_pass": 1.0,
+  "native_pass": 1.0,
+  "round1_pass": 1.0,
+  "parent_replay": null
+}

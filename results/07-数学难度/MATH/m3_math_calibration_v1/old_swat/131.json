@@ -1,0 +1,12 @@
+{
+  "prediction": "The first and thirteenth terms of an arithmetic sequence are 5 and 29, respectively. The common difference is $ d = 29 - 5 = 24 $. The fiftieth term is calculated as $ 5 + (24 \\times 44) = 1056 $.",
+  "tokens": 68,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 103,
+  "index": 131,
+  "id": "MATH/train/algebra/31",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

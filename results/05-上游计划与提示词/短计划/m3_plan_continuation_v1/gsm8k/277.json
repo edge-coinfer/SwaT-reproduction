@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 277,
+  "record_id": "gsm8k:test:00277",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Matthew takes 3 minutes to dig a small hole and 10 minutes to dig a large hole.  \nTo dig 30 small holes, he would take 3 * 30 = 90 minutes.  \nTo dig 15 large holes, he would take 10 * 15 = 150 minutes.  \nTotal time = 90 + 150 = 240 minutes.  \nConvert to hours: 240 / 60 = 4 hours.  \n\nAnswer: 4",
+        "finish_reason": "eos",
+        "tokens": 113,
+        "metrics": {
+          "parsed_prediction": "4",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Matthew will take 30 minutes to dig 3 small holes and 15 minutes to dig 15 large holes.  \nTotal time = 30 + 15 = 45 minutes.  \nConvert 45 minutes to hours: 45 / 60 = 0.75 hours.  \nAnswer: 0.75",
+        "finish_reason": "eos",
+        "tokens": 75,
+        "metrics": {
+          "parsed_prediction": "0.75",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

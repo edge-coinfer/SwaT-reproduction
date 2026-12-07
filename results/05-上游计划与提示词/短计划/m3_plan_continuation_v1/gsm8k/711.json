@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 711,
+  "record_id": "gsm8k:test:00711",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. The deal is to buy 2 scoops and get 1 free, so Erin should buy 2 scoops and get 1 free.\n2. Each scoop costs $1.50, so 2 scoops cost $3.00.\n3. Erin has $6.00, so she should buy 2 scoops of ice cream.",
+        "finish_reason": "eos",
+        "tokens": 76,
+        "metrics": {
+          "parsed_prediction": "2",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. The deal is to buy 2 scoops and get 1 free.\n2. Each scoop costs $1.50.\n3. Erin has $6.00.\n4. The total cost for 2 scoops is $3.00.\n5. The total cost for 3 scoops is $4.50.\n6. Erin should buy 3 scoops.\n\nAnswer: 3",
+        "finish_reason": "eos",
+        "tokens": 86,
+        "metrics": {
+          "parsed_prediction": "3",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

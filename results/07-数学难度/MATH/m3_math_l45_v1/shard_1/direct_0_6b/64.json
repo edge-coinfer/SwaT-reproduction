@@ -1,0 +1,11 @@
+{
+  "prediction": "To find the smallest number of hot dog packages and hot dog bun packages needed to have an equal number of hot dogs and buns, we need to find the least common multiple (LCM) of 6 and 8.\n\nThe LCM of 6 and 8 is 24. Therefore, the smallest number of hot dog packages and hot dog bun packages needed is 24.\n\n#### 24",
+  "finish_reason": "eos",
+  "tokens": 84,
+  "extracted": 24,
+  "correct": false,
+  "gold": 4,
+  "index": 64,
+  "id": "MATH/train/prealgebra/1105",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

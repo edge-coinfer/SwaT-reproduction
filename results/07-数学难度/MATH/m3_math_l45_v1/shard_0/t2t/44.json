@@ -1,0 +1,16 @@
+{
+  "prediction": "#### 342\n\n#### 285\n\n#### 342",
+  "tokens": 17,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nWhat is the largest divisor of 342 that is also a factor of 285?\n</TASK>\n\n<ANALYSIS>\nTo solve this problem, we need to find the greatest common divisor (GCD) of 342 and 285. The largest divisor of one number that is also a factor of another number is the GCD of those two numbers. \n\nA useful consistency check is to ensure that the GCD divides both numbers evenly. Additionally, we can use the Euclidean algorithm to find the GCD, which involves repeatedly applying the division algorithm to reduce the problem size until the remainder is zero. The last non-zero remainder is the GCD. This method is efficient and ensures we find the correct answer without unnecessary computation.",
+    "tokens": 158,
+    "finish_reason": "eos"
+  },
+  "extracted": 342,
+  "correct": false,
+  "gold": 57,
+  "index": 44,
+  "id": "MATH/train/prealgebra/657",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

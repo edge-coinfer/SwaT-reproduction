@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1185,
+  "record_id": "gsm8k:test:01185",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Kate’s 6 friends each eat 6 cheese pizza slices and 4 pepperoni pizza slices.  \nTotal cheese slices: 6 friends × 6 slices = 36 slices  \nTotal pepperoni slices: 6 friends × 4 slices = 24 slices  \nTotal slices: 36 + 24 = 60 slices  \n\nEach pizza is cut into 12 slices, so the number of pizza pies needed is 60 ÷ 12 = 5.  \n\nAnswer: 5",
+        "finish_reason": "eos",
+        "tokens": 107,
+        "metrics": {
+          "parsed_prediction": "5",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Kate’s 6 friends each eat 6 cheese pizza slices and 4 pepperoni pizza slices.  \nTotal cheese slices: $6 \\times 6 = 36$  \nTotal pepperoni slices: $6 \\times 4 = 24$  \nTotal slices: $36 + 24 = 60$  \nNumber of pizza pies: $60 \\div 12 = 5$  \nNumber of pizza pies: $60 \\div 8 = 7.5$  \nTotal pizza pies: $5 + 7.5 = 12.5$  \nFinal answer: 12",
+        "finish_reason": "eos",
+        "tokens": 132,
+        "metrics": {
+          "parsed_prediction": "12",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

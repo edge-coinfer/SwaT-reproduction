@@ -1,0 +1,12 @@
+{
+  "prediction": "Bao's total interest earned over 3 years is calculated as follows:\n\n- Initial investment: $1,000\n- Annual interest rate: 10%\n- Compounded annually\n\nTotal interest = $1,000 * (1 + 0.10)^3 - $1,000\n\nTotal interest = $1,000 * (1.10)^3 - $1,000\n\nTotal interest = $1,000 * 1.331 - $1,000\n\nTotal interest = $1,331 - $1,000 = $331\n\nAnswer: 331",
+  "tokens": 145,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 331,
+  "correct": true,
+  "gold": 331,
+  "index": 145,
+  "id": "MATH/train/algebra/1547",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

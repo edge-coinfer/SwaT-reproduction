@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1024,
+  "record_id": "gsm8k:test:01024",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Suzanne sold 80 cookies for $1 each, so she earned 80 * $1 = $80. She also sold 60 cupcakes for $4 each, so she earned 60 * $4 = $240. She gave her two sisters $10 each, so she gave away 2 * $10 = $20. \n\nTotal earnings: $80 + $240 = $320. Total given away: $20. \n\nMoney left: $320 - $20 = $300. \n\nAnswer: 300",
+        "finish_reason": "eos",
+        "tokens": 130,
+        "metrics": {
+          "parsed_prediction": "300",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Suzanne sold 80 cookies for $1 each, so she earned 80 * $1 = $80. She also sold 60 cupcakes for $4 each, so she earned 60 * $4 = $240. She gave her two sisters $10 each, so she gave away $10 * 2 = $20. \n\nTotal earnings: $80 + $240 = $320. Total given away: $20. \n\nMoney left: $320 - $20 = $280.\n\nAnswer: 280",
+        "finish_reason": "eos",
+        "tokens": 129,
+        "metrics": {
+          "parsed_prediction": "280",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

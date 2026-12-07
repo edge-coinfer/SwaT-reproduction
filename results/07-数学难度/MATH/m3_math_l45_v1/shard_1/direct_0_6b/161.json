@@ -1,0 +1,11 @@
+{
+  "prediction": "The volume of the box is 108 cubic feet. Since 1 cubic yard is 27 cubic feet, we divide the volume by 27:\n\n$$\n\\frac{108}{27} = 4\n$$\n\nThe volume of the box is **4 cubic yards**.\n\n#### 4",
+  "finish_reason": "eos",
+  "tokens": 67,
+  "extracted": 4,
+  "correct": true,
+  "gold": 4,
+  "index": 161,
+  "id": "MATH/train/algebra/387",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

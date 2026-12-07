@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 850,
+  "record_id": "gsm8k:test:00850",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Calculate the number of goats sold from Farm X: 10 goats.\n2. Calculate the number of goats sold from Farm Y: 10 goats * 2 = 20 goats.\n3. Add the goats sold from both farms: 10 + 20 = 30 goats.\n4. Add the goats in both farms: 55 + 45 = 100 goats.\n5. Subtract the sold goats from the total: 100 - 30 = 70 goats.\n\nAnswer: 70",
+        "finish_reason": "eos",
+        "tokens": 117,
+        "metrics": {
+          "parsed_prediction": "70",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Start with the total number of goats in both farms:  \n   $ 55 + 45 = 100 $ goats.\n\n2. Subtract the goats sold from Farm X and twice as many from Farm Y:  \n   $ 10 + 2 \\times 10 = 30 $ goats sold.\n\n3. Subtract the sold goats from the total:  \n   $ 100 - 30 = 70 $ goats.\n\n4. The answer is 70 goats.",
+        "finish_reason": "eos",
+        "tokens": 108,
+        "metrics": {
+          "parsed_prediction": "70",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

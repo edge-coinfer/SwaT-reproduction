@@ -1,0 +1,37 @@
+{
+  "source_sha": "b92bb14d9b6aa164fdf252ddeed8f73dd16c690d02f334f2c7e2a05bf43326dd",
+  "feedback": "1e4a8a92e88017d94c864e20f46e96d4b95c005e88039061aa6c48f0ab356a25",
+  "parent": {
+    "file": "/mnt/hd2/lewis/SwaT-MathQA-Code/outputs/m3_docstring_distill_v2/selected/renderer.pt",
+    "step": 1600,
+    "sha256": "38ec52d948034b1fedc77a098bbecd1ba01a0b42a60cec145340addba6561c83",
+    "matched_renderer_tensors": 122
+  },
+  "data_summary": {
+    "protocol": "1e4a8a92e88017d94c864e20f46e96d4b95c005e88039061aa6c48f0ab356a25",
+    "cases": {
+      "both": 142,
+      "neither": 141,
+      "student_only": 38,
+      "native_only": 23
+    },
+    "sampled_repairs": 22,
+    "total": 344,
+    "held_out": 47
+  },
+  "verified_full_references": 344,
+  "seed": 202612025,
+  "steps": [
+    0,
+    160,
+    460,
+    850,
+    1300
+  ],
+  "lr": 3e-06,
+  "preference_weight": 0.22,
+  "preference_strength": 2.0,
+  "kv_weight": 0.1,
+  "selection": "Execution count on 47 overlap-filtered MBPP validation tasks, then native trajectory KL, then earlier step. Also report all 48.",
+  "objective": "Supervise a unit-test-passing program. Prefer it over a failing completion relative to the frozen parent on their differing suffixes. Preserve passing parent behaviors. No test-time reranking."
+}

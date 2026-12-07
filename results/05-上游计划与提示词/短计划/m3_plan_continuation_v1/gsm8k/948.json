@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 948,
+  "record_id": "gsm8k:test:00948",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "commission = 0\nfor i in range(6):\n    commission += 10 * 5\nfor i in range(10):\n    commission += 8 * 15\ntotal_commission = commission\nprint(total_commission)",
+        "finish_reason": "eos",
+        "tokens": 51,
+        "metrics": {
+          "parsed_prediction": "15",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The commission earned by Cayley is calculated as follows:\n\n- For each copy of the New York Times, commission is 10% of $5 = $0.50\n- For each copy of the Wall Street Journal, commission is 8% of $15 = $1.20\n- Total commission = (6 copies * $0.50) + (10 copies * $1.20) = $3 + $12 = $15\n\nAnswer: 15",
+        "finish_reason": "eos",
+        "tokens": 106,
+        "metrics": {
+          "parsed_prediction": "15",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

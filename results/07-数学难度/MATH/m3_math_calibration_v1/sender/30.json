@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nHow many multiples of 10 are between 11 and 103?\n</TASK>\n\n<ANALYSIS>\nTo solve this problem, we need to count how many numbers between 11 and 103 are divisible by 10. Multiples of 10 are numbers like 20, 30, 40, etc. The first multiple of 10 greater than 11 is 20, and the last multiple of 10 less than 103 is 100. We can find the number of multiples by dividing the range by 10 and adjusting for the starting and ending points.\n\nA useful consistency check is to ensure that the count of multiples of 10 between 11 and 103 is the same as the count between 1 and 103, minus the count between 1 and 11. This helps verify that we are not including or excluding numbers incorrectly.\n</ANALYSIS>",
+  "finish_reason": "eos",
+  "tokens": 210,
+  "index": 30,
+  "id": "MATH/train/prealgebra/1000",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

@@ -1,0 +1,11 @@
+{
+  "prediction": "Let the two numbers be $ x $ and $ y $. We are given:\n\n1. $ x + y = 6 $\n2. $ x^2 - y^2 = 12 $\n\nWe can use the identity $ x^2 - y^2 = (x - y)(x + y) $. Substituting the known values:\n\n$$\n(x - y)(6) = 12\n$$\n\n$$\nx - y = \\frac{12}{6} = 2\n$$\n\nNow we have the system of equations:\n\n$$\nx + y = 6 \\\\\nx - y = 2\n$$\n\nAdding the two equations:\n\n$$\n(x + y) + (x - y) = 6 + 2 \\\\\n2x = 8 \\\\\nx = 4\n$$\n\nSubstituting $ x = 4 $ into $ x + y = 6 $:\n\n$$\n4 + y = 6 \\\\\ny = 2\n$$\n\nThe positive difference between the two numbers is:\n\n$$\n|4 - 2| = 2\n$$\n\n#### 2",
+  "finish_reason": "eos",
+  "tokens": 231,
+  "extracted": 2,
+  "correct": true,
+  "gold": 2,
+  "index": 25,
+  "id": "MATH/train/algebra/1153",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

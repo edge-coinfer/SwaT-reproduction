@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 36,
+  "record_id": "gsm8k:test:00036",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Terry eats 2 yogurts a day.  They are currently on sale at 4 yogurts for $5.00.  He spends $5.00 per 4 yogurts.  Over 30 days, he spends $5.00 * 30 = $150.  The answer is 150.",
+        "finish_reason": "eos",
+        "tokens": 78,
+        "metrics": {
+          "parsed_prediction": "150",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Terry eats 2 yogurts a day.  They are currently on sale at 4 yogurts for $5.00.  Over 30 days, he would spend 2 * 4 = $8 per day.  Over 30 days, he would spend 8 * 30 = $240.  Therefore, the answer is 240.",
+        "finish_reason": "eos",
+        "tokens": 84,
+        "metrics": {
+          "parsed_prediction": "240",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

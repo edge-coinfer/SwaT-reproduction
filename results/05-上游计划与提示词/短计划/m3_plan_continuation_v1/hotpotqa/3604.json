@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 3604,
+  "record_id": "hotpotqa_bridge:validation:5ae6316d5542996de7b71b87",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Ricky Rubio i Vives",
+        "finish_reason": "eos",
+        "tokens": 6,
+        "metrics": {
+          "parsed_prediction": "ricky rubio i vives",
+          "exact_match": 0.0,
+          "f1": 0.75
+        }
+      },
+      "plan": {
+        "prediction": "Ricky Rubio i Vives",
+        "finish_reason": "eos",
+        "tokens": 6,
+        "metrics": {
+          "parsed_prediction": "ricky rubio i vives",
+          "exact_match": 0.0,
+          "f1": 0.75
+        }
+      }
+    }
+  }
+}

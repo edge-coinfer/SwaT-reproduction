@@ -566,6 +566,15 @@ def renderer_from_config(config: dict) -> nn.Module:
     arch = config.pop("arch", "v1")
     if arch == "v2":
         return CacheRendererV2(**config)
+    if arch == "layer-state":
+        from multiagent.model.layer_state_renderer import LayerStateRenderer
+        return LayerStateRenderer(**config)
+    if arch == "prefix-scale":
+        from multiagent.model.prefix_scale_renderer import PrefixScaleRenderer
+        return PrefixScaleRenderer(**config)
+    if arch == "layer-residual":
+        from multiagent.model.layer_residual_renderer import LayerResidualRenderer
+        return LayerResidualRenderer(**config)
     if arch == "pointwise":
         return CacheRendererPointwise(**config)
     if arch == "headwise":

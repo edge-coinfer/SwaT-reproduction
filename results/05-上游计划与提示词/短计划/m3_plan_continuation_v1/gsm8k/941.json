@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 941,
+  "record_id": "gsm8k:test:00941",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The teacher has 29 students, each receiving 2 bottles of apple juice for lunch. The total number of bottles given to students is 29 * 2 = 58 bottles. The teacher gives all her coupons and gives each student their apple juice lunch, so she has 58 bottles for herself. The answer is 58.",
+        "finish_reason": "eos",
+        "tokens": 72,
+        "metrics": {
+          "parsed_prediction": "58",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The teacher has 29 students, each receiving 2 bottles of apple juice for lunch. This means she has 29 × 2 = 58 bottles of apple juice. She gives all her coupons and gives each student their apple juice lunch, so she has 58 bottles for herself. \n\nThe answer is 10.",
+        "finish_reason": "eos",
+        "tokens": 70,
+        "metrics": {
+          "parsed_prediction": "10",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

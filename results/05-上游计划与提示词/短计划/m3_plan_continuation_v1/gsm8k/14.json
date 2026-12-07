@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 14,
+  "record_id": "gsm8k:test:00014",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Let's solve the problem step by step:\n\n1. The dance class has 20 students.\n2. 20% enrolled in contemporary dance:  \n   $ 20 \\times 0.20 = 4 $ students.\n3. 25% of the remaining students enrolled in jazz dance:  \n   $ 20 - 4 = 16 $ students.  \n   $ 16 \\times 0.25 = 4 $ students.\n4. The rest (20 - 4 - 4 = 12 students) enrolled in hip-hop dance.\n\nSo, the percentage of the entire students enrolled in hip-hop dance is:  \n$ 12 \\div 20 \\times 100 = 60 $.\n\nFinal answer: 60",
+        "finish_reason": "eos",
+        "tokens": 168,
+        "metrics": {
+          "parsed_prediction": "60",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The total number of students in the dance class is 20.  \n- 20% enrolled in contemporary dance: $ 20 \\times 0.20 = 4 $ students.  \n- 25% of the remaining 18 students enrolled in jazz dance: $ 18 \\times 0.25 = 4.5 $ students.  \n- The rest (20 - 4 - 4.5 = 11.5) enrolled in hip-hop dance.  \n\nThus, the percentage of the entire students enrolled in hip-hop dance is $ 11.5 / 20 \\times 100 = 57.5 $.  \n\nFinal answer: 57.5",
+        "finish_reason": "eos",
+        "tokens": 154,
+        "metrics": {
+          "parsed_prediction": "57.5",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

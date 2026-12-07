@@ -1,0 +1,16 @@
+{
+  "prediction": "#### 120\n\n#### 120",
+  "tokens": 11,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nAfter traveling 50 miles by taxi, Ann is charged a fare of $120. Assuming the taxi fare is directly proportional to distance traveled, how much would Ann be charged (in dollars) if she had traveled 70 miles?\n</TASK>\n\n<ANALYSIS>\nThe problem involves a direct proportionality between taxi fare and distance traveled. This means that the fare can be expressed as a constant multiple of the distance. Given that 50 miles cost $120, we can find the constant of proportionality (fare per mile) by dividing the total fare by the distance. Once we have this constant, we can use it to calculate the fare for 70 miles. A useful consistency check is to ensure that the calculated fare for 70 miles is greater than $120, as it should be proportional to a longer distance. \n</ANALYSIS>",
+    "tokens": 185,
+    "finish_reason": "eos"
+  },
+  "extracted": 120,
+  "correct": false,
+  "gold": 168,
+  "index": 127,
+  "id": "MATH/train/algebra/131",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

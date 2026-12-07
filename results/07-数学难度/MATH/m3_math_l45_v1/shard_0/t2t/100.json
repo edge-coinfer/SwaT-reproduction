@@ -1,0 +1,16 @@
+{
+  "prediction": "#### 120",
+  "tokens": 5,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nIn how many ways can four people sit in a row of five chairs?\n</TASK>\n\n<ANALYSIS>\nTo solve this problem, we need to determine the number of ways to arrange four people in five chairs. This is a permutation problem where we are selecting 4 positions out of 5 and arranging the 4 people in those positions.\n\nFirst, we calculate the number of ways to choose 4 chairs out of 5, which is given by the combination formula $ \\binom{5}{4} $. Then, for each selection of 4 chairs, we can arrange the 4 people in $ 4! $ ways.\n\nA useful consistency check is to consider the total number of permutations of 4 people in 5 chairs. Since there are 5 choices for the first person, 4 choices for the second, 3 for the third, and 2 for the fourth, the total number of arrangements is $ 5 \\times 4 \\times 3 \\times 2 = 120 $. This matches the result of $ \\binom{5}{4} \\times 4! = 5 \\times 24 = 120 $, confirming the consistency of the approach.\n</ANALYSIS>",
+    "tokens": 258,
+    "finish_reason": "eos"
+  },
+  "extracted": 120,
+  "correct": true,
+  "gold": 120,
+  "index": 100,
+  "id": "MATH/train/prealgebra/266",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

@@ -1,0 +1,11 @@
+{
+  "prediction": "To find the number of lattice points on the graph of the equation $ x^2 - y^2 = 47 $, we need to find all integer pairs $ (x, y) $ such that $ x^2 - y^2 = 47 $.\n\nWe can factor the left-hand side as:\n$$\nx^2 - y^2 = (x - y)(x + y) = 47\n$$\n\nSince 47 is a prime number, the only integer factor pairs of 47 are:\n- $ (1, 47) $\n- $ (-1, -47) $\n- $ (47, 1) $\n- $ (-47, -1) $\n\nWe solve for $ x $ and $ y $ in each case:\n\n1. $ x - y = 1 $, $ x + y = 47 $\n   - Adding the two equations: $ 2x = 48 \\Rightarrow x = 24 $\n   - Subtracting the two equations: $ 2y = 46 \\Rightarrow y = 23 $\n\n2. $ x - y = -1 $, $ x + y = -47 $\n   - Adding the two equations: $ 2x = -48 \\Rightarrow x = -24 $\n   - Subtracting the two equations: $ 2y = -46 \\Rightarrow y = -23 $\n\n3. $ x - y = 47 $, $ x + y = 1 $\n   - Adding the two equations: $ 2x = 48 \\Rightarrow x = 24 $\n   - Subtracting the two equations: $ 2y = -46 \\Rightarrow y = -23 $\n\n4. $ x - y = -47 $, $ x + y = -1 $\n   - Adding the two equations: $ 2x = -48 \\Rightarrow x = -24 $\n   - Subtracting the two equations: $ 2y = 46 \\Rightarrow y = 23 $\n\nSo, the lattice points are:\n- $ (24, 23) $\n- $ (-24, -23) $\n- $ (24, -23) $\n- $ (-24, 23) $\n\nThere are **4** lattice points.\n\n#### NUMBER, 4",
+  "finish_reason": "eos",
+  "tokens": 498,
+  "extracted": null,
+  "correct": false,
+  "gold": 4,
+  "index": 135,
+  "id": "MATH/train/algebra/818",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

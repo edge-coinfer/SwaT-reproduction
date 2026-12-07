@@ -1,0 +1,230 @@
+{
+  "dataset": "humaneval",
+  "index": 133,
+  "record_id": "humaneval:test:HumanEval/133",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "empty": {
+      "empty": {
+        "prediction": "    sum_squares = 0\n    for i in lst:\n        sum_squares += i ** 2\n    return round(sum_squares)\n",
+        "answer_ids": [
+          262,
+          2629,
+          643,
+          40856,
+          284,
+          220,
+          15,
+          198,
+          262,
+          369,
+          600,
+          304,
+          18845,
+          510,
+          286,
+          2629,
+          643,
+          40856,
+          1421,
+          600,
+          3070,
+          220,
+          17,
+          198,
+          262,
+          470,
+          4778,
+          19713,
+          643,
+          40856,
+          340
+        ],
+        "tokens": 31,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "plan": {
+        "prediction": "    sum_squares = 0\n    for i in lst:\n        sum_squares += i ** 2\n    return round(sum_squares)\n",
+        "answer_ids": [
+          262,
+          2629,
+          643,
+          40856,
+          284,
+          220,
+          15,
+          198,
+          262,
+          369,
+          600,
+          304,
+          18845,
+          510,
+          286,
+          2629,
+          643,
+          40856,
+          1421,
+          600,
+          3070,
+          220,
+          17,
+          198,
+          262,
+          470,
+          4778,
+          19713,
+          643,
+          40856,
+          340
+        ],
+        "tokens": 31,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    "plan": {
+      "empty": {
+        "prediction": "    res = 0\n    for num in lst:\n        res += int(num) ** 2\n    return res\n",
+        "answer_ids": [
+          262,
+          592,
+          284,
+          220,
+          15,
+          198,
+          262,
+          369,
+          1629,
+          304,
+          18845,
+          510,
+          286,
+          592,
+          1421,
+          526,
+          8068,
+          8,
+          3070,
+          220,
+          17,
+          198,
+          262,
+          470,
+          592,
+          198
+        ],
+        "tokens": 26,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "plan": {
+        "prediction": "    sum_squares = 0\n    for i in range(len(lst)):\n        num = round(lst[i] + 1)\n        sum_squares += num * num\n    return sum_squares\n",
+        "answer_ids": [
+          262,
+          2629,
+          643,
+          40856,
+          284,
+          220,
+          15,
+          198,
+          262,
+          369,
+          600,
+          304,
+          2088,
+          6901,
+          46046,
+          9957,
+          286,
+          1629,
+          284,
+          4778,
+          46046,
+          989,
+          60,
+          488,
+          220,
+          16,
+          340,
+          286,
+          2629,
+          643,
+          40856,
+          1421,
+          1629,
+          353,
+          1629,
+          198,
+          262,
+          470,
+          2629,
+          643,
+          40856,
+          198
+        ],
+        "tokens": 42,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    "original": {
+      "empty": {
+        "prediction": "sum_squares = 0\n    for i in lst:\n        sum_squares += i ** 2\n    return round(sum_squares)",
+        "finish_reason": "eos",
+        "tokens": 31,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "IndentationError"
+        }
+      },
+      "plan": {
+        "prediction": "sum_squares = 0\n    for i in lst:\n        sum_squares += i ** 2\n    return round(sum_squares / 2)",
+        "finish_reason": "eos",
+        "tokens": 34,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "IndentationError"
+        }
+      }
+    }
+  }
+}

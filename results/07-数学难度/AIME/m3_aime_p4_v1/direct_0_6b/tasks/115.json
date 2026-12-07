@@ -1,0 +1,16 @@
+{
+  "id": "2025-dataset-25",
+  "index": 115,
+  "year": 2025,
+  "gold": 113,
+  "signature": "86193d06af4da7b85fb71f5c077580cf4ca88bc1448b3c2b4abc4fadc289d4e3",
+  "prompt_tokens": 131,
+  "prediction": "Let $ S $ be the set of vertices of a regular $ 24 $-gon. We are to find the number of ways to draw 12 segments of equal lengths such that each vertex in $ S $ is an endpoint of exactly one of the 12 segments.\n\n### Step 1: Understanding the structure\n\nA regular $ 24 $-gon has 24 vertices. We are to draw 12 segments, each of equal length, such that each vertex is used exactly once.\n\nThis is equivalent to finding a **regular 12-gon** inscribed in the 24-gon, where each vertex of the 12-gon is a vertex of the 24-gon.\n\n### Step 2: Counting the number of ways\n\nTo count the number of such configurations, we can think of the problem as counting the number of ways to choose 12 vertices from the 24-gon, and then arranging them into a regular 12-gon.\n\n- The number of ways to choose 12 vertices from 24 is $ \\binom{24}{12} $.\n- However, since we are only interested in the number of ways to arrange the 12 vertices into a regular 12-gon, we must divide by the number of symmetries of the 12-gon.\n\nThe regular 12-gon has 12 rotational symmetries. Therefore, each configuration is counted 12 times.\n\nSo, the total number of distinct configurations is:\n\n$$\n\\frac{\\binom{24}{12}}{12}\n$$\n\n### Step 3: Final calculation\n\n$$\n\\frac{\\binom{24}{12}}{12} = \\frac{2704156}{12} = 225346\n$$\n\n### Final Answer:\n\n#### 225346",
+  "tokens": 406,
+  "finish_reason": "eos",
+  "score": {
+    "extracted": null,
+    "correct": false,
+    "strict_format": false
+  }
+}

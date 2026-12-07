@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 879,
+  "record_id": "gsm8k:test:00879",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Let the cost of a manicure be $x$. Then:\n\n- Cost of hair: $400\n- Cost of manicure: $x$\n- Cost of pedicure: $3/4 \\times x$\n\nTotal cost: $400 + x + (3/4)x = 400 + (7/4)x$\n\nWe are told that the total cost is $1200. So:\n\n$400 + (7/4)x = 1200$\n\nSubtract 400 from both sides:\n\n$(7/4)x = 800$\n\nMultiply both sides by 4:\n\n$7x = 3200$\n\nDivide by 7:\n\n$x = 457.14$\n\nSo, the total cost is $400 + 457.14 + 3/4 \\times 457.14 = 1200$.\n\nFinal answer: 1200",
+        "finish_reason": "eos",
+        "tokens": 209,
+        "metrics": {
+          "parsed_prediction": "1200",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Let's solve the problem step by step:\n\n1. Iris spent $400 to do her hair.\n2. She spent $1/4 as much to do a manicure, so $400 / 4 = $100.\n3. She spent 3/4 as much money as a manicure to do a pedicure, so $100 * 3/4 = $75.\n\nAdding these amounts together: $400 + $100 + $75 = $575.\n\nThe answer is $575.",
+        "finish_reason": "eos",
+        "tokens": 121,
+        "metrics": {
+          "parsed_prediction": "575",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

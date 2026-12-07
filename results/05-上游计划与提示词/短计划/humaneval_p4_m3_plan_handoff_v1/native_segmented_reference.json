@@ -1,0 +1,8 @@
+{
+  "task_id": "HumanEval/0",
+  "positions": 82,
+  "answer_positions": 32,
+  "max_abs_logit_difference": 0.0,
+  "top1_agreement": 0.9999999403953552,
+  "identical_logits": true
+}

@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nA point $(x,y)$ is a distance of 12 units from the $x$-axis. It is a distance of 10 units from the point $(1,6)$. It is a distance $n$ from the origin. Given that $x>1$, what is $n$?\n</TASK>\n\n<ANALYSIS>\nThe point $(x,y)$ is 12 units from the $x$-axis, which means its $y$-coordinate is either 12 or -12. This gives us two possible values for $y$: $y = 12$ or $y = -12$.\n\nNext, the point is 10 units from the point $(1,6)$. Using the distance formula, we can set up the equation:\n$$\n\\sqrt{(x - 1)^2 + (y - 6)^2} = 10\n$$\nSquaring both sides gives:\n$$\n(x - 1)^2 + (y - 6)^2 = 100\n$$\nSubstituting $y = 12$ or $y = -12$ into this equation will allow us to solve for $x$. Since $x > 1$, we can determine which value of $y$ leads to a valid solution for $x$.\n\nOnce we have the coordinates of the point $(x, y)$, we can compute the distance $n$ from the origin using the distance formula:\n$$\nn = \\sqrt{x^2 + y^2}\n$$\n\nA useful consistency check is to ensure that the calculated $x$ and $y$ values satisfy both the distance from the $x$-axis and the distance from the point $(1,6)$. Additionally, the final value of $n$ should be a positive real number, as it represents a distance.",
+  "finish_reason": "eos",
+  "tokens": 391,
+  "index": 119,
+  "id": "MATH/train/algebra/433",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

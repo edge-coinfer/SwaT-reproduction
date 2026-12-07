@@ -1,0 +1,294 @@
+{
+  "result_schema_version": 1,
+  "method": "SwaT",
+  "experiment_stage": "stage1_unified_test_and_base_overhead",
+  "compression": "none (AM disabled)",
+  "pair": "M2",
+  "direction": "Qwen3-0.6B_to_Qwen3-4B",
+  "dataset": "hotpotqa",
+  "protocol": "P3",
+  "completed_rows": 5918,
+  "expected_rows": 5918,
+  "protocol_ineligible_rows_excluded": 0,
+  "processed_rows_this_run": 5918,
+  "quality_statistics": {
+    "exact_match": {
+      "count": 5918,
+      "mean": 0.46214937478878,
+      "p50": 0.0,
+      "p95": 1.0,
+      "min": 0.0,
+      "max": 1.0,
+      "ci95_low": 0.44947571725323604,
+      "ci95_high": 0.47487213921754207,
+      "ci95_method": "wilson_95"
+    },
+    "f1": {
+      "count": 5918,
+      "mean": 0.6091543553992523,
+      "p50": 0.8,
+      "p95": 1.0,
+      "min": 0.0,
+      "max": 1.0,
+      "ci95_low": 0.5981638957049924,
+      "ci95_high": 0.6201448150935123,
+      "ci95_method": "normal_approximation_95"
+    }
+  },
+  "timing_statistics_ms": {
+    "prompt_assembly_cpu_ms": {
+      "count": 5918,
+      "mean": 13.68217362538194,
+      "p50": 13.338280492462218,
+      "p95": 18.492737051565197,
+      "min": 2.884411020204425,
+      "max": 274.6755189727992
+    },
+    "upstream_sender_prefill_cuda_ms": {
+      "count": 5918,
+      "mean": 56.76804962300013,
+      "p50": 57.397247314453125,
+      "p95": 75.81634559631347,
+      "min": 25.871360778808594,
+      "max": 139.11859130859375
+    },
+    "upstream_sender_prefill_wall_ms": {
+      "count": 5918,
+      "mean": 56.82717045857538,
+      "p50": 57.45599849615246,
+      "p95": 75.87406596867366,
+      "min": 25.92328400351107,
+      "max": 139.18247818946838
+    },
+    "upstream_cache_flatten_move_cuda_ms": {
+      "count": 5918,
+      "mean": 9.017906213620499,
+      "p50": 8.968192100524902,
+      "p95": 9.589623641967775,
+      "min": 8.217503547668457,
+      "max": 22.544384002685547
+    },
+    "upstream_cache_flatten_move_wall_ms": {
+      "count": 5918,
+      "mean": 9.056599236196696,
+      "p50": 9.005610947497189,
+      "p95": 9.635564591735601,
+      "min": 8.246636018157005,
+      "max": 22.649802966043353
+    },
+    "upstream_swat_conversion_cuda_ms": {
+      "count": 5918,
+      "mean": 37.47723067729366,
+      "p50": 37.179534912109375,
+      "p95": 49.81191673278808,
+      "min": 20.418560028076172,
+      "max": 91.07843017578125
+    },
+    "upstream_swat_conversion_wall_ms": {
+      "count": 5918,
+      "mean": 37.522348388258386,
+      "p50": 37.225257023237646,
+      "p95": 49.85487364465369,
+      "min": 20.469211973249912,
+      "max": 91.12560586072505
+    },
+    "downstream_suffix_prefill_cuda_ms": {
+      "count": 5918,
+      "mean": 37.242928482705416,
+      "p50": 36.6561279296875,
+      "p95": 39.29558982849121,
+      "min": 34.941951751708984,
+      "max": 60.414974212646484
+    },
+    "downstream_suffix_prefill_wall_ms": {
+      "count": 5918,
+      "mean": 37.29030230849284,
+      "p50": 36.702792160212994,
+      "p95": 39.34697977965698,
+      "min": 34.979884047061205,
+      "max": 60.472320998087525
+    },
+    "downstream_decode_cuda_ms": {
+      "count": 5918,
+      "mean": 165.24937330802254,
+      "p50": 158.00316905975342,
+      "p95": 323.7123227119445,
+      "min": 62.73539352416992,
+      "max": 2140.6944885253906
+    },
+    "downstream_decode_wall_ms": {
+      "count": 5918,
+      "mean": 166.62792097581988,
+      "p50": 159.28980300668627,
+      "p95": 326.3999636052176,
+      "min": 63.19582415744662,
+      "max": 2158.70791207999
+    },
+    "end_to_end_inference_wall_ms": {
+      "count": 5918,
+      "mean": 324.37822814000344,
+      "p50": 308.17045154981315,
+      "p95": 489.52337857335795,
+      "min": 162.50804788433015,
+      "max": 2273.3819130808115
+    },
+    "quality_scoring_wall_ms": {
+      "count": 5918,
+      "mean": 0.10967955164625189,
+      "p50": 0.1062250230461359,
+      "p95": 0.14389905845746398,
+      "min": 0.0741251278668642,
+      "max": 0.4509810823947191
+    }
+  },
+  "communication_statistics_bytes": {
+    "source_original_kv_cache_bytes": {
+      "count": 5918,
+      "mean": 175685194.57654613,
+      "p50": 171573248.0,
+      "p95": 245564211.19999996,
+      "min": 23166976.0,
+      "max": 419758080.0
+    },
+    "transformed_receiver_kv_cache_bytes": {
+      "count": 5918,
+      "mean": 225880964.4555593,
+      "p50": 220594176.0,
+      "p95": 315725414.4,
+      "min": 29786112.0,
+      "max": 539688960.0
+    },
+    "wire_metadata_json_utf8_bytes": {
+      "count": 5918,
+      "mean": 194.8849273403177,
+      "p50": 195.0,
+      "p95": 195.0,
+      "min": 192.0,
+      "max": 195.0
+    },
+    "logical_transmission_bytes": {
+      "count": 5918,
+      "mean": 225881159.34048665,
+      "p50": 220594371.0,
+      "p95": 315725609.4,
+      "min": 29786304.0,
+      "max": 539689155.0
+    },
+    "am_auxiliary_bytes": {
+      "count": 5918,
+      "mean": 0.0,
+      "p50": 0.0,
+      "p95": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    }
+  },
+  "token_statistics": {
+    "sender_transferred_prefix_tokens": {
+      "count": 5918,
+      "mean": 1531.8533288273065,
+      "p50": 1496.0,
+      "p95": 2141.1499999999996,
+      "min": 202.0,
+      "max": 3660.0
+    },
+    "receiver_rendered_prefix_tokens": {
+      "count": 5918,
+      "mean": 1531.8533288273065,
+      "p50": 1496.0,
+      "p95": 2141.1499999999996,
+      "min": 202.0,
+      "max": 3660.0
+    },
+    "receiver_suffix_prompt_tokens": {
+      "count": 5918,
+      "mean": 112.16508955728287,
+      "p50": 111.0,
+      "p95": 126.0,
+      "min": 98.0,
+      "max": 164.0
+    },
+    "receiver_output_tokens": {
+      "count": 5918,
+      "mean": 4.109665427509293,
+      "p50": 4.0,
+      "p95": 9.0,
+      "min": 1.0,
+      "max": 64.0
+    }
+  },
+  "termination_counts": {
+    "eos": 5917,
+    "cutoff": 1
+  },
+  "module_parameters": {
+    "swat_renderer": 287907840,
+    "deduplicated_trainable_total": 287907840,
+    "receiver_frozen_embedding_table_deployed_upstream": 388956160,
+    "receiver_embedding_excluded_from_trainable_total": true,
+    "renderer_weight_bytes_in_loaded_float32": 1151631360,
+    "checkpoint_file_bytes_including_training_state": 3455086491
+  },
+  "weights": {
+    "renderer_checkpoint": "/mnt/hd2/lewis/SwaTReproduction/outputs/subproblem4_original_recipe/m2_qwen3_0.6b_to_qwen3_4b/stage2/exit-checkpoint-24000/renderer.pt",
+    "renderer_step": 24000,
+    "base_models_frozen": true
+  },
+  "communication_representation": {
+    "payload": "complete transformed receiver-format KV cache plus JSON metadata",
+    "am_enabled": false,
+    "network_transport_time_included": false,
+    "byte_accounting": "tensor numel * element_size plus serialized metadata bytes"
+  },
+  "protocol_implementation": {
+    "P1": "shared input cache is taken over by SwaT; receiver does not duplicate full-input prefill",
+    "P2": "converted q+C_S prefix, followed by receiver-local q+C_R suffix",
+    "P3": "converted q+C prefix, followed by receiver-local q suffix",
+    "P4": "converted complete-task prefix, followed only by the generation prompt"
+  },
+  "prompt": {
+    "archive": "/home/lewis/DenseLatentCommunication/提示词模板.zip",
+    "zip_sha256": "830ea90cac0c4d415b0d883361cddce42cd8dfa3e11552a39bb9c9aac5d1ec17",
+    "schema": "t2t_prompt_assembly_v1",
+    "version": "t2t_generated_only_v1",
+    "policy": "receiver solver role and task template; thinking disabled"
+  },
+  "generation": {
+    "do_sample": false,
+    "temperature": 0.0,
+    "enable_thinking": false,
+    "max_new_tokens": 64
+  },
+  "measurement_environment": {
+    "hostname": "user-System-Product-Name",
+    "python": "3.10.20",
+    "torch": "2.12.0+cu130",
+    "transformers": "5.2.0",
+    "cuda_runtime": "13.0",
+    "gpu_index_physical": 0,
+    "gpu_uuid": "GPU-8b169394-58dc-2458-f18b-0fa89b25c607",
+    "gpu_name": "NVIDIA GeForce RTX 3090",
+    "driver": "580.173.02",
+    "gpu_total_memory_mib": 24576,
+    "cuda_visible_devices": "0",
+    "batch_size": 1,
+    "timing": "CUDA events for GPU stages; perf_counter for wall/CPU stages"
+  },
+  "model_deployments": {
+    "sender": {
+      "role": "upstream",
+      "path": "/mnt/hd2/lewis/SwaTReproduction/models/qwen/Qwen3-0.6B",
+      "parameter_count": 751632384,
+      "weight_bytes_in_loaded_dtype": 1503264768,
+      "frozen": true
+    },
+    "receiver": {
+      "role": "downstream",
+      "path": "/mnt/hd2/lewis/SwaTReproduction/models/qwen/Qwen3-4B",
+      "parameter_count": 4022468096,
+      "weight_bytes_in_loaded_dtype": 8044936192,
+      "frozen": true
+    }
+  },
+  "predictions": "/mnt/hd2/lewis/SwaTReproduction/outputs/subproblem4_original_recipe/evaluations/swat_full_cache_no_am_v1/m2_qwen3_0.6b_to_qwen3_4b/hotpotqa/P3/predictions.jsonl"
+}

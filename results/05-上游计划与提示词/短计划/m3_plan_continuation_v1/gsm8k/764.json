@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 764,
+  "record_id": "gsm8k:test:00764",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Leila spends 3 * $2 = $6  \nJack spends 5 * $1 = $5  \nChase spends 1 * $3 = $3  \nTotal = 6 + 5 + 3 = 14  \nAnswer: 14",
+        "finish_reason": "eos",
+        "tokens": 55,
+        "metrics": {
+          "parsed_prediction": "14",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Calculate the cost of the cucumbers:  \n   $3 \\text{ cucumbers} \\times \\$2 = \\$6$\n\n2. Calculate the cost of the tomatoes:  \n   $5 \\text{ tomatoes} \\times \\$1 = \\$5$\n\n3. Calculate the cost of the lettuce:  \n   $1 \\text{ lettuce} \\times \\$3 = \\$3$\n\n4. Add all the costs together:  \n   $6 + 5 + 3 = \\$14$\n\nAnswer: 14",
+        "finish_reason": "eos",
+        "tokens": 110,
+        "metrics": {
+          "parsed_prediction": "14",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

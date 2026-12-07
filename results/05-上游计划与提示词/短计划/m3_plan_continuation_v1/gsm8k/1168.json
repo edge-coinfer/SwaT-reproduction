@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1168,
+  "record_id": "gsm8k:test:01168",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The red rope was 4 times the length of the blue rope. The blue rope was 7 centimeters shorter than the yellow rope. The 3 ropes had a combined length of 37 centimeters. \n\n1. The blue rope was 7 centimeters shorter than the yellow rope, so the yellow rope was 7 + 4 = 11 centimeters longer than the blue rope.\n2. The red rope was 4 times the length of the blue rope, so the red rope was 4 * 7 = 28 centimeters.\n3. The combined length of the 3 ropes is 37 centimeters. The yellow rope is 11 centimeters longer than the blue rope, so the yellow rope is 11 + 7 = 18 centimeters. The red rope is 28 centimeters, and the yellow rope is 18 centimeters. The total length is 28 + 18 + 7 = 53 centimeters, which is not 37. \n\nWait, there's a mistake here. Let's recalculate:\n\n1. The blue rope was 7 centimeters shorter than the yellow rope. So the yellow rope is 7 + 4 = 11 centimeters longer than the blue rope.\n2. The red rope was 4 times the length of the blue rope, so the red rope is 4 * 7 = 28 centimeters.\n3. The yellow rope is 11 centimeters longer than the blue rope, so the yellow rope is 7 + 4 + 11 = 22 centimeters.\n4. The total length of the 3 ropes is 28 (red) + 22 (yellow) + 7 (blue) = 57 centimeters, which is not 37. \n\nWait, there's still a mistake. Let's recalculate:\n\n1. The blue rope was 7 centimeters shorter than the yellow rope. So the yellow rope is 7 + 4 = 11 centimeters longer than the blue rope.\n2. The red rope was 4 times the length of the blue rope, so the red rope is 4 * 7 = 28 centimeters.\n3. The yellow rope is 11 centimeters longer than the blue rope, so the yellow rope is 7 + 4 + 11 = 22 centimeters.\n4. The total length of the",
+        "finish_reason": "cutoff",
+        "tokens": 512,
+        "metrics": {
+          "parsed_prediction": "4",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The red rope was 4 times the length of the blue rope. The blue rope was 7 centimeters shorter than the yellow rope. The combined length of the 3 ropes was 37 centimeters. \n\nLet the length of the yellow rope be $ y $. Then the blue rope is $ y - 7 $, and the red rope is $ 4(y - 7) $. The combined length is $ y + (y - 7) + 4(y - 7) = 37 $. \n\nSolving the equation: \n$$ y + (y - 7) + 4(y - 7) = 37 $$\n$$ y + y - 7 + 4y - 28 = 37 $$\n$$ 6y - 35 = 37 $$\n$$ 6y = 72 $$\n$$ y = 12 $$\n\nThe red rope is $ 4 \\times 12 = 48 $ centimeters. \n\nAnswer: 48",
+        "finish_reason": "eos",
+        "tokens": 216,
+        "metrics": {
+          "parsed_prediction": "48",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

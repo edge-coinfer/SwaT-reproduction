@@ -1,0 +1,16 @@
+{
+  "prediction": "#### 18,360\n\n#### 18,360",
+  "tokens": 17,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nThe product of two consecutive page numbers is $18{,}360.$ What is the sum of the two page numbers?\n</TASK>\n\n<ANALYSIS>\nLet the two consecutive page numbers be $n$ and $n+1$. Their product is given by $n(n+1) = 18{,}360$. To find the sum, we need to solve this quadratic equation and then add the two solutions. A useful consistency check is to ensure that the product of the two numbers equals 18,360 after finding the values. Additionally, since page numbers are positive integers, we can focus on positive roots of the equation.\n</ANALYSIS>",
+    "tokens": 147,
+    "finish_reason": "eos"
+  },
+  "extracted": 18360,
+  "correct": false,
+  "gold": 271,
+  "index": 189,
+  "id": "MATH/train/algebra/71",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

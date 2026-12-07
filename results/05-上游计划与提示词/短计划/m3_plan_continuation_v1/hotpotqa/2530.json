@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 2530,
+  "record_id": "hotpotqa_bridge:validation:5a7217f255429971e9dc9260",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Jane Ann Henson",
+        "finish_reason": "eos",
+        "tokens": 4,
+        "metrics": {
+          "parsed_prediction": "jane ann henson",
+          "exact_match": 0.0,
+          "f1": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Sir Nicholas Winterton",
+        "finish_reason": "eos",
+        "tokens": 5,
+        "metrics": {
+          "parsed_prediction": "sir nicholas winterton",
+          "exact_match": 0.0,
+          "f1": 0.8571428571428571
+        }
+      }
+    }
+  }
+}

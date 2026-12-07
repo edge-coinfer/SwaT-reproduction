@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 784,
+  "record_id": "gsm8k:test:00784",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Calculate the number of days Andy uses his car: Monday to Friday is 5 days.\n2. Calculate the total distance he travels: 5 miles/day * 5 days = 25 miles.\n3. Calculate the total fuel consumption: 25 miles / 10 MPG = 2.5 gallons.\n4. Calculate the total cost: 2.5 gallons * $3/gallon = $7.50.\n5. The answer is $7.50.",
+        "finish_reason": "eos",
+        "tokens": 102,
+        "metrics": {
+          "parsed_prediction": "7.50",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. The car fuel efficiency is 10 MPG.\n2. The distance from home to office is 5 miles.\n3. The car is used for 5 days a week (Monday to Friday).\n4. The price for regular gas is $3 per gallon.\n5. Calculate the total gas consumed per week: $3/gallon * 5 days * 5 miles = $75.\n6. Calculate the total cost: $75 / 10 MPG * 5 days = $375.\n\nAnswer: 375",
+        "finish_reason": "eos",
+        "tokens": 113,
+        "metrics": {
+          "parsed_prediction": "375",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 545,
+  "record_id": "gsm8k:test:00545",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Jeff walks 3 miles to work and 3 miles back each day he works. He works 5 times a week. So, the total distance he walks is 3 miles/day * 5 days/week = 15 miles.",
+        "finish_reason": "eos",
+        "tokens": 49,
+        "metrics": {
+          "parsed_prediction": "15",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Jeff walks 3 miles to work and 3 miles back each day. He works 5 times a week. \n\nTotal distance walked = 3 miles/day * 5 days/week * 2 (to work and back) = 30 miles. \n\nAnswer: 30",
+        "finish_reason": "eos",
+        "tokens": 59,
+        "metrics": {
+          "parsed_prediction": "30",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 1778,
+  "record_id": "hotpotqa_bridge:validation:5adbfb6b55429947ff17388d",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Alonso López",
+        "finish_reason": "eos",
+        "tokens": 3,
+        "metrics": {
+          "parsed_prediction": "alonso lópez",
+          "exact_match": 0.0,
+          "f1": 0.28571428571428575
+        }
+      },
+      "plan": {
+        "prediction": "Alonso López",
+        "finish_reason": "eos",
+        "tokens": 3,
+        "metrics": {
+          "parsed_prediction": "alonso lópez",
+          "exact_match": 0.0,
+          "f1": 0.28571428571428575
+        }
+      }
+    }
+  }
+}

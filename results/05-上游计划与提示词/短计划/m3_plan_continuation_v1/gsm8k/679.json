@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 679,
+  "record_id": "gsm8k:test:00679",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "6 potatoes makes 36 hash browns, so 1 potato makes 6 hash browns. 96 potatoes makes 96 * 6 = 576 hash browns.",
+        "finish_reason": "eos",
+        "tokens": 41,
+        "metrics": {
+          "parsed_prediction": "576",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "6 potatoes make 36 hash browns, so 1 potato makes 6 hash browns.  \n96 potatoes make 96 * 6 = 576 hash browns.  \n576 hash browns can be made out of 96 potatoes.  \n\nAnswer: 576",
+        "finish_reason": "eos",
+        "tokens": 65,
+        "metrics": {
+          "parsed_prediction": "576",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

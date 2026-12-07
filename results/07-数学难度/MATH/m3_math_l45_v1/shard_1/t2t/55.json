@@ -1,0 +1,16 @@
+{
+  "prediction": "#### 12\n\nThe value of $ c $ is 12.",
+  "tokens": 16,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nA parabola with equation $y=x^2+bx+c$ passes through the points $(-1,-11)$ and $(3,17)$. What is $c$?\n</TASK>\n\n<ANALYSIS>\nTo find the value of $c$, we can substitute the given points into the equation of the parabola. This will give us a system of equations that we can solve for $b$ and $c$. \n\nFor the point $(-1, -11)$:\n$$\n-11 = (-1)^2 + b(-1) + c \\implies -11 = 1 - b + c \\implies -12 = -b + c \\quad \\text{(1)}\n$$\n\nFor the point $(3, 17)$:\n$$\n17 = (3)^2 + b(3) + c \\implies 17 = 9 + 3b + c \\implies 8 = 3b + c \\quad \\text{(2)}\n$$\n\nWe now have a system of two equations:\n1. $-12 = -b + c$\n2. $8 = 3b + c$\n\nA useful consistency check is to ensure that the two equations are not contradictory and that they can be solved simultaneously for $b$ and $c$. Subtracting equation (1) from equation (2) will help eliminate $c$ and solve for $b$. Once $b$ is found, substitute it back into one of the equations to find $c$.",
+    "tokens": 323,
+    "finish_reason": "eos"
+  },
+  "extracted": null,
+  "correct": false,
+  "gold": -7,
+  "index": 55,
+  "id": "MATH/train/algebra/1662",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

@@ -1,0 +1,12 @@
+{
+  "prediction": "The numbers from 10 through 99 inclusive are 10, 11, 12, ..., 99. The digit 6 appears in the tens place for the numbers 60-69, which is 10 times. Therefore, the digit 6 is written 10 times.",
+  "tokens": 68,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 19,
+  "index": 8,
+  "id": "MATH/train/prealgebra/493",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

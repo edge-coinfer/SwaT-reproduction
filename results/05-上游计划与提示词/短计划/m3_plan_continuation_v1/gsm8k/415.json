@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 415,
+  "record_id": "gsm8k:test:00415",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Joanne gathers 30 apples from the tallest trees, half of that from the shortest trees (15 apples), and more apples from the average trees. She doesn't take any from the average trees. Her sister gathers twice as many apples from the tallest trees and 3 times as many from the shortest trees. She doesn't take any from the average trees. The combined total is 500 apples.\n\nJoanne gathers 30 + 15 + x = 45 + x apples from the average trees. Her sister gathers 60 + 45 = 105 apples from the tallest trees and 135 apples from the shortest trees. The combined total is 500 apples.\n\nJoanne’s total is 45 + x = 500 - 105 - 135 = 260. Therefore, x = 260 - 45 = 215.\n\nThe answer is 215.",
+        "finish_reason": "eos",
+        "tokens": 206,
+        "metrics": {
+          "parsed_prediction": "215",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Joanne gathers 30 apples from the tallest trees, half of that from the shortest trees (15 apples), and more apples from the average trees. Her sister gathers twice as many from the tallest trees (60 apples) and 3 times as many from the shortest trees (45 apples), and no apples from the average trees. The total apples gathered by both sisters is 500.\n\nJoanne gathers 30 + 15 + x = 45 + x apples from the average trees. Her sister gathers 60 + 45 = 105 apples from the tallest and shortest trees, and 0 from the average trees. The total apples is 45 + x + 105 = 150 + x = 500. Solving for x gives x = 350. \n\nTherefore, Joanne gathered 350 apples from the average trees. \n\nAnswer: 350",
+        "finish_reason": "eos",
+        "tokens": 200,
+        "metrics": {
+          "parsed_prediction": "350",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

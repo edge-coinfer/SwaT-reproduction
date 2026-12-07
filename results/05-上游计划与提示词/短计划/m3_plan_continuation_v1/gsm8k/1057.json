@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1057,
+  "record_id": "gsm8k:test:01057",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Jill and her friends watch 4 movies every Saturday and half the number of movies on Sunday than on Saturday. If they watch movies every weekend, how many movies can they watch in 4 weeks?\n\n1. On Saturday, they watch 4 movies.\n2. On Sunday, they watch half the number of movies on Saturday, which is 4 / 2 = 2 movies.\n3. In 4 weeks, there are 2 Saturdays and 2 Sundays.\n4. Total movies watched in 4 weeks = (4 + 2) * 2 = 12.\n\nAnswer: 12",
+        "finish_reason": "eos",
+        "tokens": 125,
+        "metrics": {
+          "parsed_prediction": "12",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Jill and her friends watch 4 movies every Saturday and half the number of movies on Sunday than on Saturday. If they watch movies every weekend, how many movies can they watch in 4 weeks?\n\n1. On Saturday, they watch 4 movies.\n2. On Sunday, they watch half the number of movies on Saturday, which is 4 / 2 = 2 movies.\n3. In 4 weeks, they watch 4 movies per Saturday and 2 movies per Sunday.\n4. Total movies per week: 4 + 2 = 6.\n5. In 4 weeks: 6 * 4 = 24.\n\nAnswer: 24",
+        "finish_reason": "eos",
+        "tokens": 138,
+        "metrics": {
+          "parsed_prediction": "24",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

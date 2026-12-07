@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 583,
+  "record_id": "gsm8k:test:00583",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Judy found that her friend had brought 40 cups and 20 more dishes than she had brought. She had brought 40 cups and 20 more dishes than she had brought. The total number of utensils brought by the two is 40 + 20 = 60.",
+        "finish_reason": "eos",
+        "tokens": 64,
+        "metrics": {
+          "parsed_prediction": "60",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Judy brought 12 cups and twice as many dishes as cups, so she brought 24 dishes. At the event, she found her friend had brought 40 cups and 20 more dishes than she had brought. So, she had brought 24 dishes, and her friend had brought 40 + 24 = 64 dishes. The total number of utensils brought by the two is 12 + 24 + 40 + 64 = 140. \n\nThe answer is 140.",
+        "finish_reason": "eos",
+        "tokens": 117,
+        "metrics": {
+          "parsed_prediction": "140",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

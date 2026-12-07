@@ -1,0 +1,11 @@
+{
+  "prediction": "To find the product of all integer divisors of $105$ that also divide $14$, we first identify the divisors of $105$ and $14$.\n\n### Step 1: Find all divisors of $105$\nThe prime factorization of $105$ is:\n$$\n105 = 3 \\times 5 \\times 7\n$$\nSo the divisors of $105$ are:\n$$\n1, 3, 5, 7, 15, 21, 35, 105\n$$\n\n### Step 2: Find all divisors of $14$\nThe prime factorization of $14$ is:\n$$\n14 = 2 \\times 7\n$$\nSo the divisors of $14$ are:\n$$\n1, 2, 7, 14\n$$\n\n### Step 3: Find the intersection of divisors of $105$ and $14$\nThe common divisors of $105$ and $14$ are:\n$$\n1\n$$\n\n### Step 4: Compute the product of the common divisors\n$$\n1 \\times 1 = 1\n$$\n\n### Final Answer:\n$$\n\\boxed{1}\n$$",
+  "finish_reason": "eos",
+  "tokens": 280,
+  "extracted": 1,
+  "correct": false,
+  "gold": 49,
+  "index": 22,
+  "id": "MATH/train/prealgebra/1014",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

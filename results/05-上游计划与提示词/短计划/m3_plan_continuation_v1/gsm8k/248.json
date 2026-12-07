@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 248,
+  "record_id": "gsm8k:test:00248",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The chef bought 4 bags of onions, each weighing 50 pounds. A pound of onions costs $1.50. The total cost is calculated as follows:\n\n1. Calculate the total weight of the onions: $4 \\times 50 = 200$ pounds.\n2. Calculate the total cost: $200 \\times 1.50 = 300$ dollars.\n\nThe chef spent $300.",
+        "finish_reason": "eos",
+        "tokens": 94,
+        "metrics": {
+          "parsed_prediction": "300",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The chef bought 4 bags of onions, each weighing 50 pounds. Each pound costs $1.50. \n\n1. Calculate the total weight of the onions:  \n   $ 4 \\text{ bags} \\times 50 \\text{ pounds/bag} = 200 \\text{ pounds} $\n\n2. Calculate the total cost:  \n   $ 200 \\text{ pounds} \\times 1.50 \\text{ dollars/pound} = 300 \\text{ dollars} $\n\nThe chef spent $300. \n\nAnswer: 300",
+        "finish_reason": "eos",
+        "tokens": 128,
+        "metrics": {
+          "parsed_prediction": "300",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

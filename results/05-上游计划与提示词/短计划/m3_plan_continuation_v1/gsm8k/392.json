@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 392,
+  "record_id": "gsm8k:test:00392",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "He saves $20% of $60, which is $12, so the total savings is $12.",
+        "finish_reason": "eos",
+        "tokens": 26,
+        "metrics": {
+          "parsed_prediction": "12",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "He saves $100 by cancelling his $60 cable package.",
+        "finish_reason": "eos",
+        "tokens": 15,
+        "metrics": {
+          "parsed_prediction": "60",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

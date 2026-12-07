@@ -1,0 +1,12 @@
+{
+  "prediction": "1. Lee can make 18 cookies with 2 cups of flour.  \n2. To find out how many cookies he can make with 3 cups of flour, we divide the total number of cookies by the number of cups of flour:  \n   $$\n   \\frac{18}{2} = 9\n   $$  \n3. Since he has 3 cups of flour, he can make $9 \\times 3 = 27$ cookies.  \n\nFinal answer: 27",
+  "tokens": 104,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 27,
+  "correct": true,
+  "gold": 27,
+  "index": 91,
+  "id": "MATH/train/algebra/290",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 1724,
+  "record_id": "hotpotqa_bridge:validation:5ab5ecd75542992aa134a3e6",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Johannes Hendrikus Hubert \"John\" de Mol Jr.",
+        "finish_reason": "eos",
+        "tokens": 15,
+        "metrics": {
+          "parsed_prediction": "johannes hendrikus hubert john de mol jr",
+          "exact_match": 0.0,
+          "f1": 0.7272727272727273
+        }
+      },
+      "plan": {
+        "prediction": "Johannes Hendrik \"John\" de Mol Jr.",
+        "finish_reason": "eos",
+        "tokens": 12,
+        "metrics": {
+          "parsed_prediction": "johannes hendrik john de mol jr",
+          "exact_match": 0.0,
+          "f1": 0.8
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "prediction": "The area of a square is equal to the square of its side length. Since the area is 400 cm², the side length is $\\sqrt{400} = 20$ cm. The perimeter of a square is $4 \\times \\text{side length} = 4 \\times 20 = 80$ cm. \n\n#### 80",
+  "finish_reason": "eos",
+  "tokens": 80,
+  "extracted": 80,
+  "correct": true,
+  "gold": 80,
+  "index": 98,
+  "id": "MATH/train/prealgebra/318",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

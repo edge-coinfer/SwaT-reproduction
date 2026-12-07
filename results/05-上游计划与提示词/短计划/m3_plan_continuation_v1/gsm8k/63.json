@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 63,
+  "record_id": "gsm8k:test:00063",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "# Calculate the total amount Aleena had paid for the streaming service by the end of the year\ninitial_amount = 140\nfirst_half = initial_amount * 0.5\nsecond_half = initial_amount * 0.5 * 0.9\ntotal = first_half + second_half\nprint(total)",
+        "finish_reason": "eos",
+        "tokens": 66,
+        "metrics": {
+          "parsed_prediction": "0.9",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The streaming service charges her $140 per month. If the initial amount for the first half of the year is $140, and then the other half is $140 - 10% of $140 = $126, then the total amount she paid for the year is:\n\n$140 + $126 = $266.\n\nThe answer is 266.",
+        "finish_reason": "eos",
+        "tokens": 89,
+        "metrics": {
+          "parsed_prediction": "266",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

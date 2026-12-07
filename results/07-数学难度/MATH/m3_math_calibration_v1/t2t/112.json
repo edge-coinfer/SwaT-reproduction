@@ -1,0 +1,16 @@
+{
+  "prediction": "#### 20\n\n#### 20",
+  "tokens": 9,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nIn how many ways can a President and a Vice-President be chosen from a group of 5 people (assuming that the President and the Vice-President cannot be the same person)?\n</TASK>\n\n<ANALYSIS>\nThis is a permutation problem where we need to select 2 distinct people from a group of 5 and assign them specific roles: President and Vice-President. Since the order matters (President is different from Vice-President), we use permutations. The number of permutations of 5 people taken 2 at a time is calculated as P(n, k) = n! / (n - k)!, where n = 5 and k = 2. A useful consistency check is to consider that for each choice of President, there are 4 remaining choices for Vice-President, so 5 × 4 = 20, which matches the permutation formula.",
+    "tokens": 177,
+    "finish_reason": "eos"
+  },
+  "extracted": 20,
+  "correct": true,
+  "gold": 20,
+  "index": 112,
+  "id": "MATH/train/prealgebra/643",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

@@ -1,0 +1,12 @@
+{
+  "prediction": "The pattern shows that the number of zeros in the expansion of $99,\\!999^2$ is 2.",
+  "tokens": 27,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 7,
+  "index": 93,
+  "id": "MATH/train/algebra/1316",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

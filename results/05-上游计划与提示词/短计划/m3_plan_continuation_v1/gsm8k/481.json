@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 481,
+  "record_id": "gsm8k:test:00481",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The 2010 penny is three-quarters of the 1959 penny. So, the weight of the 2010 penny is (3/4) * 48 = 36 grains. The combined weight of the two pennies is 36 + 48 = 84 grains.",
+        "finish_reason": "eos",
+        "tokens": 69,
+        "metrics": {
+          "parsed_prediction": "84",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The 2010 penny is three-quarters of the weight of the 1959 penny. The 1959 penny weighs 48 grains. \n\nThe weight of the 2010 penny is $ \\frac{3}{4} \\times 48 = 36 $ grains.\n\nThe combined weight of the two pennies is $ 36 + 48 = 84 $ grains.\n\nThe combined weight of the two pennies is 84 grains.",
+        "finish_reason": "eos",
+        "tokens": 105,
+        "metrics": {
+          "parsed_prediction": "84",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

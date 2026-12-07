@@ -1,0 +1,11 @@
+{
+  "prediction": "The least positive multiple of 9 that is not a lucky integer is:\n\n#### 18",
+  "finish_reason": "eos",
+  "tokens": 19,
+  "extracted": 18,
+  "correct": false,
+  "gold": 99,
+  "index": 180,
+  "id": "MATH/train/prealgebra/392",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

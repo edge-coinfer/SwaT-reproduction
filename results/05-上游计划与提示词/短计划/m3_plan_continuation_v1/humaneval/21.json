@@ -1,0 +1,199 @@
+{
+  "dataset": "humaneval",
+  "index": 21,
+  "record_id": "humaneval:test:HumanEval/21",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "empty": {
+      "empty": {
+        "prediction": "    return [round(x / 100) for x in numbers]\n",
+        "answer_ids": [
+          262,
+          470,
+          508,
+          1049,
+          2075,
+          608,
+          220,
+          16,
+          15,
+          15,
+          8,
+          369,
+          856,
+          304,
+          5109,
+          921
+        ],
+        "tokens": 16,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "plan": {
+        "prediction": "    rescale_to_unit = [round((x - min(numbers)) / max(numbers)) for x in numbers]\n    return rescale_to_unit\n",
+        "answer_ids": [
+          262,
+          592,
+          2246,
+          2346,
+          14832,
+          284,
+          508,
+          1049,
+          1188,
+          87,
+          481,
+          1308,
+          47207,
+          593,
+          608,
+          1932,
+          47207,
+          593,
+          369,
+          856,
+          304,
+          5109,
+          921,
+          262,
+          470,
+          592,
+          2246,
+          2346,
+          14832,
+          198
+        ],
+        "tokens": 30,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    "plan": {
+      "empty": {
+        "prediction": "    return [min(x) for x in numbers] + [x - min(x) for x in numbers]\n",
+        "answer_ids": [
+          262,
+          470,
+          508,
+          1065,
+          2075,
+          8,
+          369,
+          856,
+          304,
+          5109,
+          60,
+          488,
+          508,
+          87,
+          481,
+          1308,
+          2075,
+          8,
+          369,
+          856,
+          304,
+          5109,
+          921
+        ],
+        "tokens": 23,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "TypeError"
+        }
+      },
+      "plan": {
+        "prediction": "    rescale_to_unit = [round((x - min(numbers)) / max(numbers)) for x in numbers]\n    return rescale_to_unit\n",
+        "answer_ids": [
+          262,
+          592,
+          2246,
+          2346,
+          14832,
+          284,
+          508,
+          1049,
+          1188,
+          87,
+          481,
+          1308,
+          47207,
+          593,
+          608,
+          1932,
+          47207,
+          593,
+          369,
+          856,
+          304,
+          5109,
+          921,
+          262,
+          470,
+          592,
+          2246,
+          2346,
+          14832,
+          198
+        ],
+        "tokens": 30,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    "original": {
+      "empty": {
+        "prediction": "return [x / len(numbers) for x in numbers]",
+        "finish_reason": "eos",
+        "tokens": 13,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "SyntaxError"
+        }
+      },
+      "plan": {
+        "prediction": "rescale_to_unit = [round((x / max(numbers)) * 100) for x in numbers]\n    return rescale_to_unit",
+        "finish_reason": "eos",
+        "tokens": 31,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "IndentationError"
+        }
+      }
+    }
+  }
+}

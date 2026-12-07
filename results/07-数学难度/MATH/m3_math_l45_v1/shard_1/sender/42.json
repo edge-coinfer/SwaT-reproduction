@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nWhat is the greatest integer less than 100 for which the greatest common divisor of that integer and 12 is 4?\n</TASK>\n\n<ANALYSIS>\nTo solve this problem, we need to find the largest integer less than 100 that shares a greatest common divisor (GCD) of 4 with 12. \n\nFirst, note that the GCD of a number and 12 being 4 means the number must be a multiple of 4 but not a multiple of any higher common factor with 12. Since 12 factors into $2^2 \\times 3$, the number must be divisible by 4 (i.e., $2^2$) but not by 3 or any higher power of 2 (like 8) that would increase the GCD.\n\nA useful consistency check is to ensure that the number is divisible by 4 but not by 6 (since 6 is $2 \\times 3$), as that would make the GCD at least 2. Additionally, the number should not be divisible by 12, as that would make the GCD 12, not 4.\n\nThus, we are looking for the largest number less than 100 that is divisible by 4 but not by 3 or 12. This narrows down the candidates to numbers like 96, 92, 88, etc., and we can test them to find the correct one.",
+  "finish_reason": "eos",
+  "tokens": 312,
+  "index": 42,
+  "id": "MATH/train/prealgebra/13",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

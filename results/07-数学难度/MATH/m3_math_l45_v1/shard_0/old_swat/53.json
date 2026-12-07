@@ -1,0 +1,12 @@
+{
+  "prediction": "The problem is to find how many integers $ n $ satisfy the inequality:\n\n$$\n\\sqrt{n} \\le \\sqrt{4n - 6} < \\sqrt{2n + 5}\n$$\n\nSquaring all parts of the inequality:\n\n$$\nn \\le 4n - 6 < 2n + 5\n$$\n\nSimplifying:\n\n$$\nn \\le 4n - 6 \\Rightarrow 0 \\le 3n - 6 \\Rightarrow n \\ge 2\n$$\n\n$$\n4n - 6 < 2n + 5 \\Rightarrow 2n < 11 \\Rightarrow n < 5.5\n$$\n\nSince $ n $ must be an integer, the possible values of $ n $ are $ 2, 3, 4 $.\n\nThus, the number of integers $ n $ is $ 3 $.\n\nAnswer: 3",
+  "tokens": 192,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 3,
+  "correct": false,
+  "gold": 4,
+  "index": 53,
+  "id": "MATH/train/algebra/68",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

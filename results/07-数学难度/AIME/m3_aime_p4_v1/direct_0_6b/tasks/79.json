@@ -1,0 +1,16 @@
+{
+  "id": "2024-II-13",
+  "index": 79,
+  "year": 2024,
+  "gold": 321,
+  "signature": "86193d06af4da7b85fb71f5c077580cf4ca88bc1448b3c2b4abc4fadc289d4e3",
+  "prompt_tokens": 135,
+  "prediction": "We are given that $\\omega \\neq 1$ is a 13th root of unity, and we are to compute the remainder when:\n\n$$\n\\prod_{k=0}^{12}(2 - 2\\omega^k + \\omega^{2k})\n$$\n\nis divided by 1000.\n\n---\n\n### Step 1: Simplify the expression\n\nLet’s denote:\n\n$$\nP = \\prod_{k=0}^{12}(2 - 2\\omega^k + \\omega^{2k})\n$$\n\nWe can factor the expression inside the product:\n\n$$\n2 - 2\\omega^k + \\omega^{2k} = 2(1 - \\omega^k) + \\omega^{2k}\n$$\n\nBut instead, notice that:\n\n$$\n2 - 2\\omega^k + \\omega^{2k} = (1 - \\omega^k)^2 + 1\n$$\n\nSo:\n\n$$\nP = \\prod_{k=0}^{12} \\left( (1 - \\omega^k)^2 + 1 \\right)\n$$\n\n---\n\n### Step 2: Use properties of roots of unity\n\nLet’s consider the roots of the polynomial:\n\n$$\nx^{13} - 1 = 0\n$$\n\nThe roots are $\\omega^k$ for $k = 0, 1, \\dots, 12$. Note that $\\omega^k$ are the 13th roots of unity, and $\\omega^0 = 1$.\n\nWe are interested in the product:\n\n$$\n\\prod_{k=0}^{12} \\left( (1 - \\omega^k)^2 + 1 \\right)\n$$\n\nLet’s denote:\n\n$$\nQ = \\prod_{k=0}^{12} \\left( (1 - \\omega^k)^2 + 1 \\right)\n$$\n\nWe can rewrite this as:\n\n$$\nQ = \\prod_{k=0}^{12} \\left( (1 - \\omega^k)^2 + 1 \\right)\n$$\n\nLet’s consider the expression:\n\n$$\n(1 - \\omega^k)^2 + 1 = 1 - 2\\omega^k + \\omega^{2k} + 1 = 2 - 2\\omega^k + \\omega^{2k}\n$$\n\nSo we are back to the original expression.\n\n---\n\n### Step 3: Use symmetry and properties of roots of unity\n\nLet’s consider the product:\n\n$$\n\\prod_{k=0}^{12} (2 - 2\\omega^k + \\omega^{2k})\n$$\n\nLet’s denote:\n\n$$\nP = \\prod_{k=0}^{12} (2 - 2\\omega^k + \\omega^{2k})\n$$\n\nWe can observe that:\n\n$$\n2 - 2\\omega^k + \\omega^{2k} = (1 - \\omega^k)^2 + 1\n$$\n\nLet’s consider the product:\n\n$$\n\\prod_{k=0}^{12} (1 - \\omega^k)^2 + 1\n$$\n\nLet’s denote:\n\n$$\nQ = \\prod_{k=0}^{12} (1 - \\omega^k)^2 + 1\n$$\n\nWe can use the fact that:\n\n$$\n\\prod_{k=0}^{12} (1 - \\omega^k) = 0\n$$\n\nSo:\n\n$$\n\\prod_{k=0}^{12} (1 - \\omega^k)^2 = 0\n$$\n\nTherefore:\n\n$$\nQ = \\prod_{k=0}^{12} (1 - \\omega^k)^2 + 1 = 0 + 1 = 1\n$$\n\nSo:\n\n$$\nP = 1\n$$\n\n---\n\n### Final Answer:\n\n$$\n\\boxed{1000}\n$$",
+  "tokens": 844,
+  "finish_reason": "eos",
+  "score": {
+    "extracted": null,
+    "correct": false,
+    "strict_format": false
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 387,
+  "record_id": "gsm8k:test:00387",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "6 * 2 + 8 * 3 = 12 + 24 = 36",
+        "finish_reason": "eos",
+        "tokens": 22,
+        "metrics": {
+          "parsed_prediction": "36",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The eraser costs $2 and the pencil costs $3.  \n6 erasers = 6 * $2 = $12  \n8 pencils = 8 * $3 = $24  \nTotal cost = $12 + $24 = $36  \n\nAnswer: 36",
+        "finish_reason": "eos",
+        "tokens": 61,
+        "metrics": {
+          "parsed_prediction": "36",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

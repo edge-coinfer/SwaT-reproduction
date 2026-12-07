@@ -1,0 +1,150 @@
+{
+  "n": 120,
+  "methods": {
+    "t2t": {
+      "correct": 3,
+      "total": 120,
+      "unparsed": 65,
+      "cutoff": 4,
+      "strict_format": 54
+    },
+    "old_swat": {
+      "correct": 0,
+      "total": 120,
+      "unparsed": 106,
+      "cutoff": 17,
+      "strict_format": 0
+    },
+    "aime_swat": {
+      "correct": 0,
+      "total": 120,
+      "unparsed": 116,
+      "cutoff": 100,
+      "strict_format": 0
+    }
+  },
+  "by_year": {
+    "2022": {
+      "t2t": {
+        "correct": 0,
+        "total": 30,
+        "unparsed": 18,
+        "cutoff": 3,
+        "strict_format": 12
+      },
+      "old_swat": {
+        "correct": 0,
+        "total": 30,
+        "unparsed": 25,
+        "cutoff": 2,
+        "strict_format": 0
+      },
+      "aime_swat": {
+        "correct": 0,
+        "total": 30,
+        "unparsed": 29,
+        "cutoff": 25,
+        "strict_format": 0
+      }
+    },
+    "2023": {
+      "t2t": {
+        "correct": 0,
+        "total": 30,
+        "unparsed": 13,
+        "cutoff": 0,
+        "strict_format": 16
+      },
+      "old_swat": {
+        "correct": 0,
+        "total": 30,
+        "unparsed": 29,
+        "cutoff": 6,
+        "strict_format": 0
+      },
+      "aime_swat": {
+        "correct": 0,
+        "total": 30,
+        "unparsed": 29,
+        "cutoff": 24,
+        "strict_format": 0
+      }
+    },
+    "2024": {
+      "t2t": {
+        "correct": 1,
+        "total": 30,
+        "unparsed": 18,
+        "cutoff": 1,
+        "strict_format": 12
+      },
+      "old_swat": {
+        "correct": 0,
+        "total": 30,
+        "unparsed": 27,
+        "cutoff": 5,
+        "strict_format": 0
+      },
+      "aime_swat": {
+        "correct": 0,
+        "total": 30,
+        "unparsed": 29,
+        "cutoff": 25,
+        "strict_format": 0
+      }
+    },
+    "2025": {
+      "t2t": {
+        "correct": 2,
+        "total": 30,
+        "unparsed": 16,
+        "cutoff": 0,
+        "strict_format": 14
+      },
+      "old_swat": {
+        "correct": 0,
+        "total": 30,
+        "unparsed": 25,
+        "cutoff": 4,
+        "strict_format": 0
+      },
+      "aime_swat": {
+        "correct": 0,
+        "total": 30,
+        "unparsed": 29,
+        "cutoff": 26,
+        "strict_format": 0
+      }
+    }
+  },
+  "t2t_sender_cutoff": 0,
+  "paired": {
+    "t2t": {
+      "delta_pp": -2.5,
+      "ci95_pp": [
+        -5.833333333333333,
+        0.0
+      ],
+      "both": 0,
+      "neither": 117,
+      "gained": [],
+      "lost": [
+        "2024-I-2",
+        "2025-dataset-0",
+        "2025-dataset-15"
+      ]
+    },
+    "old_swat": {
+      "delta_pp": 0.0,
+      "ci95_pp": [
+        0.0,
+        0.0
+      ],
+      "both": 0,
+      "neither": 120,
+      "gained": [],
+      "lost": []
+    }
+  },
+  "signature": "9879bf4d445f9ff4f3497c79254652bf66bf50981bfe97ffdd3df2b1226856fc"
+}

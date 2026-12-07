@@ -1,0 +1,12 @@
+{
+  "prediction": "The number of white balls is 3, and the number of red balls is 2. Since there are 9 white balls, the number of red balls is 9 - 3 = 6. \n\nFinal answer: 6",
+  "tokens": 48,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 6,
+  "correct": true,
+  "gold": 6,
+  "index": 84,
+  "id": "MATH/train/prealgebra/21",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

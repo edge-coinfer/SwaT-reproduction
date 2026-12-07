@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nThe sum of two numbers is 6. The difference of their squares is 12. What is the positive difference of the two numbers?\n</TASK>\n\n<ANALYSIS>\nWe are given two equations based on the problem:\n\n1. $ x + y = 6 $\n2. $ x^2 - y^2 = 12 $\n\nWe can use the identity $ x^2 - y^2 = (x + y)(x - y) $ to simplify the second equation. Substituting the first equation into the identity, we get:\n\n$ (x + y)(x - y) = 12 $\n\nSince $ x + y = 6 $, we can substitute that in:\n\n$ 6(x - y) = 12 $\n\nThis equation can be used to find the value of $ x - y $, which is the positive difference of the two numbers. A useful consistency check is to ensure that the values of $ x $ and $ y $ obtained from the equations satisfy both original equations.",
+  "finish_reason": "eos",
+  "tokens": 214,
+  "index": 25,
+  "id": "MATH/train/algebra/1153",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

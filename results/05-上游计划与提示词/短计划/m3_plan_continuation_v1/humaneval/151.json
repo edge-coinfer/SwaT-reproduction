@@ -1,0 +1,255 @@
+{
+  "dataset": "humaneval",
+  "index": 151,
+  "record_id": "humaneval:test:HumanEval/151",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "empty": {
+      "empty": {
+        "prediction": "    sum = 0\n    for num in lst:\n        if num % 2 == 1:\n            sum += num ** 2\n    return sum\n",
+        "answer_ids": [
+          262,
+          2629,
+          284,
+          220,
+          15,
+          198,
+          262,
+          369,
+          1629,
+          304,
+          18845,
+          510,
+          286,
+          421,
+          1629,
+          1018,
+          220,
+          17,
+          621,
+          220,
+          16,
+          510,
+          310,
+          2629,
+          1421,
+          1629,
+          3070,
+          220,
+          17,
+          198,
+          262,
+          470,
+          2629,
+          198
+        ],
+        "tokens": 34,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "plan": {
+        "prediction": "    sum = 0\n    for i in lst:\n        if i % 2 == 1:\n            sum += i ** 2\n    return sum\n",
+        "answer_ids": [
+          262,
+          2629,
+          284,
+          220,
+          15,
+          198,
+          262,
+          369,
+          600,
+          304,
+          18845,
+          510,
+          286,
+          421,
+          600,
+          1018,
+          220,
+          17,
+          621,
+          220,
+          16,
+          510,
+          310,
+          2629,
+          1421,
+          600,
+          3070,
+          220,
+          17,
+          198,
+          262,
+          470,
+          2629,
+          198
+        ],
+        "tokens": 34,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    "plan": {
+      "empty": {
+        "prediction": "    sum = 0\n    for num in lst:\n        if num < 0 or not num.is_integer():\n            continue\n        if num % 2 == 1:\n            sum += num ** 2\n    return sum\n",
+        "answer_ids": [
+          262,
+          2629,
+          284,
+          220,
+          15,
+          198,
+          262,
+          369,
+          1629,
+          304,
+          18845,
+          510,
+          286,
+          421,
+          1629,
+          366,
+          220,
+          15,
+          476,
+          537,
+          1629,
+          2079,
+          31725,
+          3932,
+          310,
+          3060,
+          198,
+          286,
+          421,
+          1629,
+          1018,
+          220,
+          17,
+          621,
+          220,
+          16,
+          510,
+          310,
+          2629,
+          1421,
+          1629,
+          3070,
+          220,
+          17,
+          198,
+          262,
+          470,
+          2629,
+          198
+        ],
+        "tokens": 49,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AttributeError"
+        }
+      },
+      "plan": {
+        "prediction": "    sum = 0\n    for i in lst:\n        if i % 2 == 1 and i > 0:\n            sum += i ** 2\n    return sum\n",
+        "answer_ids": [
+          262,
+          2629,
+          284,
+          220,
+          15,
+          198,
+          262,
+          369,
+          600,
+          304,
+          18845,
+          510,
+          286,
+          421,
+          600,
+          1018,
+          220,
+          17,
+          621,
+          220,
+          16,
+          323,
+          600,
+          861,
+          220,
+          15,
+          510,
+          310,
+          2629,
+          1421,
+          600,
+          3070,
+          220,
+          17,
+          198,
+          262,
+          470,
+          2629,
+          198
+        ],
+        "tokens": 39,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 1.0
+        },
+        "execution": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    "original": {
+      "empty": {
+        "prediction": "sum = 0\n    for i in lst:\n        if i % 2 == 1:\n            sum += i ** 2\n    return sum",
+        "finish_reason": "eos",
+        "tokens": 34,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "IndentationError"
+        }
+      },
+      "plan": {
+        "prediction": "def double_the_difference(lst):\n    sum = 0\n    for i in lst:\n        if i % 2 == 1:\n            sum += i ** 2\n    return sum",
+        "finish_reason": "eos",
+        "tokens": 40,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    }
+  }
+}

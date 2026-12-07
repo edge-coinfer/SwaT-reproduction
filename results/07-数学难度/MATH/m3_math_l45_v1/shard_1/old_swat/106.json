@@ -1,0 +1,12 @@
+{
+  "prediction": "Two years ago, there were 20 trailer homes on Elm Street with an average age of 18 years. Today, the average age of all the trailer homes on Elm Street is 14 years. \n\nTo find the number of new trailer homes added two years ago, we can use the formula for the average age:\n\n$$\n\\text{Average age} = \\frac{\\text{Total age of all homes}}{\\text{Total number of homes}}\n$$\n\nLet $ x $ be the number of new trailer homes added two years ago. Then:\n\n$$\n14 = \\frac{20 \\times 18 + x}{20 + x}\n$$\n\nSolving for $ x $:\n\n$$\n14(20 + x) = 20 \\times 18 + x\n$$\n$$\n280 + 14x = 360 + x\n$$\n$$\n13x = 80\n$$\n$$\nx = 8\n$$\n\nSo, the number of new trailer homes added two years ago is 8.",
+  "tokens": 228,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 8,
+  "correct": false,
+  "gold": 10,
+  "index": 106,
+  "id": "MATH/train/prealgebra/802",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1078,
+  "record_id": "gsm8k:test:01078",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "10 toothpicks per week for 12 weeks = 120 toothpicks\n200 toothpicks - 120 toothpicks = 80 toothpicks\n80 toothpicks / 10 toothpicks per week = 8 weeks\n8 weeks + 8 weeks = 16 weeks\n\nAnswer: 16",
+        "finish_reason": "eos",
+        "tokens": 79,
+        "metrics": {
+          "parsed_prediction": "16",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Melanie starts saving toothpicks at a rate of 10 toothpicks per week.\n2. Over 12 weeks, she saves 10 * 12 = 120 toothpicks.\n3. To collect 200 toothpicks, she needs an additional 200 - 120 = 80 toothpicks.\n4. At the same rate, it will take 80 / 10 = 8 weeks.\n\nAnswer: 8",
+        "finish_reason": "eos",
+        "tokens": 106,
+        "metrics": {
+          "parsed_prediction": "8",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

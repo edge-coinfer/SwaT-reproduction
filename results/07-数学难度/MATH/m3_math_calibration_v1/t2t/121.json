@@ -1,0 +1,16 @@
+{
+  "prediction": "#### 1000",
+  "tokens": 6,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "< TASK >\nCompute $55^2 - 45^2$ in your head.\n</ TASK >\n\n< ANALYSIS >\nThis expression can be simplified using the difference of squares formula: $a^2 - b^2 = (a - b)(a + b)$. Here, $a = 55$ and $b = 45$. So, $55^2 - 45^2 = (55 - 45)(55 + 45) = (10)(100)$. A useful consistency check is to verify that the product of 10 and 100 is 1000, which should match the result of $55^2 - 45^2$.",
+    "tokens": 158,
+    "finish_reason": "eos"
+  },
+  "extracted": 1000,
+  "correct": true,
+  "gold": 1000,
+  "index": 121,
+  "id": "MATH/train/algebra/239",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

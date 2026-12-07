@@ -1,0 +1,11 @@
+{
+  "prediction": "0.18 ÷ 0.003 = 60\n\n#### 60",
+  "finish_reason": "eos",
+  "tokens": 21,
+  "extracted": 60,
+  "correct": true,
+  "gold": 60,
+  "index": 94,
+  "id": "MATH/train/prealgebra/190",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

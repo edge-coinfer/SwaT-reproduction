@@ -1,0 +1,12 @@
+{
+  "prediction": "The equation $|x-7| - 3 = -2$ can be solved as follows:\n\n1. Add 3 to both sides: $|x-7| = 1$\n2. This gives two possible values for $x$: $x - 7 = 1$ or $x - 7 = -1$\n3. Solving these equations: $x = 8$ or $x = 6$\n\nThe product of all possible values of $x$ is $8 \\times 6 = 48$.\n\nAnswer: 48",
+  "tokens": 118,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 48,
+  "correct": true,
+  "gold": 48,
+  "index": 107,
+  "id": "MATH/train/algebra/520",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

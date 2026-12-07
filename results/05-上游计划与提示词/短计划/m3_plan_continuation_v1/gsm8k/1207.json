@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1207,
+  "record_id": "gsm8k:test:01207",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The total weight of the tunas is 56 + 46 + 26 = 128 kg. The total cost is 128 kg * $0.50 = $64. After selling all the tunas, he will earn $64.",
+        "finish_reason": "eos",
+        "tokens": 60,
+        "metrics": {
+          "parsed_prediction": "64",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The total weight of the tunas is $56 + 46 + 26 = 128$ kilograms. Since each kilogram costs $0.50, the total earnings are $128 \\times 0.50 = 64$. \n\nAfter selling all the tunas to the market, Deandre will earn $64. \n\nAnswer: 64",
+        "finish_reason": "eos",
+        "tokens": 83,
+        "metrics": {
+          "parsed_prediction": "64",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

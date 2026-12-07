@@ -1,0 +1,16 @@
+{
+  "prediction": "#### 120050\n\n#### NUMBER, using the final numerical answer.",
+  "tokens": 18,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nWhat is the sum of all the odd integers between $300$ and $500$?\n</TASK>\n\n<ANALYSIS>\nTo find the sum of all the odd integers between 300 and 500, we can use the formula for the sum of an arithmetic series. First, identify the first and last odd integers in the range. The first odd integer greater than 300 is 301, and the last odd integer less than 500 is 499. The common difference between consecutive odd integers is 2. Using these values, we can determine the number of terms in the sequence and then apply the sum formula. A useful consistency check is to ensure that the number of terms is correct and that the sequence starts and ends with the correct odd integers.",
+    "tokens": 171,
+    "finish_reason": "eos"
+  },
+  "extracted": null,
+  "correct": false,
+  "gold": 40000,
+  "index": 35,
+  "id": "MATH/train/algebra/717",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

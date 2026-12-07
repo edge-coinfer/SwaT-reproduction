@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 954,
+  "record_id": "gsm8k:test:00954",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Jonathan has 2/3 as many measuring spoons as measuring cups. If he has 2 dozen cups, which is 24 measuring cups, then he has 2/3 * 24 = 16 measuring spoons. He gifts 6 measuring spoons to Pedro, so he has 16 - 6 = 10 utensils remaining.",
+        "finish_reason": "eos",
+        "tokens": 77,
+        "metrics": {
+          "parsed_prediction": "10",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Jonathan has 2/3 as many measuring spoons as measuring cups. If he has 2 dozen cups, then he has 2 * 12 = 24 cups. Since he has 2/3 as many measuring spoons as measuring cups, he has 24 * 2/3 = 16 measuring spoons.\n\nHe gifts 6 measuring spoons to Pedro for his birthday. So, the number of utensils Jonathan has remaining is 16 - 6 = 10.\n\nAnswer: 10",
+        "finish_reason": "eos",
+        "tokens": 112,
+        "metrics": {
+          "parsed_prediction": "10",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

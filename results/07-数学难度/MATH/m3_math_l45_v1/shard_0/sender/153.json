@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nIf the product $(3x^2 - 5x + 4)(7 - 2x)$ can be written in the form $ax^3 + bx^2 + cx + d$, where $a,b,c,d$ are real numbers, then find $8a + 4b + 2c + d$.\n</TASK>\n\n<ANALYSIS>\nTo solve this problem, you can expand the product $(3x^2 - 5x + 4)(7 - 2x)$ to find the coefficients $a, b, c, d$ of the cubic polynomial. Once you have the polynomial in the form $ax^3 + bx^2 + cx + d$, you can substitute $x = 2$ into the polynomial, because evaluating the polynomial at $x = 2$ gives $8a + 4b + 2c + d$. This is a useful consistency check: the value of the polynomial at $x = 2$ directly gives the requested expression.\n\nA method hint is to first expand the product and then evaluate the resulting polynomial at $x = 2$. This avoids having to compute all the coefficients explicitly.",
+  "finish_reason": "eos",
+  "tokens": 244,
+  "index": 153,
+  "id": "MATH/train/algebra/1085",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

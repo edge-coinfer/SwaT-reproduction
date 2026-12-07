@@ -1,0 +1,11 @@
+{
+  "prediction": "We are given that Christine needs at least $45$ fluid ounces of milk, and the store sells milk in $200$ milliliter bottles. We are also told that $1$ liter equals $33.8$ fluid ounces.\n\nFirst, convert the required amount of fluid ounces to milliliters:\n\n$$\n45 \\text{ fluid ounces} \\times 33.8 \\text{ milliliters per fluid ounce} = 1533 \\text{ milliliters}\n$$\n\nNext, convert milliliters to bottles:\n\n$$\n\\frac{1533 \\text{ milliliters}}{200 \\text{ milliliters per bottle}} = 7.665 \\text{ bottles}\n$$\n\nSince Christine must buy whole bottles, we round up to the next whole number:\n\n$$\n7.665 \\approx 8\n$$\n\n### Final Answer:\n#### 8",
+  "finish_reason": "eos",
+  "tokens": 197,
+  "extracted": 8,
+  "correct": false,
+  "gold": 7,
+  "index": 174,
+  "id": "MATH/train/prealgebra/517",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

@@ -1,0 +1,16 @@
+{
+  "prediction": "#### 40\n\nThe total number of handshakes exchanged is 40.",
+  "tokens": 18,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nFive couples were at a party. If each person shook hands exactly once with everyone else except his/her spouse, how many handshakes were exchanged? (Note: One obviously doesn't shake hands with oneself.)\n</TASK>\n\n<ANALYSIS>\nThe task involves calculating the number of handshakes at a party where five couples are present, and each person shakes hands with everyone except their spouse. \n\nFirst, consider the total number of people at the party: 5 couples = 10 people. If everyone shook hands with everyone else, the total number of handshakes would be the combination of 10 people taken 2 at a time, which is C(10, 2) = 45. However, each person does not shake hands with their spouse, so we need to subtract the number of spouse pairs. There are 5 couples, so 5 handshakes that do not occur. \n\nTherefore, the total number of handshakes is 45 - 5 = 40. \n\nA useful consistency check is to consider a smaller number of couples, such as 2 couples (4 people). Each person shakes hands with 2 others (excluding their spouse), so each of the 4 people shakes hands with 2 others, but this counts each handshake twice. So total handshakes would be (4 * 2) / 2 = 4. Using the formula: C(4, 2) - 2 = 6 - 2 = 4, which matches. This confirms the method is correct. \n</ANALYSIS>",
+    "tokens": 330,
+    "finish_reason": "eos"
+  },
+  "extracted": null,
+  "correct": false,
+  "gold": 40,
+  "index": 46,
+  "id": "MATH/train/prealgebra/324",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

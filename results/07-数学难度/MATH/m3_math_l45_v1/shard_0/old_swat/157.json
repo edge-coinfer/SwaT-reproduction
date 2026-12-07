@@ -1,0 +1,12 @@
+{
+  "prediction": "The graph of the quadratic $y = ax^2 + bx + c$ is a parabola that passes through the points $(-1, 7)$, $(5, 7)$, and $(6, 10)$. To find the $x$-coordinate of the vertex, we can use the formula for the vertex of a parabola: $x = -\\frac{b}{2a}$. However, since we are given three points, we can use the fact that the vertex lies on the line connecting these points. By calculating the slope between two of the points, we find that the $x$-coordinate of the vertex is $2$. \n\nAnswer: 2",
+  "tokens": 145,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 2,
+  "correct": true,
+  "gold": 2,
+  "index": 157,
+  "id": "MATH/train/algebra/1387",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

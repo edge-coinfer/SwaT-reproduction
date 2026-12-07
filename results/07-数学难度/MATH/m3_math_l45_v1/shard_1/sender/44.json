@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nWhat is the least four-digit positive integer, with all different digits, that is divisible by each of its digits?\n</TASK>\n\n<ANALYSIS>\nTo solve this problem, we need to find the smallest four-digit number where all digits are distinct and the number is divisible by each of its digits.\n\nFirst, we note that the number must be between 1000 and 9999. Since we are looking for the smallest such number, we should start checking from 1000 upwards.\n\nKey constraints:\n1. All digits must be different.\n2. The number must be divisible by each of its digits.\n\nA useful consistency check is to ensure that none of the digits are 0, because division by zero is undefined. Therefore, the digits must be from 1 to 9, and all must be distinct.\n\nWe can also eliminate numbers that contain repeated digits or contain 0. Additionally, we can check divisibility rules for each digit to narrow down candidates.\n\nFor example, if a number contains the digit 5, it must end in 0 or 5 to be divisible by 5. However, since 0 is not allowed, the number must end in 5. This can help eliminate many candidates early.\n\nBy systematically checking numbers from 1000 upwards, we can find the smallest four-digit number that meets all the criteria.\n</ANALYSIS>",
+  "finish_reason": "eos",
+  "tokens": 288,
+  "index": 44,
+  "id": "MATH/train/prealgebra/163",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

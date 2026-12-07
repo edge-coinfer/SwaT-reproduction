@@ -1,0 +1,11 @@
+{
+  "prediction": "The repeating decimal $0.\\overline{6}$ is equal to $\\frac{6}{9}$. Multiplying this by 6 gives:\n\n$$\n6 \\times \\frac{6}{9} = \\frac{36}{9} = 4\n$$\n\nThe final answer is:\n\n#### 4",
+  "finish_reason": "eos",
+  "tokens": 65,
+  "extracted": 4,
+  "correct": true,
+  "gold": 4,
+  "index": 116,
+  "id": "MATH/train/prealgebra/491",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

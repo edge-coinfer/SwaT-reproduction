@@ -1,0 +1,12 @@
+{
+  "prediction": "The arithmetic mean of the set is 10. The set is {6, 13, 18, 4, x}. The sum of the set is 6 + 13 + 18 + 4 + x = 41 + x. The arithmetic mean is 10, so 41 + x = 10 * 5 = 50. Therefore, x = 50 - 41 = 9. \n\nThe value of x is 9.",
+  "tokens": 108,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 9,
+  "index": 120,
+  "id": "MATH/train/prealgebra/585",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

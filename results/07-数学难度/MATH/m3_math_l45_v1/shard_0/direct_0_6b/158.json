@@ -1,0 +1,11 @@
+{
+  "prediction": "Let the number be $ x $. The product of 4 and the number is $ 4x $, and the difference when this product is subtracted from 16 is $ 16 - 4x $. According to the problem, this difference is greater than 10:\n\n$$\n16 - 4x > 10\n$$\n\nSubtract 10 from both sides:\n\n$$\n6 - 4x > 0\n$$\n\nAdd $ 4x $ to both sides:\n\n$$\n6 > 4x\n$$\n\nDivide both sides by 4:\n\n$$\n\\frac{6}{4} > x \\quad \\Rightarrow \\quad 1.5 > x\n$$\n\nSince $ x $ must be a positive integer, the only possible value is $ x = 1 $.\n\n#### 1",
+  "finish_reason": "eos",
+  "tokens": 175,
+  "extracted": 1,
+  "correct": true,
+  "gold": 1,
+  "index": 158,
+  "id": "MATH/train/prealgebra/1042",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

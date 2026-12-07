@@ -1,0 +1,12 @@
+{
+  "prediction": "We are given that $ m $ and $ n $ satisfy $ mn = 4 $ and $ m + n = 5 $. To find $ |m - n| $, we can solve the system of equations:\n\n1. $ m + n = 5 $\n2. $ mn = 4 $\n\nWe can solve for $ m $ and $ n $ by recognizing that they are the roots of the quadratic equation $ x^2 - 5x + 4 = 0 $. Solving this equation:\n\n$$\nx = \\frac{5 \\pm \\sqrt{25 - 16}}{2} = \\frac{5 \\pm 3}{2}\n$$\n\nThis gives $ m = 2 $ and $ n = 3 $, or $ m = 3 $ and $ n = 2 $.\n\nNow, we calculate $ |m - n| $:\n\n$$\n|m - n| = |2 - 3| = 1\n$$\n\nThus, the answer is $ 1 $.",
+  "tokens": 213,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 1,
+  "correct": false,
+  "gold": 3,
+  "index": 73,
+  "id": "MATH/train/algebra/477",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

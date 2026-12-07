@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 587,
+  "record_id": "gsm8k:test:00587",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The jar contains 1% fewer red jelly beans than blue jelly beans, and 1% more green jelly beans than blue jelly beans. Let's calculate the number of red and green jelly beans.\n\nLet the number of blue jelly beans be $ x $. Then, the number of red jelly beans is $ x - 0.01x = 0.99x $, and the number of green jelly beans is $ x + 0.01x = 1.01x $.\n\nThe total number of jelly beans is 4500, so:\n\n$$\n0.99x + 1.01x + x = 4500\n$$\n\n$$\n2.00x = 4500\n$$\n\n$$\nx = 2250\n$$\n\nNow, calculate the number of red and green jelly beans:\n\n- Red jelly beans: $ 0.99 \\times 2250 = 2227.5 $\n- Green jelly beans: $ 1.01 \\times 2250 = 2272.5 $\n\nThe difference between green and red jelly beans is:\n\n$$\n2272.5 - 2227.5 = 45\n$$\n\nAnswer: 45",
+        "finish_reason": "eos",
+        "tokens": 276,
+        "metrics": {
+          "parsed_prediction": "45",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The jar contains 1% fewer red jelly beans than blue jelly beans, and 1% more green jelly beans than blue jelly beans. Let the number of blue jelly beans be $ x $. Then, the number of red jelly beans is $ x - 0.01x = 0.99x $, and the number of green jelly beans is $ x + 0.01x = 1.01x $.\n\nThe total number of jelly beans is 4500, so:\n\n$$\n0.99x + 1.01x + x = 4500\n$$\n\n$$\n2.00x = 4500\n$$\n\n$$\nx = 2250\n$$\n\nThe number of green jelly beans is $ 1.01x = 1.01 \\times 2250 = 2262.5 $\n\nThe number of red jelly beans is $ 0.99x = 0.99 \\times 2250 = 2202.5 $\n\nThe difference between green and red jelly beans is $ 2262.5 - 2202.5 = 60 $\n\nAnswer: 60",
+        "finish_reason": "eos",
+        "tokens": 267,
+        "metrics": {
+          "parsed_prediction": "60",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

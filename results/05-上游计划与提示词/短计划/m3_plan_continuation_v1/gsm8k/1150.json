@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1150,
+  "record_id": "gsm8k:test:01150",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Patricia has 30 roses. She gave 24 roses to her mother, so she has 30 - 24 = 6 roses left. She then bought 15 more roses, so she now has 6 + 15 = 21 roses. \n\nAnswer: 21",
+        "finish_reason": "eos",
+        "tokens": 65,
+        "metrics": {
+          "parsed_prediction": "21",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Patricia starts with 30 roses. She gives 24 roses to her mother, so she has 30 - 24 = 6 roses left. She then buys 15 more roses, so she now has 6 + 15 = 21 roses. \n\nAnswer: 21",
+        "finish_reason": "eos",
+        "tokens": 66,
+        "metrics": {
+          "parsed_prediction": "21",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

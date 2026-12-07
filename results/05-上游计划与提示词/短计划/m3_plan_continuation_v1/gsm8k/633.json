@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 633,
+  "record_id": "gsm8k:test:00633",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Tom is 75 miles ahead of Bob, driving 70 miles per hour. Bob is 75 miles ahead of Tom, driving 55 miles per hour. The time it will take Tom to catch up with Bob is calculated by dividing the distance by the difference in their speeds. \n\nThe distance between them is 75 miles. The difference in their speeds is 70 - 55 = 15 miles per hour. \n\nTime = distance / speed = 75 / 15 = 5 hours. \n\nAnswer: 5",
+        "finish_reason": "eos",
+        "tokens": 116,
+        "metrics": {
+          "parsed_prediction": "5",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Tom is 75 miles ahead of Bob, driving at 70 miles per hour. Bob is driving at 55 miles per hour. The time it will take Tom to catch up with Bob is calculated by dividing the distance by the difference in their speeds. \n\nThe distance between them is 75 miles. The difference in their speeds is 70 - 55 = 15 miles per hour. \n\nTime = Distance / Speed = 75 / 15 = 5 hours.\n\nAnswer: 5",
+        "finish_reason": "eos",
+        "tokens": 109,
+        "metrics": {
+          "parsed_prediction": "5",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

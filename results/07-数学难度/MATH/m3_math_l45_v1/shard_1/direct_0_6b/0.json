@@ -1,0 +1,11 @@
+{
+  "prediction": "We are given a list of five positive integers with the following properties:\n\n- The only integer that occurs more than once is $8$.\n- The median is $9$.\n- The average (mean) is $10$.\n\nLet's solve this step by step.\n\n---\n\n### Step 1: Understand the structure of the list\n\nSince there are five numbers, and the only repeated number is $8$, we can assume the list is:\n\n$$\n[8, 8, x, y, z]\n$$\n\nThis satisfies the condition that $8$ occurs more than once.\n\n---\n\n### Step 2: Use the median and mean to find the values\n\nThe median is the middle number when the list is sorted. Since the list is $[8, 8, x, y, z]$, the median is $x$.\n\nSo:\n\n$$\nx = 9\n$$\n\nNow, the list becomes:\n\n$$\n[8, 8, 9, y, z]\n$$\n\n---\n\n### Step 3: Use the average to find the values\n\nThe average is $10$. The sum of the numbers is:\n\n$$\n8 + 8 + 9 + y + z = 25 + y + z\n$$\n\nSince the average is $10$, the sum is:\n\n$$\n25 + y + z = 10 \\times 5 = 50\n$$\n\nSo:\n\n$$\ny + z = 25\n$$\n\n---\n\n### Step 4: Maximize the largest number\n\nWe want to maximize $z$, so we minimize $y$. The smallest possible value for $y$ is $8$, and then $z = 25 - 8 = 17$.\n\nSo the list becomes:\n\n$$\n[8, 8, 9, 8, 17]\n$$\n\nThe largest number is:\n\n$$\n\\boxed{17}\n$$\n\n#### Final Answer:\n\n$$\n\\boxed{17}\n$$",
+  "finish_reason": "eos",
+  "tokens": 415,
+  "extracted": 17,
+  "correct": false,
+  "gold": 15,
+  "index": 0,
+  "id": "MATH/train/prealgebra/410",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

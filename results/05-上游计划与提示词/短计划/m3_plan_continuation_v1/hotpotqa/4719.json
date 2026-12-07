@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 4719,
+  "record_id": "hotpotqa_bridge:validation:5a77101d5542994aec3b71d7",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Kurt Vonnegut Jr.",
+        "finish_reason": "eos",
+        "tokens": 8,
+        "metrics": {
+          "parsed_prediction": "kurt vonnegut jr",
+          "exact_match": 0.0,
+          "f1": 0.8
+        }
+      },
+      "plan": {
+        "prediction": "Kurt Vonnegut Jr.",
+        "finish_reason": "eos",
+        "tokens": 8,
+        "metrics": {
+          "parsed_prediction": "kurt vonnegut jr",
+          "exact_match": 0.0,
+          "f1": 0.8
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "prediction": "There are seven more nickels than quarters. Let the number of quarters be $ x $. Then the number of nickels is $ x + 7 $. The total amount in the piggy bank is $ 4.55 $, which is $ 19.50 $. The total value of the quarters and nickels is $ 2x + 19.50 $. Since the total is $ 19.50, we have $ 2x + 19.50 = 19.50 $. Solving for $ x $, we get $ x = 7 $. Therefore, the number of nickels is $ 7 + 7 = 14 $. \n\nFinal answer: 14",
+  "tokens": 154,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 14,
+  "correct": false,
+  "gold": 21,
+  "index": 20,
+  "id": "MATH/train/prealgebra/1112",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

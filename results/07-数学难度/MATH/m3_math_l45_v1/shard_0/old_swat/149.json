@@ -1,0 +1,12 @@
+{
+  "prediction": "We can solve the problem by finding the smallest possible value of $ c $ such that the expression is in the form $ \\dfrac{a\\sqrt{5} + b\\sqrt{7}}{c} $. \n\nWe can try different values of $ a $ and $ b $ to find the smallest $ c $:\n\n- $ a = 1 $, $ b = 1 $, $ c = 2 $: $ \\dfrac{1\\sqrt{5} + 1\\sqrt{7}}{2} = \\dfrac{\\sqrt{5} + \\sqrt{7}}{2} $, which is the simplest form.\n\nThus, the answer is $ a + b + c = 1 + 1 + 2 = 4 $.\n\nFinal answer: 4",
+  "tokens": 167,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 4,
+  "correct": false,
+  "gold": 117,
+  "index": 149,
+  "id": "MATH/train/algebra/820",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

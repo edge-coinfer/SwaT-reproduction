@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 475,
+  "record_id": "gsm8k:test:00475",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Jason can walk 4 days a week to break in the new shoes, and he wants to break in the new shoes in 3 weeks. So, he needs to walk 4 days a week * 3 weeks = 12 days. Therefore, he has to spend 12 days walking each day.",
+        "finish_reason": "eos",
+        "tokens": 64,
+        "metrics": {
+          "parsed_prediction": "12",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Jason can walk 4 days a week to break in the new shoes, and it takes 240 minutes to break in a new pair of shoes. To find out how long he has to spend walking each day, we can calculate the total time required and divide it by the number of days he walks. \n\nTotal time required: 240 minutes\nNumber of days he walks: 4\n\nTotal time spent walking: 240 minutes * 4 days = 960 minutes\n\nTime spent walking each day: 960 minutes / 4 days = 240 minutes\n\nAnswer: 240",
+        "finish_reason": "eos",
+        "tokens": 132,
+        "metrics": {
+          "parsed_prediction": "240",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

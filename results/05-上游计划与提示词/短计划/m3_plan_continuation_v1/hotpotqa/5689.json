@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 5689,
+  "record_id": "hotpotqa_bridge:validation:5a829a7055429966c78a6a66",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "the Ford Hall Forum is the oldest free public lecture series in the United States.",
+        "finish_reason": "eos",
+        "tokens": 16,
+        "metrics": {
+          "parsed_prediction": "ford hall forum is oldest free public lecture series in united states",
+          "exact_match": 0.0,
+          "f1": 0.5882352941176471
+        }
+      },
+      "plan": {
+        "prediction": "The invocation was delivered at the second inauguration of Barack Obama.",
+        "finish_reason": "eos",
+        "tokens": 12,
+        "metrics": {
+          "parsed_prediction": "invocation was delivered at second inauguration of barack obama",
+          "exact_match": 0.0,
+          "f1": 0.0
+        }
+      }
+    }
+  }
+}

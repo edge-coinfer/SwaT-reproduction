@@ -1,0 +1,37 @@
+{
+  "task_id": "HumanEval/41",
+  "protocol": "388613ca31a175713a7f0a5647010eccaba90cb5cf1142e3a091c3d65809a954",
+  "selected_sha": "ee06bd8d5ec51eb567e36f28abbe507c3ccf82097b9d79745458f24d3d48bd90",
+  "student": {
+    "answer_ids": [
+      73594,
+      12669,
+      198,
+      750,
+      1803,
+      91317,
+      70375,
+      1445,
+      25,
+      526,
+      982,
+      262,
+      470,
+      308,
+      353,
+      308,
+      198,
+      73594
+    ],
+    "prediction": "```python\ndef car_race_collision(n: int):\n    return n * n\n```",
+    "finish_reason": "eos",
+    "execution": {
+      "pass@1": 1.0,
+      "status": "passed"
+    }
+  },
+  "original_pass": 1.0,
+  "native_pass": 1.0,
+  "round1_pass": 1.0,
+  "parent_replay": null
+}

@@ -1,0 +1,11 @@
+{
+  "prediction": "To solve the problem, we need to find five consecutive two-digit positive integers, each less than 30, and not prime. Then, we determine the largest among them.\n\n### Step 1: Identify the range of integers\nSince the integers are two-digit and less than 30, the smallest possible integer is 10, and the largest is 29.\n\n### Step 2: List five consecutive integers in this range\nThe five consecutive integers are:  \n10, 11, 12, 13, 14.\n\n### Step 3: Check if each number is prime\n- 10: Not prime (divisible by 2 and 5)\n- 11: Prime\n- 12: Not prime (divisible by 2)\n- 13: Prime\n- 14: Not prime (divisible by 2)\n\n### Step 4: Identify the numbers that are not prime\n- 10, 12, 14\n\n### Step 5: Find the largest among these\nThe largest number is **14**.\n\n### Final Answer:\n#### 14",
+  "finish_reason": "eos",
+  "tokens": 241,
+  "extracted": 14,
+  "correct": false,
+  "gold": 28,
+  "index": 20,
+  "id": "MATH/train/prealgebra/147",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

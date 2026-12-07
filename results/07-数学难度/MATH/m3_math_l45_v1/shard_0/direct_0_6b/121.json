@@ -1,0 +1,11 @@
+{
+  "prediction": "The ratio of the areas of two squares is $\\frac{32}{63}$. Let the side lengths of the squares be $s_1$ and $s_2$. Then:\n\n$$\n\\frac{s_1^2}{s_2^2} = \\frac{32}{63}\n$$\n\nTaking the square root of both sides:\n\n$$\n\\frac{s_1}{s_2} = \\sqrt{\\frac{32}{63}} = \\frac{\\sqrt{32}}{\\sqrt{63}} = \\frac{4\\sqrt{2}}{\\sqrt{63}}\n$$\n\nTo rationalize the denominator:\n\n$$\n\\frac{4\\sqrt{2}}{\\sqrt{63}} = \\frac{4\\sqrt{2}}{\\sqrt{9 \\cdot 7}} = \\frac{4\\sqrt{2}}{3\\sqrt{7}} \\cdot \\frac{\\sqrt{7}}{\\sqrt{7}} = \\frac{4\\sqrt{14}}{21}\n$$\n\nThus, the ratio of their side lengths is $\\frac{4\\sqrt{14}}{21}$, and the values are $a = 4$, $b = 14$, and $c = 21$. The sum $a + b + c = 4 + 14 + 21 = 39$.\n\nFinal answer: #### 39",
+  "finish_reason": "eos",
+  "tokens": 304,
+  "extracted": 39,
+  "correct": true,
+  "gold": 39,
+  "index": 121,
+  "id": "MATH/train/algebra/149",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

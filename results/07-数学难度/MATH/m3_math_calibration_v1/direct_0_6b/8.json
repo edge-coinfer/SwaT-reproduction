@@ -1,0 +1,11 @@
+{
+  "prediction": "$$\n(-1)^{47} + 2^{(3^3 + 4^2 - 6^2)} = (-1)^{47} + 2^{(27 + 16 - 36)} = (-1)^{47} + 2^{(-3)} = -1 + \\frac{1}{8} = -\\frac{7}{8}\n$$\n\n#### $-\\frac{7}{8}$",
+  "finish_reason": "eos",
+  "tokens": 98,
+  "extracted": null,
+  "correct": false,
+  "gold": 127,
+  "index": 8,
+  "id": "MATH/train/prealgebra/50",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

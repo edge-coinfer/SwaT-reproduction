@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1100,
+  "record_id": "gsm8k:test:01100",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Bobby takes a 30 min lunch and 2 15 minutes break per day at the office. After 5 days, the total time is calculated as follows:\n\n- Lunch: 30 minutes/day * 5 days = 150 minutes\n- Break: 2 15 minutes break/day * 5 days = 15 minutes/day * 5 days = 75 minutes\n\nTotal time: 150 minutes + 75 minutes = 225 minutes\n\nConvert minutes to hours: 225 minutes / 60 = 3.75 hours\n\nAnswer: 3.75",
+        "finish_reason": "eos",
+        "tokens": 135,
+        "metrics": {
+          "parsed_prediction": "3.75",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Bobby takes a 30 min lunch and 2 15 min breaks per day at the office.  \nAfter 5 days, the total time is:  \n30 min lunch/day × 5 days + 2 × 15 min breaks/day × 5 days = 150 min + 150 min = 300 min.  \nConvert minutes to hours: 300 / 60 = 5 hours.  \n\nAnswer: 5",
+        "finish_reason": "eos",
+        "tokens": 101,
+        "metrics": {
+          "parsed_prediction": "5",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

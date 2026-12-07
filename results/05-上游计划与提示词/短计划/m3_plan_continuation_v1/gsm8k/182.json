@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 182,
+  "record_id": "gsm8k:test:00182",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Let's solve the problem step by step:\n\n1. Let Mark's current age be $ M $.\n2. Jean is two years older than Mark, so Jean's current age is $ M + 2 $.\n3. Two years ago, Mark was 5 years older than half Jan's age. Let Jan's current age be $ J $.\n4. Two years ago, Mark's age was $ M - 2 $, and half of Jan's age was $ \\frac{J}{2} $.\n5. According to the problem, Mark was 5 years older than half Jan's age two years ago. So:\n   $$\n   M - 2 = \\frac{J}{2} + 5\n   $$\n6. We are told that Jan is 30 years old, so $ J = 30 $.\n7. Substitute $ J = 30 $ into the equation:\n   $$\n   M - 2 = \\frac{30}{2} + 5 = 15 + 5 = 20\n   $$\n8. Therefore, Mark's current age is $ M = 20 + 2 = 22 $.\n9. Jean's current age is $ M + 2 = 22 + 2 = 24 $.\n\nSo, Jean is 24 years old.\n\nFinal answer: 24",
+        "finish_reason": "eos",
+        "tokens": 290,
+        "metrics": {
+          "parsed_prediction": "24",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "We are given that:\n\n1. Jean is two years older than Mark.\n2. Two years ago, Mark was 5 years older than half Jan's age.\n3. Jan is 30 years old.\n\nWe can solve this step by step:\n\n1. Let Jan's current age be 30.\n2. Two years ago, Mark was 5 years older than half Jan's age.\n   - Half of Jan's age two years ago was 15.\n   - Mark was 5 years older than 15, so Mark was 20 two years ago.\n3. Jean is two years older than Mark, so Jean is 20 + 2 = 22.\n\nAnswer: 22",
+        "finish_reason": "eos",
+        "tokens": 148,
+        "metrics": {
+          "parsed_prediction": "22",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,283 @@
+{
+  "dataset": "humaneval",
+  "index": 129,
+  "record_id": "humaneval:test:HumanEval/129",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "empty": {
+      "empty": {
+        "prediction": "    min_path = []\n    for i in range(N):\n        for j in range(N):\n            if grid[i][j] not in min_path:\n                min_path.append(grid[i][j])\n    return min_path\n",
+        "answer_ids": [
+          262,
+          1308,
+          2638,
+          284,
+          4167,
+          262,
+          369,
+          600,
+          304,
+          2088,
+          8204,
+          982,
+          286,
+          369,
+          502,
+          304,
+          2088,
+          8204,
+          982,
+          310,
+          421,
+          5827,
+          989,
+          1457,
+          73,
+          60,
+          537,
+          304,
+          1308,
+          2638,
+          510,
+          394,
+          1308,
+          2638,
+          2057,
+          25319,
+          989,
+          1457,
+          73,
+          2546,
+          262,
+          470,
+          1308,
+          2638,
+          198
+        ],
+        "tokens": 45,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "NameError"
+        }
+      },
+      "plan": {
+        "prediction": "    min_path = []\n    for i in range(len(grid)):\n        for j in range(len(grid[0])):\n            if grid[i][j] == 1:\n                min_path.append(grid[i][j])\n                break\n    return min_path\n",
+        "answer_ids": [
+          262,
+          1308,
+          2638,
+          284,
+          4167,
+          262,
+          369,
+          600,
+          304,
+          2088,
+          6901,
+          25319,
+          9957,
+          286,
+          369,
+          502,
+          304,
+          2088,
+          6901,
+          25319,
+          58,
+          15,
+          57050,
+          310,
+          421,
+          5827,
+          989,
+          1457,
+          73,
+          60,
+          621,
+          220,
+          16,
+          510,
+          394,
+          1308,
+          2638,
+          2057,
+          25319,
+          989,
+          1457,
+          73,
+          2546,
+          394,
+          1438,
+          198,
+          262,
+          470,
+          1308,
+          2638,
+          198
+        ],
+        "tokens": 51,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    "plan": {
+      "empty": {
+        "prediction": "    res = []\n    for i in range(1, k):\n        res.append(min(grid[i][j] for j in range(len(grid[i])))))\n    return res\n",
+        "answer_ids": [
+          262,
+          592,
+          284,
+          4167,
+          262,
+          369,
+          600,
+          304,
+          2088,
+          7,
+          16,
+          11,
+          595,
+          982,
+          286,
+          592,
+          2057,
+          14146,
+          25319,
+          989,
+          1457,
+          73,
+          60,
+          369,
+          502,
+          304,
+          2088,
+          6901,
+          25319,
+          989,
+          9365,
+          5929,
+          262,
+          470,
+          592,
+          198
+        ],
+        "tokens": 36,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "SyntaxError"
+        }
+      },
+      "plan": {
+        "prediction": "    min_path = []\n    for i in range(len(grid)):\n        for j in range(len(grid[0])):\n            if grid[i][j] == 1:\n                min_path.append(grid[i][j])\n                break\n    return min_path\n",
+        "answer_ids": [
+          262,
+          1308,
+          2638,
+          284,
+          4167,
+          262,
+          369,
+          600,
+          304,
+          2088,
+          6901,
+          25319,
+          9957,
+          286,
+          369,
+          502,
+          304,
+          2088,
+          6901,
+          25319,
+          58,
+          15,
+          57050,
+          310,
+          421,
+          5827,
+          989,
+          1457,
+          73,
+          60,
+          621,
+          220,
+          16,
+          510,
+          394,
+          1308,
+          2638,
+          2057,
+          25319,
+          989,
+          1457,
+          73,
+          2546,
+          394,
+          1438,
+          198,
+          262,
+          470,
+          1308,
+          2638,
+          198
+        ],
+        "tokens": 51,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    "original": {
+      "empty": {
+        "prediction": "path = []\n    for i in range(N):\n        for j in range(N):\n            if grid[i][j] == 1:\n                path.append(grid[i][j])\n                break\n    return path",
+        "finish_reason": "eos",
+        "tokens": 44,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "IndentationError"
+        }
+      },
+      "plan": {
+        "prediction": "def minPath(grid, k):\n    rows = len(grid)\n    cols = len(grid[0])\n    min_path = [ [0 for _ in range(cols)] for _ in range(rows) ]\n    visited = [[False for _ in range(cols)] for _ in range(rows)]\n    min_path[0][0] = grid[0][0]\n    visited[0][0] = True\n    for i in range(rows):\n        for j in range(cols):\n            if not visited[i][j]:\n                for x in range(1, k + 1):\n                    for y in range(1, cols):\n                        if not visited[x][y]:\n                            if grid[i][j] == min_path[i][j]:\n                                min_path[i][j] = grid[i][j]\n                                visited[x][y] = True\n                                break\n    return min_path[0][0]",
+        "finish_reason": "eos",
+        "tokens": 184,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "IndexError"
+        }
+      }
+    }
+  }
+}

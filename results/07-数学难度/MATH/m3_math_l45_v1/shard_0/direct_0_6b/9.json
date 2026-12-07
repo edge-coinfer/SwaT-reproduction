@@ -1,0 +1,11 @@
+{
+  "prediction": "To solve the equation:\n\n$$\n\\frac{r^2 - 3r - 17}{r + 4} = 2r + 7\n$$\n\nFirst, multiply both sides by $ r + 4 $ to eliminate the denominator:\n\n$$\nr^2 - 3r - 17 = (2r + 7)(r + 4)\n$$\n\nNow expand the right-hand side:\n\n$$\n(2r + 7)(r + 4) = 2r^2 + 8r + 7r + 28 = 2r^2 + 15r + 28\n$$\n\nSo the equation becomes:\n\n$$\nr^2 - 3r - 17 = 2r^2 + 15r + 28\n$$\n\nBring all terms to one side:\n\n$$\nr^2 - 3r - 17 - 2r^2 - 15r - 28 = 0\n$$\n\nSimplify:\n\n$$\n- r^2 - 18r - 45 = 0\n$$\n\nMultiply both sides by $-1$:\n\n$$\nr^2 + 18r + 45 = 0\n$$\n\nNow solve the quadratic equation $ r^2 + 18r + 45 = 0 $ using the quadratic formula:\n\n$$\nr = \\frac{-18 \\pm \\sqrt{18^2 - 4 \\cdot 1 \\cdot 45}}{2}\n$$\n\n$$\nr = \\frac{-18 \\pm \\sqrt{324 - 180}}{2} = \\frac{-18 \\pm \\sqrt{144}}{2}\n$$\n\n$$\nr = \\frac{-18 \\pm 12}{2}\n$$\n\nSo the solutions are:\n\n$$\nr = \\frac{-18 + 12}{2} = -3 \\quad \\text{and} \\quad r = \\frac{-18 - 12}{2} = -15\n$$\n\nNow find the positive difference between the solutions:\n\n$$\n|-3| - |-15| = 3 - 15 = -12\n$$\n\nSince the question asks for the **positive difference**, we take the absolute value:\n\n$$\n\\text{Positive difference} = 12\n$$\n\n#### 12",
+  "finish_reason": "eos",
+  "tokens": 519,
+  "extracted": 12,
+  "correct": true,
+  "gold": 12,
+  "index": 9,
+  "id": "MATH/train/algebra/599",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

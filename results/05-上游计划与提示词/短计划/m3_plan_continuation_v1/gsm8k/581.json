@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 581,
+  "record_id": "gsm8k:test:00581",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1 + 30 + 2 + 5 = 48 minutes.",
+        "finish_reason": "eos",
+        "tokens": 17,
+        "metrics": {
+          "parsed_prediction": "48",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The first movie is 1 hour and 30 minutes long, which is 90 minutes, and the second movie is 2 hours and 5 minutes long, which is 145 minutes. Adding these together: 90 + 145 = 235 minutes. Therefore, it will take Max 235 minutes to watch the two movies.",
+        "finish_reason": "eos",
+        "tokens": 79,
+        "metrics": {
+          "parsed_prediction": "235",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

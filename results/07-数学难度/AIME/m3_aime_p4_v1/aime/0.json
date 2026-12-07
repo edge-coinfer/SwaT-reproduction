@@ -1,0 +1,47 @@
+{
+  "id": "2022-I-1",
+  "gold": 116,
+  "year": 2022,
+  "signature": "9879bf4d445f9ff4f3497c79254652bf66bf50981bfe97ffdd3df2b1226856fc",
+  "t2t": {
+    "prediction": "#### 54 + 53 = 107\n\n#### 107",
+    "tokens": 19,
+    "finish_reason": "eos",
+    "sender": {
+      "prediction": "<TASK>\nQuadratic polynomials $P(x)$ and $Q(x)$ have leading coefficients $2$ and $-2,$ respectively. The graphs of both polynomials pass through the two points $(16,54)$ and $(20,53).$ Find $P(0) + Q(0).$\n</TASK>\n\n<ANALYSIS>\nWe are given two quadratic polynomials, $P(x)$ and $Q(x)$, with leading coefficients 2 and -2, respectively. Both polynomials pass through the points $(16, 54)$ and $(20, 53)$. Since both are quadratics, they can be written in the general form:\n\n$$\nP(x) = 2x^2 + ax + b\n$$\n$$\nQ(x) = -2x^2 + cx + d\n$$\n\nWe are told that both polynomials pass through the points $(16, 54)$ and $(20, 53)$. This gives us a system of equations for each polynomial. For example, for $P(x)$:\n\n$$\nP(16) = 2(16)^2 + a(16) + b = 54\n$$\n$$\nP(20) = 2(20)^2 + a(20) + b = 53\n$$\n\nSimilarly, for $Q(x)$:\n\n$$\nQ(16) = -2(16)^2 + c(16) + d = 54\n$$\n$$\nQ(20) = -2(20)^2 + c(20) + d = 53\n$$\n\nWe can solve these systems to find the coefficients $a, b, c, d$. Once we have these, we can compute $P(0)$ and $Q(0)$, and then add them together.\n\nA useful consistency check is to ensure that the values of $P(x)$ and $Q(x)$ at $x = 16$ and $x = 20$ match the given points. This will help verify that the coefficients were calculated correctly. Additionally, since both polynomials pass through the same two points, their difference should be a quadratic polynomial that has roots at $x = 16$ and $x = 20$, which can be used to check the consistency of the solutions.",
+      "tokens": 505,
+      "finish_reason": "eos"
+    },
+    "score": {
+      "extracted": 107,
+      "correct": false,
+      "strict_format": true
+    }
+  },
+  "old_swat": {
+    "prediction": "We are given that the leading coefficients of the quadratic polynomials $ P(x) $ and $ Q(x) $ are 2 and -2, respectively. The graphs of both polynomials pass through the points $(16, 54)$ and $(20, 53)$. \n\nWe can use the fact that the sum of the roots of a quadratic polynomial is equal to the negative of the coefficient of $ x^2 $, and the product of the roots is equal to the constant term. \n\nFor $ P(x) $, the sum of the roots is $ -\\frac{2}{2} = -1 $, and the product of the roots is $ \\frac{54}{2} = 27 $. \n\nFor $ Q(x) $, the sum of the roots is $ -\\frac{-2}{2} = 1 $, and the product of the roots is $ \\frac{53}{-2} = -26.5 $.\n\nNow, we can find $ P(0) $ and $ Q(0) $ by plugging in $ x = 0 $ into the equations:\n\n$ P(0) = 2 \\cdot 0^2 + 2 \\cdot 0 + 54 = 54 $\n\n$ Q(0) = -2 \\cdot 0^2 + (-2) \\cdot 0 + 53 = 53 $\n\nFinally, we find the sum of $ P(0) $ and $ Q(0) $:\n\n$ P(0) + Q(0) = 54 + 53 = 107 $\n\nThe answer is $ 107 $.",
+    "tokens": 353,
+    "finish_reason": "eos",
+    "sender_generated_tokens": 0,
+    "score": {
+      "extracted": 107,
+      "correct": false,
+      "strict_format": false
+    }
+  },
+  "checkpoint_stat": [
+    3033320739,
+    1796028083007004456
+  ],
+  "aime_swat": {
+    "prediction": "We can use the formula for the sum of the two polynomials: $P(0) + Q(0) = (20 - 20)^2 + (54 - 53)^2 = 0 + 1 = 1.$\n\nThus, the answer is $1.$",
+    "tokens": 63,
+    "finish_reason": "eos",
+    "sender_generated_tokens": 0,
+    "score": {
+      "extracted": null,
+      "correct": false,
+      "strict_format": false
+    }
+  }
+}

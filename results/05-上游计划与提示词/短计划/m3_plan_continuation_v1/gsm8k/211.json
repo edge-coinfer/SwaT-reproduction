@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 211,
+  "record_id": "gsm8k:test:00211",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Let the number of red chickens be $ r $ and the number of white chickens be $ w $. We are told that $ w = r + 2 $, and that Jerry collects 42 eggs per day. Each red chicken produces 3 eggs and each white chicken produces 5 eggs. So, the total number of eggs per day is $ 3r + 5w = 42 $.\n\nSubstituting $ w = r + 2 $ into the equation:\n\n$ 3r + 5(r + 2) = 42 $\n\nSimplify:\n\n$ 3r + 5r + 10 = 42 $\n\nCombine like terms:\n\n$ 8r + 10 = 42 $\n\nSubtract 10 from both sides:\n\n$ 8r = 32 $\n\nDivide both sides by 8:\n\n$ r = 4 $\n\nSo, the number of red chickens is 4.",
+        "finish_reason": "eos",
+        "tokens": 196,
+        "metrics": {
+          "parsed_prediction": "4",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Let $ r $ be the number of red chickens and $ w $ be the number of white chickens. We are told that:\n\n1. Every day Jerry collects 42 eggs.\n2. The red chickens produce 3 eggs per day, and the white chickens produce 5 eggs per day.\n3. He has two more white chickens than red chickens, so $ w = r + 2 $.\n\nWe can set up the equation for the total number of eggs:\n\n$$\n3r + 5w = 42\n$$\n\nSubstitute $ w = r + 2 $ into the equation:\n\n$$\n3r + 5(r + 2) = 42\n$$\n\n$$\n3r + 5r + 10 = 42\n$$\n\n$$\n8r + 10 = 42\n$$\n\n$$\n8r = 32\n$$\n\n$$\nr = 4\n$$\n\nSo, Jerry has 4 red chickens and $ w = 4 + 2 = 6 $ white chickens.\n\nThe answer is 4.",
+        "finish_reason": "eos",
+        "tokens": 227,
+        "metrics": {
+          "parsed_prediction": "4",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 712,
+  "record_id": "gsm8k:test:00712",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "100 - 4 * 14 - 3 * 14 = 100 - 56 - 42 = 4",
+        "finish_reason": "eos",
+        "tokens": 33,
+        "metrics": {
+          "parsed_prediction": "4",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Ginger eats 4 pieces per day, so after 2 weeks (14 days), she eats $ 4 \\times 14 = 56 $ pieces.\nAmy eats 3 pieces per day, so after 2 weeks, she eats $ 3 \\times 14 = 42 $ pieces.\nThe difference is $ 56 - 42 = 14 $.\n\nAnswer: 14",
+        "finish_reason": "eos",
+        "tokens": 89,
+        "metrics": {
+          "parsed_prediction": "14",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

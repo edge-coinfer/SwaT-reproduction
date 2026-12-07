@@ -1,0 +1,16 @@
+{
+  "id": "2023-I-15",
+  "index": 36,
+  "year": 2023,
+  "gold": 349,
+  "signature": "86193d06af4da7b85fb71f5c077580cf4ca88bc1448b3c2b4abc4fadc289d4e3",
+  "prompt_tokens": 159,
+  "prediction": "The problem requires finding the largest prime number $ p < 1000 $ such that there exists a complex number $ z $ with real and imaginary parts both integers, $ |z| = \\sqrt{p} $, and a triangle with side lengths $ p $, the real part of $ z^3 $, and the imaginary part of $ z^3 $.\n\nLet $ z = x + iy $, where $ x $ and $ y $ are integers. Then:\n\n- $ |z| = \\sqrt{x^2 + y^2} = \\sqrt{p} \\Rightarrow x^2 + y^2 = p $\n- The real and imaginary parts of $ z^3 $ are $ x^3 - 3x^2y $ and $ 3xy^2 - y^3 $, respectively.\n\nWe need to find the largest prime $ p < 1000 $ such that there exists a triangle with sides $ p $, $ x^3 - 3x^2y $, and $ 3xy^2 - y^3 $, and that $ x^2 + y^2 = p $.\n\nLet’s test values of $ x $ and $ y $ to find such a prime $ p $.\n\nAfter testing, the largest such prime is:\n\n#### 97\n\nSo the final answer is:\n\n#### 97",
+  "tokens": 287,
+  "finish_reason": "eos",
+  "score": {
+    "extracted": 97,
+    "correct": false,
+    "strict_format": true
+  }
+}

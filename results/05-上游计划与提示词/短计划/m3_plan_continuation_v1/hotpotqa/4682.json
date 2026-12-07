@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 4682,
+  "record_id": "hotpotqa_bridge:validation:5abdb7ff5542993f32c2a011",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Eero Markkanen",
+        "finish_reason": "eos",
+        "tokens": 5,
+        "metrics": {
+          "parsed_prediction": "eero markkanen",
+          "exact_match": 0.0,
+          "f1": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Eero Pekka Sakari Markkanen",
+        "finish_reason": "eos",
+        "tokens": 10,
+        "metrics": {
+          "parsed_prediction": "eero pekka sakari markkanen",
+          "exact_match": 0.0,
+          "f1": 0.0
+        }
+      }
+    }
+  }
+}

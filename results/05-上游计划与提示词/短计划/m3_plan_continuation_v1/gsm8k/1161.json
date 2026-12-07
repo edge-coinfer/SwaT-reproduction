@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1161,
+  "record_id": "gsm8k:test:01161",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Let's solve the problem step by step:\n\n1. **Abraham owns 80 square meters of unused land.**\n2. **He sold half of the land for $50.**\n   - Half of 80 = 40 square meters.\n   - 40 square meters sold for $50.\n3. **He sold another 1/4 of his land for $30.**\n   - 1/4 of 80 = 20 square meters.\n   - 20 square meters sold for $30.\n4. **He sold the remaining land for $3 per square meter.**\n   - Remaining land = 80 - 40 - 20 = 20 square meters.\n   - 20 square meters sold for $3 each.\n5. **Total earnings = (40 square meters * $50) + (20 square meters * $30) + (20 square meters * $3).**\n\nCalculations:\n- 40 * $50 = $2000\n- 20 * $30 = $600\n- 20 * $3 = $60\n\nTotal earnings = $2000 + $600 + $60 = **$2660**\n\nAnswer: 2660",
+        "finish_reason": "eos",
+        "tokens": 282,
+        "metrics": {
+          "parsed_prediction": "2660",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Abraham owns 80 square meters of land.\n2. He sold half of the land for $50, which is 40 square meters.\n3. He sold another 1/4 of the land for $30, which is 10 square meters.\n4. The remaining land is 80 - 40 - 10 = 30 square meters.\n5. He sold the remaining land for $3 per square meter, which is 30 * 3 = $90.\n\nAfter selling all his unused land, Abraham will be able to earn $90.",
+        "finish_reason": "eos",
+        "tokens": 126,
+        "metrics": {
+          "parsed_prediction": "90",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

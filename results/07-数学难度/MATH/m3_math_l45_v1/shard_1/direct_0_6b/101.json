@@ -1,0 +1,11 @@
+{
+  "prediction": "Let $ x $ be the number of coins Pete gives to Paul. According to the problem, Pete gives himself $ x $ more coins, and Paul's pile is also $ x $ coins. At this point, all coins are distributed, and Pete has exactly four times as many coins as Paul.\n\nLet $ P $ be the number of coins Pete has and $ P' $ be the number of coins Paul has. From the problem:\n\n- Pete gives himself $ x $ coins, so $ P = x + 1 $.\n- Paul's pile is $ x $ coins, so $ P' = x $.\n- Pete has four times as many coins as Paul: $ P = 4P' $.\n\nSubstituting the expressions for $ P $ and $ P' $:\n\n$$\nx + 1 = 4x\n$$\n\nSolving for $ x $:\n\n$$\n1 = 3x \\implies x = \\frac{1}{3}\n$$\n\nNow, substitute $ x = \\frac{1}{3} $ into the expressions for $ P $ and $ P' $:\n\n- Pete has $ x + 1 = \\frac{1}{3} + 1 = \\frac{4}{3} $ coins.\n- Paul has $ x = \\frac{1}{3} $ coins.\n\nTotal coins:\n\n$$\n\\frac{4}{3} + \\frac{1}{3} = \\frac{5}{3}\n$$\n\nFinal answer:\n\n$$\n\\boxed{5}\n$$",
+  "finish_reason": "eos",
+  "tokens": 315,
+  "extracted": 5,
+  "correct": false,
+  "gold": 35,
+  "index": 101,
+  "id": "MATH/train/algebra/1046",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

@@ -1,0 +1,11 @@
+{
+  "prediction": "The sum of the $x$-coordinates of the vertices of $P_1$ is 2009. When we take the midpoints of the sides of $P_1$, the sum of the $x$-coordinates of the vertices of $P_2$ is also 2009. Similarly, the sum of the $x$-coordinates of the vertices of $P_3$ is also 2009. \n\nThus, the sum of the $x$-coordinates of the vertices of $P_3$ is:\n\n$$\n\\boxed{2009}\n$$",
+  "finish_reason": "eos",
+  "tokens": 128,
+  "extracted": 2009,
+  "correct": true,
+  "gold": 2009,
+  "index": 111,
+  "id": "MATH/train/algebra/500",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

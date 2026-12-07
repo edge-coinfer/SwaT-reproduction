@@ -1,0 +1,119 @@
+{
+  "task_id": "HumanEval/104",
+  "manifest": "ed5f43e8ce76b307c19eab9e205781dcc4e6222d5f5ed835114cd4d4305e1760",
+  "source_ids_digest": "8486f45fb32d531cca40c84b42a49f13539dd99a883e266035da7bdeb01d6ace",
+  "groups": {
+    "prefill_prefill_trained": {
+      "answer_ids": [
+        262,
+        470,
+        508,
+        87,
+        369,
+        856,
+        304,
+        856,
+        421,
+        856,
+        1018,
+        220,
+        17,
+        961,
+        220,
+        15,
+        921
+      ],
+      "prediction": "    return [x for x in x if x % 2 != 0]\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 34750464,
+      "transferred_tokens": 303,
+      "execution": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "decode_prefill_trained": {
+      "answer_ids": [
+        262,
+        1102,
+        284,
+        4167,
+        262,
+        369,
+        1629,
+        304,
+        856,
+        510,
+        286,
+        421,
+        678,
+        8068,
+        1018,
+        220,
+        17,
+        961,
+        220,
+        15,
+        369,
+        1629,
+        304,
+        607,
+        8068,
+        9957,
+        310,
+        1102,
+        2057,
+        8068,
+        340,
+        262,
+        1102,
+        10614,
+        741,
+        262,
+        470,
+        1102,
+        198
+      ],
+      "prediction": "    result = []\n    for num in x:\n        if all(num % 2 != 0 for num in str(num)):\n            result.append(num)\n    result.sort()\n    return result\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 86474752,
+      "transferred_tokens": 754,
+      "execution": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "TypeError"
+      }
+    },
+    "decode_decode_trained": {
+      "answer_ids": [
+        262,
+        470,
+        508,
+        2413,
+        369,
+        1629,
+        304,
+        856,
+        421,
+        1629,
+        1018,
+        220,
+        17,
+        961,
+        220,
+        15,
+        921
+      ],
+      "prediction": "    return [num for num in x if num % 2 != 0]\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 86474752,
+      "transferred_tokens": 754,
+      "execution": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 665,
+  "record_id": "gsm8k:test:00665",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The total time the math teachers collectively spend sleeping in one day is 150 * 6 = 900 hours.",
+        "finish_reason": "eos",
+        "tokens": 27,
+        "metrics": {
+          "parsed_prediction": "900",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The total time the math teachers collectively spend sleeping in one day is 150 * 6 = 900 hours.",
+        "finish_reason": "eos",
+        "tokens": 27,
+        "metrics": {
+          "parsed_prediction": "900",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

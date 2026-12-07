@@ -1,0 +1,195 @@
+{
+  "manifest": "357921afc2b60ebb6c633c7bade7fa2e8b750f20206cd6894a3f05c316b7339b",
+  "task_id": "HumanEval/41",
+  "phase": "aligned",
+  "groups": {
+    "native": {
+      "answer_ids": [
+        73594,
+        12669,
+        198,
+        750,
+        1803,
+        91317,
+        70375,
+        1445,
+        25,
+        526,
+        982,
+        262,
+        470,
+        308,
+        353,
+        308,
+        198,
+        73594
+      ],
+      "prediction": "```python\ndef car_race_collision(n: int):\n    return n * n\n```",
+      "finish_reason": "eos",
+      "execution": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "converted": {
+      "answer_ids": [
+        262,
+        470,
+        308,
+        353,
+        308,
+        198
+      ],
+      "prediction": "    return n * n\n",
+      "finish_reason": "eos",
+      "execution": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "historical_ids_match": true,
+      "historical_pass": 1.0
+    },
+    "C_target": {
+      "answer_ids": [],
+      "prediction": "",
+      "finish_reason": "eos",
+      "execution": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "C_control": {
+      "answer_ids": [
+        262,
+        470,
+        308,
+        353,
+        308,
+        198
+      ],
+      "prediction": "    return n * n\n",
+      "finish_reason": "eos",
+      "execution": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "C_turn": {
+      "answer_ids": [
+        262,
+        470,
+        308,
+        353,
+        308,
+        198
+      ],
+      "prediction": "    return n * n\n",
+      "finish_reason": "eos",
+      "execution": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "N_target": {
+      "answer_ids": [
+        73594,
+        12669,
+        198,
+        750,
+        1803,
+        91317,
+        70375,
+        1445,
+        25,
+        526,
+        982,
+        262,
+        470,
+        308,
+        353,
+        308,
+        198,
+        73594
+      ],
+      "prediction": "```python\ndef car_race_collision(n: int):\n    return n * n\n```",
+      "finish_reason": "eos",
+      "execution": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "N_control": {
+      "answer_ids": [
+        750,
+        1803,
+        91317,
+        70375,
+        1445,
+        25,
+        526,
+        8,
+        1464,
+        526,
+        510,
+        262,
+        3190,
+        262,
+        5184,
+        279,
+        1372,
+        315,
+        47353,
+        1948,
+        1378,
+        7289,
+        315,
+        9331,
+        7218,
+        304,
+        14002,
+        17961,
+        624,
+        262,
+        3190,
+        262,
+        470,
+        308,
+        353,
+        308
+      ],
+      "prediction": "def car_race_collision(n: int) -> int:\n    \"\"\"\n    Returns the number of collisions between two sets of cars moving in opposite directions.\n    \"\"\"\n    return n * n",
+      "finish_reason": "eos",
+      "execution": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "N_turn": {
+      "answer_ids": [
+        750,
+        1803,
+        91317,
+        70375,
+        1445,
+        25,
+        526,
+        8,
+        1464,
+        526,
+        510,
+        262,
+        470,
+        308,
+        353,
+        308
+      ],
+      "prediction": "def car_race_collision(n: int) -> int:\n    return n * n",
+      "finish_reason": "eos",
+      "execution": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    }
+  }
+}

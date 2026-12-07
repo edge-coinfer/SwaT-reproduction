@@ -1,0 +1,252 @@
+{
+  "dataset": "humaneval",
+  "index": 94,
+  "record_id": "humaneval:test:HumanEval/94",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "empty": {
+      "empty": {
+        "prediction": "    sum = 0\n    for i in lst:\n        if i > 1:\n            sum += i\n    return sum\n",
+        "answer_ids": [
+          262,
+          2629,
+          284,
+          220,
+          15,
+          198,
+          262,
+          369,
+          600,
+          304,
+          18845,
+          510,
+          286,
+          421,
+          600,
+          861,
+          220,
+          16,
+          510,
+          310,
+          2629,
+          1421,
+          600,
+          198,
+          262,
+          470,
+          2629,
+          198
+        ],
+        "tokens": 28,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "plan": {
+        "prediction": "    sum = 0\n    for i in lst:\n        sum += i\n    return sum\n",
+        "answer_ids": [
+          262,
+          2629,
+          284,
+          220,
+          15,
+          198,
+          262,
+          369,
+          600,
+          304,
+          18845,
+          510,
+          286,
+          2629,
+          1421,
+          600,
+          198,
+          262,
+          470,
+          2629,
+          198
+        ],
+        "tokens": 21,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    "plan": {
+      "empty": {
+        "prediction": "    prime = 0\n    for num in lst:\n        if is_prime(num):\n            prime = num\n    return sum(int(digit) for digit in str(prime))\n",
+        "answer_ids": [
+          262,
+          10250,
+          284,
+          220,
+          15,
+          198,
+          262,
+          369,
+          1629,
+          304,
+          18845,
+          510,
+          286,
+          421,
+          374,
+          38217,
+          8068,
+          982,
+          310,
+          10250,
+          284,
+          1629,
+          198,
+          262,
+          470,
+          2629,
+          1548,
+          1500,
+          12597,
+          8,
+          369,
+          15723,
+          304,
+          607,
+          24974,
+          545,
+          1171
+        ],
+        "tokens": 37,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "NameError"
+        }
+      },
+      "plan": {
+        "prediction": "    max_prime = 0\n    for num in lst:\n        if is_prime(num):\n            if num > max_prime:\n                max_prime = num\n    sum_digits = 0\n    for digit in str(max_prime):\n        sum_digits = sum(int(digit) for digit in digit)\n    return sum_digits\n",
+        "answer_ids": [
+          262,
+          1932,
+          38217,
+          284,
+          220,
+          15,
+          198,
+          262,
+          369,
+          1629,
+          304,
+          18845,
+          510,
+          286,
+          421,
+          374,
+          38217,
+          8068,
+          982,
+          310,
+          421,
+          1629,
+          861,
+          1932,
+          38217,
+          510,
+          394,
+          1932,
+          38217,
+          284,
+          1629,
+          198,
+          262,
+          2629,
+          41432,
+          284,
+          220,
+          15,
+          198,
+          262,
+          369,
+          15723,
+          304,
+          607,
+          8739,
+          38217,
+          982,
+          286,
+          2629,
+          41432,
+          284,
+          2629,
+          1548,
+          1500,
+          12597,
+          8,
+          369,
+          15723,
+          304,
+          15723,
+          340,
+          262,
+          470,
+          2629,
+          41432,
+          198
+        ],
+        "tokens": 66,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "NameError"
+        }
+      }
+    },
+    "original": {
+      "empty": {
+        "prediction": "def skjkasdkd(lst):\n    max_val = 0\n    for i in lst:\n        if i > max_val:\n            max_val = i\n    sum = 0\n    for j in str(max_val):\n        sum += int(j)\n    return sum",
+        "finish_reason": "eos",
+        "tokens": 57,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "plan": {
+        "prediction": "def skjkasdkd(lst):\n    max = 0\n    for i in lst:\n        if i > max:\n            max = i\n    sum = 0\n    for j in str(max):\n        sum = sum + int(j)\n    return sum\n    return 10",
+        "finish_reason": "eos",
+        "tokens": 61,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    }
+  }
+}

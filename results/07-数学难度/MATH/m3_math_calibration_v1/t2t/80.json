@@ -1,0 +1,16 @@
+{
+  "prediction": "#### -3",
+  "tokens": 3,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nSolve for $x$: $5 - x = 8$.\n</TASK>\n\n<ANALYSIS>\nTo solve the equation $5 - x = 8$, isolate $x$ by subtracting 5 from both sides and then multiplying by -1. A useful consistency check is to substitute the solution back into the original equation to verify that both sides are equal.",
+    "tokens": 79,
+    "finish_reason": "eos"
+  },
+  "extracted": -3,
+  "correct": true,
+  "gold": -3,
+  "index": 80,
+  "id": "MATH/train/prealgebra/962",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

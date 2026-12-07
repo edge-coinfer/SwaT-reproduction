@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 181,
+  "record_id": "gsm8k:test:00181",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Sandra had ordered four times as many red roses as white carnations. She also ordered 200 pink calla lilies, which were five times the number of white carnations. Sandra threatened to switch suppliers if the missing red roses are not delivered by 5 pm. To keep Sandra's business, how many red roses must Fred deliver by 5 pm?\n\nTo solve the problem, we need to find the number of red roses that Sandra ordered, and then determine how many red roses must be delivered by 5 pm.\n\n1. Let the number of white carnations be $ x $.\n2. Sandra ordered 200 pink calla lilies, which were five times the number of white carnations. So, the number of pink calla lilies is $ 5x $.\n3. Sandra ordered four times as many red roses as white carnations. So, the number of red roses is $ 4x $.\n4. The total number of carnations is $ x + 5x = 6x $.\n5. The total number of carnations is also equal to the number of pink calla lilies plus the number of white carnations. So, $ 6x = 5x + x = 6x $, which checks out.\n\nNow, we need to find the number of red roses that must be delivered by 5 pm. Since Sandra threatened to switch suppliers if the missing red roses are not delivered by 5 pm, we need to ensure that the number of red roses delivered is at least the number of red roses that Sandra ordered.\n\nLet's calculate the number of red roses that Sandra ordered:\n\n- Number of white carnations: $ x $\n- Number of red roses: $ 4x $\n\nNow, we need to find the number of red roses that must be delivered by 5 pm. Since Sandra threatened to switch suppliers if the missing red roses are not delivered by 5 pm, we need to ensure that the number of red roses delivered is at least the number of red roses that Sandra ordered.\n\nLet's calculate the number of red roses that must be delivered by 5 pm:\n\n- Number of red roses: $ 4x $\n\nNow, we need to find the number of red roses that must be delivered by 5 pm. Since Sandra threatened to switch suppliers if the missing red roses are not delivered by 5 pm, we need to ensure that the number of red roses delivered is at least the number of red roses that Sandra ordered.\n\nLet",
+        "finish_reason": "cutoff",
+        "tokens": 512,
+        "metrics": {
+          "parsed_prediction": "5",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Sandra ordered 4 times as many red roses as white carnations. She also ordered 200 pink calla lilies, which were five times the number of white carnations. Let's calculate the number of white carnations:\n\nLet the number of white carnations be $ x $. Then, the number of red roses is $ 4x $, and the number of pink calla lilies is $ 5x $.\n\nWe are told that Sandra ordered 200 pink calla lilies. So:\n\n$$ 5x = 200 $$\n$$ x = 40 $$\n\nNow, the number of red roses is $ 4x = 4 \\times 40 = 160 $.\n\nTherefore, Fred must deliver **160 red roses** by 5 pm to keep Sandra's business. \n\nAnswer: 160",
+        "finish_reason": "eos",
+        "tokens": 183,
+        "metrics": {
+          "parsed_prediction": "160",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

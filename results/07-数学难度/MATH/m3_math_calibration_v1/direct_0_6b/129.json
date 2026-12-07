@@ -1,0 +1,11 @@
+{
+  "prediction": "To find $ f(g(-5)) $, we need to follow these steps:\n\n1. Evaluate $ g(-5) $:\n   $$\n   g(-5) = 5(-5) + 2(-5)^2 = -25 + 2(25) = -25 + 50 = 25\n   $$\n\n2. Substitute this result into $ f(x) $:\n   $$\n   f(25) = 3 - \\sqrt{25} = 3 - 5 = -2\n   $$\n\nThus, the final answer is:\n#### -2",
+  "finish_reason": "eos",
+  "tokens": 129,
+  "extracted": -2,
+  "correct": true,
+  "gold": -2,
+  "index": 129,
+  "id": "MATH/train/algebra/920",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

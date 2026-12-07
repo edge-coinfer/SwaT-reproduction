@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 582,
+  "record_id": "gsm8k:test:00582",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Let the value of Herb's house be $76,000. Since Herb's house is 30% less expensive than Juan's, the value of Juan's house is $76,000 + 30% of $76,000 = $76,000 + $22,800 = $98,800. The combined value of the two houses is $98,800 + $76,000 = $174,800.",
+        "finish_reason": "eos",
+        "tokens": 116,
+        "metrics": {
+          "parsed_prediction": "174800",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The value of the two houses combined is $76,000 + (76,000 - 30,000) = 76,000 + 46,000 = 122,000.",
+        "finish_reason": "eos",
+        "tokens": 58,
+        "metrics": {
+          "parsed_prediction": "122000",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

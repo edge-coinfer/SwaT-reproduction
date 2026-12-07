@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nAndy, Beth, Charlie, and Daniel take a test with thirty questions. Andy and Beth together get the same number of questions wrong as Charlie and Daniel together. Andy and Daniel together get four more questions wrong than Beth and Charlie do together. If Charlie gets five questions wrong, how many questions does Andy get wrong?\n</TASK>\n\n<ANALYSIS>\nLet A, B, C, and D represent the number of questions wrong by Andy, Beth, Charlie, and Daniel, respectively. We know that C = 5. \n\nFrom the first statement: A + B = C + D. \n\nFrom the second statement: A + D = B + C + 4. \n\nWe can substitute C = 5 into these equations and solve the system of equations to find A. \n\nA useful consistency check is to ensure that the total number of questions wrong by all four students does not exceed 30, as there are only 30 questions on the test. This helps verify that the solution is realistic. \n</ANALYSIS>",
+  "finish_reason": "eos",
+  "tokens": 214,
+  "index": 169,
+  "id": "MATH/train/algebra/671",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

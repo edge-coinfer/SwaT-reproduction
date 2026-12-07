@@ -1,0 +1,12 @@
+{
+  "prediction": "We are given:\n- $(x + y)^2 = 45$\n- $xy = 10$\n\nWe are to find $(x - y)^2$.\n\n### Step 1: Expand $(x + y)^2 = 45$\n$$\n(x + y)^2 = x^2 + 2xy + y^2 = 45\n$$\n\n### Step 2: Use the given $xy = 10$\n$$\nx^2 + 2(10) + y^2 = 45\n$$\n$$\nx^2 + y^2 + 20 = 45\n$$\n$$\nx^2 + y^2 = 25\n$$\n\n### Step 3: Find $(x - y)^2$\n$$\n(x - y)^2 = x^2 - 2xy + y^2\n$$\n$$\n(x - y)^2 = 25 - 2(10) = 25 - 20 = 5\n$$\n\n### Final Answer:\n$$\n\\boxed{5}\n$$",
+  "tokens": 232,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 5,
+  "correct": true,
+  "gold": 5,
+  "index": 85,
+  "id": "MATH/train/algebra/550",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

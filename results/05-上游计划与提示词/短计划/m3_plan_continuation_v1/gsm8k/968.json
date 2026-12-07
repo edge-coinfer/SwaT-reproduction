@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 968,
+  "record_id": "gsm8k:test:00968",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The total time required to string all of the racquets is calculated as follows:\n\n- Synthetic gut: 3 racquets × 15 minutes = 45 minutes\n- Polyester string: 5 racquets × 22 minutes = 110 minutes\n- Hybrid set: 4 racquets × 18 minutes = 72 minutes\n\nTotal time = 45 + 110 + 72 = 227 minutes\n\nAnswer: 227",
+        "finish_reason": "eos",
+        "tokens": 102,
+        "metrics": {
+          "parsed_prediction": "227",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The total time required to string all racquets is calculated as follows:\n\n- Synthetic gut: 3 racquets × 15 minutes = 45 minutes\n- Polyester string: 5 racquets × 22 minutes = 110 minutes\n- Hybrid set: 4 racquets × 18 minutes = 72 minutes\n\nTotal time = 45 + 110 + 72 = 227 minutes\n\nConvert minutes to hours: 227 / 60 ≈ 3.78 hours\n\nAnswer: 3.78",
+        "finish_reason": "eos",
+        "tokens": 123,
+        "metrics": {
+          "parsed_prediction": "3.78",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

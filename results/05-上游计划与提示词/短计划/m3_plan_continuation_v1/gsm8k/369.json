@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 369,
+  "record_id": "gsm8k:test:00369",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "# Calculate the total cost\n# Seniors receive picture frames at $20 each\n# Each frame needs to be etched with 20% cost per frame\n# 2 seniors receive pins at $5 each\n# 1/4 of the seniors are officers and need cords at $12 each\n\nseniors = 44\npicture_frames = seniors\ncost_per_frame = 20\ncost_for_etching = 20\npins = 2\ncost_pins = pins * 5\nofficers = 1/4 * seniors\ncost_cords = officers * 12\n\ntotal_cost = (picture_frames * cost_per_frame) * 0.2 + pins * 5 + officers * 12\n\n# Output the total cost\nprint(total_cost)  # Output: 120\n# The answer is 120\n# The answer is 120\n# The answer is 120\n# The answer is 120\n# The answer is 120\n# The answer is 120\n# The answer is 120\n# The answer is 120\n# The answer is 120\n# The answer is 120\n# The answer is 120\n# The answer is 120\n# The answer is 120\n# The answer is 120\n# The answer is 120\n# The answer is 120\n# The answer is 120\n# The answer is 120\n# The answer is 120\n# The answer is 120\n# The answer is 120\n# The answer is 120\n# The answer is 120\n# The answer is 120\n# The answer is 120\n# The answer is 120\n# The answer is 120\n# The answer is 120\n# The answer is 120\n# The answer is 120\n# The answer is 120\n# The answer is 120\n# The answer is 120\n# The answer is 120\n# The answer is 120\n# The answer is 120\n# The answer is 120\n# The answer is",
+        "finish_reason": "cutoff",
+        "tokens": 512,
+        "metrics": {
+          "parsed_prediction": "120",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Calculate the cost of picture frames:  \n   $20 * 44 = $880\n\n2. Calculate the cost of etched frames:  \n   $880 * 0.20 = $176\n\n3. Calculate the cost of pins:  \n   $176 * 2 = $352\n\n4. Calculate the cost of cords:  \n   $352 * 1/4 = $88\n\n5. Add all costs:  \n   $880 + $176 + $352 + $88 = 1,296\n\nAnswer: 1296",
+        "finish_reason": "eos",
+        "tokens": 140,
+        "metrics": {
+          "parsed_prediction": "1296",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

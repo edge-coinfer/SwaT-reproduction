@@ -1,0 +1,181 @@
+{
+  "dataset": "humaneval",
+  "index": 26,
+  "record_id": "humaneval:test:HumanEval/26",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "empty": {
+      "empty": {
+        "prediction": "    return list(set(numbers))\n",
+        "answer_ids": [
+          262,
+          470,
+          1140,
+          14171,
+          47207,
+          1171
+        ],
+        "tokens": 6,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "plan": {
+        "prediction": "    return list(set(numbers))\n",
+        "answer_ids": [
+          262,
+          470,
+          1140,
+          14171,
+          47207,
+          1171
+        ],
+        "tokens": 6,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    "plan": {
+      "empty": {
+        "prediction": "    seen = set()\n    result = []\n    for num in numbers:\n        if num in seen:\n            seen.remove(num)\n        else:\n            seen.add(num)\n            result.append(num)\n    return result\n",
+        "answer_ids": [
+          262,
+          3884,
+          284,
+          738,
+          741,
+          262,
+          1102,
+          284,
+          4167,
+          262,
+          369,
+          1629,
+          304,
+          5109,
+          510,
+          286,
+          421,
+          1629,
+          304,
+          3884,
+          510,
+          310,
+          3884,
+          4850,
+          8068,
+          340,
+          286,
+          770,
+          510,
+          310,
+          3884,
+          1364,
+          8068,
+          340,
+          310,
+          1102,
+          2057,
+          8068,
+          340,
+          262,
+          470,
+          1102,
+          198
+        ],
+        "tokens": 43,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "plan": {
+        "prediction": "    result = []\n    for num in numbers:\n        if num not in result:\n            result.append(num)\n    return result\n",
+        "answer_ids": [
+          262,
+          1102,
+          284,
+          4167,
+          262,
+          369,
+          1629,
+          304,
+          5109,
+          510,
+          286,
+          421,
+          1629,
+          537,
+          304,
+          1102,
+          510,
+          310,
+          1102,
+          2057,
+          8068,
+          340,
+          262,
+          470,
+          1102,
+          198
+        ],
+        "tokens": 26,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    "original": {
+      "empty": {
+        "prediction": "return list(set(numbers))",
+        "finish_reason": "eos",
+        "tokens": 6,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "SyntaxError"
+        }
+      },
+      "plan": {
+        "prediction": "return list(set(numbers))",
+        "finish_reason": "eos",
+        "tokens": 6,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "SyntaxError"
+        }
+      }
+    }
+  }
+}

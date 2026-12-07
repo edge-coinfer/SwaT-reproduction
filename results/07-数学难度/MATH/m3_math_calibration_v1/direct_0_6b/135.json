@@ -1,0 +1,11 @@
+{
+  "prediction": "Let $ x $ be the cost of one burger and $ y $ be the cost of one soda.  \nWe have the following equations:  \n- $ 3x + 2y = 320 $ (since $3.20 = 320$ cents)  \n- $ 2x + y = 200 $ (since $2.00 = 200$ cents)  \n\nSolving the system of equations:  \nFrom the second equation: $ y = 200 - 2x $.  \nSubstitute into the first equation:  \n$ 3x + 2(200 - 2x) = 320 $  \n$ 3x + 400 - 4x = 320 $  \n$ -x + 400 = 320 $  \n$ -x = -80 $  \n$ x = 80 $  \n\nA burger costs **80 cents**.  \n\n#### 80",
+  "finish_reason": "eos",
+  "tokens": 212,
+  "extracted": 80,
+  "correct": true,
+  "gold": 80,
+  "index": 135,
+  "id": "MATH/train/algebra/1332",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

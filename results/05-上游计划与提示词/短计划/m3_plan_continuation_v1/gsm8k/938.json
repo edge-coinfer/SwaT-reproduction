@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 938,
+  "record_id": "gsm8k:test:00938",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Calculate the total earnings: 50 dollars/hour * 6 hours = 300 dollars.\n2. Subtract the cost of gas: 300 - 50 = 250 dollars.\n3. Calculate the total cost of pencils: 5 pencils * 10 dollars = 50 dollars.\n4. Subtract the cost of pencils from the remaining money: 250 - 50 = 200 dollars.\n5. Calculate the number of pens he can buy: 200 dollars / 25 dollars per pen = 8 pens.\n\nAnswer: 8",
+        "finish_reason": "eos",
+        "tokens": 129,
+        "metrics": {
+          "parsed_prediction": "8",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Calculate John's total earnings:  \n   $50/hour × 6 hours = $300.\n\n2. Subtract the cost of gas:  \n   $300 - $50 = $250.\n\n3. Calculate the cost of 5 pencils:  \n   $10/pencil × 5 pencils = $50.\n\n4. Subtract the cost of pencils from the remaining amount:  \n   $250 - $50 = $200.\n\n5. Calculate how many pens he can buy:  \n   $200 ÷ $25 = 8 pens.\n\nAnswer: 8",
+        "finish_reason": "eos",
+        "tokens": 133,
+        "metrics": {
+          "parsed_prediction": "8",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

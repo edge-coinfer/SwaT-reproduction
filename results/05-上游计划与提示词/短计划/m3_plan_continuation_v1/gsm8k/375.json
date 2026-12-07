@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 375,
+  "record_id": "gsm8k:test:00375",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Mrs. Sherman made a dozen bread rolls, which is 12 rolls.\n2. She fed her 6 children with one roll each, so 6 rolls were fed.\n3. The remaining rolls are 12 - 6 = 6 rolls.\n4. Each of these 6 rolls was broken into 8 pieces.\n5. Therefore, the total number of pieces fed to the chickens is 6 * 8 = 48.\n\nAnswer: 48",
+        "finish_reason": "eos",
+        "tokens": 99,
+        "metrics": {
+          "parsed_prediction": "48",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Mrs. Sherman made a dozen bread rolls for breakfast, which is 12 rolls.\n2. She fed her 6 children with one roll each, so she had 12 - 6 = 6 rolls remaining.\n3. Each of the remaining rolls was broken into 8 pieces.\n4. She fed each piece to the chickens.\n5. Therefore, the total number of pieces fed to the chickens is 6 rolls × 8 pieces per roll = 48 pieces.\n\nAnswer: 48",
+        "finish_reason": "eos",
+        "tokens": 106,
+        "metrics": {
+          "parsed_prediction": "48",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

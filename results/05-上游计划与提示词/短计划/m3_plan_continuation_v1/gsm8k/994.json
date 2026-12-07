@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 994,
+  "record_id": "gsm8k:test:00994",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The combined length of time is 120 seconds + 60 seconds + 60 seconds = 240 seconds. To convert seconds to minutes, divide by 60: 240 / 60 = 4 minutes. \n\nAnswer: 4",
+        "finish_reason": "eos",
+        "tokens": 58,
+        "metrics": {
+          "parsed_prediction": "4",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The combined length of time of the three wolves' howls is 120 seconds.",
+        "finish_reason": "eos",
+        "tokens": 19,
+        "metrics": {
+          "parsed_prediction": "120",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

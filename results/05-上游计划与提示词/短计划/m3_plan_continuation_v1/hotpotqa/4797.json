@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 4797,
+  "record_id": "hotpotqa_bridge:validation:5a886c0c55429938390d3f51",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Twitch Interactive, a subsidiary of Amazon.com.com",
+        "finish_reason": "eos",
+        "tokens": 10,
+        "metrics": {
+          "parsed_prediction": "twitch interactive subsidiary of amazoncomcom",
+          "exact_match": 0.0,
+          "f1": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Twitch Interactive",
+        "finish_reason": "eos",
+        "tokens": 3,
+        "metrics": {
+          "parsed_prediction": "twitch interactive",
+          "exact_match": 0.0,
+          "f1": 0.0
+        }
+      }
+    }
+  }
+}

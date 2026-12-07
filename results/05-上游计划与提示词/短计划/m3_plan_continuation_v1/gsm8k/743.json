@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 743,
+  "record_id": "gsm8k:test:00743",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Mara initially had 2 slices on the plate.\n2. She added 3 slices, making it 5 slices.\n3. She tripled the number of slices, resulting in 15 slices.\n4. She ate 2 slices, leaving 13 slices.\n5. Her friend stole 5 slices, leaving 8 slices.\n\nAnswer: 8",
+        "finish_reason": "eos",
+        "tokens": 75,
+        "metrics": {
+          "parsed_prediction": "8",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Mara initially had 2 slices on the plate.\n2. She added 3 slices, making the total 5 slices.\n3. She tripled the number of slices, so 5 × 3 = 15 slices.\n4. She ate 2 slices, leaving 13 slices.\n5. Her friend stole 5 slices, leaving 8 slices.\n\nAnswer: 8",
+        "finish_reason": "eos",
+        "tokens": 81,
+        "metrics": {
+          "parsed_prediction": "8",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

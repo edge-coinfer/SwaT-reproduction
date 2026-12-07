@@ -1,0 +1,11 @@
+{
+  "prediction": "The median of the data set is the middle value when the data is ordered. Since there are 17 data points, the median is the 9th value when the data is sorted.\n\nFrom the stem-and-leaf plot:\n\n- The values are: 028, 028, 50, 000, 000, 000, 220, 225, 250, 350, 430, 450, 300, 360.\n\nSorted data: 028, 028, 000, 000, 000, 000, 220, 225, 250, 350, 360, 430, 450, 500, 200, 300.\n\nThe 9th value is 200.\n\nThe median is 200 seconds.\n\n#### 200",
+  "finish_reason": "eos",
+  "tokens": 229,
+  "extracted": 200,
+  "correct": false,
+  "gold": 163,
+  "index": 188,
+  "id": "MATH/train/prealgebra/696",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

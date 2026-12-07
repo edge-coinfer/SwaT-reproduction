@@ -1,0 +1,16 @@
+{
+  "id": "2024-II-2",
+  "index": 82,
+  "year": 2024,
+  "gold": 236,
+  "signature": "86193d06af4da7b85fb71f5c077580cf4ca88bc1448b3c2b4abc4fadc289d4e3",
+  "prompt_tokens": 151,
+  "prediction": "Let's solve the problem step by step.\n\nWe are given:\n- The sum of the items in the list is 30.\n- The unique mode of the list is 9.\n- The median of the list is a positive integer that does not appear in the list itself.\n\nLet the list be $ [a, b, c, d, e] $, with $ a < b < c < d < e $.\n\nSince the list has an odd number of elements, the median is the middle element, which is $ c $.\n\nWe are told that $ c $ is a positive integer and does **not** appear in the list. That means $ c $ is the **only** number in the list that is a positive integer.\n\nAlso, the list has a unique mode of 9, which means 9 appears more times than any other number in the list.\n\nLet’s assume the list has 5 elements. Then the median is the third element, which is 9.\n\nSo, the list is: $ [a, b, 9, d, e] $, with $ a < b < 9 < d < e $, and $ a, b, d, e $ are positive integers.\n\nWe also know that the sum of the items is 30.\n\nLet’s denote the elements as:\n- $ a $, $ b $, 9, $ d $, $ e $\n\nWe are told that the unique mode is 9, so 9 appears more times than any other number.\n\nLet’s try to find values that satisfy all conditions.\n\nLet’s try $ a = 1 $, $ b = 2 $, $ d = 3 $, $ e = 4 $, and 9.\n\nThen the list is: $ [1, 2, 9, 3, 4] $\n\nSum: $ 1 + 2 + 9 + 3 + 4 = 19 $, which is not 30.\n\nTry another set: $ a = 1 $, $ b = 3 $, $ d = 5 $, $ e = 6 $, and 9.\n\nSum: $ 1 + 3 + 9 + 5 + 6 = 24 $, still not 30.\n\nTry $ a = 1 $, $ b = 4 $, $ d = 6 $, $ e = 7 $, and 9.\n\nSum: $ 1 + 4 + 9 + 6 + 7 = 27 $, still not 30.\n\nTry $ a = 1 $, $ b = 5 $, $ d = 7 $, $ e = 8 $, and 9.\n\nSum: $ 1 + 5 + 9 + 7 + 8 = 30 $.\n\nNow check the conditions:\n- The sum is 30 ✅\n- The unique mode is 9 ✅\n- The median is 9, which does **not** appear in the list ✅\n\nSo the list is: $ [1, 5, 9, 7, 8] $\n\nNow calculate the sum of the squares:\n\n$$\n1^2 + 5^2 + 9^2 + 7^2 + 8^2 = 1 + 25 + 81 + 49 + 64 = 220\n$$\n\n#### 220",
+  "tokens": 725,
+  "finish_reason": "eos",
+  "score": {
+    "extracted": 220,
+    "correct": false,
+    "strict_format": true
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nOf the 60 students in the drama club, 36 take mathematics, 27 take physics and 20 students take both mathematics and physics. How many drama club students take neither mathematics nor physics?\n</TASK>\n\n<ANALYSIS>\nTo solve this problem, we can use the principle of inclusion and exclusion. First, we find the number of students who take either mathematics or physics by adding the number of students who take mathematics and the number who take physics, then subtracting the number who take both to avoid double-counting. This gives us the number of students who take at least one of the two subjects. Subtracting this from the total number of students in the drama club will give the number of students who take neither subject.\n\nA useful consistency check is to ensure that the numbers add up logically. For example, the number of students taking both subjects should be less than or equal to the number taking each subject individually, and the total number of students should be greater than or equal to the number taking at least one of the subjects.\n</ANALYSIS>",
+  "finish_reason": "eos",
+  "tokens": 221,
+  "index": 104,
+  "id": "MATH/train/prealgebra/1150",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

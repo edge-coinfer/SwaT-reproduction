@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 15,
+  "record_id": "gsm8k:test:00015",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The merchant's choice is to make a purchase of jewelry worth $5,000. The market for jewelry will go up by 2.5%, so the price will be $5,000 * 1.025 = $5,125. The market for electronic gadgets will rise by 1.2%, so the price will be $8,000 * 1.012 = $8,080. The merchant is looking to maximize profit, so he would choose the jewelry plan. The profit for the jewelry plan is $5,125 - $5,000 = $125. The profit for the electronic gadgets plan is $8,080 - $8,000 = $80. The merchant would choose the jewelry plan, resulting in a profit of $125. \n\nThe answer is 125.",
+        "finish_reason": "eos",
+        "tokens": 192,
+        "metrics": {
+          "parsed_prediction": "125",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The merchant's choice would be to purchase the electronic gadgets, as they are worth $8,000 and the market will rise 1.2% within the same month. The profit would be $8,000 * 1.2% = $96. The total profit would be $96.",
+        "finish_reason": "eos",
+        "tokens": 67,
+        "metrics": {
+          "parsed_prediction": "96",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

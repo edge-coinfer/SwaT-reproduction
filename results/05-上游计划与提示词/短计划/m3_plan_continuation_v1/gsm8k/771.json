@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 771,
+  "record_id": "gsm8k:test:00771",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "25 ears of corn for $3 each = $75. To make $135, Bennet needs to sell 135 / 3 = 45 ears of corn. 45 ears of corn / 25 ears of corn = 1.8. So, he should sell each ear of corn for $1.80.",
+        "finish_reason": "eos",
+        "tokens": 76,
+        "metrics": {
+          "parsed_prediction": "1.80",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "To find out how much Bennet should sell each ear of corn for, we start by calculating the total amount he has earned from selling eggplants and corn.\n\n1. **Eggplants**: Bennet sells 20 eggplants for $3 each, so the total earnings from eggplants are:\n   $$\n   20 \\times 3 = 60\n   $$\n\n2. **Corn**: He has 25 ears of corn and sells them for a total of $135. The amount he should sell each ear of corn for is:\n   $$\n   \\frac{135 - 60}{25} = 3\n   $$\n\nThus, Bennet should sell each ear of corn for $3. \n\nFinal answer: 3",
+        "finish_reason": "eos",
+        "tokens": 162,
+        "metrics": {
+          "parsed_prediction": "3",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

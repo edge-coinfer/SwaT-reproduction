@@ -1,0 +1,11 @@
+{
+  "prediction": "To solve the equation $ |3x + 7| = 26 $, we first consider the definition of absolute value:\n\n$$\n|3x + 7| = 26\n$$\n\nThis implies two cases:\n\n1. $ 3x + 7 = 26 $\n2. $ 3x + 7 = -26 $\n\nSolving the first case:\n\n$$\n3x + 7 = 26 \\\\\n3x = 26 - 7 \\\\\n3x = 19 \\\\\nx = \\frac{19}{3}\n$$\n\nSolving the second case:\n\n$$\n3x + 7 = -26 \\\\\n3x = -26 - 7 \\\\\n3x = -33 \\\\\nx = -11\n$$\n\nNow, we compare the two solutions:\n\n- $ x = \\frac{19}{3} \\approx 6.333 $\n- $ x = -11 $\n\nThe smallest value of $ x $ is $ -11 $.\n\n#### -11",
+  "finish_reason": "eos",
+  "tokens": 221,
+  "extracted": -11,
+  "correct": true,
+  "gold": -11,
+  "index": 147,
+  "id": "MATH/train/algebra/1624",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

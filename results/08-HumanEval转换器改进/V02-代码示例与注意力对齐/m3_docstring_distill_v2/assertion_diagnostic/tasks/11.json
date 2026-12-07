@@ -1,0 +1,50 @@
+{
+  "task": "HumanEval/11",
+  "function": "string_xor",
+  "assertions": 3,
+  "passed": 0,
+  "failed": 3,
+  "full_exception": "AssertionError",
+  "finish_reason": "eos",
+  "rows": [
+    {
+      "line": 10,
+      "condition": "assert candidate('111000', '101010') == '010010'",
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "converted": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    {
+      "line": 11,
+      "condition": "assert candidate('1', '1') == '0'",
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "converted": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    {
+      "line": 12,
+      "condition": "assert candidate('0101', '0000') == '0101'",
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "converted": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    }
+  ]
+}

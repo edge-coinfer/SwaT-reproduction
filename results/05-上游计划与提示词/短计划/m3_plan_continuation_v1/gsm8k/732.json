@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 732,
+  "record_id": "gsm8k:test:00732",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Dora's age is 15 years old.  \nDora's father's age is 8 more than twice Dora's age:  \n12 + 8 = 20.  \n\nDora's mother is four years younger than Dora's father:  \n20 - 4 = 16.  \n\nTotal combined age: 15 + 20 + 16 = 51.  \n\nAnswer: 51",
+        "finish_reason": "eos",
+        "tokens": 93,
+        "metrics": {
+          "parsed_prediction": "51",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Dora's age is 15 years old.  \nDora's father's age is 8 more than twice Dora's age:  \n12 + 15 = 27.  \n\nDora's mother is four years younger than Dora's father:  \n27 - 4 = 23.  \n\nTotal combined age:  \n15 + 27 + 23 = 65.  \n\nAnswer: 65",
+        "finish_reason": "eos",
+        "tokens": 94,
+        "metrics": {
+          "parsed_prediction": "65",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

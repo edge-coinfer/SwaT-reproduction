@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 701,
+  "record_id": "gsm8k:test:00701",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "12 + 7 = 19 seats\nEach seat has 1 person, 2 drinks, and 3 snacks. Total drinks and snacks per seat: 2 + 3 = 5. Total drinks and snacks: 19 * 5 = 95. Each drink and snack costs $2, so total cost: 95 * 2 = 190. \n\nAnswer: 190",
+        "finish_reason": "eos",
+        "tokens": 90,
+        "metrics": {
+          "parsed_prediction": "190",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Each seat can hold 1 person, 2 drinks, and 3 snacks.\n2. Aiden and 12 friends = 13 people.\n3. Each person takes 1 seat, so 13 seats are needed.\n4. Each seat has 2 drinks and 3 snacks, so 13 seats × 2 drinks = 26 drinks.\n5. Each seat has 3 snacks, so 13 seats × 3 snacks = 39 snacks.\n6. Total drinks and snacks = 26 + 39 = 65.\n7. Each drink and snack costs $2, so 65 × $2 = $130.\n\nAnswer: 130",
+        "finish_reason": "eos",
+        "tokens": 151,
+        "metrics": {
+          "parsed_prediction": "130",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

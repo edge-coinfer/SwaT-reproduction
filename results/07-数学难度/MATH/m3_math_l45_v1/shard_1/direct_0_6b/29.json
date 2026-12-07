@@ -1,0 +1,11 @@
+{
+  "prediction": "The given expression is:\n\n$$\n(x+4)(2x^2+3x+9) - 3(x^3 - 2x^2 + 7x)\n$$\n\nWe will expand and simplify the expression step by step.\n\n### Step 1: Expand $(x+4)(2x^2+3x+9)$\n\n$$\n(x+4)(2x^2+3x+9) = x(2x^2+3x+9) + 4(2x^2+3x+9)\n$$\n$$\n= 2x^3 + 3x^2 + 9x + 8x^2 + 12x + 36\n$$\n$$\n= 2x^3 + (3x^2 + 8x^2) + (9x + 12x) + 36\n$$\n$$\n= 2x^3 + 11x^2 + 21x + 36\n$$\n\n### Step 2: Expand $-3(x^3 - 2x^2 + 7x)$\n\n$$\n-3(x^3 - 2x^2 + 7x) = -3x^3 + 6x^2 - 21x\n$$\n\n### Step 3: Combine the two parts\n\n$$\n(2x^3 + 11x^2 + 21x + 36) + (-3x^3 + 6x^2 - 21x)\n$$\n\nNow combine like terms:\n\n- $x^3$: $2x^3 - 3x^3 = -x^3$\n- $x^2$: $11x^2 + 6x^2 = 17x^2$\n- $x$: $21x - 21x = 0$\n- Constant: $36$\n\nSo the simplified expression is:\n\n$$\n- x^3 + 17x^2 + 36\n$$\n\n### Step 4: Count the nonzero terms\n\nThe nonzero terms are:\n\n- $-x^3$\n- $17x^2$\n- $36$\n\nSo there are **3 nonzero terms**.\n\n#### Final Answer:\n\n$$\n\\boxed{3}\n$$",
+  "finish_reason": "eos",
+  "tokens": 495,
+  "extracted": 3,
+  "correct": true,
+  "gold": 3,
+  "index": 29,
+  "id": "MATH/train/algebra/1070",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

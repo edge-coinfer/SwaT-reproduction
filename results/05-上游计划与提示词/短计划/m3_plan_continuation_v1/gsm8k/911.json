@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 911,
+  "record_id": "gsm8k:test:00911",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Let's solve the problem step by step:\n\n1. **Understand the problem**:  \n   - Colby earns $0.20 for every package he completes.  \n   - He completes **10 less than 50 packages per hour**.  \n   - He works for **8 hours**.  \n   - We need to find out how much he earns in a typical workday.\n\n2. **Calculate the number of packages per hour**:  \n   - He completes **10 less than 50 packages per hour**.  \n   - So, he completes **50 - 10 = 40 packages per hour**.\n\n3. **Calculate the total number of packages in 8 hours**:  \n   - 40 packages/hour × 8 hours = **320 packages**.\n\n4. **Calculate the total earnings**:  \n   - 320 packages × $0.20 per package = **$64**.\n\n5. **Answer**:  \n   The total earnings in a typical workday are **$64**.\n\nAnswer: 64",
+        "finish_reason": "eos",
+        "tokens": 226,
+        "metrics": {
+          "parsed_prediction": "64",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Let's solve the problem step by step:\n\n1. **Understand the problem**:  \n   - Colby earns $0.20 for every package he completes.  \n   - He completes **10 less than 50 packages per hour**.  \n   - He works for **8 hours**.  \n   - We need to find out how much he earns in a typical workday.\n\n2. **Calculate the number of packages per hour**:  \n   - He completes **10 less than 50 packages per hour**.  \n   - So, he completes $ 50 - 10 = 40 $ packages per hour.\n\n3. **Calculate the total number of packages in 8 hours**:  \n   - $ 40 \\text{ packages/hour} \\times 8 \\text{ hours} = 320 $ packages.\n\n4. **Calculate the total earnings**:  \n   - $ 320 \\text{ packages} \\times 0.20 \\text{ dollars/package} = 64 $ dollars.\n\n5. **Final answer**:  \n   - The total amount Colby earns in a typical workday is **$64**.\n\nAnswer: 64",
+        "finish_reason": "eos",
+        "tokens": 252,
+        "metrics": {
+          "parsed_prediction": "64",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

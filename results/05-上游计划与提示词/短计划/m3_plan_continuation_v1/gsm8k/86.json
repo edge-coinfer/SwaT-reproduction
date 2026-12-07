@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 86,
+  "record_id": "gsm8k:test:00086",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. The first time it went off, it rang for 4 times.\n2. The second time, it rang for 3 times as long as the first time, so 4 * 3 = 12 times.\n3. The third time, it rang for half as long as the second time, so 12 / 2 = 6 times.\n4. Total times: 4 + 12 + 6 = 22.\n\nAnswer: 22",
+        "finish_reason": "eos",
+        "tokens": 100,
+        "metrics": {
+          "parsed_prediction": "22",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The alarm rings for the first time four times, the second time three times as long as the first, and the third time half as long as the second. \n\n- First time: 4 times\n- Second time: 3 times the first time = 4 × 3 = 12 times\n- Third time: 1/2 the second time = 12 × 1/2 = 6 times\n\nTotal: 4 + 12 + 6 = 22 times\n\nAnswer: 22",
+        "finish_reason": "eos",
+        "tokens": 110,
+        "metrics": {
+          "parsed_prediction": "22",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

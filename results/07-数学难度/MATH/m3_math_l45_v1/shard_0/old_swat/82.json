@@ -1,0 +1,12 @@
+{
+  "prediction": "We are given that $ d $ is a positive number such that when $ 109 $ is divided by $ d $, the remainder is $ 4 $. This means that $ 109 \\equiv 4 \\mod d $, or equivalently, $ 109 - 4 = 105 \\equiv 0 \\mod d $, so $ d $ must be a divisor of 105.\n\nThe divisors of 105 are: 1, 3, 5, 7, 15, 21, 35, 105.\n\nWe are to find the sum of all possible two-digit values of $ d $.\n\nThe two-digit values of $ d $ are: 10, 11, 12, ..., 99.\n\nWe need to find the sum of all divisors of 105 that are two-digit numbers.\n\nThe two-digit divisors of 105 are: 15, 21, 35, 105.\n\nThe sum of these values is: $ 15 + 21 + 35 + 105 = 176 $.\n\nThe answer is: 176.",
+  "tokens": 264,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 176,
+  "correct": false,
+  "gold": 71,
+  "index": 82,
+  "id": "MATH/train/prealgebra/656",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

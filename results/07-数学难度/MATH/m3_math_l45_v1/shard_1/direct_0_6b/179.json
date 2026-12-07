@@ -1,0 +1,11 @@
+{
+  "prediction": "We are given the equation:\n\n$$\n\\frac{1}{x} + \\frac{1}{y} = \\frac{1}{12}\n$$\n\nand we are to find the **smallest possible value** for $x + y$, where $x \\neq y$ and $x, y$ are positive integers.\n\n---\n\n### Step 1: Combine the fractions\n\n$$\n\\frac{1}{x} + \\frac{1}{y} = \\frac{y + x}{xy} = \\frac{1}{12}\n$$\n\nSo:\n\n$$\n\\frac{x + y}{xy} = \\frac{1}{12}\n$$\n\nCross-multiplying:\n\n$$\n12(x + y) = xy\n$$\n\nRewriting:\n\n$$\nxy - 12x - 12y = 0\n$$\n\nAdd 144 to both sides:\n\n$$\nxy - 12x - 12y + 144 = 144\n$$\n\nFactor the left-hand side:\n\n$$\n(x - 12)(y - 12) = 144\n$$\n\n---\n\n### Step 2: Find integer solutions\n\nWe are to find **positive integers** $x, y$ such that:\n\n$$\n(x - 12)(y - 12) = 144\n$$\n\nWe need to find all factor pairs of 144 and then solve for $x$ and $y$.\n\nThe factor pairs of 144 are:\n\n- (1, 144)\n- (2, 72)\n- (3, 48)\n- (4, 36)\n- (6, 24)\n- (8, 18)\n- (9, 16)\n- (12, 12)\n\nBut since $x \\neq y$, we discard the pair (12, 12).\n\nNow, for each factor pair $(a, b)$, we have:\n\n$$\nx = a + 12, \\quad y = b + 12\n$$\n\nSo:\n\n- For (1, 144): $x = 13, y = 157$\n- For (2, 72): $x = 14, y = 84$\n- For (3, 48): $x = 15, y = 60$\n- For (4, 36): $x = 16, y = 48$\n- For (6, 24): $x = 18, y = 36$\n- For (8, 18): $x = 20, y = 20$ → Not valid since $x = y$\n- For (9, 16): $x = 21, y = 28$\n\nSo the valid pairs are:\n\n- (1, 144) → $x = 13, y = 157$\n- (2, 72) → $x = 14, y = 84$\n- (3, 48) → $x = 15, y = 60$\n- (4, 36) → $x = 16, y = 48$\n- (6, 24) → $x = 18, y = 36$\n\nNow, compute $x + y$ for each:\n\n- $13 + 157 = 170$\n- $14 + 84 = 98$\n- $15 + 60 = 75$\n- $16 + 48 = 64$\n- $18 + 36 = 54$\n\nThe **smallest** value is 54.\n\n---\n\n### Final Answer:\n\n#### 54",
+  "finish_reason": "eos",
+  "tokens": 833,
+  "extracted": 54,
+  "correct": false,
+  "gold": 49,
+  "index": 179,
+  "id": "MATH/train/algebra/1190",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

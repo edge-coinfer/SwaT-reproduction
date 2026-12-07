@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 2485,
+  "record_id": "hotpotqa_bridge:validation:5abd420f55429933744ab75c",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "All's Well That Ends Well",
+        "finish_reason": "eos",
+        "tokens": 6,
+        "metrics": {
+          "parsed_prediction": "alls well that ends well",
+          "exact_match": 1.0,
+          "f1": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The scarp was first imaged by Voyager 2.",
+        "finish_reason": "eos",
+        "tokens": 12,
+        "metrics": {
+          "parsed_prediction": "scarp was first imaged by voyager 2",
+          "exact_match": 0.0,
+          "f1": 0.0
+        }
+      }
+    }
+  }
+}

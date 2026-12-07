@@ -1,0 +1,11 @@
+{
+  "prediction": "The table shows the number of males and females who listen to the station and don't listen to it. We are given:\n\n- Males who listen: 62  \n- Males who don't listen: 102  \n- Total males: 62 + 102 = 164  \n- Females who listen: unknown  \n- Females who don't listen: 102  \n- Total females: 164 + 102 = 266  \n\nSince the total number of people surveyed is 130 (males) + 150 (females) = 280, and 164 + 102 = 266 is the total number of people who listen or don't listen, the number of females who listen is:\n\n$$\n280 - 266 = 14\n$$\n\nThe final answer is:\n\n#### 14",
+  "finish_reason": "eos",
+  "tokens": 199,
+  "extracted": 14,
+  "correct": false,
+  "gold": 68,
+  "index": 42,
+  "id": "MATH/train/prealgebra/32",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

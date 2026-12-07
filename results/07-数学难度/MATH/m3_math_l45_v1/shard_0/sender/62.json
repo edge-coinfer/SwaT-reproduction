@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nMr. Mendez awards extra credit on quizzes to his students with quiz grades that exceed the class mean. Given that 107 students take the same quiz, what is the largest number of students who can be awarded extra credit?\n</TASK>\n\n<ANALYSIS>\nTo maximize the number of students who can be awarded extra credit, we need to consider how the class mean is affected by the scores. The key is to arrange the scores such that as many students as possible have grades strictly greater than the mean.\n\nIf we want the maximum number of students to exceed the mean, we can set the scores of most students to be just above the mean, while keeping the remaining students' scores as low as possible. However, the mean is influenced by all scores, so we need to ensure that the mean is low enough to allow many students to be above it.\n\nA useful consistency check is to consider that if all students scored the same, the mean would equal that score, and no one would be above the mean. Therefore, to have the maximum number of students above the mean, we need to have some students scoring very low, which pulls the mean down, allowing more students to be above it.\n\nThe largest number of students who can be awarded extra credit is achieved when one student scores very low, and the remaining 106 students score just above the mean. This setup ensures that 106 students are above the mean, which is the maximum possible.",
+  "finish_reason": "eos",
+  "tokens": 299,
+  "index": 62,
+  "id": "MATH/train/prealgebra/3",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

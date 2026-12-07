@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 840,
+  "record_id": "gsm8k:test:00840",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The total length of the glue sticks that are not used is 12 - 1/6 - 2/3 - 1/2 = 12 - 1/6 - 2/3 - 1/2 = 12 - 1/6 - 4/6 - 3/6 = 12 - 8/6 = 12 - 4/3 = 11.666... millimeters. \n\nThe total length of the glue sticks that are not used is 11.666... millimeters. \n\nThe answer is 11.666...",
+        "finish_reason": "eos",
+        "tokens": 134,
+        "metrics": {
+          "parsed_prediction": "11.666",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The total length of the glue sticks that are not used is 12 millimeters minus the sum of the lengths of the sticks that are used. The first stick has 1/6 left, the second has 2/3 left, and the third has 1/2 left. \n\n12 millimeters minus (1/6 + 2/3 + 1/2) = 12 - (1/6 + 4/6 + 3/6) = 12 - 8/6 = 12 - 4/3 = 11.666... millimeters.\n\nThe total length of the glue sticks that are not used is 11.666... millimeters, which is approximately 11.67 millimeters. \n\nThe answer is 11.67.",
+        "finish_reason": "eos",
+        "tokens": 176,
+        "metrics": {
+          "parsed_prediction": "11.67",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

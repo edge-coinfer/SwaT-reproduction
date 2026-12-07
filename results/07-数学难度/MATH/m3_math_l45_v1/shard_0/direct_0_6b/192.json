@@ -1,0 +1,11 @@
+{
+  "prediction": "The divisors of 36 are: 1, 2, 3, 4, 6, 9, 12, 18, 36.\n\nThe divisors of 72 are: 1, 2, 3, 4, 6, 8, 9, 12, 18, 24, 36, 72.\n\nThe divisors of -12 are: 1, 2, 3, 4, 6, 12.\n\nThe divisors of 114 are: 1, 2, 3, 6, 19, 38, 57, 114.\n\nThe divisors of 96 are: 1, 2, 3, 4, 6, 8, 12, 16, 24, 32, 48, 96.\n\nNow, we find the intersection of all these sets of divisors. The common divisors are: 1, 2, 3, 4, 6.\n\nThe sum of these four positive integers is: $1 + 2 + 3 + 4 = 10$.\n\n#### 10",
+  "finish_reason": "eos",
+  "tokens": 272,
+  "extracted": 10,
+  "correct": false,
+  "gold": 12,
+  "index": 192,
+  "id": "MATH/train/prealgebra/617",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

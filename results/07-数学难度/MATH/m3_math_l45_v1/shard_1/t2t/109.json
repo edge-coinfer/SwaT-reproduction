@@ -1,0 +1,16 @@
+{
+  "prediction": "#### 25\n\nThe side length of the square is 5, so the area is $5^2 = 25$.",
+  "tokens": 28,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nThe points $(-1,4)$ and $(2,-3)$ are adjacent vertices of a square. What is the area of the square?\n</TASK>\n\n<ANALYSIS>\nTo find the area of the square, first determine the length of the side between the two given points. Since the points are adjacent vertices of a square, the distance between them represents the side length of the square. Use the distance formula to calculate this length. Once you have the side length, square it to find the area. A useful consistency check is to ensure that the calculated side length is the same when applying the distance formula to any other adjacent vertices of the square, if known.",
+    "tokens": 138,
+    "finish_reason": "eos"
+  },
+  "extracted": null,
+  "correct": false,
+  "gold": 58,
+  "index": 109,
+  "id": "MATH/train/algebra/25",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

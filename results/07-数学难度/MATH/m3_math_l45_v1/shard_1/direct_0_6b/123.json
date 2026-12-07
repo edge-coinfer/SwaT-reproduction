@@ -1,0 +1,11 @@
+{
+  "prediction": "5 cubic yards is equal to $5 \\times 27 = 135$ cubic feet. \n\nTopsoil costs $6 per cubic foot, so the total cost is $135 \\times 6 = 810$ dollars.\n\nThe cost of 5 cubic yards of topsoil is $810. \n\n#### 810",
+  "finish_reason": "eos",
+  "tokens": 77,
+  "extracted": 810,
+  "correct": true,
+  "gold": 810,
+  "index": 123,
+  "id": "MATH/train/algebra/880",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

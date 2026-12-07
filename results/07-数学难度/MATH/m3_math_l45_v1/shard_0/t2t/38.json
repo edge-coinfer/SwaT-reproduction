@@ -1,0 +1,16 @@
+{
+  "prediction": "#### 60",
+  "tokens": 4,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nThere are 6 married couples at a party. At the start of the party, every person shakes hands once with every other person except his or her spouse. How many handshakes are there?\n</TASK>\n\n<ANALYSIS>\nThe problem involves calculating the total number of handshakes at a party with 6 married couples, where each person does not shake hands with their spouse. \n\nFirst, we can calculate the total number of handshakes if everyone shook hands with everyone else. With 12 people, the total number of handshakes would be the combination of 12 people taken 2 at a time, which is C(12, 2) = 66. \n\nHowever, since each person does not shake hands with their spouse, we need to subtract the number of handshakes that would have occurred between spouses. There are 6 couples, so there are 6 such handshakes that do not happen.\n\nTherefore, the total number of handshakes is 66 - 6 = 60. \n\nA useful consistency check is to consider a smaller number of couples, such as 1 couple (2 people), and verify that the formula works. With 1 couple, there are 2 people, and they do not shake hands, so the total number of handshakes is 0. Using the formula: C(2, 2) - 1 = 1 - 1 = 0, which is correct. This confirms the approach is valid.",
+    "tokens": 314,
+    "finish_reason": "eos"
+  },
+  "extracted": 60,
+  "correct": true,
+  "gold": 60,
+  "index": 38,
+  "id": "MATH/train/prealgebra/947",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

@@ -1,0 +1,16 @@
+{
+  "prediction": "#### 137",
+  "tokens": 5,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nAll positive integers whose digits add up to 11 are listed in increasing order:  29, 38, 47, ...$. What is the eleventh number in that list?\n</TASK>\n\n<ANALYSIS>\nTo solve this problem, we need to generate numbers in increasing order where the sum of their digits equals 11. The key is to systematically generate such numbers and ensure they are in order.\n\nA useful approach is to start with the smallest possible numbers and check if their digits add up to 11. For example:\n- 29: 2 + 9 = 11\n- 38: 3 + 8 = 11\n- 47: 4 + 7 = 11\n- 56: 5 + 6 = 11\n- 65: 6 + 5 = 11\n- 74: 7 + 4 = 11\n- 83: 8 + 3 = 11\n- 92: 9 + 2 = 11\n- 119: 1 + 1 + 9 = 11\n- 128: 1 + 2 + 8 = 11\n- 137: 1 + 3 + 7 = 11\n\nThe eleventh number in this sequence is 137.\n\nA useful consistency check is to ensure that each number in the sequence is indeed in increasing order and that the sum of its digits is exactly 11. This helps verify that the sequence is correctly generated and that no numbers are missed or added incorrectly.\n</ANALYSIS>",
+    "tokens": 363,
+    "finish_reason": "eos"
+  },
+  "extracted": 137,
+  "correct": true,
+  "gold": 137,
+  "index": 61,
+  "id": "MATH/train/algebra/985",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

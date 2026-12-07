@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 360,
+  "record_id": "gsm8k:test:00360",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Let the age of the son be $ x $. According to the problem, Carver is 5 years less than twice the age of his son. So, we have:\n\n$$\n45 = 2x - 5\n$$\n\nSolving for $ x $:\n\n$$\n2x = 45 + 5 = 50\n$$\n\n$$\nx = 25\n$$\n\nTherefore, the age of the son is 25 years.\nAnswer: 25",
+        "finish_reason": "eos",
+        "tokens": 102,
+        "metrics": {
+          "parsed_prediction": "25",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Let the age of the son be $ x $. According to the problem, Carver is 5 years less than twice the age of his son. This gives the equation:\n\n$$\n45 = 2x - 5\n$$\n\nSolving for $ x $:\n\n$$\n2x = 45 + 5 = 50\n$$\n$$\nx = 25\n$$\n\nTherefore, the age of the son is 25 years.",
+        "finish_reason": "eos",
+        "tokens": 97,
+        "metrics": {
+          "parsed_prediction": "25",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

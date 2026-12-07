@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nThe quadratic $x^2-20x+36$ can be written in the form $(x+b)^2+c$, where $b$ and $c$ are constants. What is $b+c$?\n</TASK>\n\n<ANALYSIS>\nTo rewrite the quadratic in the form $(x+b)^2+c$, we need to complete the square. Start by taking the coefficient of $x$, which is $-20$, divide it by 2 to get $-10$, and then square it to get $100$. This means $b = -10$. Next, adjust the constant term to account for the square completion. The original constant term is $36$, and we subtract $100$ to maintain equality, so $c = 36 - 100 = -64$. A useful consistency check is to expand $(x-10)^2 - 64$ and verify that it equals the original quadratic.",
+  "finish_reason": "eos",
+  "tokens": 204,
+  "index": 69,
+  "id": "MATH/train/algebra/173",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

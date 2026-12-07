@@ -1,0 +1,16 @@
+{
+  "prediction": "#### 15\n\n#### 15",
+  "tokens": 9,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nThe product of two positive integers is 18. The positive difference of these two integers is 3. What is the sum of the two integers?\n</TASK>\n\n<ANALYSIS>\nWe are given that two positive integers have a product of 18 and a positive difference of 3. Let the two integers be $ x $ and $ y $, where $ x > y $. Then we have the equations:\n\n1. $ x \\cdot y = 18 $\n2. $ x - y = 3 $\n\nWe can solve this system of equations to find the values of $ x $ and $ y $, and then compute their sum. A useful consistency check is to ensure that the values of $ x $ and $ y $ are positive integers and that their product and difference match the given conditions.",
+    "tokens": 169,
+    "finish_reason": "eos"
+  },
+  "extracted": 15,
+  "correct": false,
+  "gold": 9,
+  "index": 60,
+  "id": "MATH/train/prealgebra/34",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

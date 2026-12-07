@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nMisha is the 50th best as well as the 50th worst student in her grade. How many students are in Misha's grade?\n</TASK>\n\n<ANALYSIS>\nWhen Misha is the 50th best student, there are 49 students better than her. When she is the 50th worst student, there are 49 students worse than her. To find the total number of students, we add the number of students better than her, Misha herself, and the number of students worse than her. This gives us 49 (better) + 1 (Misha) + 49 (worse) = 99 students in total. A useful consistency check is to verify that if there are 99 students, Misha would indeed be the 50th best and the 50th worst.",
+  "finish_reason": "eos",
+  "tokens": 185,
+  "index": 50,
+  "id": "MATH/train/prealgebra/1120",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

@@ -1,0 +1,12 @@
+{
+  "prediction": "The equation $x^2 - y^2 = 47$ has 10 lattice points.",
+  "tokens": 22,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 4,
+  "index": 135,
+  "id": "MATH/train/algebra/818",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

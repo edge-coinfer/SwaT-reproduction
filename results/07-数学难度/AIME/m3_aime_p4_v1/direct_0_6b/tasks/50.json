@@ -1,0 +1,16 @@
+{
+  "id": "2023-II-14",
+  "index": 50,
+  "year": 2023,
+  "gold": 751,
+  "signature": "86193d06af4da7b85fb71f5c077580cf4ca88bc1448b3c2b4abc4fadc289d4e3",
+  "prompt_tokens": 300,
+  "prediction": "We are given a cube with vertices $ A, B, C, D $, where $ \\overline{AB} $ and $ \\overline{CD} $ are parallel edges, and $ \\overline{AC} $ and $ \\overline{BD} $ are diagonals of the faces of the cube. The cube is placed on a horizontal plane $ \\mathcal{P} $, and the rectangle $ ABDC $ has its plane perpendicular to $ \\mathcal{P} $, with vertex $ A $ at the origin, and the other vertices at $ B(2, 0, 0) $, $ C(0, 8, 0) $, and $ D(0, 0, 10) $.\n\nThe cube has side length $ s $. Since $ \\overline{AB} $ and $ \\overline{CD} $ are parallel edges, the cube has side length $ s $. The height of the cube is $ s $, and the coordinates of the vertices are:\n\n- $ A(0, 0, 0) $\n- $ B(2, 0, 0) $\n- $ C(0, 8, 0) $\n- $ D(0, 0, 10) $\n\nThe height of the cube is $ s $, and the height of the rectangle $ ABDC $ is $ 10 $ meters. Since the rectangle is perpendicular to the horizontal plane $ \\mathcal{P} $, the height of the cube is $ s = 10 $ meters.\n\nThe volume of water is $ \\frac{m}{n} $, and we are to find $ m + n $.\n\nThe water forms a rectangular prism with height 7 meters and base area equal to the area of the rectangle $ ABDC $.\n\nThe area of the rectangle $ ABDC $ is:\n\n$$\n\\text{Area} = \\text{length} \\times \\text{width} = 8 \\times 2 = 16 \\text{ m}^2\n$$\n\nThe volume of water is:\n\n$$\n\\text{Volume} = \\text{Area} \\times \\text{height} = 16 \\times 7 = 112 \\text{ m}^3\n$$\n\nThus, the volume of water is $ \\frac{112}{1} $, and $ m + n = 112 + 1 = 113 $.\n\n$$\n\\boxed{113}\n$$",
+  "tokens": 532,
+  "finish_reason": "eos",
+  "score": {
+    "extracted": null,
+    "correct": false,
+    "strict_format": false
+  }
+}

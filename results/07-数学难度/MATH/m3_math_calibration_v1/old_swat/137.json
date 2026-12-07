@@ -1,0 +1,12 @@
+{
+  "prediction": "We are given the function $ f(x) = 2x^3 + 4 $, and we are to find $ f^{-1}(58) $.\n\n1. Start with the equation: $ 2x^3 + 4 = 58 $.\n2. Subtract 4 from both sides: $ 2x^3 = 54 $.\n3. Divide both sides by 2: $ x^3 = 27 $.\n4. Take the cube root of both sides: $ x = 3 $.\n\nThus, $ f^{-1}(58) = 3 $.",
+  "tokens": 128,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 3,
+  "index": 137,
+  "id": "MATH/train/algebra/1622",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

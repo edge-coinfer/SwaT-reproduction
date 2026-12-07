@@ -1,0 +1,11 @@
+{
+  "prediction": "$$\n(a^2 + b)^2 - (a^2 - b)^2\n$$\n\nSubstitute $ a = 4 $ and $ b = 1 $:\n\n$$\n(4^2 + 1)^2 - (4^2 - 1)^2 = (16 + 1)^2 - (16 - 1)^2 = 17^2 - 15^2\n$$\n\n$$\n17^2 = 289, \\quad 15^2 = 225\n$$\n\n$$\n289 - 225 = 64\n$$\n\n#### 64",
+  "finish_reason": "eos",
+  "tokens": 139,
+  "extracted": 64,
+  "correct": true,
+  "gold": 64,
+  "index": 105,
+  "id": "MATH/train/algebra/50",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

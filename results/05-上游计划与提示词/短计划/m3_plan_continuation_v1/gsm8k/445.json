@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 445,
+  "record_id": "gsm8k:test:00445",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Michael's horse runs for 30 minutes at 32MPH, so the distance covered is 30 * 32 = 960 miles. For every mile, he eats 1/2 a bail of hay, so the total hay consumed is 960 * 0.5 = 480 bails. He has six 5 dollar bills, so the change is 6 * 5 - 480 = 30 - 480 = 450. After buying the hay, he has 450 dollars in change.",
+        "finish_reason": "eos",
+        "tokens": 125,
+        "metrics": {
+          "parsed_prediction": "450",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Calculate the total distance the horse runs:  \n   $ 30 \\, \\text{minutes} \\times 32 \\, \\text{MPH} = 960 \\, \\text{miles} $\n\n2. Calculate the total hay consumed:  \n   $ 960 \\, \\text{miles} \\times \\frac{1}{2} \\, \\text{bail} = 480 \\, \\text{bails} $\n\n3. Calculate the total cost of hay:  \n   $ 480 \\, \\text{bails} \\times 3 \\, \\text{dollars per bail} = 1440 \\, \\text{dollars} $\n\n4. Subtract the total cost from the amount of money Michael has:  \n   $ 6 \\, \\text{five dollar bills} = 30 \\, \\text{dollars} $  \n   $ 1440 \\, \\text{dollars} - 30 \\, \\text{dollars} = 1410 \\, \\text{dollars} $\n\n5. The change is $1410.",
+        "finish_reason": "eos",
+        "tokens": 252,
+        "metrics": {
+          "parsed_prediction": "1410",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

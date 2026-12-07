@@ -1,0 +1,11 @@
+{
+  "prediction": "A convex heptagon has 7 sides, and the number of diagonals in a polygon with $ n $ sides is given by the formula:\n\n$$\n\\frac{n(n - 3)}{2}\n$$\n\nFor a heptagon ($ n = 7 $):\n\n$$\n\\frac{7(7 - 3)}{2} = \\frac{7 \\times 4}{2} = 14\n$$\n\n#### 14",
+  "finish_reason": "eos",
+  "tokens": 95,
+  "extracted": 14,
+  "correct": true,
+  "gold": 14,
+  "index": 132,
+  "id": "MATH/train/prealgebra/538",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

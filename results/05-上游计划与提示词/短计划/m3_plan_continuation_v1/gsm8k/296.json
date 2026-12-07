@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 296,
+  "record_id": "gsm8k:test:00296",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Each person consumes 0.2 kg of rice every meal.\n2. The household has 5 members, so total rice consumption per day is 5 * 0.2 = 1 kg.\n3. The household eats rice every lunch and dinner, so total rice consumption per day is 1 kg.\n4. The total rice consumption per week is 1 kg/day * 7 days = 7 kg.\n5. The total rice bag is 42 kg, so the number of weeks it will last is 42 / 7 = 6 weeks.\n\nAnswer: 6",
+        "finish_reason": "eos",
+        "tokens": 123,
+        "metrics": {
+          "parsed_prediction": "6",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Each person in the household consumes 0.2 kg of rice every meal.\n2. The household eats rice every lunch and dinner, so they consume 2 meals per day.\n3. The total rice consumption per day is 0.2 kg/meal × 2 meals/day = 0.4 kg/day.\n4. The total rice consumption per week is 0.4 kg/day × 7 days/week = 2.8 kg/week.\n5. The total rice bag is 42 kg, so the number of weeks it will last is 42 kg ÷ 2.8 kg/week = 15 weeks.\n\nAnswer: 15",
+        "finish_reason": "eos",
+        "tokens": 142,
+        "metrics": {
+          "parsed_prediction": "15",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

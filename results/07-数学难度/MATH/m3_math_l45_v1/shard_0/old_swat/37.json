@@ -1,0 +1,12 @@
+{
+  "prediction": "Solve the equation $|y-6| + 2y = 9$ for $y$:\n\n1. Let $y - 6 = x$, so $|x| + 2y = 9$.\n2. Since $y - 6 = x$, we have $x = y - 6$.\n3. Substitute $x = y - 6$ into the equation: $|y - 6| + 2y = 9$.\n4. Since $|y - 6| = |x|$, we have $|x| + 2y = 9$.\n5. Substitute $x = y - 6$ into the equation: $|y - 6| + 2y = 9$.\n6. Solve for $y$: $|y - 6| + 2y = 9$.\n\nThe solution is $y = 3$.",
+  "tokens": 194,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 3,
+  "index": 37,
+  "id": "MATH/train/algebra/58",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

@@ -1,0 +1,11 @@
+{
+  "prediction": "Misha is the 50th best and the 50th worst student, which means there are 50 students above her and 50 students below her. Therefore, the total number of students in her grade is $ 50 + 1 + 50 = 101 $.\n\n#### 101",
+  "finish_reason": "eos",
+  "tokens": 70,
+  "extracted": 101,
+  "correct": false,
+  "gold": 99,
+  "index": 50,
+  "id": "MATH/train/prealgebra/1120",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

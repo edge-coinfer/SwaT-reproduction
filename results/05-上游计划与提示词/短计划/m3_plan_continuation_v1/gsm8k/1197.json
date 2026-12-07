@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1197,
+  "record_id": "gsm8k:test:01197",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "John buys 10 bottles of scotch for $600.  He also buys twice as many bottles of cognac that cost 50% more per bottle.  Twice as many bottles of cognac is 2 * 10 = 20 bottles.  Each cognac bottle costs 50% more than the scotch bottle, so each cognac bottle costs $600 * 1.5 = $900.  The total cost for cognac is 20 * $900 = $18,000.  The total cost for everything is $600 + $18,000 = $18,600.  The answer is 18600.",
+        "finish_reason": "eos",
+        "tokens": 159,
+        "metrics": {
+          "parsed_prediction": "18600",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "John buys 10 bottles of scotch for $600.  \nHe also buys twice as many bottles of cognac, which cost 50% more per bottle.  \nThe number of cognac bottles is 2 × 10 = 20.  \nEach cognac bottle costs 600 × 1.5 = $900.  \nTotal cost for cognac is 20 × $900 = $18,000.  \nTotal cost for everything is $600 + $18,000 = $18,600.  \n\nAnswer: 18600",
+        "finish_reason": "eos",
+        "tokens": 137,
+        "metrics": {
+          "parsed_prediction": "18600",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

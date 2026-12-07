@@ -1,0 +1,12 @@
+{
+  "prediction": "The pizza parlor has six different toppings. To find the number of different one- and two-topping pizzas, we can calculate the total number of combinations:\n\n- For one topping: 6 options\n- For two toppings: $ \\binom{6}{2} = 15 $ options\n\nTotal number of different pizzas: $ 6 + 15 = 21 $\n\nFinal answer: 21",
+  "tokens": 86,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 21,
+  "correct": true,
+  "gold": 21,
+  "index": 6,
+  "id": "MATH/train/prealgebra/273",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 206,
+  "record_id": "gsm8k:test:00206",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "150 * 4 + 60 * 3 = 150 * 4 + 60 * 3 = 600 + 180 = 780.",
+        "finish_reason": "eos",
+        "tokens": 44,
+        "metrics": {
+          "parsed_prediction": "780",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Calculate the total distance Micheal rode in the first 4 weeks:\n   - 5 times a week × 4 weeks = 20 rides\n   - 25 km × 20 rides = 500 km\n\n2. Calculate the total distance Micheal rode in the next 3 weeks:\n   - 60 km × 3 weeks = 180 km\n\n3. Add the distances from both periods:\n   - 500 km + 180 km = 680 km\n\nAnswer: 680",
+        "finish_reason": "eos",
+        "tokens": 119,
+        "metrics": {
+          "parsed_prediction": "680",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

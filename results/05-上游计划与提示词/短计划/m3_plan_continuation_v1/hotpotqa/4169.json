@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 4169,
+  "record_id": "hotpotqa_bridge:validation:5adf2ba05542993a75d26411",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Rhode School of Design",
+        "finish_reason": "eos",
+        "tokens": 5,
+        "metrics": {
+          "parsed_prediction": "rhode school of design",
+          "exact_match": 0.0,
+          "f1": 0.888888888888889
+        }
+      },
+      "plan": {
+        "prediction": "Rhode Island School of Design",
+        "finish_reason": "eos",
+        "tokens": 6,
+        "metrics": {
+          "parsed_prediction": "rhode island school of design",
+          "exact_match": 1.0,
+          "f1": 1.0
+        }
+      }
+    }
+  }
+}

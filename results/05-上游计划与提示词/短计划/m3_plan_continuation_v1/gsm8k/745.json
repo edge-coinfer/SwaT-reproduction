@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 745,
+  "record_id": "gsm8k:test:00745",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Mark's total cost of the packs is $1800 * 3 = $5400.  \nHe gets 1 card worth $4000 and another worth $1000, totaling $5000.  \nThere are 30 cards worth $50 each, totaling $1500.  \nTotal profit = $5400 - $5000 - $1500 = 1000.  \n\nAnswer: 1000",
+        "finish_reason": "eos",
+        "tokens": 107,
+        "metrics": {
+          "parsed_prediction": "1000",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Mark's profit is $1800 * 3 = $5400. He gets 1 card worth $4000 and another worth $1000, totaling $5000. There are 30 cards worth $50 each, so $5000 * 30 = $150,000. Total profit is $5400 - $150,000 = $144,000. \n\nAnswer: 144000",
+        "finish_reason": "eos",
+        "tokens": 115,
+        "metrics": {
+          "parsed_prediction": "144000",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

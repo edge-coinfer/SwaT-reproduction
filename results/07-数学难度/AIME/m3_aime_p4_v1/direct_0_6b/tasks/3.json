@@ -1,0 +1,16 @@
+{
+  "id": "2022-I-12",
+  "index": 3,
+  "year": 2022,
+  "gold": 245,
+  "signature": "86193d06af4da7b85fb71f5c077580cf4ca88bc1448b3c2b4abc4fadc289d4e3",
+  "prompt_tokens": 386,
+  "prediction": "We are given the sum $ S_n = \\sum_{|A| = |B|} |A \\cap B| $, where $ A $ and $ B $ are subsets of $ \\{1, 2, 3, \\ldots, n\\} $.\n\nWe are to find $ \\frac{S_{2022}}{S_{2021}} $, and then compute $ p + q $ where $ \\frac{S_{2022}}{S_{2021}} = \\frac{p}{q} $, with $ p $ and $ q $ relatively prime.\n\n---\n\n### Step 1: General Formula for $ S_n $\n\nLet $ n $ be a positive integer. We are to compute:\n\n$$\nS_n = \\sum_{|A| = |B|} |A \\cap B|\n$$\n\nLet $ k = |A| = |B| $. Then $ A $ and $ B $ are subsets of $ \\{1, 2, \\ldots, n\\} $, and $ |A| = |B| = k $.\n\nThe number of such ordered pairs $ (A, B) $ is $ \\binom{n}{k} \\cdot \\binom{n}{k} = \\binom{n}{k}^2 $.\n\nNow, we compute $ |A \\cap B| $ for each such pair. The number of subsets $ A $ and $ B $ with $ |A| = |B| = k $ is $ \\binom{n}{k} $, and the number of such pairs is $ \\binom{n}{k}^2 $.\n\nSo, the total sum is:\n\n$$\nS_n = \\sum_{k=0}^{n} \\binom{n}{k}^2 \\cdot k\n$$\n\nThis is a known combinatorial identity. It is known that:\n\n$$\n\\sum_{k=0}^{n} \\binom{n}{k}^2 = \\binom{2n}{n}\n$$\n\nSo, we can write:\n\n$$\nS_n = \\sum_{k=0}^{n} \\binom{n}{k}^2 \\cdot k = \\sum_{k=0}^{n} \\binom{n}{k} \\cdot \\binom{n}{k} \\cdot k\n$$\n\nNow, we use the identity:\n\n$$\n\\sum_{k=0}^{n} \\binom{n}{k} \\cdot k = n \\cdot 2^{n-1}\n$$\n\nSo, we have:\n\n$$\nS_n = n \\cdot 2^{n-1}\n$$\n\n---\n\n### Step 2: Compute $ S_{2022} $ and $ S_{2021} $\n\n$$\nS_{2022} = 2022 \\cdot 2^{2021}\n$$\n$$\nS_{2021} = 2021 \\cdot 2^{2020}\n$$\n\nNow compute the ratio:\n\n$$\n\\frac{S_{2022}}{S_{2021}} = \\frac{2022 \\cdot 2^{2021}}{2021 \\cdot 2^{2020}} = \\frac{2022}{2021}\n$$\n\nSo:\n\n$$\n\\frac{S_{2022}}{S_{2021}} = \\frac{2022}{2021}\n$$\n\nWe are to find $ p + q $, where $ \\frac{p}{q} = \\frac{2022}{2021} $, and $ p $ and $ q $ are relatively prime.\n\nSince 2022 and 2021 are coprime, we have:\n\n$$\np = 2022, \\quad q = 2021\n$$\n\nSo:\n\n$$\np + q = 2022 + 2021 = 4043\n$$\n\n---\n\n### Final Answer:\n\n$$\n\\boxed{4043}\n$$",
+  "tokens": 889,
+  "finish_reason": "eos",
+  "score": {
+    "extracted": null,
+    "correct": false,
+    "strict_format": false
+  }
+}

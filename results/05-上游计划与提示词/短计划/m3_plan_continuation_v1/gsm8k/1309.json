@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1309,
+  "record_id": "gsm8k:test:01309",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Let's solve the problem step by step:\n\n1. **Alexandra raises $430.**\n2. **Kim raises $320 more than Alexandra:**  \n   $ 430 + 320 = 750 $\n3. **Maryam raises $400 more than Sarah:**  \n   $ 300 + 400 = 700 $\n4. **Total money raised:**  \n   $ 750 + 700 = 1450 $\n\nAnswer: 1450",
+        "finish_reason": "eos",
+        "tokens": 117,
+        "metrics": {
+          "parsed_prediction": "1450",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Let's solve the problem step by step:\n\n1. Alexandra raises $430.\n2. Kim raises $320 more than Alexandra, so Kim raises $430 + $320 = $750.\n3. Maryam raises $400 more than Sarah, and Sarah raises $300. So Maryam raises $300 + $400 = $700.\n4. Total money raised is $750 (Kim) + $700 (Maryam) + $430 (Alexandra) = $1,880.\n\nAnswer: 1880",
+        "finish_reason": "eos",
+        "tokens": 134,
+        "metrics": {
+          "parsed_prediction": "1880",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

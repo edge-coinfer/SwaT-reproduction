@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1116,
+  "record_id": "gsm8k:test:01116",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "50 + 20% of 50 = 50 + 10 = 60.",
+        "finish_reason": "eos",
+        "tokens": 24,
+        "metrics": {
+          "parsed_prediction": "60",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Last year there were 50 students enrolled in a calligraphy class. This year, there was a 20% increase in enrollment. To find the number of students enrolled this year, we calculate 50 multiplied by 1.20, which equals 60. Therefore, the number of students enrolled this year is 60.",
+        "finish_reason": "eos",
+        "tokens": 72,
+        "metrics": {
+          "parsed_prediction": "60",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

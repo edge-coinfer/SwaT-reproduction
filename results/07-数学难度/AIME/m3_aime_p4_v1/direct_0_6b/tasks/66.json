@@ -1,0 +1,16 @@
+{
+  "id": "2024-I-15",
+  "index": 66,
+  "year": 2024,
+  "gold": 721,
+  "signature": "86193d06af4da7b85fb71f5c077580cf4ca88bc1448b3c2b4abc4fadc289d4e3",
+  "prompt_tokens": 172,
+  "prediction": "Let $\\mathcal{B}$ be the set of rectangular boxes with surface area $54$ and volume $23$. Let $r$ be the radius of the smallest sphere that can contain each of the rectangular boxes that are elements of $\\mathcal{B}$. We are to find $r^2$ and express it as $\\frac{p}{q}$, then find $p + q$.\n\n---\n\n### Step 1: Find the dimensions of a box\n\nLet the dimensions of a box be $a$, $b$, and $c$, with surface area $54$ and volume $23$:\n\n$$\n2(ab + bc + ac) = 54 \\quad \\text{(1)}\n$$\n$$\nabc = 23 \\quad \\text{(2)}\n$$\n\nWe are to find the smallest sphere that can contain such a box. The smallest sphere that can contain a rectangular box has a radius equal to the maximum of the box's dimensions divided by 2.\n\nSo, the radius $r$ is:\n\n$$\nr = \\frac{1}{2} \\max(a, b, c)\n$$\n\nWe are to find $r^2 = \\left(\\frac{1}{2} \\max(a, b, c)\\right)^2 = \\frac{1}{4} \\max(a, b, c)^2$\n\n---\n\n### Step 2: Find the maximum dimension\n\nWe are given that the surface area is $54$ and the volume is $23$. Let’s assume the box is a cube for simplicity. Then:\n\n$$\na = b = c\n$$\n\nThen:\n\n$$\n2(a^2 + a^2 + a^2) = 54 \\Rightarrow 6a^2 = 54 \\Rightarrow a^2 = 9 \\Rightarrow a = 3\n$$\n\n$$\nabc = a^3 = 27 \\neq 23\n$$\n\nSo, the box is not a cube. Let’s try to find the dimensions.\n\nLet’s assume the box has dimensions $a$, $b$, and $c$, with $a \\leq b \\leq c$. Then:\n\n$$\n2(ab + bc + ac) = 54 \\Rightarrow ab + bc + ac = 27 \\quad \\text{(3)}\n$$\n$$\nabc = 23 \\quad \\text{(4)}\n$$\n\nWe are to find the maximum of $a, b, c$, and then compute $r^2$.\n\nLet’s try to solve the system of equations.\n\nLet’s assume $a = b = x$, then:\n\n$$\n2(x^2 + x^2 + x^2) = 54 \\Rightarrow 6x^2 = 54 \\Rightarrow x^2 = 9 \\Rightarrow x = 3\n$$\n\nThen:\n\n$$\nabc = x^2 \\cdot c = 23 \\Rightarrow c = \\frac{23}{x^2} = \\frac{23}{9}\n$$\n\nSo, the dimensions are $a = b = 3$, $c = \\frac{23}{9}$\n\nNow, the maximum dimension is $c = \\frac{23}{9}$, so:\n\n$$\nr = \\frac{1}{2} \\cdot \\frac{23}{9} = \\frac{23}{18}\n$$\n\n$$\nr^2 = \\left(\\frac{23}{18}\\right)^2 = \\frac{529}{324}\n$$\n\n---\n\n### Final Answer:\n\n$$\n\\boxed{529 + 324 = 853}\n$$",
+  "tokens": 774,
+  "finish_reason": "eos",
+  "score": {
+    "extracted": null,
+    "correct": false,
+    "strict_format": false
+  }
+}

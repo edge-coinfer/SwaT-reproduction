@@ -1,0 +1,16 @@
+{
+  "prediction": "#### 25\n\nThe value of $(x - y)^2$ is 25.",
+  "tokens": 20,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nIf $(x + y)^2 = 45$ and $xy = 10$, what is $(x - y)^2$?\n</TASK>\n\n<ANALYSIS>\nWe are given two equations involving $x$ and $y$: $(x + y)^2 = 45$ and $xy = 10$. To find $(x - y)^2$, we can use the identity:\n\n$$\n(x - y)^2 = (x + y)^2 - 4xy\n$$\n\nThis identity allows us to express $(x - y)^2$ in terms of $(x + y)^2$ and $xy$, which are already known. A useful consistency check is to ensure that the values of $(x + y)^2$ and $xy$ are compatible with real numbers $x$ and $y$. For example, if $(x + y)^2 = 45$, then $x + y = \\pm \\sqrt{45}$, and $xy = 10$ should be consistent with these values.",
+    "tokens": 220,
+    "finish_reason": "eos"
+  },
+  "extracted": null,
+  "correct": false,
+  "gold": 5,
+  "index": 85,
+  "id": "MATH/train/algebra/550",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

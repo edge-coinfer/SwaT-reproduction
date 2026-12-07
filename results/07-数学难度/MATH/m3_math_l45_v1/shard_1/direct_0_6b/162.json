@@ -1,0 +1,11 @@
+{
+  "prediction": "An icosahedron has 12 vertices and 20 triangular faces. Each vertex is shared by 5 faces, so the total number of edges can be calculated as $ \\frac{12 \\times 5}{2} = 30 $. \n\nTo find the number of interior diagonals, we subtract the number of edges from the total number of possible connections between vertices. The total number of possible connections between 12 vertices is $ \\binom{12}{2} = 66 $. Subtracting the 30 edges, we get:\n\n$$\n66 - 30 = 36\n$$\n\nThus, the number of interior diagonals is:\n\n#### 36",
+  "finish_reason": "eos",
+  "tokens": 148,
+  "extracted": 36,
+  "correct": true,
+  "gold": 36,
+  "index": 162,
+  "id": "MATH/train/prealgebra/823",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

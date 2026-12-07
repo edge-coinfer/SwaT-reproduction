@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 390,
+  "record_id": "hotpotqa_bridge:validation:5ae6860e5542991bbc976112",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "her commentary includes a profound contribution to Newtonian mechanics—the postulate of an additional conservation law for total energy, of which kinetic energy of motion is one element.",
+        "finish_reason": "eos",
+        "tokens": 32,
+        "metrics": {
+          "parsed_prediction": "her commentary includes profound contribution to newtonian mechanics— postulate of additional conservation law for total energy of which kinetic energy of motion is one element",
+          "exact_match": 0.0,
+          "f1": 0.06451612903225806
+        }
+      },
+      "plan": {
+        "prediction": "her commentary includes a profound contribution to Newtonian mechanics—the postulate of an additional conservation law for total energy, of which kinetic energy of motion is one element.",
+        "finish_reason": "eos",
+        "tokens": 32,
+        "metrics": {
+          "parsed_prediction": "her commentary includes profound contribution to newtonian mechanics— postulate of additional conservation law for total energy of which kinetic energy of motion is one element",
+          "exact_match": 0.0,
+          "f1": 0.06451612903225806
+        }
+      }
+    }
+  }
+}

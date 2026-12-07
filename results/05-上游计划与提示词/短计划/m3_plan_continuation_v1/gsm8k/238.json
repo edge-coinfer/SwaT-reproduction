@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 238,
+  "record_id": "gsm8k:test:00238",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Jessa is 20 years old, and she is five years older than Jessa, so Joan is 20 - 5 = 15 years old. Mary is two years younger than Joan, so Mary is 15 - 2 = 13 years old. The sum of their ages is 13 + 15 + 20 = 48.",
+        "finish_reason": "eos",
+        "tokens": 81,
+        "metrics": {
+          "parsed_prediction": "48",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Jessa is 20 years old, and she is five years older than Jessa, so Joan is 20 + 5 = 25 years old. Mary is two years younger than Joan, so Mary is 25 - 2 = 23 years old. The sum of the ages of the three girls is 23 + 25 + 20 = 68.",
+        "finish_reason": "eos",
+        "tokens": 85,
+        "metrics": {
+          "parsed_prediction": "68",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

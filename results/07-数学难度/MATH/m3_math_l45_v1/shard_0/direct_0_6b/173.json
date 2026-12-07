@@ -1,0 +1,11 @@
+{
+  "prediction": "Let's solve the problem step by step:\n\nLet $ A_n $ be the amount of algae on day $ n $.\n\nWe are told that the amount of algae doubled every day until it was completely covered on day 30 of the month. This means the amount of algae on day $ n $ is:\n\n$$\nA_n = A_{n-1} \\times 2\n$$\n\nStarting from day 1, the amount of algae on day 1 is $ A_1 $, and on day 2 it is $ 2A_1 $, and so on. On day 30, the amount of algae is:\n\n$$\nA_{30} = A_1 \\times 2^{29}\n$$\n\nWe are told that on day 30, the pond was completely covered in algae. Therefore, the amount of algae on day 30 is:\n\n$$\nA_{30} = 100\\% \\text{ of the pond}\n$$\n\nWe are asked to find the day of the month when $ 75\\% $ of the pond was algae-free.\n\nLet $ x $ be the day of the month when the pond was algae-free. Then, the amount of algae on day $ x $ is:\n\n$$\nA_x = 25\\% \\text{ of the pond}\n$$\n\nWe are told that the amount of algae on day 30 is $ 100\\% $, so the amount of algae on day $ x $ is $ 25\\% $ of the pond. Therefore:\n\n$$\nA_x = A_{30} \\times \\frac{25}{100} = 100\\% \\times \\frac{25}{100} = 25\\%\n$$\n\nSince the amount of algae on day 30 is $ 100\\% $, and the amount of algae on day $ x $ is $ 25\\% $, the day $ x $ is 30 days after day 1.\n\nSo, the answer is:\n\n#### 31",
+  "finish_reason": "eos",
+  "tokens": 442,
+  "extracted": 31,
+  "correct": false,
+  "gold": 28,
+  "index": 173,
+  "id": "MATH/train/algebra/231",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

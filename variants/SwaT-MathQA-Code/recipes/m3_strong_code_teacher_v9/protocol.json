@@ -1,0 +1,37 @@
+{
+  "source_sha": "019394cf68c47efbae38e86975e7d224f7770a2e3789862210b44578658b9793",
+  "parent_run": "m3_docstring_distill_v2",
+  "parent_sha": "38ec52d948034b1fedc77a098bbecd1ba01a0b42a60cec145340addba6561c83",
+  "strong_labels": {
+    "protocol": "ae1663a7da4748cbbde721287dfe22d1e67e7760e47bc40d5682d3787c295566",
+    "total": 344,
+    "strong": 260,
+    "native": 165,
+    "parent": 180,
+    "distinct_teacher_successes": 69,
+    "patterns": {
+      "strong1_native1_parent1": 135,
+      "strong0_native0_parent0": 72,
+      "strong1_native0_parent0": 69,
+      "strong1_native0_parent1": 34,
+      "strong1_native1_parent0": 22,
+      "strong0_native1_parent1": 7,
+      "strong0_native0_parent1": 4,
+      "strong0_native1_parent0": 1
+    }
+  },
+  "steps": [
+    0,
+    240,
+    600,
+    1100,
+    1800
+  ],
+  "seed": 202612030,
+  "lr": 3.3e-06,
+  "temperature": 1.5,
+  "topk": 48,
+  "extra_validation": "4e1dbb945a4e49630beacf969a46d46f4bf0925744a204e537a798c62a7fddc4",
+  "selection": "Single-sample execution passes on 70 independent MBPP with deployment-style sender replay, then 23 additional held-out passes, native-trajectory KL, earlier step.",
+  "objective": "On training programs that pass the original tests, transfer the frozen 4B answer distribution and the verified implementation to the 0.6B through the converter. Protect passing parent solutions and interleave native-attention rehearsal."
+}

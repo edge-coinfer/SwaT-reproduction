@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 597,
+  "record_id": "gsm8k:test:00597",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Let the smallest angle be x degrees. Then:\n\n- The second smallest angle is 2x.\n- The third smallest angle is 3x.\n\nThe sum of the three angles is 180 degrees:\nx + 2x + 3x = 180\n6x = 180\nx = 30\n\nThe largest angle is 3x = 90 degrees.\n\nAnswer: 90",
+        "finish_reason": "eos",
+        "tokens": 90,
+        "metrics": {
+          "parsed_prediction": "90",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Let the smallest angle be $ x $.  \n- The second angle is $ 2x $,  \n- The third angle is $ 3x $.  \n\nThe sum of the angles in a triangle is 180 degrees:  \n$$ x + 2x + 3x = 180 $$  \n$$ 6x = 180 $$  \n$$ x = 30 $$  \n\nThe largest angle is $ 3x = 90 $ degrees.  \n\nAnswer: 90",
+        "finish_reason": "eos",
+        "tokens": 105,
+        "metrics": {
+          "parsed_prediction": "90",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

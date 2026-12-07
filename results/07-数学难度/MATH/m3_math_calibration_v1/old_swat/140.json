@@ -1,0 +1,12 @@
+{
+  "prediction": "To find the smallest digit $ d $ such that $ 437{,}d03 $ is divisible by 9, we can use the rule for divisibility by 9: the sum of all the digits must be divisible by 9.\n\nThe number is $ 437{,}d03 $, so the digits are 4, 3, 7, $ d $, 0, 3.\n\nAdding these digits: $ 4 + 3 + 7 + d + 0 + 3 = 17 + d $.\n\nWe need $ 17 + d $ to be divisible by 9. Let's find the smallest digit $ d $ that satisfies this condition.\n\n- $ d = 1 $: $ 17 + 1 = 18 $, which is divisible by 9.\n- $ d = 2 $: $ 17 + 2 = 19 $, not divisible by 9.\n- $ d = 3 $: $ 17 + 3 = 20 $, not divisible by 9.\n- $ d = 4 $: $ 17 + 4 = 21 $, not divisible by 9.\n- $ d = 5 $: $ 17 + 5 = 22 $, not divisible by 9.\n- $ d = 6 $: $ 17 + 6 = 23 $, not divisible by 9.\n- $ d = 7 $: $ 17 + 7 = 24 $, not divisible by 9.\n- $ d = 8 $: $ 17 + 8 = 25 $, not divisible by 9.\n- $ d = 9 $: $ 17 + 9 = 26 $, not divisible by 9.\n\nThe smallest digit $ d $ that satisfies the condition is $ 1 $.\n\nAnswer: 1",
+  "tokens": 415,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 1,
+  "correct": true,
+  "gold": 1,
+  "index": 140,
+  "id": "MATH/train/prealgebra/1031",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

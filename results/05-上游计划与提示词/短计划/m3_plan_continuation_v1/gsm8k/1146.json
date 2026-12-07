@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1146,
+  "record_id": "gsm8k:test:01146",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Adam has $100 and wants to spend it to open a rock stand. He can buy rocks for $5 each and sell them for $7 each. If he invests all his money in the rock stand but only sells 60% of his inventory, how much money does he lose?\n\n1. Calculate the total amount he can sell: $100 * 60% = $60\n2. Calculate the total amount he can sell: $60 * 7 = $420\n3. Calculate the total amount he can sell: $420 - $60 = $360\n4. Calculate the total amount he can sell: $360 * 5 = $1800\n\nAdam loses $1800.",
+        "finish_reason": "eos",
+        "tokens": 164,
+        "metrics": {
+          "parsed_prediction": "1800",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Adam has $100 and wants to spend it to open a rock stand. He can buy rocks for $5 each and sell them for $7 each. If he invests all his money in the rock stand but only sells 60% of his inventory, how much money does he lose?\n\n1. Calculate the total amount he can sell: $100 * 60% = $60.\n2. Calculate the total amount he can sell: $60.\n3. Calculate the total amount he can earn: $60 * 7 = $420.\n4. Calculate the total amount he can invest: $100 * 5 = $500.\n5. Calculate the total amount he loses: $500 - $420 = $80.\n\nAnswer: 80",
+        "finish_reason": "eos",
+        "tokens": 173,
+        "metrics": {
+          "parsed_prediction": "80",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

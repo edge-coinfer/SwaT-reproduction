@@ -1,0 +1,30 @@
+{
+  "protocol": "9192c50eea1805f2d7d4c8773782b8815be2b1a1319324896d8fc7b28ea0dbbc",
+  "blend": 0.25,
+  "summary": {
+    "0.0": {
+      "passed": 21,
+      "kl": 0.08758568216580898
+    },
+    "0.25": {
+      "passed": 21,
+      "kl": 0.08594180538784713
+    },
+    "0.5": {
+      "passed": 1,
+      "kl": 0.6171474509562055
+    },
+    "0.75": {
+      "passed": 15,
+      "kl": 0.27721785691877204
+    },
+    "1.0": {
+      "passed": 18,
+      "kl": 0.07451021190111835
+    }
+  },
+  "controls": 48,
+  "selected_sha": "67ef7c5e737cfd0fd9fb4d977d09b5d63f9c93752f13a5032d02de5996ddd492",
+  "matched_tensors": 128,
+  "unchanged_parameter_tensors": 709
+}

@@ -1,0 +1,12 @@
+{
+  "prediction": "The greatest integer value of $ b $ such that $-4$ is not in the range of $ y=x^2+bx+12 $ is $ b = 1 $.",
+  "tokens": 38,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 7,
+  "index": 175,
+  "id": "MATH/train/algebra/1166",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

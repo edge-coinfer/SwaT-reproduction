@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 113,
+  "record_id": "gsm8k:test:00113",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "After 15 days, Ryan plants 2 flowers a day. He has 15 * 2 = 30 flowers. 5 did not grow, so 30 - 5 = 25. The answer is 25.",
+        "finish_reason": "eos",
+        "tokens": 53,
+        "metrics": {
+          "parsed_prediction": "25",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Ryan plants 2 flowers a day in his garden. After 15 days, he has planted $2 \\times 15 = 30$ flowers. However, 5 flowers did not grow. Therefore, the total number of flowers he has is $30 - 5 = 25$. \n\nAnswer: 25",
+        "finish_reason": "eos",
+        "tokens": 70,
+        "metrics": {
+          "parsed_prediction": "25",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

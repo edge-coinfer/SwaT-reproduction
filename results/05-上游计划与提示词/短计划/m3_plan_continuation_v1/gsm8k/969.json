@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 969,
+  "record_id": "gsm8k:test:00969",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "# Each phone after the first 2 is half price\n# The first 2 phones are $600 each\n# The remaining 1 phone is half price of $600, so $300\n\n# Total cost\ntotal_cost = 2 * 600 + 1 * 300\n\n# Output the result\nprint(total_cost)",
+        "finish_reason": "eos",
+        "tokens": 78,
+        "metrics": {
+          "parsed_prediction": "300",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. The phone price is $600.\n2. Each phone after the first two is half price.\n3. There are 3 phones: 1, 2, and 3.\n4. The first two phones are at full price.\n5. The third phone is half price.\n6. The total cost is $600 + $600 + $300 = $1,500.\n\nAnswer: 1500",
+        "finish_reason": "eos",
+        "tokens": 96,
+        "metrics": {
+          "parsed_prediction": "1500",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

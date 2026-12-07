@@ -1,0 +1,11 @@
+{
+  "prediction": "We are given the equation:\n\n$$\n\\sqrt{2\\sqrt{t-2}} = \\sqrt[4]{7 - t}\n$$\n\n### Step 1: Square both sides to eliminate the square root on the left\n\n$$\n\\left(\\sqrt{2\\sqrt{t-2}}\\right)^2 = \\left(\\sqrt[4]{7 - t}\\right)^2\n$$\n\n$$\n2\\sqrt{t - 2} = (7 - t)^{1/2}\n$$\n\n### Step 2: Square both sides again to eliminate the square root on the right\n\n$$\n\\left(2\\sqrt{t - 2}\\right)^2 = (7 - t)^{1}\n$$\n\n$$\n4(t - 2) = 7 - t\n$$\n\n### Step 3: Expand and solve the equation\n\n$$\n4t - 8 = 7 - t\n$$\n\n$$\n4t + t = 7 + 8\n$$\n\n$$\n5t = 15\n$$\n\n$$\nt = 3\n$$\n\n### Final Answer:\n\n$$\n\\boxed{3}\n$$",
+  "finish_reason": "eos",
+  "tokens": 244,
+  "extracted": 3,
+  "correct": true,
+  "gold": 3,
+  "index": 13,
+  "id": "MATH/train/algebra/1529",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

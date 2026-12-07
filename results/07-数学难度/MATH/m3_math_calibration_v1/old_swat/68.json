@@ -1,0 +1,12 @@
+{
+  "prediction": "The printer prints 17 pages per minute. To print 200 pages, divide 200 by 17: 200 ÷ 17 ≈ 11.76. Rounded to the nearest whole number, the answer is 12.",
+  "tokens": 60,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 12,
+  "correct": true,
+  "gold": 12,
+  "index": 68,
+  "id": "MATH/train/prealgebra/693",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

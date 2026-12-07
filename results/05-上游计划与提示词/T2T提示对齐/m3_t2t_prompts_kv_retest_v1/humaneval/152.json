@@ -1,0 +1,107 @@
+{
+  "task_id": "HumanEval/152",
+  "manifest": "ed5f43e8ce76b307c19eab9e205781dcc4e6222d5f5ed835114cd4d4305e1760",
+  "source_ids_digest": "d222a117794de28a6e61abb4618b531abedc2d61077a0917095575cf39b394e6",
+  "groups": {
+    "prefill_prefill_trained": {
+      "answer_ids": [
+        262,
+        592,
+        284,
+        4167,
+        262,
+        369,
+        600,
+        304,
+        2088,
+        6901,
+        15096,
+        9957,
+        286,
+        592,
+        2057,
+        30523,
+        15096,
+        989,
+        60,
+        481,
+        7942,
+        989,
+        10907,
+        262,
+        470,
+        592,
+        198
+      ],
+      "prediction": "    res = []\n    for i in range(len(game)):\n        res.append(abs(game[i] - guess[i]))\n    return res\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 47939584,
+      "transferred_tokens": 418,
+      "execution": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "decode_prefill_trained": {
+      "answer_ids": [
+        262,
+        470,
+        508,
+        3435,
+        15096,
+        989,
+        60,
+        481,
+        7942,
+        989,
+        2467,
+        369,
+        600,
+        304,
+        2088,
+        6901,
+        15096,
+        593,
+        921
+      ],
+      "prediction": "    return [abs(game[i] - guess[i]) for i in range(len(game))]\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 102187008,
+      "transferred_tokens": 891,
+      "execution": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "decode_decode_trained": {
+      "answer_ids": [
+        262,
+        470,
+        508,
+        3435,
+        15096,
+        989,
+        60,
+        481,
+        7942,
+        989,
+        2467,
+        369,
+        600,
+        304,
+        2088,
+        6901,
+        15096,
+        22297
+      ],
+      "prediction": "    return [abs(game[i] - guess[i]) for i in range(len(game))]\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 102187008,
+      "transferred_tokens": 891,
+      "execution": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    }
+  }
+}

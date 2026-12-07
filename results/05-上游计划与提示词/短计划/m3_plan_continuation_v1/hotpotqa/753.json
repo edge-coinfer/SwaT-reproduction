@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 753,
+  "record_id": "hotpotqa_bridge:validation:5a7ca4485542990527d554f1",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "2027 Fairmount Avenue between Corinthian Avenue and North 22nd Street in the Fairmount section of the city",
+        "finish_reason": "eos",
+        "tokens": 26,
+        "metrics": {
+          "parsed_prediction": "2027 fairmount avenue between corinthian avenue and north 22nd street in fairmount section of city",
+          "exact_match": 0.0,
+          "f1": 0.33333333333333337
+        }
+      },
+      "plan": {
+        "prediction": "2027 Fairmount Avenue between Corinthian Avenue and North 22nd Street in the Fairmount section of the city.",
+        "finish_reason": "eos",
+        "tokens": 27,
+        "metrics": {
+          "parsed_prediction": "2027 fairmount avenue between corinthian avenue and north 22nd street in fairmount section of city",
+          "exact_match": 0.0,
+          "f1": 0.33333333333333337
+        }
+      }
+    }
+  }
+}

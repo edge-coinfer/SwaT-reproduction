@@ -1,0 +1,11 @@
+{
+  "prediction": "The ages of the children are 7, 14, and 15. To find the mean, we add these ages and divide by the number of children:\n\n$$\n\\text{Mean} = \\frac{7 + 14 + 15}{3} = \\frac{36}{3} = 12\n$$\n\nThe mean of the ages of the children is 12. \n\n#### 12",
+  "finish_reason": "eos",
+  "tokens": 92,
+  "extracted": 12,
+  "correct": false,
+  "gold": 10,
+  "index": 74,
+  "id": "MATH/train/prealgebra/144",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

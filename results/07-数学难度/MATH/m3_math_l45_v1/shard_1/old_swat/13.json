@@ -1,0 +1,12 @@
+{
+  "prediction": "Let $ t $ be the value such that:\n\n$$\n\\sqrt{2\\sqrt{t-2}} = \\sqrt[4]{7 - t}\n$$\n\nSquaring both sides:\n\n$$\n2\\sqrt{t-2} = \\sqrt{7 - t}\n$$\n\nSquaring again:\n\n$$\n4(t - 2) = 7 - t\n$$\n\nSolving:\n\n$$\n4t - 8 = 7 - t\n$$\n\n$$\n5t = 15\n$$\n\n$$\nt = 3\n$$\n\nAnswer: 3",
+  "tokens": 124,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 3,
+  "correct": true,
+  "gold": 3,
+  "index": 13,
+  "id": "MATH/train/algebra/1529",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

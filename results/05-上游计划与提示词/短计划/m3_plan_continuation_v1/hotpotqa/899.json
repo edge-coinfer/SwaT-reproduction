@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 899,
+  "record_id": "hotpotqa_bridge:validation:5a7c3178554299683c1c62e1",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Los Alamos National Laboratory",
+        "finish_reason": "eos",
+        "tokens": 5,
+        "metrics": {
+          "parsed_prediction": "los alamos national laboratory",
+          "exact_match": 0.0,
+          "f1": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Los Alamos National Laboratory",
+        "finish_reason": "eos",
+        "tokens": 5,
+        "metrics": {
+          "parsed_prediction": "los alamos national laboratory",
+          "exact_match": 0.0,
+          "f1": 0.0
+        }
+      }
+    }
+  }
+}

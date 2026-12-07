@@ -1,0 +1,189 @@
+{
+  "dataset": "humaneval",
+  "index": 50,
+  "record_id": "humaneval:test:HumanEval/50",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "empty": {
+      "empty": {
+        "prediction": "    return \"\".join([chr(ord(ch) - 5) for ch in s])\n",
+        "answer_ids": [
+          262,
+          470,
+          44907,
+          5987,
+          2561,
+          16789,
+          79625,
+          7520,
+          8,
+          481,
+          220,
+          20,
+          8,
+          369,
+          521,
+          304,
+          274,
+          2546
+        ],
+        "tokens": 18,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "plan": {
+        "prediction": "    return \"\".join([chr(ord(ch) - 5) for ch in s])\n",
+        "answer_ids": [
+          262,
+          470,
+          44907,
+          5987,
+          2561,
+          16789,
+          79625,
+          7520,
+          8,
+          481,
+          220,
+          20,
+          8,
+          369,
+          521,
+          304,
+          274,
+          2546
+        ],
+        "tokens": 18,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    "plan": {
+      "empty": {
+        "prediction": "    return \"\".join([chr(ord(ch) - 5) for ch in s])\n",
+        "answer_ids": [
+          262,
+          470,
+          44907,
+          5987,
+          2561,
+          16789,
+          79625,
+          7520,
+          8,
+          481,
+          220,
+          20,
+          8,
+          369,
+          521,
+          304,
+          274,
+          2546
+        ],
+        "tokens": 18,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "plan": {
+        "prediction": "    encoded = \"\"\n    for ch in s:\n        encoded += chr((ord(ch) - 5) % 26 + ord('a'))\n    return encoded\n",
+        "answer_ids": [
+          262,
+          20498,
+          284,
+          8389,
+          262,
+          369,
+          521,
+          304,
+          274,
+          510,
+          286,
+          20498,
+          1421,
+          28131,
+          1188,
+          539,
+          7520,
+          8,
+          481,
+          220,
+          20,
+          8,
+          1018,
+          220,
+          17,
+          21,
+          488,
+          6013,
+          492,
+          64,
+          6987,
+          262,
+          470,
+          20498,
+          198
+        ],
+        "tokens": 35,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    "original": {
+      "empty": {
+        "prediction": "return \"\".join([chr(ord(ch) - 5) for ch in s])",
+        "finish_reason": "eos",
+        "tokens": 18,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "SyntaxError"
+        }
+      },
+      "plan": {
+        "prediction": "return s[0] + 5\n    for ch in s[1:]:\n        if ch == 'a':\n            return chr(ord(ch) + 5)\n        else:\n            return ch",
+        "finish_reason": "eos",
+        "tokens": 41,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "IndentationError"
+        }
+      }
+    }
+  }
+}

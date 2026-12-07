@@ -1,0 +1,12 @@
+{
+  "prediction": "1. There are 10 items on the menu.\n2. Each person orders one dish.\n3. The number of different combinations is $10 \\times 10 = 100$.\n\nFinal answer: 100",
+  "tokens": 50,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 100,
+  "correct": true,
+  "gold": 100,
+  "index": 132,
+  "id": "MATH/train/prealgebra/1149",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

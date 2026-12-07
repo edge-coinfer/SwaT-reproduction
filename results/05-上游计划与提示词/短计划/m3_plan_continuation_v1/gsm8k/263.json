@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 263,
+  "record_id": "gsm8k:test:00263",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Let's solve the problem step by step:\n\n1. Chris has 6 trees.\n2. Ferdinand has half the number of trees that Chris has: $ \\frac{6}{2} = 3 $.\n3. Harry has 5 more than twice the number of trees that Ferdinand has: $ 2 \\times 3 + 5 = 11 $.\n4. The difference between Harry's trees and Ferdinand's trees is $ 11 - 3 = 8 $.\n\nAnswer: 8",
+        "finish_reason": "eos",
+        "tokens": 105,
+        "metrics": {
+          "parsed_prediction": "8",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Let's solve the problem step by step:\n\n1. Chris has 6 trees.\n2. Ferdinand has half the number of trees that Chris has: $ \\frac{6}{2} = 3 $ trees.\n3. Harry has 5 more than twice the number of trees that Ferdinand has: $ 2 \\times 3 + 5 = 11 $ trees.\n4. The difference between Harry's trees and Ferdinand's trees is $ 11 - 3 = 8 $.\n\nAnswer: 8",
+        "finish_reason": "eos",
+        "tokens": 107,
+        "metrics": {
+          "parsed_prediction": "8",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 667,
+  "record_id": "gsm8k:test:00667",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The entire game lasted 12 minutes per quarter, and there was a tie in the last quarter. Since there are 4 quarters, the total time is 4 * 12 = 48 minutes. However, the game was extended for 5 minutes in the last quarter, so the total time is 48 + 5 = 53 minutes. \n\nThe answer is 53.",
+        "finish_reason": "eos",
+        "tokens": 84,
+        "metrics": {
+          "parsed_prediction": "53",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The game was 4 quarters, each 12 minutes long, so 4 quarters × 12 minutes = 48 minutes. In the last quarter, the game was extended for 5 minutes, so 48 + 5 = 53 minutes. The entire game lasted 53 minutes.",
+        "finish_reason": "eos",
+        "tokens": 65,
+        "metrics": {
+          "parsed_prediction": "53",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

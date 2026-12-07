@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 473,
+  "record_id": "gsm8k:test:00473",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The combined length of the remoras is 2 * 6 = 12 inches. The shark's body length is 10 feet = 120 inches. The percentage of the shark's body length is (12 / 120) * 100 = 10.",
+        "finish_reason": "eos",
+        "tokens": 64,
+        "metrics": {
+          "parsed_prediction": "10",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The shark's body length is 10 feet. The remoras are 2 inches long. To find the percentage of the shark's body length that the remoras make up, we calculate:\n\n(2 inches / 10 feet) * 12 inches/foot = 24/100 = 0.24\n\nThe percentage of the shark's body length is 24%.",
+        "finish_reason": "eos",
+        "tokens": 84,
+        "metrics": {
+          "parsed_prediction": "24",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

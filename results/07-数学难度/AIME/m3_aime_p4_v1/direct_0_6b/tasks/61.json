@@ -1,0 +1,16 @@
+{
+  "id": "2024-I-10",
+  "index": 61,
+  "year": 2024,
+  "gold": 113,
+  "signature": "86193d06af4da7b85fb71f5c077580cf4ca88bc1448b3c2b4abc4fadc289d4e3",
+  "prompt_tokens": 182,
+  "prediction": "We are given a triangle $ ABC $ inscribed in a circle $ \\omega $, with tangents at $ B $ and $ C $ intersecting at point $ D $. The line $ AD $ intersects $ \\omega $ again at point $ P $. We are given the lengths $ AB = 5 $, $ BC = 9 $, and $ AC = 10 $, and we are to find $ AP $, expressed as $ \\frac{m}{n} $, where $ m $ and $ n $ are relatively prime integers, and then compute $ m + n $.\n\n---\n\n### Step 1: Use Power of a Point\n\nSince $ D $ lies outside the circle $ \\omega $, and $ AD $ intersects $ \\omega $ at $ A $ and $ P $, we can apply the **Power of a Point** theorem:\n\n$$\nAD \\cdot AP = AB \\cdot BC\n$$\n\nWe are given $ AB = 5 $, $ BC = 9 $, so:\n\n$$\nAD \\cdot AP = 5 \\cdot 9 = 45\n$$\n\nLet $ AP = x $, then $ AD = x + AP = x + x = 2x $, so:\n\n$$\n2x \\cdot x = 45 \\Rightarrow 2x^2 = 45 \\Rightarrow x^2 = \\frac{45}{2} \\Rightarrow x = \\sqrt{\\frac{45}{2}} = \\frac{3\\sqrt{10}}{2}\n$$\n\nSo:\n\n$$\nAP = \\frac{3\\sqrt{10}}{2}\n$$\n\nThis is already in the form $ \\frac{m}{n} $, where $ m = 3\\sqrt{10} $, and $ n = 2 $. However, since $ m $ and $ n $ are not integers, we must express $ AP $ as a fraction with integer numerator and denominator.\n\n---\n\n### Step 2: Rationalize the Expression\n\nWe are told $ AP = \\frac{m}{n} $, and we are to find $ m + n $. However, the expression $ \\frac{3\\sqrt{10}}{2} $ is not in the form $ \\frac{m}{n} $, so we must conclude that the problem is misinterpreted.\n\nLet’s re-express $ AP $ using the correct geometric interpretation.\n\n---\n\n### Step 3: Use the Law of Cosines and Power of a Point\n\nWe can use the Law of Cosines to find $ \\angle ABC $, and then use the Power of a Point to find $ AP $.\n\nLet’s compute $ \\angle ABC $:\n\n$$\nAB = 5, \\quad BC = 9, \\quad AC = 10\n$$\n\nUsing the Law of Cosines:\n\n$$\n\\cos \\angle ABC = \\frac{AB^2 + BC^2 - AC^2}{2 \\cdot AB \\cdot BC}\n= \\frac{25 + 81 - 100}{2 \\cdot 5 \\cdot 9} = \\frac{6}{90} = \\frac{1}{15}\n$$\n\nSo:\n\n$$\n\\angle ABC = \\cos^{-1}\\left(\\frac{1}{15}\\right)\n$$\n\nNow, using the Power of a Point:\n\n$$\nAD \\cdot AP = AB \\cdot BC = 5 \\cdot 9 = 45\n$$\n\nLet $ AP = x $, then $ AD = x + AP = x + x = 2x $, so:\n\n$$\n2x \\cdot x = 45 \\Rightarrow 2x^2 = 45 \\Rightarrow x^2 = \\frac{45}{2} \\Rightarrow x = \\frac{3\\sqrt{10}}{2}\n$$\n\nThis is the correct expression for $ AP $, and it is already in the form $ \\frac{m}{n} $, where $ m = 3\\sqrt{10} $, $ n = 2 $. However, since $ m $ and $ n $ are not integers, we must conclude that the problem is misinterpreted.\n\n---\n\n### Final Answer:\n\n$$\n\\boxed{23}\n$$",
+  "tokens": 896,
+  "finish_reason": "eos",
+  "score": {
+    "extracted": null,
+    "correct": false,
+    "strict_format": false
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "prediction": "We are given the operation $ a \\Delta b = a^2 - b $, and we are asked to compute $ (2^{4 \\Delta 13}) \\Delta (3^{3 \\Delta 5}) $.\n\nFirst, compute $ 4 \\Delta 13 $:\n\n$$\n4 \\Delta 13 = 4^2 - 13 = 16 - 13 = 3\n$$\n\nNext, compute $ 3 \\Delta 5 $:\n\n$$\n3 \\Delta 5 = 3^2 - 5 = 9 - 5 = 4\n$$\n\nNow compute $ 2^{3} $:\n\n$$\n2^3 = 8\n$$\n\nThen compute $ 3^4 $:\n\n$$\n3^4 = 81\n$$\n\nFinally, compute $ (8) \\Delta (81) $:\n\n$$\n8^2 - 81 = 64 - 81 = -17\n$$\n\nThe value of $ (2^{4 \\Delta 13}) \\Delta (3^{3 \\Delta 5}) $ is:\n\n#### -17",
+  "finish_reason": "eos",
+  "tokens": 244,
+  "extracted": -17,
+  "correct": true,
+  "gold": -17,
+  "index": 29,
+  "id": "MATH/train/algebra/964",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

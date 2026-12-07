@@ -1,0 +1,11 @@
+{
+  "prediction": "To find $ f^{-1}(58) $, we need to solve the equation:\n\n$$\n2x^3 + 4 = 58\n$$\n\nSubtract 4 from both sides:\n\n$$\n2x^3 = 54\n$$\n\nDivide both sides by 2:\n\n$$\nx^3 = 27\n$$\n\nTake the cube root of both sides:\n\n$$\nx = 3\n$$\n\nThus, $ f^{-1}(58) = 3 $.\n\n#### 3",
+  "finish_reason": "eos",
+  "tokens": 111,
+  "extracted": 3,
+  "correct": true,
+  "gold": 3,
+  "index": 137,
+  "id": "MATH/train/algebra/1622",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

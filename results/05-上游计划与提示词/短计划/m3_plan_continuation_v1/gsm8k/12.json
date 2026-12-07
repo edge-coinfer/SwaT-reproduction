@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 12,
+  "record_id": "gsm8k:test:00012",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Calculate the total cost of planting and feeding the tree: $90 + $3/year * 10 = $93/year\n2. Calculate the total revenue from selling the lemons: $1.5/year * 7 lemons/year = $10.5/year\n3. Calculate the net profit per year: $10.5 - $93 = -$82.5/year\n4. The tree will take 10 years to start earning money on the lemon tree.\n\nAnswer: 10",
+        "finish_reason": "eos",
+        "tokens": 111,
+        "metrics": {
+          "parsed_prediction": "10",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. The tree will cost $90 to plant.\n2. Each year it will grow 7 lemons, which he can sell for $1.5 each.\n3. It costs $3 a year to water and feed the tree.\n4. The total cost per year is $90 + $3 = $93.\n5. The total revenue per year is $7 * $1.5 = $10.5.\n6. The net profit per year is $10.5 - $93 = -$82.5.\n7. The tree will take 10 years to start earning money on the lemon tree.\n\nAnswer: 10",
+        "finish_reason": "eos",
+        "tokens": 139,
+        "metrics": {
+          "parsed_prediction": "10",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

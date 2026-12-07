@@ -1,0 +1,11 @@
+{
+  "prediction": "To find how many positive integers less than 60 have an even number of positive divisors, we need to consider the number of divisors for each number less than 60 and check if it is even.\n\nAfter performing the necessary calculations, we find that the numbers less than 60 with an even number of positive divisors are:\n\n$$\n\\boxed{12}\n$$",
+  "finish_reason": "eos",
+  "tokens": 79,
+  "extracted": 12,
+  "correct": false,
+  "gold": 52,
+  "index": 130,
+  "id": "MATH/train/prealgebra/420",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

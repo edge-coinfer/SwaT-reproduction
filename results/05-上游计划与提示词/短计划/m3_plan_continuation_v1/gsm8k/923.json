@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 923,
+  "record_id": "gsm8k:test:00923",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Lana has 27 cups in total.\n2. She divides them into 3 rows, each with equal amounts of chamomile and mint tea cups.\n3. Let the number of chamomile and mint tea cups in each row be x.\n4. Each row has 2x cups of tea.\n5. The total number of cups in all rows is 3 * 2x = 6x.\n6. The remaining cups are used to brew 15 cups of cinnamon tea.\n7. The total number of cups is 27, so 6x + 15 = 27.\n8. Solving for x: 6x = 12 → x = 2.\n9. Therefore, the number of cups of mint tea in each row is 2.\n\nAnswer: 2",
+        "finish_reason": "eos",
+        "tokens": 171,
+        "metrics": {
+          "parsed_prediction": "2",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Lana has 27 cups of tea.\n2. She divides these into 3 rows, with equal amounts of chamomile and mint tea.\n3. In each row, she creates equal amounts of chamomile and mint tea.\n4. She uses the remaining cups to brew a total of 15 cups of cinnamon tea.\n5. The remaining cups are 27 - 15 = 12 cups.\n6. These 12 cups are divided into 3 rows, with equal amounts of chamomile and mint tea.\n7. In each row, there are 4 cups of chamomile and 4 cups of mint tea.\n8. Therefore, the number of cups of mint tea in each row is 4.\n\nAnswer: 4",
+        "finish_reason": "eos",
+        "tokens": 159,
+        "metrics": {
+          "parsed_prediction": "4",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

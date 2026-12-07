@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 660,
+  "record_id": "gsm8k:test:00660",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "# Given data\ntotal_legs = 70\ntotal_heads = 20\n\n# Calculate the number of sheep\nsheep = (total_legs - total_heads) / 2\n\n# Output the result\nprint(sheep)",
+        "finish_reason": "eos",
+        "tokens": 51,
+        "metrics": {
+          "parsed_prediction": "2",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The total number of animal legs is 70, and the total number of animal heads is 20. Since each sheep has 4 legs and each goose has 2 legs, we can calculate the number of sheep as follows:\n\n1. Calculate the number of legs: 70 legs\n2. Calculate the number of heads: 20 heads\n3. Since each sheep has 4 legs and each goose has 2 legs, we can find the number of sheep by dividing the total legs by the number of legs per sheep: 70 / 4 = 17.5\n4. Since the number of animals must be an integer, we round down to the nearest whole number: 17\n\nTherefore, the number of sheep on Lee's farm is 17.",
+        "finish_reason": "eos",
+        "tokens": 164,
+        "metrics": {
+          "parsed_prediction": "17",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

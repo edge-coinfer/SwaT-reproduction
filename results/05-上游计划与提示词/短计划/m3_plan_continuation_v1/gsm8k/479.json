@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 479,
+  "record_id": "gsm8k:test:00479",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Tom's wife is there for 3 days.  The normal price is $1500 per day.  The hotel is 20% more expensive than normal.  The plane tickets cost $5000 each.  The total cost is $5000 * 3 + $1500 * 3 + $5000 * 3 = 15000 + 4500 + 15000 = 34500.  The answer is 34500.",
+        "finish_reason": "eos",
+        "tokens": 118,
+        "metrics": {
+          "parsed_prediction": "34500",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The normal price is $1500 per day. The hotel is 20% more expensive than normal, so the price is $1500 + 20% of $1500 = $1500 * 1.2 = $1800 per day. The trip is for 3 days, so the total cost is $1800 * 3 = $5400. \n\nThe answer is 5400.",
+        "finish_reason": "eos",
+        "tokens": 102,
+        "metrics": {
+          "parsed_prediction": "5400",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "prediction": "The square root of $x$ is greater than 3 and less than 4. This means $x$ is between 9 and 16. The integer values of $x$ that satisfy this condition are 9, 10, 11, 12, 13, and 14.",
+  "tokens": 68,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 6,
+  "index": 12,
+  "id": "MATH/train/prealgebra/102",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

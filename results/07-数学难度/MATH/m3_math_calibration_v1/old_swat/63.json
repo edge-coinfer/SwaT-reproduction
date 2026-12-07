@@ -1,0 +1,12 @@
+{
+  "prediction": "The distance from the origin to the point (7, -24) is calculated using the distance formula:  \n$$\n\\sqrt{7^2 + (-24)^2} = \\sqrt{49 + 576} = \\sqrt{625} = 25\n$$  \nThe number of units in the distance is **25**.",
+  "tokens": 78,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 25,
+  "index": 63,
+  "id": "MATH/train/algebra/1216",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

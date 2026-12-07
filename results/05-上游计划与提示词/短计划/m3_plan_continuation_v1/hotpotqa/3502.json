@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 3502,
+  "record_id": "hotpotqa_bridge:validation:5ade51515542992fa25da745",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "he flew solo to Scotland in an attempt to negotiate a peace agreement without Hitler's authorization.",
+        "finish_reason": "eos",
+        "tokens": 18,
+        "metrics": {
+          "parsed_prediction": "he flew solo to scotland in attempt to negotiate peace agreement without hitlers authorization",
+          "exact_match": 0.0,
+          "f1": 0.18181818181818182
+        }
+      },
+      "plan": {
+        "prediction": "he flew solo to Scotland in an attempt to negotiate a peace agreement without Hitler's authorization.",
+        "finish_reason": "eos",
+        "tokens": 18,
+        "metrics": {
+          "parsed_prediction": "he flew solo to scotland in attempt to negotiate peace agreement without hitlers authorization",
+          "exact_match": 0.0,
+          "f1": 0.18181818181818182
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 922,
+  "record_id": "gsm8k:test:00922",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Martha has been collecting shells every month for 10 years. Each month she collects one shell. So, the total number of shells she has collected is 10 * 12 = 120.",
+        "finish_reason": "eos",
+        "tokens": 45,
+        "metrics": {
+          "parsed_prediction": "120",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Martha has been collecting shells every month for 10 years. Each month she collects 1 shell, so over 10 years, she collects 10 * 12 = 120 shells. \n\nAnswer: 120",
+        "finish_reason": "eos",
+        "tokens": 52,
+        "metrics": {
+          "parsed_prediction": "120",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

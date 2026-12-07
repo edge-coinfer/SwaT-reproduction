@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1277,
+  "record_id": "gsm8k:test:01277",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Mia is 40 years old, Emma is 40 + 16 = 56 years old. The average of their ages is (40 + 56)/2 = 48.",
+        "finish_reason": "eos",
+        "tokens": 45,
+        "metrics": {
+          "parsed_prediction": "48",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The average of their ages is 28.",
+        "finish_reason": "eos",
+        "tokens": 10,
+        "metrics": {
+          "parsed_prediction": "28",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

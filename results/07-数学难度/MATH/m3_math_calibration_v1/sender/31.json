@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nIf $x^2- 2x = 0$ and $x \\neq 0$, what is the value of $x$?\n</TASK>\n\n<ANALYSIS>\nThe equation $x^2 - 2x = 0$ can be factored as $x(x - 2) = 0$. This gives potential solutions $x = 0$ or $x = 2$. However, the condition $x \\neq 0$ eliminates $x = 0$, leaving $x = 2$ as the only valid solution. A useful consistency check is to substitute $x = 2$ back into the original equation to verify that it satisfies $x^2 - 2x = 0$.",
+  "finish_reason": "eos",
+  "tokens": 156,
+  "index": 31,
+  "id": "MATH/train/algebra/1555",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

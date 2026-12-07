@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 405,
+  "record_id": "gsm8k:test:00405",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "# Calculate the total cost of meat and cheese\nmeat_cost = 1 * 20 * 7.00\ncheese_cost = 1 * 20 * 3.00\n\n# Total cost\ntotal_cost = meat_cost + cheese_cost\n\n# Output the result\nprint(total_cost)",
+        "finish_reason": "eos",
+        "tokens": 66,
+        "metrics": {
+          "parsed_prediction": "3.00",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Calculate the total number of meat and cheese needed for 20 people:  \n   - Each sandwich requires 1 pound of meat and 1 pound of cheese.  \n   - Total meat needed: 20 pounds  \n   - Total cheese needed: 20 pounds  \n\n2. Calculate the total cost of meat and cheese:  \n   - Meat cost: 20 pounds × $7.00 = $140  \n   - Cheese cost: 20 pounds × $3.00 = $60  \n\n3. Add the costs:  \n   - Total cost: $140 + $60 = $200  \n\nAnswer: 200",
+        "finish_reason": "eos",
+        "tokens": 143,
+        "metrics": {
+          "parsed_prediction": "200",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

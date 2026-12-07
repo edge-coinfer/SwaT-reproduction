@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1006,
+  "record_id": "gsm8k:test:01006",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The pool company instructed to multiply the volume of the pool by 5.9 to calculate how many gallons of water they need. The volume of the pool is calculated as width × length × depth. The width is 14 feet, the length is 25 feet, and the depth is 4 feet. The volume is 14 × 25 × 4 = 1400 cubic feet. Multiplying by 5.9 gives 1400 × 5.9 = 8260 gallons. The cost is $0.10 per gallon, so 8260 × 0.10 = $826. The answer is 826.",
+        "finish_reason": "eos",
+        "tokens": 149,
+        "metrics": {
+          "parsed_prediction": "826",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The volume of the pool is calculated as follows:\n\n- Width = 14 feet\n- Length = 25 feet\n- Depth = 4 feet\n\nVolume = Width × Length × Depth = 14 × 25 × 4 = 1400 cubic feet\n\nThe cost to fill the pool is calculated by multiplying the volume in cubic feet by the cost per gallon:\n\n- Cost per gallon = $0.10\n- Total gallons needed = 1400 cubic feet / 128 cubic feet per gallon = 10.625 gallons\n\nThe total cost is then calculated by multiplying the total gallons by the cost per gallon:\n\n- Total cost = 10.625 × $0.10 = $1.06\n\nThe answer is 106.",
+        "finish_reason": "eos",
+        "tokens": 172,
+        "metrics": {
+          "parsed_prediction": "106",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

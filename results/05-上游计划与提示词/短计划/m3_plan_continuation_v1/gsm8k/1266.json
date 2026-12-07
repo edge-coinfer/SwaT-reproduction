@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1266,
+  "record_id": "gsm8k:test:01266",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The total food needed per day is (3 German Shepherds * 5 kg/day) + (2 Bulldogs * 3 kg/day) = 15 + 6 = 21 kg/day.  \nIn a week, there are 7 days, so 21 kg/day * 7 days = 147 kg.  \nAnswer: 147",
+        "finish_reason": "eos",
+        "tokens": 78,
+        "metrics": {
+          "parsed_prediction": "147",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The total amount of dog food needed per day is:\n- 3 German Shepherds × 5 kg/day = 15 kg/day\n- 2 Bulldogs × 3 kg/day = 6 kg/day\n\nTotal per day: 15 + 6 = 21 kg/day\n\nTotal per week: 21 kg/day × 7 days = 147 kg\n\nAnswer: 147",
+        "finish_reason": "eos",
+        "tokens": 88,
+        "metrics": {
+          "parsed_prediction": "147",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

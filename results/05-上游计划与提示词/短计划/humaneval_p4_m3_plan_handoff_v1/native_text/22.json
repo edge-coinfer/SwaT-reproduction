@@ -1,0 +1,91 @@
+{
+  "task_id": "HumanEval/22",
+  "conditions": {
+    "empty": {
+      "prediction": "```python\ndef prefix():\n    pass\n```",
+      "answer_ids": [
+        73594,
+        12669,
+        198,
+        750,
+        9252,
+        3932,
+        262,
+        1494,
+        198,
+        73594
+      ],
+      "finish_reason": "eos",
+      "execution": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "plan": {
+      "prediction": "```python\ndef prefix(values: List[Any]) -> List[int]:\n    \"\"\" Filter given list of any python values only for integers \"\"\"\n    result = []\n    for value in values:\n        if isinstance(value, int):\n            result.append(value)\n    return result\n```",
+      "answer_ids": [
+        73594,
+        12669,
+        198,
+        750,
+        9252,
+        20103,
+        25,
+        1759,
+        70301,
+        2467,
+        1464,
+        1759,
+        18640,
+        10343,
+        262,
+        4210,
+        12339,
+        2661,
+        1140,
+        315,
+        894,
+        10135,
+        2750,
+        1172,
+        369,
+        25780,
+        3190,
+        262,
+        1102,
+        284,
+        4167,
+        262,
+        369,
+        897,
+        304,
+        2750,
+        510,
+        286,
+        421,
+        11402,
+        3679,
+        11,
+        526,
+        982,
+        310,
+        1102,
+        2057,
+        3679,
+        340,
+        262,
+        470,
+        1102,
+        198,
+        73594
+      ],
+      "finish_reason": "eos",
+      "execution": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    }
+  }
+}

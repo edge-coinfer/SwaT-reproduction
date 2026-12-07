@@ -1,0 +1,12 @@
+{
+  "prediction": "The product of three even consecutive positive integers is twenty times their sum. Let the three integers be $ x, x+2, x+4 $. Then:\n\n$$\n(x)(x+2)(x+4) = 20(x + x+2 + x+4)\n$$\n\n$$\nx(x+2)(x+4) = 20(3x + 6)\n$$\n\n$$\nx(x+2)(x+4) = 60x + 120\n$$\n\nLet's solve the equation:\n\n$$\nx(x+2)(x+4) = 60x + 120\n$$\n\n$$\nx^3 + 6x^2 + 8x = 60x + 120\n$$\n\n$$\nx^3 + 6x^2 - 52x - 120 = 0\n$$\n\nWe can factor this cubic equation. Let's try $ x = 4 $:\n\n$$\n4^3 + 6(4)^2 - 52(4) - 120 = 64 + 96 - 208 - 120 = -168 \\neq 0\n$$\n\nLet's try $ x = 5 $:\n\n$$\n5^3 + 6(5)^2 - 52(5) - 120 = 125 + 150 - 260 - 120 = -165 \\neq 0\n$$\n\nLet's try $ x = 6 $:\n\n$$\n6^3 + 6(6)^2 - 52(6) - 120 = 216 + 216 - 312 - 120 = 0\n$$\n\nSo, $ x = 6 $.\n\nThe sum of the three integers is $ 6 + 8 + 10 = 24 $.\n\nFinal answer: 24",
+  "tokens": 430,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 24,
+  "correct": true,
+  "gold": 24,
+  "index": 181,
+  "id": "MATH/train/algebra/651",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

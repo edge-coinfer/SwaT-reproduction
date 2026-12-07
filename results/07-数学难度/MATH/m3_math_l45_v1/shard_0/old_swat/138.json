@@ -1,0 +1,12 @@
+{
+  "prediction": "To determine how many different negative values of $ x $ make $\\sqrt{x + 150}$ a positive integer, we start by squaring both sides of the equation:\n\n$$\n\\sqrt{x + 150} = n\n$$\n\nSquaring both sides gives:\n\n$$\nx + 150 = n^2\n$$\n\nSubtracting 150 from both sides:\n\n$$\nx = n^2 - 150\n$$\n\nSince $ x $ must be a negative integer, we require:\n\n$$\nn^2 - 150 < 0 \\Rightarrow n^2 < 150\n$$\n\nThe integer values of $ n $ that satisfy this inequality are $ n = 0, 1, 2, \\dots, 12 $, since $ 12^2 = 144 $ and $ 13^2 = 169 $.\n\nFor each of these values of $ n $, we calculate $ x = n^2 - 150 $:\n\n- $ n = 0 $: $ x = 0 - 150 = -150 $\n- $ n = 1 $: $ x = 1 - 150 = -149 $\n- $ n = 2 $: $ x = 4 - 150 = -146 $\n- ...\n- $ n = 12 $: $ x = 144 - 150 = -6 $\n\nEach of these values of $ x $ is a negative integer, and all of them satisfy the condition that $ \\sqrt{x + 150} = n $, where $ n $ is a positive integer.\n\nThus, the number of different negative values of $ x $ is:\n\n$$\n\\boxed{12}\n$$",
+  "tokens": 389,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 12,
+  "correct": true,
+  "gold": 12,
+  "index": 138,
+  "id": "MATH/train/prealgebra/504",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

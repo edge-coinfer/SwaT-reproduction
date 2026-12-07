@@ -1,0 +1,12 @@
+{
+  "prediction": "The average age of the three Wilson children is 7 years. The two younger children are 4 and 7 years old, so the oldest child is 7 - 4 = 3 years old. \n\nThe answer is 3.",
+  "tokens": 49,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 3,
+  "correct": false,
+  "gold": 10,
+  "index": 96,
+  "id": "MATH/train/prealgebra/471",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

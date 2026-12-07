@@ -1,0 +1,599 @@
+{
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1",
+  "levels": {
+    "1": {
+      "methods": {
+        "t2t": {
+          "n": 50,
+          "correct": 23,
+          "unparsed": 14,
+          "cutoff": 0
+        },
+        "old_swat": {
+          "n": 50,
+          "correct": 10,
+          "unparsed": 35,
+          "cutoff": 0
+        },
+        "direct_0_6b": {
+          "n": 50,
+          "correct": 42,
+          "unparsed": 4,
+          "cutoff": 0
+        }
+      },
+      "paired": {
+        "swat_only": [
+          "MATH/train/algebra/1272",
+          "MATH/train/algebra/131",
+          "MATH/train/prealgebra/34",
+          "MATH/train/prealgebra/945"
+        ],
+        "t2t_only": [
+          "MATH/train/algebra/1055",
+          "MATH/train/algebra/1477",
+          "MATH/train/algebra/1555",
+          "MATH/train/algebra/1559",
+          "MATH/train/algebra/239",
+          "MATH/train/algebra/477",
+          "MATH/train/algebra/586",
+          "MATH/train/algebra/593",
+          "MATH/train/algebra/772",
+          "MATH/train/prealgebra/1011",
+          "MATH/train/prealgebra/1021",
+          "MATH/train/prealgebra/158",
+          "MATH/train/prealgebra/257",
+          "MATH/train/prealgebra/408",
+          "MATH/train/prealgebra/55",
+          "MATH/train/prealgebra/556",
+          "MATH/train/prealgebra/67"
+        ],
+        "both": [
+          "MATH/train/algebra/1153",
+          "MATH/train/algebra/1365",
+          "MATH/train/algebra/290",
+          "MATH/train/algebra/723",
+          "MATH/train/prealgebra/21",
+          "MATH/train/prealgebra/672"
+        ],
+        "neither": 23,
+        "delta_pp": -26.0,
+        "ci95_pp": [
+          -42.0,
+          -10.0
+        ]
+      }
+    },
+    "2": {
+      "methods": {
+        "t2t": {
+          "n": 50,
+          "correct": 14,
+          "unparsed": 19,
+          "cutoff": 0
+        },
+        "old_swat": {
+          "n": 50,
+          "correct": 15,
+          "unparsed": 27,
+          "cutoff": 1
+        },
+        "direct_0_6b": {
+          "n": 50,
+          "correct": 33,
+          "unparsed": 9,
+          "cutoff": 0
+        }
+      },
+      "paired": {
+        "swat_only": [
+          "MATH/train/algebra/14",
+          "MATH/train/algebra/1509",
+          "MATH/train/algebra/50",
+          "MATH/train/algebra/865",
+          "MATH/train/algebra/920",
+          "MATH/train/prealgebra/1031",
+          "MATH/train/prealgebra/318",
+          "MATH/train/prealgebra/422",
+          "MATH/train/prealgebra/472",
+          "MATH/train/prealgebra/679",
+          "MATH/train/prealgebra/693"
+        ],
+        "t2t_only": [
+          "MATH/train/algebra/1003",
+          "MATH/train/algebra/1118",
+          "MATH/train/algebra/114",
+          "MATH/train/algebra/1603",
+          "MATH/train/algebra/165",
+          "MATH/train/algebra/466",
+          "MATH/train/algebra/561",
+          "MATH/train/prealgebra/173",
+          "MATH/train/prealgebra/303",
+          "MATH/train/prealgebra/962"
+        ],
+        "both": [
+          "MATH/train/algebra/1399",
+          "MATH/train/prealgebra/35",
+          "MATH/train/prealgebra/50",
+          "MATH/train/prealgebra/825"
+        ],
+        "neither": 25,
+        "delta_pp": 2.0,
+        "ci95_pp": [
+          -16.0,
+          20.0
+        ]
+      }
+    },
+    "3": {
+      "methods": {
+        "t2t": {
+          "n": 50,
+          "correct": 17,
+          "unparsed": 18,
+          "cutoff": 2
+        },
+        "old_swat": {
+          "n": 50,
+          "correct": 13,
+          "unparsed": 30,
+          "cutoff": 3
+        },
+        "direct_0_6b": {
+          "n": 50,
+          "correct": 33,
+          "unparsed": 5,
+          "cutoff": 1
+        }
+      },
+      "paired": {
+        "swat_only": [
+          "MATH/train/algebra/1685",
+          "MATH/train/algebra/39",
+          "MATH/train/algebra/53",
+          "MATH/train/algebra/81",
+          "MATH/train/prealgebra/278",
+          "MATH/train/prealgebra/335",
+          "MATH/train/prealgebra/815"
+        ],
+        "t2t_only": [
+          "MATH/train/algebra/1375",
+          "MATH/train/algebra/1724",
+          "MATH/train/algebra/349",
+          "MATH/train/algebra/725",
+          "MATH/train/algebra/832",
+          "MATH/train/prealgebra/1197",
+          "MATH/train/prealgebra/190",
+          "MATH/train/prealgebra/643",
+          "MATH/train/prealgebra/915",
+          "MATH/train/prealgebra/937",
+          "MATH/train/prealgebra/992"
+        ],
+        "both": [
+          "MATH/train/algebra/213",
+          "MATH/train/algebra/460",
+          "MATH/train/algebra/520",
+          "MATH/train/prealgebra/1146",
+          "MATH/train/prealgebra/138",
+          "MATH/train/prealgebra/180"
+        ],
+        "neither": 26,
+        "delta_pp": -8.0,
+        "ci95_pp": [
+          -24.0,
+          8.0
+        ]
+      }
+    }
+  },
+  "subjects": {
+    "L1/prealgebra": {
+      "methods": {
+        "t2t": {
+          "n": 25,
+          "correct": 10,
+          "unparsed": 7,
+          "cutoff": 0
+        },
+        "old_swat": {
+          "n": 25,
+          "correct": 4,
+          "unparsed": 19,
+          "cutoff": 0
+        },
+        "direct_0_6b": {
+          "n": 25,
+          "correct": 19,
+          "unparsed": 3,
+          "cutoff": 0
+        }
+      },
+      "paired": {
+        "swat_only": [
+          "MATH/train/prealgebra/34",
+          "MATH/train/prealgebra/945"
+        ],
+        "t2t_only": [
+          "MATH/train/prealgebra/1011",
+          "MATH/train/prealgebra/1021",
+          "MATH/train/prealgebra/158",
+          "MATH/train/prealgebra/257",
+          "MATH/train/prealgebra/408",
+          "MATH/train/prealgebra/55",
+          "MATH/train/prealgebra/556",
+          "MATH/train/prealgebra/67"
+        ],
+        "both": [
+          "MATH/train/prealgebra/21",
+          "MATH/train/prealgebra/672"
+        ],
+        "neither": 13,
+        "delta_pp": -24.0,
+        "ci95_pp": [
+          -48.0,
+          0.0
+        ]
+      }
+    },
+    "L1/algebra": {
+      "methods": {
+        "t2t": {
+          "n": 25,
+          "correct": 13,
+          "unparsed": 7,
+          "cutoff": 0
+        },
+        "old_swat": {
+          "n": 25,
+          "correct": 6,
+          "unparsed": 16,
+          "cutoff": 0
+        },
+        "direct_0_6b": {
+          "n": 25,
+          "correct": 23,
+          "unparsed": 1,
+          "cutoff": 0
+        }
+      },
+      "paired": {
+        "swat_only": [
+          "MATH/train/algebra/1272",
+          "MATH/train/algebra/131"
+        ],
+        "t2t_only": [
+          "MATH/train/algebra/1055",
+          "MATH/train/algebra/1477",
+          "MATH/train/algebra/1555",
+          "MATH/train/algebra/1559",
+          "MATH/train/algebra/239",
+          "MATH/train/algebra/477",
+          "MATH/train/algebra/586",
+          "MATH/train/algebra/593",
+          "MATH/train/algebra/772"
+        ],
+        "both": [
+          "MATH/train/algebra/1153",
+          "MATH/train/algebra/1365",
+          "MATH/train/algebra/290",
+          "MATH/train/algebra/723"
+        ],
+        "neither": 10,
+        "delta_pp": -28.0,
+        "ci95_pp": [
+          -52.0,
+          -4.0
+        ]
+      }
+    },
+    "L2/prealgebra": {
+      "methods": {
+        "t2t": {
+          "n": 25,
+          "correct": 6,
+          "unparsed": 10,
+          "cutoff": 0
+        },
+        "old_swat": {
+          "n": 25,
+          "correct": 9,
+          "unparsed": 13,
+          "cutoff": 0
+        },
+        "direct_0_6b": {
+          "n": 25,
+          "correct": 16,
+          "unparsed": 6,
+          "cutoff": 0
+        }
+      },
+      "paired": {
+        "swat_only": [
+          "MATH/train/prealgebra/1031",
+          "MATH/train/prealgebra/318",
+          "MATH/train/prealgebra/422",
+          "MATH/train/prealgebra/472",
+          "MATH/train/prealgebra/679",
+          "MATH/train/prealgebra/693"
+        ],
+        "t2t_only": [
+          "MATH/train/prealgebra/173",
+          "MATH/train/prealgebra/303",
+          "MATH/train/prealgebra/962"
+        ],
+        "both": [
+          "MATH/train/prealgebra/35",
+          "MATH/train/prealgebra/50",
+          "MATH/train/prealgebra/825"
+        ],
+        "neither": 13,
+        "delta_pp": 12.0,
+        "ci95_pp": [
+          -12.0,
+          36.0
+        ]
+      }
+    },
+    "L2/algebra": {
+      "methods": {
+        "t2t": {
+          "n": 25,
+          "correct": 8,
+          "unparsed": 9,
+          "cutoff": 0
+        },
+        "old_swat": {
+          "n": 25,
+          "correct": 6,
+          "unparsed": 14,
+          "cutoff": 1
+        },
+        "direct_0_6b": {
+          "n": 25,
+          "correct": 17,
+          "unparsed": 3,
+          "cutoff": 0
+        }
+      },
+      "paired": {
+        "swat_only": [
+          "MATH/train/algebra/14",
+          "MATH/train/algebra/1509",
+          "MATH/train/algebra/50",
+          "MATH/train/algebra/865",
+          "MATH/train/algebra/920"
+        ],
+        "t2t_only": [
+          "MATH/train/algebra/1003",
+          "MATH/train/algebra/1118",
+          "MATH/train/algebra/114",
+          "MATH/train/algebra/1603",
+          "MATH/train/algebra/165",
+          "MATH/train/algebra/466",
+          "MATH/train/algebra/561"
+        ],
+        "both": [
+          "MATH/train/algebra/1399"
+        ],
+        "neither": 12,
+        "delta_pp": -8.0,
+        "ci95_pp": [
+          -36.0,
+          20.0
+        ]
+      }
+    },
+    "L3/prealgebra": {
+      "methods": {
+        "t2t": {
+          "n": 25,
+          "correct": 9,
+          "unparsed": 12,
+          "cutoff": 2
+        },
+        "old_swat": {
+          "n": 25,
+          "correct": 6,
+          "unparsed": 16,
+          "cutoff": 1
+        },
+        "direct_0_6b": {
+          "n": 25,
+          "correct": 15,
+          "unparsed": 2,
+          "cutoff": 1
+        }
+      },
+      "paired": {
+        "swat_only": [
+          "MATH/train/prealgebra/278",
+          "MATH/train/prealgebra/335",
+          "MATH/train/prealgebra/815"
+        ],
+        "t2t_only": [
+          "MATH/train/prealgebra/1197",
+          "MATH/train/prealgebra/190",
+          "MATH/train/prealgebra/643",
+          "MATH/train/prealgebra/915",
+          "MATH/train/prealgebra/937",
+          "MATH/train/prealgebra/992"
+        ],
+        "both": [
+          "MATH/train/prealgebra/1146",
+          "MATH/train/prealgebra/138",
+          "MATH/train/prealgebra/180"
+        ],
+        "neither": 13,
+        "delta_pp": -12.0,
+        "ci95_pp": [
+          -36.0,
+          12.0
+        ]
+      }
+    },
+    "L3/algebra": {
+      "methods": {
+        "t2t": {
+          "n": 25,
+          "correct": 8,
+          "unparsed": 6,
+          "cutoff": 0
+        },
+        "old_swat": {
+          "n": 25,
+          "correct": 7,
+          "unparsed": 14,
+          "cutoff": 2
+        },
+        "direct_0_6b": {
+          "n": 25,
+          "correct": 18,
+          "unparsed": 3,
+          "cutoff": 0
+        }
+      },
+      "paired": {
+        "swat_only": [
+          "MATH/train/algebra/1685",
+          "MATH/train/algebra/39",
+          "MATH/train/algebra/53",
+          "MATH/train/algebra/81"
+        ],
+        "t2t_only": [
+          "MATH/train/algebra/1375",
+          "MATH/train/algebra/1724",
+          "MATH/train/algebra/349",
+          "MATH/train/algebra/725",
+          "MATH/train/algebra/832"
+        ],
+        "both": [
+          "MATH/train/algebra/213",
+          "MATH/train/algebra/460",
+          "MATH/train/algebra/520"
+        ],
+        "neither": 13,
+        "delta_pp": -4.0,
+        "ci95_pp": [
+          -28.0,
+          20.0
+        ]
+      }
+    }
+  },
+  "methods": {
+    "t2t": {
+      "n": 150,
+      "correct": 54,
+      "unparsed": 51,
+      "cutoff": 2
+    },
+    "old_swat": {
+      "n": 150,
+      "correct": 38,
+      "unparsed": 92,
+      "cutoff": 4
+    },
+    "direct_0_6b": {
+      "n": 150,
+      "correct": 108,
+      "unparsed": 18,
+      "cutoff": 1
+    }
+  },
+  "sender_cutoffs": 0,
+  "overall_paired": {
+    "swat_only": [
+      "MATH/train/algebra/1272",
+      "MATH/train/algebra/131",
+      "MATH/train/algebra/14",
+      "MATH/train/algebra/1509",
+      "MATH/train/algebra/1685",
+      "MATH/train/algebra/39",
+      "MATH/train/algebra/50",
+      "MATH/train/algebra/53",
+      "MATH/train/algebra/81",
+      "MATH/train/algebra/865",
+      "MATH/train/algebra/920",
+      "MATH/train/prealgebra/1031",
+      "MATH/train/prealgebra/278",
+      "MATH/train/prealgebra/318",
+      "MATH/train/prealgebra/335",
+      "MATH/train/prealgebra/34",
+      "MATH/train/prealgebra/422",
+      "MATH/train/prealgebra/472",
+      "MATH/train/prealgebra/679",
+      "MATH/train/prealgebra/693",
+      "MATH/train/prealgebra/815",
+      "MATH/train/prealgebra/945"
+    ],
+    "t2t_only": [
+      "MATH/train/algebra/1003",
+      "MATH/train/algebra/1055",
+      "MATH/train/algebra/1118",
+      "MATH/train/algebra/114",
+      "MATH/train/algebra/1375",
+      "MATH/train/algebra/1477",
+      "MATH/train/algebra/1555",
+      "MATH/train/algebra/1559",
+      "MATH/train/algebra/1603",
+      "MATH/train/algebra/165",
+      "MATH/train/algebra/1724",
+      "MATH/train/algebra/239",
+      "MATH/train/algebra/349",
+      "MATH/train/algebra/466",
+      "MATH/train/algebra/477",
+      "MATH/train/algebra/561",
+      "MATH/train/algebra/586",
+      "MATH/train/algebra/593",
+      "MATH/train/algebra/725",
+      "MATH/train/algebra/772",
+      "MATH/train/algebra/832",
+      "MATH/train/prealgebra/1011",
+      "MATH/train/prealgebra/1021",
+      "MATH/train/prealgebra/1197",
+      "MATH/train/prealgebra/158",
+      "MATH/train/prealgebra/173",
+      "MATH/train/prealgebra/190",
+      "MATH/train/prealgebra/257",
+      "MATH/train/prealgebra/303",
+      "MATH/train/prealgebra/408",
+      "MATH/train/prealgebra/55",
+      "MATH/train/prealgebra/556",
+      "MATH/train/prealgebra/643",
+      "MATH/train/prealgebra/67",
+      "MATH/train/prealgebra/915",
+      "MATH/train/prealgebra/937",
+      "MATH/train/prealgebra/962",
+      "MATH/train/prealgebra/992"
+    ],
+    "both": [
+      "MATH/train/algebra/1153",
+      "MATH/train/algebra/1365",
+      "MATH/train/algebra/1399",
+      "MATH/train/algebra/213",
+      "MATH/train/algebra/290",
+      "MATH/train/algebra/460",
+      "MATH/train/algebra/520",
+      "MATH/train/algebra/723",
+      "MATH/train/prealgebra/1146",
+      "MATH/train/prealgebra/138",
+      "MATH/train/prealgebra/180",
+      "MATH/train/prealgebra/21",
+      "MATH/train/prealgebra/35",
+      "MATH/train/prealgebra/50",
+      "MATH/train/prealgebra/672",
+      "MATH/train/prealgebra/825"
+    ],
+    "neither": 74,
+    "delta_pp": -10.666666666666666,
+    "ci95_pp": [
+      -20.666666666666668,
+      -0.6666666666666666
+    ]
+  },
+  "L3_minus_L1_delta_pp": 18.0,
+  "L3_minus_L1_ci95_pp": [
+    -6.0,
+    42.0
+  ]
+}

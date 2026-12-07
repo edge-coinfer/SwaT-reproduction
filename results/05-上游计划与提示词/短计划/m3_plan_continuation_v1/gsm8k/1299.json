@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1299,
+  "record_id": "gsm8k:test:01299",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Janet spends $3.50 on ice cream, $7.50 on movie tickets for herself and her younger sister, and $8.50 on a bracelet. Her parents gave her $40. \n\nTotal spent: $3.50 + $7.50 + $8.50 = $19.50. \n\nShe has $40 - $19.50 = $20.50 left. \n\nAnswer: 20",
+        "finish_reason": "eos",
+        "tokens": 102,
+        "metrics": {
+          "parsed_prediction": "20",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Add up the total amount Janet spent: $3.50 (ice cream) + $7.50 (movie tickets) + $8.50 (bracelet) = $21.50.\n2. Subtract the amount she received from her parents: $40 - $21.50 = $18.50.\n3. The answer is $18.50.",
+        "finish_reason": "eos",
+        "tokens": 88,
+        "metrics": {
+          "parsed_prediction": "18.50",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

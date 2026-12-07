@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1201,
+  "record_id": "gsm8k:test:01201",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "# Number of fish with red stripes\nred_stripes = (1/3) * (66 - 5/11 * 66)\n\n# Number of fish with blue stripes\nblue_stripes = (5/11) * (66 - 5/11 * 66)\n\n# Total number of fish with red and blue stripes\ntotal = red_stripes + blue_stripes\n\n# Output the result\nprint(total)",
+        "finish_reason": "eos",
+        "tokens": 94,
+        "metrics": {
+          "parsed_prediction": "66",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "We are given that there are 66 fish in the fish tank. One-third of the fish have red stripes, and 5/11 of the remaining fish have blue stripes. \n\nFirst, we calculate the number of fish with red stripes:\n$$\n\\frac{1}{3} \\times 66 = 22\n$$\n\nNext, we calculate the number of fish with blue stripes. Since 5/11 of the remaining fish have blue stripes, we first find the number of fish with blue stripes from the remaining 66 - 22 = 44 fish:\n$$\n\\frac{5}{11} \\times 44 = 20\n$$\n\nAdding the number of fish with red stripes and blue stripes:\n$$\n22 + 20 = 42\n$$\n\nThe answer is 42.",
+        "finish_reason": "eos",
+        "tokens": 180,
+        "metrics": {
+          "parsed_prediction": "42",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

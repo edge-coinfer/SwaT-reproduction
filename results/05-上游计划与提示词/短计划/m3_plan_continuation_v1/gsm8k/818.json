@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 818,
+  "record_id": "gsm8k:test:00818",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Joe has twice as many cars as Robert. Robert has 20 cars, so Joe has 2 * 20 = 40 cars.\n\nJoe sells 20% of them, which is 20% of 40 = 8 cars.\n\nHe gives away twice as many cars as the number he sold to his mother. Let's call the number of cars he gave to his mother x. Then, he gives away 2x cars.\n\nSo, the total number of cars Joe has after selling and giving some to his mother is 40 - 8 - 2x.\n\nWe are told that Robert has 20 cars, and after selling and giving some to his mother, Joe has 4 cars. So:\n\n40 - 8 - 2x = 4\n\nSolving for x:\n\n2x = 40 - 8 - 4 = 28\n\nx = 14\n\nSo, Joe gives away 14 cars to his mother.\n\nJoe remains with 40 - 8 - 14 = 18 cars.\n\nAnswer: 18",
+        "finish_reason": "eos",
+        "tokens": 231,
+        "metrics": {
+          "parsed_prediction": "18",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Joe has twice as many cars as Robert. Robert has 20 cars, so Joe has 2 * 20 = 40 cars.\n\nJoe sells 20% of his cars, which is 20% of 40 = 8 cars.\n\nHe gives away twice as many cars as the number he sold to his mother. The number he sold to his mother is 8, so he gives away 2 * 8 = 16 cars.\n\nAfter selling and giving some to his mother, Joe has 40 - 8 - 16 = 16 cars.\n\nAnswer: 16",
+        "finish_reason": "eos",
+        "tokens": 130,
+        "metrics": {
+          "parsed_prediction": "16",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "2022-I-2",
+  "index": 7,
+  "year": 2022,
+  "gold": 227,
+  "signature": "3fb232d76af2d499162e361ab8f14750e6ba11f246189d5a0b2e8cb08fdd1eb7",
+  "prompt_tokens": 143,
+  "prediction": "We are given a three-digit number $\\underline{a}\\,\\underline{b}\\,\\underline{c}$ in base 10, and its representation in base 9 is $\\underline{b}\\,\\underline{c}\\,\\underline{a}_{\\,\\text{nine}}$.\n\n### Step 1: Express the number in base 10\nThe number in base 10 is:\n$$\n100a + 10b + c\n$$\n\n### Step 2: Express the number in base 9\nThe number in base 9 is:\n$$\nb \\cdot 9^2 + c \\cdot 9 + a = 81b + 9c + a\n$$\n\nSince both expressions represent the same number, we equate them:\n$$\n100a + 10b + c = 81b + 9c + a\n$$\n\n### Step 3: Simplify the equation\n$$\n100a + 10b + c = 81b + 9c + a\n$$\n$$\n100a - a + 10b - 81b + c - 9c = 0\n$$\n$$\n99a - 71b - 8c = 0\n$$\n\n### Step 4: Solve the equation\nWe now solve:\n$$\n99a = 71b + 8c\n$$\n\nWe know that $a, b, c$ are digits (0 through 8 in base 9, but since $a$ is the leading digit in base 10, it must be from 1 to 9).\n\nTry values of $a$ from 1 to 9 and find integer solutions for $b$ and $c$ such that $b, c \\in \\{0, 1, 2, ..., 8\\}$.\n\nTry $a = 1$:\n$$\n99(1) = 71b + 8c \\Rightarrow 99 = 71b + 8c\n$$\nTry $b = 1$: $71(1) = 71$, so $8c = 28 \\Rightarrow c = 3.5$ (not valid)\n\nTry $b = 2$: $71(2) = 142$, too large.\n\nTry $a = 2$:\n$$\n99(2) = 198 = 71b + 8c\n$$\nTry $b = 2$: $71(2) = 142$, so $8c = 56 \\Rightarrow c = 7$\n\nThis works: $a = 2$, $b = 2$, $c = 7$\n\n### Step 5: Verify\n- Base 10 number: $100(2) + 10(2) + 7 = 200 + 20 + 7 = 227$\n- Base 9 number: $2 \\cdot 9^2 + 7 \\cdot 9 + 2 = 2 \\cdot 81 + 7 \\cdot 9 + 2 = 162 + 63 + 2 = 227$\n\nBoth match.\n\n### Final Answer:\n#### 227",
+  "tokens": 712,
+  "finish_reason": "eos",
+  "score": {
+    "extracted": 227,
+    "correct": true,
+    "strict_format": true
+  }
+}

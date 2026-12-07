@@ -1,0 +1,11 @@
+{
+  "prediction": "The hypotenuse of an isosceles right triangle is $4\\sqrt{2}$ units. In an isosceles right triangle, the legs are equal, and the hypotenuse is $s\\sqrt{2}$, where $s$ is the length of each leg.\n\nGiven:\n$$\ns\\sqrt{2} = 4\\sqrt{2}\n$$\n\nSolving for $s$:\n$$\ns = 4\n$$\n\nThe area of the triangle is:\n$$\n\\text{Area} = \\frac{1}{2} \\times s^2 = \\frac{1}{2} \\times 4^2 = \\frac{1}{2} \\times 16 = 8\n$$\n\nThe area of the triangle is $\\boxed{8}$ square units.",
+  "finish_reason": "eos",
+  "tokens": 171,
+  "extracted": null,
+  "correct": false,
+  "gold": 8,
+  "index": 92,
+  "id": "MATH/train/prealgebra/554",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

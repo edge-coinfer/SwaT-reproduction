@@ -1,0 +1,238 @@
+{
+  "dataset": "humaneval",
+  "index": 51,
+  "record_id": "humaneval:test:HumanEval/51",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "empty": {
+      "empty": {
+        "prediction": "    vowels = ['a', 'e', 'i', 'o', 'u']\n    return ''.join([char for char in text if char not in vowels])\n",
+        "answer_ids": [
+          262,
+          78456,
+          284,
+          2509,
+          64,
+          516,
+          364,
+          68,
+          516,
+          364,
+          72,
+          516,
+          364,
+          78,
+          516,
+          364,
+          84,
+          4432,
+          262,
+          470,
+          42863,
+          5987,
+          2561,
+          1762,
+          369,
+          1161,
+          304,
+          1467,
+          421,
+          1161,
+          537,
+          304,
+          78456,
+          2546
+        ],
+        "tokens": 34,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "plan": {
+        "prediction": "    vowels = ['a', 'e', 'i', 'o', 'u']\n    return ''.join([char for char in text if char not in vowels])\n",
+        "answer_ids": [
+          262,
+          78456,
+          284,
+          2509,
+          64,
+          516,
+          364,
+          68,
+          516,
+          364,
+          72,
+          516,
+          364,
+          78,
+          516,
+          364,
+          84,
+          4432,
+          262,
+          470,
+          42863,
+          5987,
+          2561,
+          1762,
+          369,
+          1161,
+          304,
+          1467,
+          421,
+          1161,
+          537,
+          304,
+          78456,
+          2546
+        ],
+        "tokens": 34,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    "plan": {
+      "empty": {
+        "prediction": "    vowels = \"aeiou\"\n    return ''.join(c for c in text if c not in vowels)\n",
+        "answer_ids": [
+          262,
+          78456,
+          284,
+          330,
+          5918,
+          98255,
+          698,
+          262,
+          470,
+          42863,
+          5987,
+          1337,
+          369,
+          272,
+          304,
+          1467,
+          421,
+          272,
+          537,
+          304,
+          78456,
+          340
+        ],
+        "tokens": 22,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "plan": {
+        "prediction": "    vowels = ['a', 'e', 'i', 'o', 'u', 'A', 'E', 'I', 'O', 'U']\n    return ''.join([char for char in text if char not in vowels])\n",
+        "answer_ids": [
+          262,
+          78456,
+          284,
+          2509,
+          64,
+          516,
+          364,
+          68,
+          516,
+          364,
+          72,
+          516,
+          364,
+          78,
+          516,
+          364,
+          84,
+          516,
+          364,
+          32,
+          516,
+          364,
+          36,
+          516,
+          364,
+          40,
+          516,
+          364,
+          46,
+          516,
+          364,
+          52,
+          4432,
+          262,
+          470,
+          42863,
+          5987,
+          2561,
+          1762,
+          369,
+          1161,
+          304,
+          1467,
+          421,
+          1161,
+          537,
+          304,
+          78456,
+          2546
+        ],
+        "tokens": 49,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 1.0
+        },
+        "execution": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      }
+    },
+    "original": {
+      "empty": {
+        "prediction": "vowels = ['a', 'e', 'i', 'o', 'u']\n    return ''.join([char for char in text if char not in vowels])",
+        "finish_reason": "eos",
+        "tokens": 34,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "IndentationError"
+        }
+      },
+      "plan": {
+        "prediction": "vowels = ['a', 'e', 'i', 'o', 'u']\n    return ''.join([char for char in text if char not in vowels])",
+        "finish_reason": "eos",
+        "tokens": 34,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "IndentationError"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "prediction": "The average length of the two pieces of string is calculated by adding their lengths and dividing by 2:\n\n$$\n\\frac{1.5 + 4.5}{2} = \\frac{6}{2} = 3\n$$\n\nThe average length of the two pieces of string is 3 inches.  \n\n#### 3",
+  "finish_reason": "eos",
+  "tokens": 69,
+  "extracted": 3,
+  "correct": true,
+  "gold": 3,
+  "index": 36,
+  "id": "MATH/train/prealgebra/556",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

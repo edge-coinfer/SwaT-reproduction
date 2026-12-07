@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 852,
+  "record_id": "gsm8k:test:00852",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "# Calculate the total cost\ntotal_cost = 3 * 25 + 3 * 18\n# Apply $2 off for each basket of red food\ntotal_cost -= 2 * 3\n# Output the result\nprint(total_cost)",
+        "finish_reason": "eos",
+        "tokens": 53,
+        "metrics": {
+          "parsed_prediction": "3",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The basket of green food costs $25 and the basket of red food costs $18. If you buy 3 baskets of green food and 1 basket of red food, the total cost is $25 * 3 + $18 = $75 + $18 = $93. However, you get $2 off for each basket of red food, so the total cost is $93 - $2 * 1 = $91. \n\nFinal answer: 91",
+        "finish_reason": "eos",
+        "tokens": 104,
+        "metrics": {
+          "parsed_prediction": "91",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

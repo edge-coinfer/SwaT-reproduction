@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nIn 2003, the average monthly rainfall in Mathborough was $41.5\\text{ mm.}$ In 2004, the average monthly rainfall in Mathborough was $2\\text{ mm}$ more than in 2003. What was the total amount of rain that fell in Mathborough in 2004?\n</TASK>\n\n<ANALYSIS>\nTo find the total amount of rain that fell in Mathborough in 2004, first determine the average monthly rainfall for 2004 by adding 2 mm to the 2003 average. Then multiply this average by 12 (the number of months in a year) to get the total annual rainfall. A useful consistency check is to ensure that the average monthly rainfall for 2004 is reasonable (e.g., not negative) and that multiplying by 12 gives a total that makes sense for the given average.",
+  "finish_reason": "eos",
+  "tokens": 201,
+  "index": 126,
+  "id": "MATH/train/prealgebra/506",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

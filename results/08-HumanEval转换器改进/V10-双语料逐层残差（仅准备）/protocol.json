@@ -1,0 +1,38 @@
+{
+  "source_sha": "434390e43de694621b6919cee6ad6291bff481536cf400c4ce9c7165d889e8be",
+  "renderer_sha": "d54b6086310c2e447307a9fe89beb04edaa90cada619c64e7c68d8265c2e3936",
+  "teacher_loss_sha": "019394cf68c47efbae38e86975e7d224f7770a2e3789862210b44578658b9793",
+  "parent_run": "m3_docstring_distill_v2",
+  "parent_sha": "38ec52d948034b1fedc77a098bbecd1ba01a0b42a60cec145340addba6561c83",
+  "natural": {
+    "contracts": "b5993c197e2f09dad17e34d13f7143cab17ed92c34a30069b1c0b789acc919dc",
+    "runner_sha": "a2f584c0cbf8d281377d5c90865b32662b6ce4b4a7ac8a3de4ff0177cf908001",
+    "validation_controls": 47,
+    "train": 295,
+    "grades": {
+      "strong": {
+        "train": 190,
+        "valid": 25
+      },
+      "native": {
+        "train": 69,
+        "valid": 10
+      }
+    }
+  },
+  "mbpp_strong": "ae1663a7da4748cbbde721287dfe22d1e67e7760e47bc40d5682d3787c295566",
+  "rank": 48,
+  "stride": 8,
+  "max_shift": 0.6,
+  "lr": 0.00018,
+  "seed": 202612032,
+  "steps": [
+    0,
+    320,
+    800,
+    1500,
+    2300
+  ],
+  "domains": "Equal update counts on original MBPP training and separate Glaive code questions. Freeze the entire parent renderer and both language models; train only the two per-layer factor matrices.",
+  "selection": "Equal-weight mean of the two validation-domain execution rates, then the weaker domain rate, smaller mean native-trajectory KL, earlier checkpoint. Includes the unmodified parent at step 0."
+}

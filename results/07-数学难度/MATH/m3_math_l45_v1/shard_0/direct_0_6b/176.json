@@ -1,0 +1,11 @@
+{
+  "prediction": "To find the average number of people moving each hour, we divide the total number of people by the number of hours in the next three days. There are 24 hours in a day, so for three days, there are $24 \\times 3 = 72$ hours.\n\n$$\n\\text{Average people per hour} = \\frac{2000}{72} \\approx 27.777\\ldots\n$$\n\nRounding to the nearest whole number:\n\n#### 28",
+  "finish_reason": "eos",
+  "tokens": 109,
+  "extracted": 28,
+  "correct": true,
+  "gold": 28,
+  "index": 176,
+  "id": "MATH/train/prealgebra/248",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

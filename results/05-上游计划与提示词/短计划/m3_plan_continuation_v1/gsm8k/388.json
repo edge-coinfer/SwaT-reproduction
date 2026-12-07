@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 388,
+  "record_id": "gsm8k:test:00388",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "James delivers 66 messages to Ms. Thompson and 1/3 as many to Mr. Yu. 1/3 of 66 is 22. So, 66 + 22 = 88. The total number of messages he delivers is 88.",
+        "finish_reason": "eos",
+        "tokens": 61,
+        "metrics": {
+          "parsed_prediction": "88",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "James delivers 66 messages to Ms. Thompson and 1/3 as many messages to Mr. Yu. \n\n- Messages to Ms. Thompson: 66\n- Messages to Mr. Yu: $ \\frac{1}{3} \\times 66 = 22 $\n\nTotal messages delivered: $ 66 + 22 = 88 $\n\nAnswer: 88",
+        "finish_reason": "eos",
+        "tokens": 82,
+        "metrics": {
+          "parsed_prediction": "88",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

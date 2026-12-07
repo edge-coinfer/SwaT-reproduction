@@ -1,0 +1,12 @@
+{
+  "prediction": "The hypotenuse of a right triangle measures 10 inches and one angle is 45 degrees. Using the sine function, the opposite side is $10 \\times \\sin(45^\\circ) = 10 \\times \\frac{\\sqrt{2}}{2} = 5\\sqrt{2}$. The area of the triangle is $ \\frac{1}{2} \\times \\text{base} \\times \\text{height} = \\frac{1}{2} \\times 10 \\times 5\\sqrt{2} = 25\\sqrt{2} $. \n\nThe number of square inches in the area of the triangle is 25.",
+  "tokens": 146,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 25,
+  "index": 96,
+  "id": "MATH/train/prealgebra/785",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

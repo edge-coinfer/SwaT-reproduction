@@ -1,0 +1,230 @@
+{
+  "manifest": "357921afc2b60ebb6c633c7bade7fa2e8b750f20206cd6894a3f05c316b7339b",
+  "task_id": "HumanEval/53",
+  "phase": "short",
+  "groups": {
+    "native": {
+      "answer_ids": [
+        73594,
+        12669,
+        198,
+        750,
+        9252,
+        2075,
+        25,
+        526,
+        11,
+        379,
+        25,
+        526,
+        8,
+        1464,
+        526,
+        510,
+        262,
+        4210,
+        2212,
+        1378,
+        5109,
+        856,
+        323,
+        379,
+        7129,
+        262,
+        470,
+        856,
+        488,
+        379,
+        198,
+        73594
+      ],
+      "prediction": "```python\ndef prefix(x: int, y: int) -> int:\n    \"\"\"Add two numbers x and y\"\"\"\n    return x + y\n```",
+      "finish_reason": "eos",
+      "execution": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      },
+      "historical_ids_match": true,
+      "historical_pass": 0.0
+    },
+    "converted": {
+      "answer_ids": [
+        262,
+        470,
+        856,
+        488,
+        379,
+        198
+      ],
+      "prediction": "    return x + y\n",
+      "finish_reason": "eos",
+      "execution": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "historical_ids_match": true,
+      "historical_pass": 1.0
+    },
+    "C_target": {
+      "answer_ids": [
+        262,
+        470,
+        856,
+        488,
+        379,
+        198
+      ],
+      "prediction": "    return x + y\n",
+      "finish_reason": "eos",
+      "execution": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "C_control": {
+      "answer_ids": [],
+      "prediction": "",
+      "finish_reason": "eos",
+      "execution": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "C_turn": {
+      "answer_ids": [],
+      "prediction": "",
+      "finish_reason": "eos",
+      "execution": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "N_target": {
+      "answer_ids": [
+        73594,
+        12669,
+        198,
+        750,
+        9252,
+        2075,
+        25,
+        526,
+        11,
+        379,
+        25,
+        526,
+        8,
+        1464,
+        526,
+        510,
+        262,
+        4210,
+        2212,
+        1378,
+        5109,
+        856,
+        323,
+        379,
+        7129,
+        262,
+        470,
+        856,
+        488,
+        379,
+        198,
+        73594
+      ],
+      "prediction": "```python\ndef prefix(x: int, y: int) -> int:\n    \"\"\"Add two numbers x and y\"\"\"\n    return x + y\n```",
+      "finish_reason": "eos",
+      "execution": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "N_control": {
+      "answer_ids": [
+        750,
+        9252,
+        2075,
+        25,
+        526,
+        11,
+        379,
+        25,
+        526,
+        8,
+        1464,
+        526,
+        510,
+        262,
+        4210,
+        2212,
+        1378,
+        5109,
+        856,
+        323,
+        379,
+        7129,
+        262,
+        470,
+        856,
+        488,
+        379
+      ],
+      "prediction": "def prefix(x: int, y: int) -> int:\n    \"\"\"Add two numbers x and y\"\"\"\n    return x + y",
+      "finish_reason": "eos",
+      "execution": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "N_turn": {
+      "answer_ids": [
+        73594,
+        12669,
+        198,
+        750,
+        9252,
+        2075,
+        25,
+        526,
+        11,
+        379,
+        25,
+        526,
+        8,
+        1464,
+        526,
+        510,
+        262,
+        4210,
+        2212,
+        1378,
+        5109,
+        856,
+        323,
+        379,
+        7129,
+        262,
+        470,
+        856,
+        488,
+        379,
+        198,
+        73594
+      ],
+      "prediction": "```python\ndef prefix(x: int, y: int) -> int:\n    \"\"\"Add two numbers x and y\"\"\"\n    return x + y\n```",
+      "finish_reason": "eos",
+      "execution": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    }
+  }
+}

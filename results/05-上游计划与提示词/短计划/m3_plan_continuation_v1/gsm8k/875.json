@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 875,
+  "record_id": "gsm8k:test:00875",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Paul has 52 marbles. His friend gave him 28 marbles, so he has 52 + 28 = 80 marbles. He lost 1/4 of his marbles, so he has 80 - (1/4)*80 = 80 - 20 = 60 marbles. \n\nAnswer: 60",
+        "finish_reason": "eos",
+        "tokens": 81,
+        "metrics": {
+          "parsed_prediction": "60",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Paul starts with 52 marbles. His friend gives him 28 marbles, so he has 52 + 28 = 80 marbles. He loses 1/4 of his marbles, so he loses 80 / 4 = 20 marbles. Therefore, he has 80 - 20 = 60 marbles left. \n\nAnswer: 60",
+        "finish_reason": "eos",
+        "tokens": 88,
+        "metrics": {
+          "parsed_prediction": "60",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

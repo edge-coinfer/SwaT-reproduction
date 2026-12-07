@@ -1,0 +1,12 @@
+{
+  "prediction": "1. Convert cubic yards to cubic feet: 5 cubic yards = 5 * 27 = 135 cubic feet.\n2. Multiply by the cost per cubic foot: 135 * 6 = 810.\n3. The cost of 5 cubic yards of topsoil is $810.",
+  "tokens": 70,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 810,
+  "index": 123,
+  "id": "MATH/train/algebra/880",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

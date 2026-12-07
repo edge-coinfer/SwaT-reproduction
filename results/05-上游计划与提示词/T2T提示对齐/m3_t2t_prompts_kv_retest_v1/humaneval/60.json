@@ -1,0 +1,113 @@
+{
+  "task_id": "HumanEval/60",
+  "manifest": "ed5f43e8ce76b307c19eab9e205781dcc4e6222d5f5ed835114cd4d4305e1760",
+  "source_ids_digest": "dce103ec27a94c7deff6ed27fc33c90c336edb64da4caf6ccd7082c459507764",
+  "groups": {
+    "prefill_prefill_trained": {
+      "answer_ids": [
+        262,
+        2629,
+        284,
+        220,
+        15,
+        198,
+        262,
+        369,
+        600,
+        304,
+        2088,
+        7,
+        16,
+        11,
+        308,
+        488,
+        220,
+        16,
+        982,
+        286,
+        2629,
+        1421,
+        600,
+        198,
+        262,
+        470,
+        2629,
+        198
+      ],
+      "prediction": "    sum = 0\n    for i in range(1, n + 1):\n        sum += i\n    return sum\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 33488896,
+      "transferred_tokens": 292,
+      "execution": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "decode_prefill_trained": {
+      "answer_ids": [
+        262,
+        470,
+        308,
+        353,
+        320,
+        77,
+        488,
+        220,
+        16,
+        8,
+        442,
+        220,
+        17,
+        198
+      ],
+      "prediction": "    return n * (n + 1) // 2\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 76840960,
+      "transferred_tokens": 670,
+      "execution": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    "decode_decode_trained": {
+      "answer_ids": [
+        262,
+        2629,
+        284,
+        220,
+        15,
+        198,
+        262,
+        369,
+        600,
+        304,
+        2088,
+        7,
+        16,
+        11,
+        308,
+        488,
+        220,
+        16,
+        982,
+        286,
+        2629,
+        1421,
+        600,
+        198,
+        262,
+        470,
+        2629,
+        198
+      ],
+      "prediction": "    sum = 0\n    for i in range(1, n + 1):\n        sum += i\n    return sum\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 76840960,
+      "transferred_tokens": 670,
+      "execution": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    }
+  }
+}

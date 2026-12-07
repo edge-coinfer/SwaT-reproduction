@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 527,
+  "record_id": "gsm8k:test:00527",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. One person can paint half a house in 5 days. So, the painting rate is 1 house / 5 days.\n2. If 5 people are working together, the total time required is 1 house / (5 people * 5 days) = 1/25 houses per day.\n3. To paint a whole house, the time required is 1 day / (1/25) = 25 days.\n4. Convert days to hours: 25 days * 24 hours/day = 600 hours.\n\nAnswer: 600",
+        "finish_reason": "eos",
+        "tokens": 123,
+        "metrics": {
+          "parsed_prediction": "600",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. One person can paint half a house in 5 days.  \n2. Therefore, the painting rate is $ \\frac{1}{5} $ houses per day.  \n3. With 5 people, the total rate is $ 5 \\times \\frac{1}{5} = 1 $ house per day.  \n4. To paint a whole house, it would take $ 1 $ day.  \n5. Convert days to hours: $ 1 \\times 24 = 24 $ hours.  \n\nFinal answer: 24",
+        "finish_reason": "eos",
+        "tokens": 116,
+        "metrics": {
+          "parsed_prediction": "24",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

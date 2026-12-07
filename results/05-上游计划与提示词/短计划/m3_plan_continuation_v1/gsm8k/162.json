@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 162,
+  "record_id": "gsm8k:test:00162",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Let's solve the problem step by step:\n\n1. The initial price of a bag of marbles is $20.\n2. The price increases by 20% every 2 months.\n3. We need to calculate the price after 36 months.\n\nWe can calculate the price after 36 months by applying the 20% increase every 2 months for 18 periods (since 36 months / 2 months = 18 periods).\n\nThe formula for the price after n periods with a 20% increase every period is:\n\n$$\n\\text{Final Price} = \\text{Initial Price} \\times (1 + \\text{Increase Rate})^n\n$$\n\n$$\n\\text{Final Price} = 20 \\times (1 + 0.20)^{18}\n$$\n\n$$\n\\text{Final Price} = 20 \\times (1.20)^{18}\n$$\n\n$$\n\\text{Final Price} = 20 \\times 10.00\n$$\n\n$$\n\\text{Final Price} = 200\n$$\n\nAfter 36 months, the bag of marbles would cost $200.\n\nAnswer: 200",
+        "finish_reason": "eos",
+        "tokens": 265,
+        "metrics": {
+          "parsed_prediction": "200",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Let's solve the problem step by step:\n\n1. The initial price of a bag of marbles is $20.\n2. The price increases by 20% every 2 months.\n3. We need to find the price after 36 months.\n\nWe can calculate the price after each 2-month period:\n\n- After 2 months: $20 * 1.20 = $24\n- After 4 months: $24 * 1.20 = $28.80\n- After 6 months: $28.80 * 1.20 = $34.56\n- After 8 months: $34.56 * 1.20 = $41.47\n- After 10 months: $41.47 * 1.20 = $49.76\n- After 12 months: $49.76 * 1.20 = $59.71\n- After 14 months: $59.71 * 1.20 = $71.65\n- After 16 months: $71.65 * 1.20 = $85.98\n- After 18 months: $85.98 * 1.20 = $103.18\n- After 20 months: $103.18 * 1.20 = $123.82\n- After 22 months: $123.82 * 1.20 = $148.58\n- After 24 months: $148.58 * 1.20 = $178.29\n- After 26 months: $178.29 * 1.20 = $213.95\n- After 28 months: $213.95 * 1.20 = $256.74\n- After 30 months: $256.74 * 1.20 = $308.09\n- After 32 months: $308.09 * 1.20 = $369.69\n- After 34 months: $369.",
+        "finish_reason": "cutoff",
+        "tokens": 512,
+        "metrics": {
+          "parsed_prediction": "369",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

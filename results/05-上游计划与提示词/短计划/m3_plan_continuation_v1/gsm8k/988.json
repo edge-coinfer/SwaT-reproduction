@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 988,
+  "record_id": "gsm8k:test:00988",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Jessica makes $2,000.00 a month.  She sets 25% of her paycheck aside to put towards fancy shoes.  Each pair of shoes she buys costs $1,000.00.  How many shoes can she buy in a year?\n\n1. Calculate 25% of $2,000.00: 25% of 2,000.00 = 500.00\n2. Divide the amount she sets aside by the cost of each pair of shoes: 500.00 / 1,000.00 = 0.5\n3. Multiply by 12 months to find the number of shoes she can buy in a year: 0.5 * 12 = 6\n\nAnswer: 6",
+        "finish_reason": "eos",
+        "tokens": 178,
+        "metrics": {
+          "parsed_prediction": "6",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Jessica makes $2,000.00 a month. She sets 25% of her paycheck aside to put towards fancy shoes. Each pair of shoes she buys costs $1,000.00. \n\n1. Calculate 25% of $2,000.00:  \n   $2,000.00 × 0.25 = $500.00\n\n2. Divide the amount she sets aside by the cost of each pair of shoes:  \n   $500.00 ÷ $1,000.00 = 0.5 pairs per month\n\n3. Multiply by 12 months to find the total number of shoes she can buy in a year:  \n   0.5 × 12 = 6\n\nAnswer: 6",
+        "finish_reason": "eos",
+        "tokens": 178,
+        "metrics": {
+          "parsed_prediction": "6",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

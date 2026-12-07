@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 3144,
+  "record_id": "hotpotqa_bridge:validation:5a87184a5542991e771816c5",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Ant Timpson and Tim League",
+        "finish_reason": "eos",
+        "tokens": 7,
+        "metrics": {
+          "parsed_prediction": "ant timpson and tim league",
+          "exact_match": 0.0,
+          "f1": 0.8333333333333333
+        }
+      },
+      "plan": {
+        "prediction": "Ant Timpson",
+        "finish_reason": "eos",
+        "tokens": 4,
+        "metrics": {
+          "parsed_prediction": "ant timpson",
+          "exact_match": 0.0,
+          "f1": 0.4444444444444445
+        }
+      }
+    }
+  }
+}

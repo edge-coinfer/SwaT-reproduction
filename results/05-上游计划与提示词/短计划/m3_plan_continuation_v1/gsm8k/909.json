@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 909,
+  "record_id": "gsm8k:test:00909",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Let's solve the problem step by step:\n\n1. Let Adam's current age be $ A $.\n2. Duncan's current age is 60.\n3. Duncan's age 8 years ago was $ 60 - 8 = 52 $.\n4. According to the problem, Duncan's age 8 years ago was two times Adam's age four years ago.\n   - So, $ 52 = 2 \\times (A - 4) $\n5. Solve for $ A $:\n   - $ 52 = 2A - 8 $\n   - $ 52 + 8 = 2A $\n   - $ 60 = 2A $\n   - $ A = 30 $\n\n6. Adam's age in 8 years will be $ 30 + 8 = 38 $.\n\nAnswer: 38",
+        "finish_reason": "eos",
+        "tokens": 184,
+        "metrics": {
+          "parsed_prediction": "38",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Let $ D $ be Duncan's current age, and $ A $ be Adam's current age. We are told that Duncan's age eight ago was two times Adam's age four ago. We are also told that Duncan is 60 now, and we need to find Adam's age in 8 years.\n\nFrom the problem, we can write the equation:\n\n$$\nD - 8 = 2(A - 4)\n$$\n\nWe are told that $ D = 60 $, so we can substitute that into the equation:\n\n$$\n60 - 8 = 2(A - 4)\n$$\n\n$$\n52 = 2(A - 4)\n$$\n\n$$\nA - 4 = 26\n$$\n\n$$\nA = 30\n$$\n\nAdam's age in 8 years will be:\n\n$$\n30 + 8 = 38\n$$\n\nAnswer: 38",
+        "finish_reason": "eos",
+        "tokens": 193,
+        "metrics": {
+          "parsed_prediction": "38",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

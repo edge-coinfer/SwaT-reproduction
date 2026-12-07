@@ -1,0 +1,16 @@
+{
+  "prediction": "#### 21\n\nThe number of nickels Carol has in her bank is 21.",
+  "tokens": 20,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nThe $4.55 in Carol's piggy bank consists of quarters and nickels. There are seven more nickels than quarters. How many nickels does Carol have in her bank?\n</TASK>\n\n<ANALYSIS>\nLet the number of quarters be $ q $ and the number of nickels be $ n $. We know that the total value of the coins is $4.55, and there are seven more nickels than quarters, so $ n = q + 7 $. The value of the quarters is $ 0.25q $ and the value of the nickels is $ 0.05n $. The equation for the total value is $ 0.25q + 0.05n = 4.55 $. Substituting $ n = q + 7 $ into the equation gives $ 0.25q + 0.05(q + 7) = 4.55 $. Simplifying this equation will allow us to solve for $ q $, and then we can find $ n $.\n\nA useful consistency check is to ensure that the total number of coins and the total value match the given information after solving for $ q $ and $ n $. For example, if we find $ q = 14 $ and $ n = 21 $, the total value should be $ 14 \\times 0.25 + 21 \\times 0.05 = 3.50 + 1.05 = 4.55 $, which matches the given total.",
+    "tokens": 331,
+    "finish_reason": "eos"
+  },
+  "extracted": null,
+  "correct": false,
+  "gold": 21,
+  "index": 20,
+  "id": "MATH/train/prealgebra/1112",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

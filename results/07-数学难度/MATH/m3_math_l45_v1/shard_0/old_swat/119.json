@@ -1,0 +1,12 @@
+{
+  "prediction": "We are given that $ f(6) - f(2) = 12 $. Let's find $ f(12) - f(2) $.\n\n1. From the given information, $ f(6) - f(2) = 12 $.\n2. We can use the fact that $ f(12) - f(2) = 2(f(6) - f(2)) $.\n3. Substituting the given value, $ f(12) - f(2) = 2 \\times 12 = 24 $.\n\nThus, the answer is $ 24 $.",
+  "tokens": 135,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 24,
+  "correct": false,
+  "gold": 30,
+  "index": 119,
+  "id": "MATH/train/algebra/750",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

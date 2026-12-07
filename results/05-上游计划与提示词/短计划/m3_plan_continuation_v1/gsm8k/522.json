@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 522,
+  "record_id": "gsm8k:test:00522",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Tony: 6\nBobby: 6 - 1 = 5\nKathy: 2 * 5 = 10\nRicky: 10 - 2 = 8\n\nTotal: 6 + 5 + 10 + 8 = 29 quarts per hour.",
+        "finish_reason": "eos",
+        "tokens": 66,
+        "metrics": {
+          "parsed_prediction": "29",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Tony can pick 6 quarts per hour, Bobby 5 quarts per hour, Ricky 4 quarts per hour, and Kathy 2 quarts per hour.  \nTotal quarts per hour:  \n6 + 5 + 4 + 2 = 17 quarts.  \nIn total, Grandma Concetta's farm can pick 17 quarts of strawberries per hour.  \n\nAnswer: 17",
+        "finish_reason": "eos",
+        "tokens": 87,
+        "metrics": {
+          "parsed_prediction": "17",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

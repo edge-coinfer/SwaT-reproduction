@@ -1,0 +1,11 @@
+{
+  "prediction": "The product of the digits is $7 \\times 6 \\times 5 \\times 4 \\times 3 \\times 2 \\times 1 = 5040$.\n\nWe need to find the largest five-digit integer whose digits multiply to 5040.\n\nWe can try different combinations of digits that multiply to 5040 and check which one is the largest.\n\nAfter testing various combinations, the largest five-digit integer is:\n\n#### 5040\n\nAnswer: 5040",
+  "finish_reason": "eos",
+  "tokens": 108,
+  "extracted": 5040,
+  "correct": false,
+  "gold": 98752,
+  "index": 98,
+  "id": "MATH/train/prealgebra/899",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

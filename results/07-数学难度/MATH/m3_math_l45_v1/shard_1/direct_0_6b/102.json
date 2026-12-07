@@ -1,0 +1,11 @@
+{
+  "prediction": "To find the average cost per pencil, we first calculate the total cost including both the pencils and the shipping:\n\n$$\n\\text{Total cost} = \\$19.90 + \\$6.95 = \\$26.85\n$$\n\nNext, divide the total cost by the number of pencils:\n\n$$\n\\text{Average cost per pencil} = \\frac{\\$26.85}{200} = 0.13425 \\text{ dollars}\n$$\n\nConvert this to cents:\n\n$$\n0.13425 \\text{ dollars} = 13.425 \\text{ cents}\n$$\n\nRounded to the nearest whole number:\n\n$$\n\\boxed{13}\n$$",
+  "finish_reason": "eos",
+  "tokens": 157,
+  "extracted": 13,
+  "correct": true,
+  "gold": 13,
+  "index": 102,
+  "id": "MATH/train/prealgebra/886",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

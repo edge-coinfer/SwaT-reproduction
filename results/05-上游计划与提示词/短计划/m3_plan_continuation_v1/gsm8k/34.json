@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 34,
+  "record_id": "gsm8k:test:00034",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Raymond has 40 jewels.  \nAaron has 5 more jewels than half of Raymond's jewels:  \n(40 / 2) + 5 = 20 + 5 = 25.  \n\nSiobhan has 2 fewer jewels than Aaron:  \n25 - 2 = 23.  \n\nAnswer: 23",
+        "finish_reason": "eos",
+        "tokens": 74,
+        "metrics": {
+          "parsed_prediction": "23",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Raymond has 40 jewels.  \nAaron has 5 more jewels than half of Raymond's jewels.  \nHalf of Raymond's jewels is 40 / 2 = 20.  \nAaron has 20 + 5 = 25 jewels.  \nSiobhan has 2 fewer jewels than Aaron, so 25 - 2 = 23.  \n\nAnswer: 23",
+        "finish_reason": "eos",
+        "tokens": 85,
+        "metrics": {
+          "parsed_prediction": "23",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 982,
+  "record_id": "gsm8k:test:00982",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "20% of 30 students = 6 students\n25% of 30 students = 7.5 students\nTotal students = 6 + 7.5 = 13.5 students\nRemaining students = 30 - 13.5 = 16.5 students\nStudents leaving early = 16.5 students\n\nAnswer: 16",
+        "finish_reason": "eos",
+        "tokens": 82,
+        "metrics": {
+          "parsed_prediction": "16",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "20% of 30 students = 6 students\n25% of 30 students = 7.5 students\nTotal students = 6 + 7.5 = 13.5 students\nRemaining students = 30 - 13.5 = 16.5 students\nStudents leaving early = 16.5 students\n\nAnswer: 16",
+        "finish_reason": "eos",
+        "tokens": 82,
+        "metrics": {
+          "parsed_prediction": "16",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

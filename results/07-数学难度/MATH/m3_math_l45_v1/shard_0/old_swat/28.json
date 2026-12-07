@@ -1,0 +1,12 @@
+{
+  "prediction": "The problem states that each of the five members of the basketball team shake hands with each of the five members of the other team, and all of the players shake hands with the two referees. \n\n1. Each team has 5 players, so there are $5 \\times 5 = 25$ handshakes between the two teams.\n2. Each player shakes hands with the two referees, so there are $5 \\times 2 = 10$ handshakes between the players and the referees.\n\nAdding these together: $25 + 10 = 35$ handshakes.\n\nFinal answer: 35",
+  "tokens": 131,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 35,
+  "correct": false,
+  "gold": 45,
+  "index": 28,
+  "id": "MATH/train/prealgebra/1068",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

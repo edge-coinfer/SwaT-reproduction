@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1270,
+  "record_id": "gsm8k:test:01270",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Gary's boat depreciated 30% in the first year, 30% in the second year, and 20% in the third year. \n\n1. After the first year: $9000 * (1 - 0.30) = $9000 * 0.70 = $6300\n2. After the second year: $6300 * (1 - 0.30) = $6300 * 0.70 = $4410\n3. After the third year: $4410 * (1 - 0.20) = $4410 * 0.80 = $3528\n\nThe boat is worth $3528 after the three years.",
+        "finish_reason": "eos",
+        "tokens": 171,
+        "metrics": {
+          "parsed_prediction": "3528",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "After the first year, the boat depreciated by 30%, so it is worth $9000 * 0.7 = $6300.\n\nOver the second year, it depreciated another 30%, so it is worth $6300 * 0.7 = $4410.\n\nOver the third year, it depreciated another 20%, so it is worth $4410 * 0.8 = $3528.\n\nThe boat is worth $3528 after the three years.",
+        "finish_reason": "eos",
+        "tokens": 117,
+        "metrics": {
+          "parsed_prediction": "3528",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

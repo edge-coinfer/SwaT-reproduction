@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1214,
+  "record_id": "gsm8k:test:01214",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Jordan has 2 children who require 5 diaper changes per day.  Each child requires 5 diaper changes, so 2 children require 2 * 5 = 10 diaper changes per day.  Jordan's wife changes half of the diapers, so 10 / 2 = 5.  Therefore, Jordan changes 5 diapers per day.",
+        "finish_reason": "eos",
+        "tokens": 74,
+        "metrics": {
+          "parsed_prediction": "5",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Jordan has 2 children who require 5 diaper changes per day. Each child requires 5 diaper changes, so 2 children × 5 diaper changes = 10 diaper changes per day. Jordan's wife changes half of the diapers, so 10 ÷ 2 = 5. Therefore, Jordan changes 5 diapers per day.",
+        "finish_reason": "eos",
+        "tokens": 71,
+        "metrics": {
+          "parsed_prediction": "5",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

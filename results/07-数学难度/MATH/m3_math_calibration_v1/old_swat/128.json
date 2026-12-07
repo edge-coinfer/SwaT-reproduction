@@ -1,0 +1,12 @@
+{
+  "prediction": "Adam has $15 of a certain type of rare coin, and 5 of these coins are worth $12 in total. Assuming that the value of each coin is the same, we can calculate the value of each coin as follows:\n\n1. The total value of 5 coins is $12.\n2. The value of each coin is $12 divided by 5, which is $2.40.\n3. The total value of the entire collection is $15 multiplied by $2.40, which is $36.\n\nAnswer: 36",
+  "tokens": 119,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 36,
+  "correct": true,
+  "gold": 36,
+  "index": 128,
+  "id": "MATH/train/prealgebra/825",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

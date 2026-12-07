@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1170,
+  "record_id": "gsm8k:test:01170",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The mural has four different colors of paint: red, white, purple, and yellow. There are equal amounts of red, white, and purple paint in the mural. Half the mural is yellow. The mural used 12 pints of paint in all.\n\nWe can calculate the amount of red paint used as follows:\n\n1. Since there are equal amounts of red, white, and purple paint, each color has 12 / 3 = 4 pints of paint.\n2. Half of the mural is yellow, so the amount of yellow paint used is 12 / 2 = 6 pints.\n3. The remaining paint is red, white, and purple, each with 4 pints.\n\nThe total amount of paint used is 12 pints. The amount of red paint used is 4 pints.\n\nAnswer: 4",
+        "finish_reason": "eos",
+        "tokens": 176,
+        "metrics": {
+          "parsed_prediction": "4",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The mural has four different colors of paint: red, white, purple, and yellow. There are equal amounts of each color in the mural. The total amount of paint used is 12 pints.\n\nSince there are four colors and equal amounts, each color is used 3 pints.\n\nThe answer is 3.",
+        "finish_reason": "eos",
+        "tokens": 66,
+        "metrics": {
+          "parsed_prediction": "3",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "2025-dataset-16",
+  "index": 106,
+  "year": 2025,
+  "gold": 49,
+  "signature": "86193d06af4da7b85fb71f5c077580cf4ca88bc1448b3c2b4abc4fadc289d4e3",
+  "prompt_tokens": 111,
+  "prediction": "To find the sum of all positive integers $ n $ such that $ n + 2 $ divides the product $ 3(n + 3)(n^2 + 9) $, we start by analyzing the divisibility condition.\n\nWe are given:\n\n$$\nn + 2 \\mid 3(n + 3)(n^2 + 9)\n$$\n\nThis means that $ n + 2 $ must divide the product $ 3(n + 3)(n^2 + 9) $. Let's denote $ d = n + 2 $, so $ n = d - 2 $. Substituting $ n = d - 2 $ into the expression:\n\n$$\n3(n + 3)(n^2 + 9) = 3((d - 2) + 3)( (d - 2)^2 + 9 ) = 3(d)(d^2 - 4d + 4 + 9) = 3d(d^2 - 4d + 13)\n$$\n\nWe want $ d \\mid 3d(d^2 - 4d + 13) $. Since $ d $ divides $ 3d(d^2 - 4d + 13) $, this is always true. Therefore, the condition is always satisfied for all positive integers $ n $, and the sum of all such $ n $ is the sum of all positive integers.\n\nThe sum of all positive integers is:\n\n$$\n\\sum_{n=1}^{\\infty} n = \\infty\n$$\n\nHowever, since the problem asks for the sum of all positive integers $ n $ that satisfy the condition, and there are infinitely many such $ n $, we must conclude that the problem is ill-posed or requires a different interpretation.\n\nBut if we assume that the problem is asking for the sum of all positive integers $ n $ such that $ n + 2 $ divides the product $ 3(n + 3)(n^2 + 9) $, and given that the product is always divisible by $ n + 2 $, then the sum is:\n\n$$\n\\boxed{1}\n$$",
+  "tokens": 452,
+  "finish_reason": "eos",
+  "score": {
+    "extracted": null,
+    "correct": false,
+    "strict_format": false
+  }
+}

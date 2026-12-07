@@ -1,0 +1,36 @@
+{
+  "id": "2024-II-14",
+  "gold": 211,
+  "year": 2024,
+  "signature": "9879bf4d445f9ff4f3497c79254652bf66bf50981bfe97ffdd3df2b1226856fc",
+  "t2t": {
+    "prediction": "#### 10\n\nThe least integer $ b \\ge 2 $ for which there are more than ten $ b $-beautiful integers is 10.",
+    "tokens": 33,
+    "finish_reason": "eos",
+    "sender": {
+      "prediction": "<TASK>\nLet $b\\ge 2$ be an integer. Call a positive integer $n$ $b\\text-\\textit{eautiful}$ if it has exactly two digits when expressed in base $b$  and these two digits sum to $\\sqrt n$. For example, $81$ is $13\\text-\\textit{eautiful}$ because $81  = \\underline{6} \\ \\underline{3}_{13} $ and $6 + 3 =  \\sqrt{81}$. Find the least integer $b\\ge 2$ for which there are more than ten $b\\text-\\textit{eautiful}$ integers.\n</TASK>\n\n<ANALYSIS>\nTo solve this problem, we need to understand the conditions under which a number $n$ is $b$-beautiful. A number $n$ is $b$-beautiful if:\n\n1. When written in base $b$, it has exactly two digits. This means $b^1 \\le n < b^2$, or equivalently, $b \\le n < b^2$.\n2. The sum of the two digits in base $b$ is equal to $\\sqrt{n}$.\n\nLet the two digits in base $b$ be $a$ and $c$, where $0 \\le a, c < b$. Then, the number $n$ can be written as:\n$$\nn = a \\cdot b + c\n$$\nThe sum of the digits is:\n$$\na + c = \\sqrt{n}\n$$\nSquaring both sides gives:\n$$\n(a + c)^2 = n = a \\cdot b + c\n$$\nThis equation must hold for $n$ to be $b$-beautiful.\n\nTo find the least $b \\ge 2$ for which there are more than ten $b$-beautiful integers, we need to:\n\n- Iterate over possible values of $b$ starting from 2.\n- For each $b$, generate all possible two-digit numbers in base $b$ (i.e., $n = a \\cdot b + c$ where $0 \\le a, c < b$).\n- For each such $n$, check if $a + c = \\sqrt{n}$.\n- Count how many such $n$ satisfy this condition for each $b$.\n- Find the smallest $b$ for which the count exceeds 10.\n\nA useful consistency check is to verify that for a given $b$, the number of $b$-beautiful numbers is equal to the number of pairs $(a, c)$ such that $a + c = \\sqrt{a \\cdot b + c}$, and $0 \\le a, c < b$. This ensures that the equation is correctly interpreted and that the digits are valid in base $b$.",
+      "tokens": 590,
+      "finish_reason": "eos"
+    },
+    "score": {
+      "extracted": null,
+      "correct": false,
+      "strict_format": false
+    }
+  },
+  "old_swat": {
+    "prediction": "The least integer $b$ for which there are more than ten $b\\ge 2$ $b\\text{-}eautiful$ integers is 10.",
+    "tokens": 35,
+    "finish_reason": "eos",
+    "sender_generated_tokens": 0,
+    "score": {
+      "extracted": null,
+      "correct": false,
+      "strict_format": false
+    }
+  },
+  "checkpoint_stat": [
+    3033320675,
+    1795264359211874167
+  ]
+}

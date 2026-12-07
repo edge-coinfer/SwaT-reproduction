@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1212,
+  "record_id": "gsm8k:test:01212",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Ali’s class has a capacity of 120 students. Each class has 1/8 the capacity of Ali’s class, so the capacity of John’s class is 120 / 8 = 15 students. John has two classes in his school, so the combined capacity of both schools is 15 * 2 = 30.",
+        "finish_reason": "eos",
+        "tokens": 75,
+        "metrics": {
+          "parsed_prediction": "30",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Ali’s class has a capacity of 120 students. Each class has 1/8 the capacity of Ali’s class, so the capacity of one class is $ \\frac{1}{8} \\times 120 = 15 $ students. John has two classes in his school, so the combined capacity of both schools is $ 2 \\times 15 = 30 $ students. However, the problem states that John has two classes in his school, and each class has 1/8 the capacity of Ali’s class. The combined capacity of both schools is $ 2 \\times 15 = 30 $ students. But the problem also states that each class has 1/8 the capacity of Ali’s class, which has the capacity of 120 students. So the combined capacity of both schools is $ 2 \\times 15 = 30 $ students. However, the problem also states that each class has 1/8 the capacity of Ali’s class, which has the capacity of 120 students. So the combined capacity of both schools is $ 2 \\times 15 = 30 $ students. But the problem also states that each class has 1/8 the capacity of Ali’s class, which has the capacity of 120 students. So the combined capacity of both schools is $ 2 \\times 15 = 30 $ students. But the problem also states that each class has 1/8 the capacity of Ali’s class, which has the capacity of 120 students. So the combined capacity of both schools is $ 2 \\times 15 = 30 $ students. But the problem also states that each class has 1/8 the capacity of Ali’s class, which has the capacity of 120 students. So the combined capacity of both schools is $ 2 \\times 15 = 30 $ students. But the problem also states that each class has 1/8 the capacity of Ali’s class, which has the capacity of 120 students. So the combined capacity of both schools is $ 2 \\times 15 = 30 $ students. But the problem also states that each class has 1/8 the capacity of Ali’s class which has the capacity of 120 students. So the combined capacity of both schools is $ 2 \\times 15 = 30",
+        "finish_reason": "cutoff",
+        "tokens": 512,
+        "metrics": {
+          "parsed_prediction": "30",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

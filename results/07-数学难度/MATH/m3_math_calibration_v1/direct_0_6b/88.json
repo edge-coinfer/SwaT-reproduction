@@ -1,0 +1,11 @@
+{
+  "prediction": "To find the number of different settings for a suitcase lock with 3 dials, where each dial has digits from 0 to 9 and all three digits must be different:\n\n1. Choose a digit for the first dial: 10 choices (0-9).\n2. Choose a digit for the second dial: 9 choices (since one digit is already used).\n3. Choose a digit for the third dial: 8 choices (since two digits are already used).\n\nSo the total number of different settings is:\n\n$$\n10 \\times 9 \\times 8 = 720\n$$\n\n#### NUMBER = 720",
+  "finish_reason": "eos",
+  "tokens": 133,
+  "extracted": 720,
+  "correct": true,
+  "gold": 720,
+  "index": 88,
+  "id": "MATH/train/prealgebra/243",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

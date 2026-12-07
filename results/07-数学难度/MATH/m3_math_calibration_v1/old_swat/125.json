@@ -1,0 +1,12 @@
+{
+  "prediction": "We are given the relationships:\n\n- $ a = 3b $\n- $ b = 2c $\n- $ c = 4d $\n\nWe need to find the value of $ \\frac{a \\cdot c}{b \\cdot d} $.\n\n1. Substitute $ a = 3b $ into the expression:\n   $$\n   \\frac{a \\cdot c}{b \\cdot d} = \\frac{3b \\cdot c}{b \\cdot d}\n   $$\n\n2. Simplify the expression:\n   $$\n   \\frac{3b \\cdot c}{b \\cdot d} = \\frac{3c}{d}\n   $$\n\n3. Substitute $ c = 4d $ into the expression:\n   $$\n   \\frac{3c}{d} = \\frac{3 \\cdot 4d}{d} = 12\n   $$\n\nThe value of $ \\frac{a \\cdot c}{b \\cdot d} $ is $ 12 $.",
+  "tokens": 210,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 12,
+  "index": 125,
+  "id": "MATH/train/algebra/1724",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

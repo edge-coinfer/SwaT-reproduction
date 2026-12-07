@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 328,
+  "record_id": "gsm8k:test:00328",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The cell-phone recharges at a rate of 1 percentage-point of charge per 3 minutes. Now, the phone is at 60% charged. To fully charge, it will take 12 hours.",
+        "finish_reason": "eos",
+        "tokens": 44,
+        "metrics": {
+          "parsed_prediction": "12",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The cell-phone recharges at a rate of 1 percentage-point of charge per 3 minutes. The phone is at 60% charged. To fully charge, we need to calculate the time required to reach 100%.\n\n1. The phone is at 60% charged, so it needs to reach 100%.\n2. The rate of charge is 1% per 3 minutes.\n3. To reach 100%, the phone needs to charge 40%.\n4. The time required to charge 40% is (40% / 1%) * 3 minutes = 120 minutes.\n5. Convert 120 minutes to hours: 120 / 60 = 2 hours.\n\nAnswer: 2",
+        "finish_reason": "eos",
+        "tokens": 164,
+        "metrics": {
+          "parsed_prediction": "2",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

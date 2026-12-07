@@ -1,0 +1,12 @@
+{
+  "prediction": "We are given that the point $(x, y)$ is a distance of 12 units from the $x$-axis, and a distance of 10 units from the point $(1, 6)$. The point is also a distance of $n$ units from the origin. We are told that $x > 1$.\n\n1. The distance from the point $(x, y)$ to the $x$-axis is $|y| = 12$, so $y = 12$ or $y = -12$.\n2. The distance from the point $(x, y)$ to the point $(1, 6)$ is $\\sqrt{(x - 1)^2 + (y - 6)^2} = 10$.\n3. Substituting $y = 12$ into the distance formula: $\\sqrt{(x - 1)^2 + (12 - 6)^2} = 10$.\n4. Simplifying: $\\sqrt{(x - 1)^2 + 36} = 10$.\n5. Squaring both sides: $(x - 1)^2 + 36 = 100$.\n6. Subtracting 36: $(x - 1)^2 = 64$.\n7. Taking the square root: $x - 1 = 8$ or $x - 1 = -8$.\n8. Since $x > 1$, we take $x = 9$.\n9. The distance from the origin is $\\sqrt{x^2 + y^2} = \\sqrt{9^2 + 12^2} = \\sqrt{81 + 144} = \\sqrt{225} = 15$.\n\nThus, $n = 15$.",
+  "tokens": 388,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 15,
+  "index": 119,
+  "id": "MATH/train/algebra/433",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

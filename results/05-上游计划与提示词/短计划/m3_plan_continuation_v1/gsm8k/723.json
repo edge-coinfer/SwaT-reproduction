@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 723,
+  "record_id": "gsm8k:test:00723",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The restaurant has 170 normal chairs and 23 baby chairs. After sending 20 normal chairs and 13 baby chairs for repair, the number of chairs left is 170 - 20 + 23 = 173.",
+        "finish_reason": "eos",
+        "tokens": 56,
+        "metrics": {
+          "parsed_prediction": "173",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The restaurant has 170 normal chairs and 23 baby chairs. After sending 20 normal chairs and 13 baby chairs for repair, the remaining chairs are:\n\n170 - 20 = 150 normal chairs  \n23 - 13 = 10 baby chairs  \n\nTotal chairs left: 150 + 10 = 160  \n\nAnswer: 160",
+        "finish_reason": "eos",
+        "tokens": 89,
+        "metrics": {
+          "parsed_prediction": "160",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

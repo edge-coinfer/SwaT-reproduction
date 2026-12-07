@@ -1,0 +1,11 @@
+{
+  "prediction": "Let's solve the problem step by step.\n\n1. The area of the rectangle is given by:\n   $$\n   \\text{Area} = \\text{length} \\times \\text{width} = 3x \\times (x + 5)\n   $$\n\n2. The perimeter of the rectangle is given by:\n   $$\n   \\text{Perimeter} = 2 \\times (\\text{length} + \\text{width}) = 2 \\times (3x + (x + 5)) = 2 \\times (4x + 5)\n   $$\n\n3. According to the problem, the area and the perimeter have equal values:\n   $$\n   3x(x + 5) = 2(4x + 5)\n   $$\n\n4. Expand both sides:\n   $$\n   3x^2 + 15x = 8x + 10\n   $$\n\n5. Bring all terms to one side:\n   $$\n   3x^2 + 15x - 8x - 10 = 0\n   $$\n   $$\n   3x^2 + 7x - 10 = 0\n   $$\n\n6. Solve the quadratic equation $3x^2 + 7x - 10 = 0$ using the quadratic formula:\n   $$\n   x = \\frac{-7 \\pm \\sqrt{7^2 - 4 \\cdot 3 \\cdot (-10)}}{2 \\cdot 3}\n   $$\n   $$\n   x = \\frac{-7 \\pm \\sqrt{49 + 120}}{6}\n   $$\n   $$\n   x = \\frac{-7 \\pm \\sqrt{169}}{6}\n   $$\n   $$\n   x = \\frac{-7 \\pm 13}{6}\n   $$\n\n7. Consider the positive solution (since length and width are positive):\n   $$\n   x = \\frac{-7 + 13}{6} = \\frac{6}{6} = 1\n   $$\n\n### Final Answer:\n#### 1",
+  "finish_reason": "eos",
+  "tokens": 456,
+  "extracted": 1,
+  "correct": true,
+  "gold": 1,
+  "index": 41,
+  "id": "MATH/train/algebra/213",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

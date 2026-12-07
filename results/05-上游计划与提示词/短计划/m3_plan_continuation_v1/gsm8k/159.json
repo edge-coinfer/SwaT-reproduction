@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 159,
+  "record_id": "gsm8k:test:00159",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "11 + 6 + 2 = 19",
+        "finish_reason": "eos",
+        "tokens": 12,
+        "metrics": {
+          "parsed_prediction": "19",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Finn starts by watching 11 tadpoles in the pond.\n2. Suddenly, 6 tadpoles come out of hiding from under a lily pad.\n3. Then, 2 tadpoles hide under a rock.\n4. The total number of tadpoles Finn can see is 11 + 6 + 2 = 19.\n\nAnswer: 19",
+        "finish_reason": "eos",
+        "tokens": 82,
+        "metrics": {
+          "parsed_prediction": "19",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

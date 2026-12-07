@@ -1,0 +1,11 @@
+{
+  "prediction": "We are given the equations:\n\n- $ xy = 24 $\n- $ xz = 48 $\n- $ yz = 72 $\n\nWe are to find the value of $ x + y + z $.\n\n### Step 1: Find $ x, y, z $ individually\n\nFrom the equations:\n\n- $ xz = 48 $, so $ z = \\frac{48}{x} $\n- $ yz = 72 $, so $ y = \\frac{72}{z} = \\frac{72}{\\frac{48}{x}} = \\frac{72x}{48} = \\frac{3x}{2} $\n- $ xy = 24 $, so $ y = \\frac{24}{x} $\n\nNow we can substitute $ y = \\frac{3x}{2} $ into $ y = \\frac{24}{x} $:\n\n$$\n\\frac{3x}{2} = \\frac{24}{x}\n$$\n\nMultiply both sides by $ x $:\n\n$$\n\\frac{3x^2}{2} = 24\n$$\n\nMultiply both sides by 2:\n\n$$\n3x^2 = 48 \\Rightarrow x^2 = 16 \\Rightarrow x = 4 \\quad (\\text{since } x \\text{ is positive})\n$$\n\nNow we find $ y $ and $ z $:\n\n- $ y = \\frac{3x}{2} = \\frac{3 \\cdot 4}{2} = 6 $\n- $ z = \\frac{48}{x} = \\frac{48}{4} = 12 $\n\n### Step 2: Add $ x + y + z $\n\n$$\nx + y + z = 4 + 6 + 12 = 22\n$$\n\n### Final Answer:\n\n#### 22",
+  "finish_reason": "eos",
+  "tokens": 405,
+  "extracted": 22,
+  "correct": true,
+  "gold": 22,
+  "index": 87,
+  "id": "MATH/train/algebra/1509",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

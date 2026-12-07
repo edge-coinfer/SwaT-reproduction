@@ -1,0 +1,11 @@
+{
+  "prediction": "We start with 15 people in the organization. Each year, the current leaders are kicked out, and then each regular member must find two new people to join. Finally, five new people are elected as leaders.\n\n1. **Initial year (Year 0):**  \n   - Total people: 15\n\n2. **After one year (Year 1):**  \n   - Leaders are kicked out: 15 people are removed.  \n   - Regular members: 15 - 15 = 0  \n   - Regular members must find 2 new people: 0 * 2 = 0  \n   - New leaders: 5  \n   - Total people: 15 - 15 + 0 + 5 = 5\n\n3. **After two years (Year 2):**  \n   - Leaders are kicked out: 5 people are removed.  \n   - Regular members: 5 - 5 = 0  \n   - Regular members must find 2 new people: 0 * 2 = 0  \n   - New leaders: 5  \n   - Total people: 5 - 5 + 0 + 5 = 5\n\n4. **After three years (Year 3):**  \n   - Leaders are kicked out: 5 people are removed.  \n   - Regular members: 5 - 5 = 0  \n   - Regular members must find 2 new people: 0 * 2 = 0  \n   - New leaders: 5  \n   - Total people: 5 - 5 + 0 + 5 = 5\n\n5. **After four years (Year 4):**  \n   - Leaders are kicked out: 5 people are removed.  \n   - Regular members: 5 - 5 = 0  \n   - Regular members must find 2 new people: 0 * 2 = 0  \n   - New leaders: 5  \n   - Total people: 5 - 5 + 0 + 5 = 5\n\n#### Final Answer: 5",
+  "finish_reason": "eos",
+  "tokens": 432,
+  "extracted": 5,
+  "correct": false,
+  "gold": 2435,
+  "index": 99,
+  "id": "MATH/train/algebra/977",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

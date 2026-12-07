@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 104,
+  "record_id": "gsm8k:test:00104",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "# Poppy places a quarter of the pieces on the board\nquarter_pieces = 1000 // 4\n# Her mom places a third of the remaining pieces\nremaining_pieces = 1000 - quarter_pieces\nthird_pieces = remaining_pieces // 3\n# The number of pieces left to be placed\nremaining_pieces = remaining_pieces - third_pieces\n# The answer is 1000 - 1000//4 - 1000//3\n# The answer is 1000 - 250 - 333 = 417\n# The answer is 417\n# The answer is 417\n# The answer is 417\n# The answer is 417\n# The answer is 417\n# The answer is 417\n# The answer is 417\n# The answer is 417\n# The answer is 417\n# The answer is 417\n# The answer is 417\n# The answer is 417\n# The answer is 417\n# The answer is 417\n# The answer is 417\n# The answer is 417\n# The answer is 417\n# The answer is 417\n# The answer is 417\n# The answer is 417\n# The answer is 417\n# The answer is 417\n# The answer is 417\n# The answer is 417\n# The answer is 417\n# The answer is 417\n# The answer is 417\n# The answer is 417\n# The answer is 417\n# The answer is 417\n# The answer is 417\n# The answer is 417\n# The answer is 417\n# The answer is 417\n# The answer is 417\n# The answer is 417\n# The answer is 417\n# The answer is 417\n# The answer is 417\n# The answer is 417\n# The answer is 417\n# The answer is 417\n# The answer is 41",
+        "finish_reason": "cutoff",
+        "tokens": 512,
+        "metrics": {
+          "parsed_prediction": "41",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Start with 1000 pieces.\n2. Place a quarter of the pieces: $ \\frac{1}{4} \\times 1000 = 250 $.\n3. Place a third of the remaining pieces: $ \\frac{1}{3} \\times (1000 - 250) = \\frac{1}{3} \\times 750 = 250 $.\n4. Subtract the total placed pieces from the original: $ 1000 - 250 - 250 = 500 $.\n\nAnswer: 500",
+        "finish_reason": "eos",
+        "tokens": 134,
+        "metrics": {
+          "parsed_prediction": "500",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

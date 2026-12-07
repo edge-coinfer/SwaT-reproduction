@@ -1,0 +1,12 @@
+{
+  "prediction": "The sum of the geometric series $-1 + 2 - 4 + 8 - 16 + 32 - 64 + 128 - 256 + 512$ is 128.",
+  "tokens": 52,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 341,
+  "index": 173,
+  "id": "MATH/train/algebra/1454",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

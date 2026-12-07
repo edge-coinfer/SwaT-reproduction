@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1156,
+  "record_id": "gsm8k:test:01156",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The problem states that Linus bought a mobile device for $20 and sells it for twice the original price. If he bought 2 devices last Monday and 4 devices last Tuesday, the total profit is $120.",
+        "finish_reason": "eos",
+        "tokens": 47,
+        "metrics": {
+          "parsed_prediction": "120",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The problem states that Linus buys a mobile device for $20 and sells it for twice the original price. If he bought 2 devices last Monday and 4 devices last Tuesday, the total profit is calculated as follows:\n\n- Original price per device: $20\n- Selling price per device: $2 × $20 = $40\n- Total cost: $20 × 2 devices = $40\n- Total revenue: $40 × 4 devices = $160\n- Profit: $160 - $40 = $120\n\nThe answer is 120.",
+        "finish_reason": "eos",
+        "tokens": 131,
+        "metrics": {
+          "parsed_prediction": "120",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "prediction": "The length of the backyard is 25 meters, and the perimeter is 10 times the length. The area is calculated as length multiplied by width. Since the perimeter is 10 times the length, the width is 25 meters. The area is 25 meters multiplied by 25 meters, which equals 625 square meters.",
+  "tokens": 74,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 400,
+  "index": 112,
+  "id": "MATH/train/prealgebra/725",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

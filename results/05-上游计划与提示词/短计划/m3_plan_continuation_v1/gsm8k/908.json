@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 908,
+  "record_id": "gsm8k:test:00908",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Dean has 30 marbles. He gives 1/5 of them to Jamie and 10 to Donald. \n\n1/5 of 30 is 6 marbles. \n6 marbles are given to Jamie. \n10 marbles are given to Donald. \n\n30 - 6 - 10 = 14 marbles. \n\nAnswer: 14",
+        "finish_reason": "eos",
+        "tokens": 81,
+        "metrics": {
+          "parsed_prediction": "14",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Dean has 30 marbles. He gives 1/5 of them to Jamie and 10 to Donald. \n\n1/5 of 30 is 6 marbles. \n6 marbles are given to Jamie. \n10 marbles are given to Donald. \n\nTotal marbles given away: 6 + 10 = 16 marbles. \n\nMarbles left for Dean: 30 - 16 = 14 marbles. \n\nAnswer: 14",
+        "finish_reason": "eos",
+        "tokens": 105,
+        "metrics": {
+          "parsed_prediction": "14",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

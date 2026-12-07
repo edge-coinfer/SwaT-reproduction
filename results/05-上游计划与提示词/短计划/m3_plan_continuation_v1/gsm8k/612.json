@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 612,
+  "record_id": "gsm8k:test:00612",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The first player ate a 6-ounce steak.  \nThe second player ate 8 beef tips, each an ounce, so 8 ounces.  \nThe third player ate a one-pound steak, which is 10 ounces.  \nThe fourth and fifth players ordered vegetarian meals, so they ate 0 ounces.  \n\nTotal ounces of meat consumed by the team: 6 + 8 + 10 = 24 ounces.  \n\nAnswer: 24",
+        "finish_reason": "eos",
+        "tokens": 95,
+        "metrics": {
+          "parsed_prediction": "24",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The first player ate a 6-ounce steak, the second player ate 8 beef tips (each 1 ounce), the third player ate a one-pound steak (which is 10 ounces), and the fourth and fifth players ate vegetarian meals. \n\nCalculating the total ounces of meat:\n- 6 ounces + 8 ounces + 10 ounces = 24 ounces.\n\nThe total ounces of meat consumed by the team is 24 ounces. \n\nAnswer: 24",
+        "finish_reason": "eos",
+        "tokens": 100,
+        "metrics": {
+          "parsed_prediction": "24",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

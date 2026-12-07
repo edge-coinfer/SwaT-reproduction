@@ -1,0 +1,11 @@
+{
+  "prediction": "The four points are located at a distance of 5 units from the line $ y = 13 $ and 13 units from the point $ (7, 13) $. \n\nLet’s find the coordinates of these points.\n\nSince the points are 5 units away from the line $ y = 13 $, their $ y $-coordinates are either $ 13 + 5 = 18 $ or $ 13 - 5 = 8 $.\n\nNow, each point is also 13 units away from the point $ (7, 13) $. Let’s find the coordinates of the points.\n\nFor a point $ (x, y) $, the distance to $ (7, 13) $ is:\n$$\n\\sqrt{(x - 7)^2 + (y - 13)^2} = 13\n$$\n\nSquaring both sides:\n$$\n(x - 7)^2 + (y - 13)^2 = 169\n$$\n\nWe already know that $ y = 18 $ or $ y = 8 $, so we substitute these into the equation.\n\n1. If $ y = 18 $:\n$$\n(x - 7)^2 + (18 - 13)^2 = 169 \\\\\n(x - 7)^2 + 5^2 = 169 \\\\\n(x - 7)^2 + 25 = 169 \\\\\n(x - 7)^2 = 144 \\\\\nx - 7 = \\pm 12 \\\\\nx = 7 + 12 = 19 \\quad \\text{or} \\quad x = 7 - 12 = -5\n$$\n\nSo the points are $ (19, 18) $ and $ (-5, 18) $.\n\n2. If $ y = 8 $:\n$$\n(x - 7)^2 + (8 - 13)^2 = 169 \\\\\n(x - 7)^2 + (-5)^2 = 169 \\\\\n(x - 7)^2 + 25 = 169 \\\\\n(x - 7)^2 = 144 \\\\\nx - 7 = \\pm 12 \\\\\nx = 7 + 12 = 19 \\quad \\text{or} \\quad x = 7 - 12 = -5\n$$\n\nSo the points are $ (19, 8) $ and $ (-5, 8) $.\n\nNow, summing the $ x $- and $ y $-coordinates of all four points:\n\n- $ (19, 18) $: $ 19 + 18 = 37 $\n- $ (-5, 18) $: $ -5 + 18 = 13 $\n- $ (19, 8) $: $ 19 + 8 = 27 $\n- $ (-5, 8) $: $ -5 + 8 = 3 $\n\nSumming all these:\n$$\n37 + 13 + 27 + 3 = 80\n$$\n\nThe sum of the $ x $- and $ y $-coordinates of all four points is:\n\n#### 80",
+  "finish_reason": "eos",
+  "tokens": 704,
+  "extracted": 80,
+  "correct": true,
+  "gold": 80,
+  "index": 127,
+  "id": "MATH/train/algebra/741",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

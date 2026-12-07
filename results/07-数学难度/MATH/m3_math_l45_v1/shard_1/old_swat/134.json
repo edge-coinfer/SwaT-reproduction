@@ -1,0 +1,12 @@
+{
+  "prediction": "To solve the problem, we start with the equation:\n\n$$ 10^n = 10^{-5} \\times \\sqrt{\\frac{10^{73}}{0.001}} $$\n\nFirst, simplify the square root:\n\n$$ \\sqrt{\\frac{10^{73}}{0.001}} = \\sqrt{10^{73} \\times 10^3} = \\sqrt{10^{76}} = 10^{38} $$\n\nNow, substitute this back into the original equation:\n\n$$ 10^n = 10^{-5} \\times 10^{38} = 10^{33} $$\n\nTherefore, $ n = 33 $.\n\nFinal answer: 33",
+  "tokens": 166,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 33,
+  "correct": true,
+  "gold": 33,
+  "index": 134,
+  "id": "MATH/train/prealgebra/103",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

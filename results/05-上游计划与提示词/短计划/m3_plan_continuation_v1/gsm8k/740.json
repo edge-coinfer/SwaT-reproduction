@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 740,
+  "record_id": "gsm8k:test:00740",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The number that like to play basketball is 5. The rest like to either play video games or play music. The number that like to play music is twice the number that prefer playing basketball, so 5 * 2 = 10. The total number of students is 50, so the number that like to play video games is 50 - 10 - 15 = 25. Therefore, the answer is 25.",
+        "finish_reason": "eos",
+        "tokens": 95,
+        "metrics": {
+          "parsed_prediction": "25",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The number that like to play basketball is 5. The rest like to either play video games or play music. The number that like to play music is twice the number that prefer playing basketball. So, the number that like to play music is 5 × 2 = 10. The total number of students is 50. The number that like to play video games is 50 - 10 - 10 = 30. Therefore, the answer is 30.",
+        "finish_reason": "eos",
+        "tokens": 103,
+        "metrics": {
+          "parsed_prediction": "30",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

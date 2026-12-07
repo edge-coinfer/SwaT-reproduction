@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nThe functions $f(x) = x^2-2x + m$ and $g(x) = x^2-2x + 4m$ are evaluated when $x = 4$. What is the value of $m$ if $2f(4) = g(4)$?\n</TASK>\n\n<ANALYSIS>\nTo solve this problem, first substitute $x = 4$ into both functions $f(x)$ and $g(x)$. This will give expressions for $f(4)$ and $g(4)$ in terms of $m$. Then, use the equation $2f(4) = g(4)$ to set up an equation involving $m$ and solve for it. A useful consistency check is to verify that the resulting value of $m$ satisfies the original equation when substituted back into the functions.",
+  "finish_reason": "eos",
+  "tokens": 178,
+  "index": 149,
+  "id": "MATH/train/algebra/47",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1293,
+  "record_id": "gsm8k:test:01293",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The company produces 5000 bars per day and sells them for $2 per bar. Over two weeks, which is 14 days, the company will receive 5000 * 14 = 70,000 bars. Multiplying by $2 per bar gives 70,000 * 2 = 140,000. \n\nThe final answer is 140000.",
+        "finish_reason": "eos",
+        "tokens": 95,
+        "metrics": {
+          "parsed_prediction": "140000",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The company produces 5000 bars per day and sells them for $2 per bar. Over two weeks, there are 2 weeks × 7 days = 14 days. The total number of bars produced is 5000 × 14 = 70,000 bars. The total revenue is 70,000 × $2 = $140,000.\n\nThe company will receive $140,000 for selling produced chocolate bars during two weeks.",
+        "finish_reason": "eos",
+        "tokens": 110,
+        "metrics": {
+          "parsed_prediction": "140000",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

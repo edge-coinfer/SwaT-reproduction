@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1233,
+  "record_id": "gsm8k:test:01233",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Walter bought 60 apples. He ate 2/5 of them, which is 24 apples. He gave his sister 25% of the remaining number, which is 24 * 25% = 6 apples. The remaining apples are 60 - 24 - 6 = 24. He sold the remaining 24 apples to his uncle at $3 each, so he received 24 * 3 = 72. \n\nAnswer: 72",
+        "finish_reason": "eos",
+        "tokens": 107,
+        "metrics": {
+          "parsed_prediction": "72",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Walter bought 60 apples. He ate $ \\frac{2}{5} $ of them, which is $ \\frac{2}{5} \\times 60 = 24 $ apples. He gave his sister $25\\%$ of the remaining apples, which is $25\\% \\times 60 = 15$ apples. The remaining apples are $60 - 24 - 15 = 21$. He sold the remaining apples to his uncle at $3 each, so he received $21 \\times 3 = 63$ dollars.\n\nAnswer: 63",
+        "finish_reason": "eos",
+        "tokens": 133,
+        "metrics": {
+          "parsed_prediction": "63",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

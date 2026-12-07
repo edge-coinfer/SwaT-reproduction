@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 754,
+  "record_id": "gsm8k:test:00754",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Lorraine starts with 30 small stickers and 40 large stickers. She trades 90% of her small stickers for large buttons. This means she trades 30 * 0.9 = 27 small stickers for large buttons. She trades 50% of her large stickers for large buttons, which is 40 * 0.5 = 20 large stickers. The remaining 20 large stickers are traded for small buttons. \n\nFor the small stickers: 27 small stickers are traded for 27 large buttons. Each large button is worth 3 small stickers, so 27 * 3 = 81 small stickers. \n\nFor the large stickers: 20 large stickers are traded for 20 large buttons. Each large button is worth 3 small stickers, so 20 * 3 = 60 small stickers. \n\nTotal small stickers: 30 (initial) - 27 (traded) + 60 (traded) = 93 small stickers. \n\nTotal large stickers: 40 (initial) - 20 (traded) = 20 large stickers. \n\nTotal buttons: 93 small stickers + 20 large stickers = 113 buttons. \n\nAnswer: 113",
+        "finish_reason": "eos",
+        "tokens": 273,
+        "metrics": {
+          "parsed_prediction": "113",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Lorraine starts with 30 small stickers and 40 large stickers. She trades 90% of her small stickers for large buttons. This means she trades 30 * 0.9 = 27 small stickers for large buttons. She then trades 50% of her large stickers for large buttons, which is 40 * 0.5 = 20 large stickers. The remaining large stickers are 40 - 20 = 20 large stickers. \n\nNow, she trades the remaining large stickers for small buttons. Each large sticker is worth three small stickers, so 20 large stickers = 20 * 3 = 60 small stickers. \n\nShe starts with 30 small stickers and trades 27 for large buttons, leaving 3 small stickers. Then she trades 60 small stickers for large buttons, which is 60 * 3 = 180 large stickers. \n\nThe total number of buttons she has is 180 (from large stickers) + 3 (from small stickers) = 183 buttons. \n\nAnswer: 183",
+        "finish_reason": "eos",
+        "tokens": 237,
+        "metrics": {
+          "parsed_prediction": "183",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

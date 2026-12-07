@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1179,
+  "record_id": "gsm8k:test:01179",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "James has 30 teeth. His dentist drills 4 teeth and caps 7 more teeth than he drills. So, the dentist caps 4 + 7 = 11 teeth. The total number of teeth is 4 + 11 = 15. The percentage of James' teeth that the dentist fix is 15/30 = 50%.",
+        "finish_reason": "eos",
+        "tokens": 78,
+        "metrics": {
+          "parsed_prediction": "50",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "James has 30 teeth. The dentist drills 4 teeth and caps 7 more teeth than he drills. So, the dentist caps 4 + 7 = 11 teeth. The total number of teeth fixed is 4 + 11 = 15. The percentage of James' teeth fixed is 15/30 = 50%. \n\nAnswer: 50",
+        "finish_reason": "eos",
+        "tokens": 82,
+        "metrics": {
+          "parsed_prediction": "50",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

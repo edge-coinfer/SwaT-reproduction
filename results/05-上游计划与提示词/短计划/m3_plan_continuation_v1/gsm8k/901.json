@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 901,
+  "record_id": "gsm8k:test:00901",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "# Calculate the total number of bowls needed\ntotal_bowls = 4 * 2 + 8 * 2 = 16\n\n# Each adult and child will eat one bowl at a time\n# There are 1 adult and 2 children, so total of 3 people\n# Each person eats one bowl, so total bowls needed is 3\n\n# Calculate the number of times each child can have a bowl\n# There are 8 child bowls, so 8 / 2 = 4\n\n# The answer is 4\nAnswer = 4",
+        "finish_reason": "eos",
+        "tokens": 118,
+        "metrics": {
+          "parsed_prediction": "4",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. The pot can hold 4 adult bowls or 8 child bowls.\n2. Calvin is an adult and will be eating with his wife and their two children.\n3. Each child will eat one bowl at a time.\n4. The total number of bowls needed for lunch is 1 (adult) + 2 (children) + 2 (children) = 5 bowls.\n5. The pot can hold 4 adult bowls or 8 child bowls.\n6. Since there are 5 bowls needed, and the pot can hold 8 child bowls, the pot will be filled with 8 child bowls.\n7. Each child will have 1 bowl of soup from the leftover soup.\n\nAnswer: 2",
+        "finish_reason": "eos",
+        "tokens": 146,
+        "metrics": {
+          "parsed_prediction": "2",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

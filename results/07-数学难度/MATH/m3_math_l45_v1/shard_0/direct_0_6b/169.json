@@ -1,0 +1,11 @@
+{
+  "prediction": "To find the perimeter of the quadrilateral $ABCD$, we need to calculate the lengths of the four sides and then sum them up.\n\n1. **Length of $AB$:**  \n   $$\n   AB = \\sqrt{(2 - 0)^2 + (5 - 1)^2} = \\sqrt{4 + 16} = \\sqrt{20} = 2\\sqrt{5}\n   $$\n\n2. **Length of $BC$:**  \n   $$\n   BC = \\sqrt{(5 - 2)^2 + (2 - 5)^2} = \\sqrt{9 + 9} = \\sqrt{18} = 3\\sqrt{2}\n   $$\n\n3. **Length of $CD$:**  \n   $$\n   CD = \\sqrt{(7 - 5)^2 + (0 - 2)^2} = \\sqrt{4 + 4} = \\sqrt{8} = 2\\sqrt{2}\n   $$\n\n4. **Length of $DA$:**  \n   $$\n   DA = \\sqrt{(0 - 7)^2 + (1 - 0)^2} = \\sqrt{49 + 1} = \\sqrt{50} = 5\\sqrt{2}\n   $$\n\nNow, sum the lengths:\n\n$$\n\\text{Perimeter} = 2\\sqrt{5} + 3\\sqrt{2} + 2\\sqrt{2} + 5\\sqrt{2} = 2\\sqrt{5} + 10\\sqrt{2}\n$$\n\nThe perimeter can be expressed as $2\\sqrt{5} + 10\\sqrt{2}$, so $a = 2$ and $b = 10$. The sum of $a$ and $b$ is:\n\n$$\n\\boxed{12}\n$$",
+  "finish_reason": "eos",
+  "tokens": 397,
+  "extracted": 12,
+  "correct": true,
+  "gold": 12,
+  "index": 169,
+  "id": "MATH/train/algebra/317",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1317,
+  "record_id": "gsm8k:test:01317",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The total number of animals is 20, and they have a total of 70 legs. Since each chicken has 2 legs and each cow has 4 legs, we can set up the equation:\n\n2x + 4c = 70\n\nWhere x is the number of chickens and c is the number of cows. We know that x + c = 20. We can solve this system of equations:\n\nFrom the second equation, we can express c as 20 - x. Substituting into the first equation:\n\n2x + 4(20 - x) = 70\n\nSimplifying:\n\n2x + 80 - 4x = 70\n\n-2x + 80 = 70\n\n-2x = -10\n\nx = 5\n\nSo, the number of chickens is 5.",
+        "finish_reason": "eos",
+        "tokens": 182,
+        "metrics": {
+          "parsed_prediction": "5",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Farmer Brown has 20 animals on his farm, all either chickens or cows. They have a total of 70 legs, all together. To find how many of the animals are chickens, we can use the following calculation:\n\n1. Each chicken has 2 legs and each cow has 4 legs.\n2. Let the number of chickens be $ x $ and the number of cows be $ y $.\n3. We know that $ x + y = 20 $ (total animals).\n4. We also know that $ 2x + 4y = 70 $ (total legs).\n5. Solving these equations:\n   - From the first equation: $ y = 20 - x $.\n   - Substitute into the second equation: $ 2x + 4(20 - x) = 70 $.\n   - Simplify: $ 2x + 80 - 4x = 70 $.\n   - Simplify further: $ -2x + 80 = 70 $.\n   - Solve for $ x $: $ -2x = -10 $, so $ x = 5 $.\n\nTherefore, the number of chickens is 5.",
+        "finish_reason": "eos",
+        "tokens": 256,
+        "metrics": {
+          "parsed_prediction": "5",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

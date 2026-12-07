@@ -1,0 +1,16 @@
+{
+  "prediction": "#### 540\n\nThe measure of the largest angle is 540 degrees.",
+  "tokens": 19,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nA convex pentagon has interior angles with measures $x+1$, $2x$, $3x$, $4x$, and $5x-1$ degrees.  What is the measure of the largest angle?\n</TASK>\n\n<ANALYSIS>\nThe sum of the interior angles of a pentagon is $540^\\circ$. The given angles are $x+1$, $2x$, $3x$, $4x$, and $5x-1$. Adding these expressions together and setting the sum equal to $540^\\circ$ will allow us to solve for $x$. Once $x$ is found, we can determine the measure of each angle and identify the largest one.\n\nA useful consistency check is to ensure that all angles are less than $180^\\circ$, since the pentagon is convex. This will help verify that the solution is valid.",
+    "tokens": 186,
+    "finish_reason": "eos"
+  },
+  "extracted": null,
+  "correct": false,
+  "gold": 179,
+  "index": 80,
+  "id": "MATH/train/prealgebra/648",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

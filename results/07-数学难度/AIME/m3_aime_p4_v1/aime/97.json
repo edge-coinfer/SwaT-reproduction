@@ -1,0 +1,47 @@
+{
+  "id": "2025-dataset-7",
+  "gold": 77,
+  "year": 2025,
+  "signature": "9879bf4d445f9ff4f3497c79254652bf66bf50981bfe97ffdd3df2b1226856fc",
+  "t2t": {
+    "prediction": "The sum of all possible values of $ k $ is $ \\frac{m}{n} $, where $ m $ and $ n $ are relatively prime positive integers. The final answer is $ 202 $.\n\n#### 202",
+    "tokens": 51,
+    "finish_reason": "eos",
+    "sender": {
+      "prediction": "<TASK>\nLet $k$ be a real number such that the system \\begin{align*} &|25 + 20i - z| = 5 \\ &|z - 4 - k| = |z - 3i - k| \\end{align*} has exactly one complex solution $z$. The sum of all possible values of $k$ can be written as $\\frac{m}{n}$, where $m$ and $n$ are relatively prime positive integers. Find $m + n$. Here $i = \\sqrt{-1}$.\n</TASK>\n\n<ANALYSIS>\nThe first equation, $|25 + 20i - z| = 5$, represents a circle in the complex plane centered at $25 + 20i$ with radius 5. The second equation, $|z - 4 - k| = |z - 3i - k|$, represents the set of points $z$ equidistant from $4 + k$ and $3i + k$, which is the perpendicular bisector of the segment joining $4 + k$ and $3i + k$.\n\nTo have exactly one complex solution $z$, the two equations must intersect at exactly one point. This occurs when the perpendicular bisector of the segment joining $4 + k$ and $3i + k$ is tangent to the circle centered at $25 + 20i$ with radius 5.\n\nTo find the values of $k$ for which this tangency condition holds, we can:\n1. Find the equation of the perpendicular bisector of the segment joining $4 + k$ and $3i + k$.\n2. Find the condition for this line to be tangent to the circle $|z - (25 + 20i)| = 5$.\n3. Solve for $k$ under this tangency condition.\n4. Sum all such $k$ values and express the result as $\\frac{m}{n}$, then find $m + n$.\n\nA useful consistency check is to ensure that the perpendicular bisector is correctly derived and that the distance from the center of the circle to the line is equal to the radius of the circle when the line is tangent.",
+      "tokens": 470,
+      "finish_reason": "eos"
+    },
+    "score": {
+      "extracted": 202,
+      "correct": false,
+      "strict_format": true
+    }
+  },
+  "old_swat": {
+    "prediction": "The system has exactly one complex solution $ z $, and the sum of all possible values of $ k $ is $ \\frac{1}{2} $.",
+    "tokens": 32,
+    "finish_reason": "eos",
+    "sender_generated_tokens": 0,
+    "score": {
+      "extracted": null,
+      "correct": false,
+      "strict_format": false
+    }
+  },
+  "checkpoint_stat": [
+    3033320739,
+    1796028083007004456
+  ],
+  "aime_swat": {
+    "prediction": "Let $z = x + yi$ . Then the first equation becomes $|25 + 20i - (x + yi)| = 5$ , which simplifies to $|25 - x + 20i - yi| = 5$ . The second equation becomes $|z - 4 - 3i| = |z - 3i - i| = |z - 4 - 4i| = 5$ . The first equation becomes $|25 - x + 20i - yi| = 5$ , which simplifies to $|25 - x + 20i - yi| = 5$ . The second equation becomes $|z - 4 - 3i| = |z - 3i - i| = |z - 4 - 4i| = 5$ . The first equation becomes $|25 - x + 20i - yi| = 5$ , which simplifies to $|25 - x + 20i - yi| = 5$ . The second equation becomes $|z - 4 - 3i| = |z - 3i - i| = |z - 4 - 4i| = 5$ . The first equation becomes $|25 - x + 20i - yi| = 5$ , which simplifies to $|25 - x + 20i - yi| = 5$ . The second equation becomes $|z - 4 - 3i| = |z - 3i - i| = |z - 4 - 4i| = 5$ . The first equation becomes $|25 - x + 20i - yi| = 5$ , which simplifies to $|25 - x + 20i - yi| = 5$ . The second equation becomes $|z - 4 - 3i| = |z - 3i - i| = |z - 4 - 4i| = 5$ . The first equation becomes $|25 - x + 20i - yi| = 5$ , which simplifies to $|25 - x + 20i - yi| = 5$ . The second equation becomes $|z - 4 - 3i| = |z - 3i - i| = |z - 4 - 4i| = 5$ . The first equation becomes $|25 - x + 20i - yi| = 5$ , which simplifies to $|25 - x + 20i - yi| = 5$ . The second equation becomes $|z - 4 - 3i| = |z - 3i - i| = |z - 4 - 4i| = 5$ . The first equation becomes $|25 - x + 20i - yi| = 5$ , which simplifies to $|25 - x + 20i - yi| = 5$ . The second equation becomes $|z - 4 - 3i| = |z - 3i - i| = |z - 4 - 4i| = 5$ . The first equation becomes $|25 - x + 20i - yi| = 5$ , which simplifies to $|25 - x + 20i - yi| = 5$ . The second equation becomes $|z - 4 - 3i| = |z - 3i - i| = |z - 4 - 4i| = 5$ . The first equation becomes $|25 - x + 20i - yi| = 5$ , which simplifies to $|25 - x + 20i - yi| = 5$ . The second equation becomes $|z - 4 - 3i| = |z - 3i - i| = |z - 4 - 4i| = 5$ . The first equation becomes $|25 - x + 20i - yi| = 5$ , which simplifies to $|25 - x + 20i - yi| = 5$ . The second equation becomes $|z - 4 - 3i| = |z - 3i - i| = |z - 4 - 4i| = 5$ . The first equation becomes $|25 - x + 20i - yi| = 5$ , which simplifies to $|25 - x + 20i - yi| = 5$ . The second equation becomes $|z - 4 - 3i| = |z - 3i - i| = |z - 4 - 4i| = 5$ . The first equation becomes $|25 - x + 20i - yi| = 5$ , which simplifies to $|25 - x + 20i - yi| = 5$ . The second equation becomes $|z - 4 - 3i| = |z - 3i - i| = |z - 4 - 4i| = 5$ . The first equation becomes $|25 - x + 20i - yi| = 5$ , which simplifies to $|25 - x + 20i - yi| = 5$ . The second equation becomes $|z - 4 - 3i| = |z - 3i - i| = |z - 4 - 4i| = 5$ . The first equation becomes $|25 - x + 20i - yi| = 5$ , which simplifies to $|25 - x + 20i - yi| = 5$ . The second equation becomes $|z - 4 - 3i| = |z - 3i - i| = |z - 4 - 4i| = 5$ . The first equation becomes $|25 - x + 20i - yi| = 5$ , which simplifies to $|25 - x + 20i - yi| = 5$ . The second equation becomes $|z - 4 - 3i| = |z - 3i - i| = |z - 4 - 4i| = 5$ . The first equation becomes $|25 - x + 20i - yi| = 5$ , which simplifies to $|25 - x + 20i - yi| = 5$ . The second equation becomes $|z - 4 - 3i| = |z - 3i - i| = |z - 4 - 4i| = 5$ . The first equation becomes $|25 - x + 20i - yi| = 5$ , which simplifies to $|25 - x + 20i - yi| = 5$ . The second equation becomes $|z - 4 - 3i| = |z - 3i - i| = |z - 4 - 4i| = 5$ . The first equation becomes $|25 - x + 20i - yi| = 5$ , which simplifies to $|25 - x + 20i - yi| = 5$ . The second equation becomes $|z - 4 - 3i| = |z - 3i - i| = |z - 4 - 4i| = 5$ . The first equation becomes $|25 - x + 20i - yi| = 5$ , which simplifies to $|25 - x + 20i - yi| = 5$ . The second equation becomes $|z - 4 - 3i| = |z - 3i - i| = |z - 4 - 4i| = 5$ . The first equation becomes $|25 - x + 20i - yi| = 5$ , which simplifies to $|25 - x + 20i - yi| = 5$ . The second equation becomes $|z - 4 - 3i| = |z - 3i - i| = |z - 4 - 4i| = 5$ . The first equation becomes $|25 - x + 20i - yi| = 5$ , which simplifies to $|25 - x + 20i - yi| = 5$ . The second equation becomes $|z - 4 - 3i| = |z - 3i - i| = |z - 4 - 4i| = 5$ . The first equation becomes $|25 - x + 20i - yi| = 5$ , which simplifies to $|25 - x + 20i - yi| = 5$ . The second equation becomes $|z - 4 - 3i| = |z - 3i - i| = |z - 4 - 4i| = 5$ . The first equation becomes $|25 - x + 20i - yi| = 5$ , which simplifies to $|25 - x + 2",
+    "tokens": 2048,
+    "finish_reason": "cutoff",
+    "sender_generated_tokens": 0,
+    "score": {
+      "extracted": null,
+      "correct": false,
+      "strict_format": false
+    }
+  }
+}

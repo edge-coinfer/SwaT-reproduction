@@ -1,0 +1,12 @@
+{
+  "prediction": "5 - x = 8  \nx = 5 - 8  \nx = -3",
+  "tokens": 19,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": -3,
+  "index": 80,
+  "id": "MATH/train/prealgebra/962",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

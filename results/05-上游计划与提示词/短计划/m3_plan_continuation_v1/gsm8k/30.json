@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 30,
+  "record_id": "gsm8k:test:00030",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Let the ages of Allen and Darrell be $ A $ and $ D $ respectively. We are told that their ages are in the ratio of 7:11, and their total age now is 162. \n\nWe can set up the following equations:\n\n$$\nA = 7x \\\\\nD = 11x\n$$\n\nWe are also told that their total age now is 162:\n\n$$\nA + D = 162 \\\\\n7x + 11x = 162 \\\\\n18x = 162 \\\\\nx = 9\n$$\n\nTherefore, Allen's age 10 years from now is:\n\n$$\nA + 10 = 7x + 10 = 7(9) + 10 = 63 + 10 = 73\n$$\n\nFinal answer: 73",
+        "finish_reason": "eos",
+        "tokens": 186,
+        "metrics": {
+          "parsed_prediction": "73",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Let the ages of Allen and Darrell be $ A $ and $ D $ respectively. According to the problem, their ages are in the ratio of 7:11, so:\n\n$$\n\\frac{A}{D} = \\frac{7}{11}\n$$\n\nWe are told that their total age now is 162. So:\n\n$$\nA + D = 162\n$$\n\nWe can solve this system of equations:\n\n1. $ A + D = 162 $\n2. $ \\frac{A}{D} = \\frac{7}{11} $\n\nFrom equation 2, we can express $ A $ in terms of $ D $:\n\n$$\nA = \\frac{7}{11}D\n$$\n\nSubstitute into equation 1:\n\n$$\n\\frac{7}{11}D + D = 162\n$$\n\n$$\n\\frac{18}{11}D = 162\n$$\n\n$$\nD = 162 \\times \\frac{11}{18} = 99\n$$\n\nSo, Allen's current age is 99. Therefore, Allen's age 10 years from now is:\n\n$$\n99 + 10 = 109\n$$\n\nAnswer: 109",
+        "finish_reason": "eos",
+        "tokens": 281,
+        "metrics": {
+          "parsed_prediction": "109",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 406,
+  "record_id": "gsm8k:test:00406",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Let's solve the problem step by step:\n\n1. Let the number of cannolis be $ x $.\n2. According to the problem, there is twice as much corns as cannolis. So, the number of corns is $ 2x $.\n3. Allan has a total of 40 cannolis. So, $ x = 40 $.\n4. He bought 60 more cannolis than the number of corns. So, the number of cannolis is $ 2x = 2 \\times 40 = 80 $.\n5. He has 40 fewer corns than the number of cannolis. So, the number of corns is $ 80 - 40 = 40 $.\n6. The total number of corns and cannolis is $ 40 + 80 = 120 $.\n\nThe combined total of the number of corns and cannolis is 120.\n\nAnswer: 120",
+        "finish_reason": "eos",
+        "tokens": 210,
+        "metrics": {
+          "parsed_prediction": "120",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Let's solve the problem step by step:\n\n1. Let the number of cannolis be $ x $.\n2. According to the problem, there is twice as much corn as cannolis. So, the number of corns is $ 2x $.\n3. Allan has a total of 40 cannolis. So, $ x = 40 $.\n4. He bought 60 more cannolis than the number of cannolis. So, the number of cannolis after buying is $ 40 + 60 = 100 $.\n5. He has 40 fewer corns than the number of cannolis. So, the number of corns is $ 100 - 40 = 60 $.\n6. The combined total of the number of corns and cannolis is $ 60 + 100 = 160 $.\n\nThe answer is 160.",
+        "finish_reason": "eos",
+        "tokens": 197,
+        "metrics": {
+          "parsed_prediction": "160",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

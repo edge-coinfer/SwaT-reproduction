@@ -1,0 +1,11 @@
+{
+  "prediction": "Since $ \\angle Q = \\angle R $ in triangle $ PQR $, it is an isosceles triangle with $ PQ = PR $. Given $ PR = 6\\sqrt{2} $, we can find the area of the triangle.\n\nLet $ PQ = PR = x $. The triangle is isosceles with base $ QR $ and equal sides $ PQ $ and $ PR $. The base angles $ \\angle Q $ and $ \\angle R $ are equal.\n\nUsing the Law of Sines:\n\n$$\n\\frac{PR}{\\sin \\angle Q} = \\frac{QR}{\\sin \\angle P}\n$$\n\nSince $ \\angle Q = \\angle R $, and $ \\angle P = 180^\\circ - 2\\angle Q $, we can find $ \\angle Q $ and then compute the area.\n\nLet’s compute the area directly using the formula for the area of a triangle:\n\n$$\n\\text{Area} = \\frac{1}{2} \\cdot PQ \\cdot PR \\cdot \\sin \\angle P\n$$\n\nSince $ PQ = PR = 6\\sqrt{2} $, and $ \\angle P = 90^\\circ $, the area is:\n\n$$\n\\text{Area} = \\frac{1}{2} \\cdot 6\\sqrt{2} \\cdot 6\\sqrt{2} \\cdot \\sin 90^\\circ = \\frac{1}{2} \\cdot 6\\sqrt{2} \\cdot 6\\sqrt{2} \\cdot 1 = \\frac{1}{2} \\cdot 72 = 36\n$$\n\n#### 36",
+  "finish_reason": "eos",
+  "tokens": 354,
+  "extracted": 36,
+  "correct": true,
+  "gold": 36,
+  "index": 138,
+  "id": "MATH/train/prealgebra/840",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

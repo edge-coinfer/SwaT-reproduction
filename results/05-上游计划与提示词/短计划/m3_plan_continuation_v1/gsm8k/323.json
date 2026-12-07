@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 323,
+  "record_id": "gsm8k:test:00323",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Start with the initial amount of coffee, which is 100 milliliters.\n2. Add 15 milliliters of cream to the coffee, making it 115 milliliters.\n3. Cool the coffee by 65 degrees, which reduces the amount of coffee by 13 degrees.\n4. The final amount of coffee is 115 - 13 = 102 milliliters.\n5. The final amount of coffee is 102 milliliters.\n6. The final amount of coffee is 102 milliliters.\n7. The final amount of coffee is 102 milliliters.\n8. The final amount of coffee is 102 milliliters.\n9. The final amount of coffee is 102 milliliters.\n10. The final amount of coffee is 102 milliliters.\n11. The final amount of coffee is 102 milliliters.\n12. The final amount of coffee is 102 milliliters.\n13. The final amount of coffee is 102 milliliters.\n14. The final amount of coffee is 102 milliliters.\n15. The final amount of coffee is 102 milliliters.\n16. The final amount of coffee is 102 milliliters.\n17. The final amount of coffee is 102 milliliters.\n18. The final amount of coffee is 102 milliliters.\n19. The final amount of coffee is 102 milliliters.\n20. The final amount of coffee is 102 milliliters.\n21. The final amount of coffee is 102 milliliters.\n22. The final amount of coffee is 102 milliliters.\n23. The final amount of coffee is 102 milliliters.\n24. The final amount of coffee is 102 milliliters.\n25. The final amount of coffee is 102 milliliters.\n26. The final amount of coffee is 102 milliliters.\n27. The final amount of coffee is 102 milliliters.\n28. The final amount of coffee is 102 milliliters.\n29. The final amount of coffee is 102 milliliters",
+        "finish_reason": "cutoff",
+        "tokens": 512,
+        "metrics": {
+          "parsed_prediction": "102",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Start with the initial amount of iced coffee.\n2. Add 15 milliliters of cream to the coffee.\n3. Cool the coffee by 65 degrees.\n4. Calculate the new amount of coffee after cooling.\n5. Subtract the effect of the ice cubes (13 degrees) and the cream (12 milliliters).\n6. The final answer is 12 milliliters.\n\nAnswer: 12",
+        "finish_reason": "eos",
+        "tokens": 91,
+        "metrics": {
+          "parsed_prediction": "12",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 4269,
+  "record_id": "hotpotqa_bridge:validation:5ab3cecd5542992ade7c6eae",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Forbidden Creatures focuses on the lives of those that either own exotic animals or have been captured for illegally smuggling them. No Animals Were Harmed focuses on what those who work with animals believe to be the line between using animals for entertainment purposes and abusing them.",
+        "finish_reason": "eos",
+        "tokens": 50,
+        "metrics": {
+          "parsed_prediction": "forbidden creatures focuses on lives of those that either own exotic animals or have been captured for illegally smuggling them no animals were harmed focuses on what those who work with animals believe to be line between using animals for entertainment purposes and abusing them",
+          "exact_match": 0.0,
+          "f1": 0.04081632653061225
+        }
+      },
+      "plan": {
+        "prediction": "Forbidden Creatures focuses on the existence of exotic animals and the methods of smuggling and exiling them, while No Animals Were Harmed focuses on the line between using animals for entertainment purposes and abusing them.",
+        "finish_reason": "eos",
+        "tokens": 39,
+        "metrics": {
+          "parsed_prediction": "forbidden creatures focuses on existence of exotic animals and methods of smuggling and exiling them while no animals were harmed focuses on line between using animals for entertainment purposes and abusing them",
+          "exact_match": 0.0,
+          "f1": 0.0
+        }
+      }
+    }
+  }
+}

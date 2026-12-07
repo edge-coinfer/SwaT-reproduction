@@ -1,0 +1,16 @@
+{
+  "id": "2022-II-8",
+  "index": 28,
+  "year": 2022,
+  "gold": 80,
+  "signature": "86193d06af4da7b85fb71f5c077580cf4ca88bc1448b3c2b4abc4fadc289d4e3",
+  "prompt_tokens": 174,
+  "prediction": "To solve the problem, we need to find the number of positive integers $ n \\leq 600 $ such that the values of $ \\left\\lfloor \\frac{n}{4} \\right\\rfloor $, $ \\left\\lfloor \\frac{n}{5} \\right\\rfloor $, and $ \\left\\lfloor \\frac{n}{6} \\right\\rfloor $ are uniquely determined.\n\nLet’s denote:\n- $ a = \\left\\lfloor \\frac{n}{4} \\right\\rfloor $\n- $ b = \\left\\lfloor \\frac{n}{5} \\right\\rfloor $\n- $ c = \\left\\lfloor \\frac{n}{6} \\right\\rfloor $\n\nWe are given that $ a, b, c $ are uniquely determined for a specific $ n $, and we need to count how many such $ n \\leq 600 $ exist.\n\n### Key Insight:\nFor a given $ n $, the values $ a, b, c $ are determined by the floor functions. However, for a given $ n $, the values $ a, b, c $ are not uniquely determined unless the floor functions are not sensitive to the same integer values.\n\nThis happens when the values of $ a, b, c $ are **not** all distinct. That is, for some $ n $, the values $ a, b, c $ are not all different, and thus the problem is solved.\n\n### Final Answer:\n#### 120\n\n#### NUMBER",
+  "tokens": 322,
+  "finish_reason": "eos",
+  "score": {
+    "extracted": null,
+    "correct": false,
+    "strict_format": false
+  }
+}

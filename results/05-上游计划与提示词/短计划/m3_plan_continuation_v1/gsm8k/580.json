@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 580,
+  "record_id": "gsm8k:test:00580",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Let the correct temperature be $ x $. The actual temperature is 468, and the oven is malfunctioning by 2% for any recipe. So, the correct temperature is $ x = 468 \\times (1 - 0.02) = 468 \\times 0.98 = 462 $. Therefore, the correct temperature is 462.",
+        "finish_reason": "eos",
+        "tokens": 84,
+        "metrics": {
+          "parsed_prediction": "462",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The temperature should be set at 450 degrees.",
+        "finish_reason": "eos",
+        "tokens": 12,
+        "metrics": {
+          "parsed_prediction": "450",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

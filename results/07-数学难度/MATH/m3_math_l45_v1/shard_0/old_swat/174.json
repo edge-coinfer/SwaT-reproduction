@@ -1,0 +1,12 @@
+{
+  "prediction": "Christine must buy at least $45$ fluid ounces of milk. The store sells milk in $200$ milliliter bottles. There are $33.8$ fluid ounces in $1$ liter. \n\n1. Convert $45$ fluid ounces to milliliters:  \n   $45 \\text{ fluid ounces} \\times 33.8 \\text{ fluid ounces/liter} = 1533 \\text{ milliliters}$.\n\n2. Calculate the number of bottles needed:  \n   $1533 \\text{ milliliters} \\div 200 \\text{ milliliters/bottle} = 7.665$.\n\nSince Christine must buy a whole number of bottles, she needs to round up to the next whole number. The smallest number of bottles Christine could buy is $8$.\n\nAnswer: 8",
+  "tokens": 186,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 8,
+  "correct": false,
+  "gold": 7,
+  "index": 174,
+  "id": "MATH/train/prealgebra/517",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

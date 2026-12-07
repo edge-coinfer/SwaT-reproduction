@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 62,
+  "record_id": "gsm8k:test:00062",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Marcy's annual pension is $50,000/year. Starting after 20 years, she becomes entitled to 5% of the pension per year. If she quits after 30 years, her annual pension will be $50,000 * 5% = $2,500.",
+        "finish_reason": "eos",
+        "tokens": 68,
+        "metrics": {
+          "parsed_prediction": "2500",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Let's solve the problem step by step:\n\n1. Marcy works for 40 years, and her annual pension is $50,000.\n2. Starting after 20 years, she becomes entitled to 5% of the pension per year.\n3. If she quits after 30 years, we need to calculate her annual pension.\n\nFirst, calculate the amount she would have earned from the first 20 years:\n- 20 years * $50,000 = $1,000,000\n\nThen, calculate the amount she would have earned from the remaining 10 years:\n- 10 years * 5% of $1,000,000 = $50,000\n\nAdd the two amounts together:\n- $1,000,000 + $50,000 = $1,050,000\n\nSo, her annual pension will be $1,050,000.\n\nFinal answer: 1050000",
+        "finish_reason": "eos",
+        "tokens": 228,
+        "metrics": {
+          "parsed_prediction": "1050000",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

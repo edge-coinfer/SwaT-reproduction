@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 859,
+  "record_id": "gsm8k:test:00859",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "# Each customer gave Rafaela a $20 tip\ntip_per_customer = 20\nnumber_of_customers = 40\n\n# Julieta received 10% less money in tips than Rafaela\ntip_julieta = tip_per_customer * 0.9\n\n# Total tips received by Julieta and Rafaela\ntotal_tips = tip_per_customer * 40 + tip_julieta\n\n# Output the result\ntotal_tips\n# 120",
+        "finish_reason": "eos",
+        "tokens": 101,
+        "metrics": {
+          "parsed_prediction": "120",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Each of the 40 customers gave Rafaela a $20 tip.  \n2. Julieta received 10% less than Rafaela.  \n3. Rafaela received $20 * 40 = $800 in tips.  \n4. Julieta received $800 - 10% of $800 = $640.  \n5. Julieta and Rafaela received a total of $640 + $800 = $1440.  \n\nAnswer: 1440",
+        "finish_reason": "eos",
+        "tokens": 116,
+        "metrics": {
+          "parsed_prediction": "1440",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

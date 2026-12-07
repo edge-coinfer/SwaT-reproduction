@@ -1,0 +1,47 @@
+{
+  "task_id": "HumanEval/101",
+  "protocol": "a7b33ba43306c41093c7fd749a270e77be5c813467eeed5a70e3fc7ab3c2fa65",
+  "selected_sha": "281fd80071d74e7e5747a1263b1b28b04e0eb762ab4611291dfb3693c9c45455",
+  "student": {
+    "answer_ids": [
+      73594,
+      12669,
+      198,
+      750,
+      4244,
+      3904,
+      1141,
+      982,
+      262,
+      4210,
+      20193,
+      279,
+      914,
+      1119,
+      4244,
+      3118,
+      389,
+      76602,
+      476,
+      12621,
+      14442,
+      262,
+      470,
+      274,
+      5289,
+      61265,
+      73594
+    ],
+    "prediction": "```python\ndef words_string(s):\n    \"\"\"Split the string into words based on commas or spaces.\"\"\"\n    return s.split(',')\n```",
+    "finish_reason": "eos",
+    "execution": {
+      "pass@1": 0.0,
+      "status": "failed",
+      "exception_type": "AssertionError"
+    }
+  },
+  "original_pass": 0.0,
+  "native_pass": 0.0,
+  "round1_pass": 0.0,
+  "parent_replay": null
+}

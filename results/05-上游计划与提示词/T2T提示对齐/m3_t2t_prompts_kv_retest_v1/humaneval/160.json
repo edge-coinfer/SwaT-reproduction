@@ -1,0 +1,102 @@
+{
+  "task_id": "HumanEval/160",
+  "manifest": "ed5f43e8ce76b307c19eab9e205781dcc4e6222d5f5ed835114cd4d4305e1760",
+  "source_ids_digest": "0170e2a895e42340959f2838f8518a3f1001648286bc5928dae4634e49f77776",
+  "groups": {
+    "prefill_prefill_trained": {
+      "answer_ids": [
+        262,
+        470,
+        5603,
+        79091,
+        58,
+        15,
+        60,
+        488,
+        27213,
+        58,
+        15,
+        60,
+        353,
+        27213,
+        58,
+        16,
+        60,
+        481,
+        27213,
+        58,
+        17,
+        60,
+        353,
+        27213,
+        58,
+        18,
+        2546
+      ],
+      "prediction": "    return eval(operator[0] + operand[0] * operand[1] - operand[2] * operand[3])\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 45301760,
+      "transferred_tokens": 395,
+      "execution": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "TypeError"
+      }
+    },
+    "decode_prefill_trained": {
+      "answer_ids": [
+        262,
+        470,
+        5603,
+        79091,
+        11,
+        27213,
+        340
+      ],
+      "prediction": "    return eval(operator, operand)\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 112738304,
+      "transferred_tokens": 983,
+      "execution": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "TypeError"
+      }
+    },
+    "decode_decode_trained": {
+      "answer_ids": [
+        262,
+        470,
+        5603,
+        79091,
+        58,
+        15,
+        60,
+        488,
+        27213,
+        58,
+        16,
+        60,
+        353,
+        27213,
+        58,
+        17,
+        60,
+        481,
+        27213,
+        58,
+        18,
+        2546
+      ],
+      "prediction": "    return eval(operator[0] + operand[1] * operand[2] - operand[3])\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 112738304,
+      "transferred_tokens": 983,
+      "execution": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "TypeError"
+      }
+    }
+  }
+}

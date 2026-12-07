@@ -1,0 +1,48 @@
+{
+  "selected_step": 1350,
+  "datasets": {
+    "humaneval": {
+      "rows": 164,
+      "means": {
+        "empty.empty.pass_at_1": 0.18902439024390244,
+        "empty.plan.pass_at_1": 0.17073170731707318,
+        "plan.empty.pass_at_1": 0.24390243902439024,
+        "plan.plan.pass_at_1": 0.2621951219512195,
+        "original.empty.pass_at_1": 0.0,
+        "original.plan.pass_at_1": 0.03048780487804878
+      }
+    },
+    "gsm8k": {
+      "rows": 1319,
+      "means": {
+        "original.empty.exact_match": 0.36542835481425323,
+        "original.plan.exact_match": 0.42532221379833207
+      }
+    },
+    "hotpotqa": {
+      "rows": 5918,
+      "means": {
+        "original.empty.exact_match": 0.41044271713416697,
+        "original.empty.f1": 0.5611206402810702,
+        "original.plan.exact_match": 0.40638729300439336,
+        "original.plan.f1": 0.5544620190858811
+      }
+    }
+  },
+  "same_plan_new_minus_control": {
+    "delta_pp": 1.8292682926829267,
+    "ci95_pp": [
+      -4.2682926829268295,
+      7.926829268292683
+    ],
+    "gained": 14,
+    "lost": 11
+  },
+  "plan_specific_interaction": {
+    "delta_pp": 3.6585365853658534,
+    "ci95_pp": [
+      -2.4390243902439024,
+      10.365853658536585
+    ]
+  }
+}

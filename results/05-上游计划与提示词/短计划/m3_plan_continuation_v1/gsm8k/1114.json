@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1114,
+  "record_id": "gsm8k:test:01114",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Raymond has $21. He saved $11, so he has $10 left. He spent $5 on a comic book and $19 on a puzzle, so he spent $24. He has $10 - $24 = $14 left.",
+        "finish_reason": "eos",
+        "tokens": 59,
+        "metrics": {
+          "parsed_prediction": "14",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Raymond had $21. He saved $11, so he had $9 left. He spent $5 on a comic book and $19 on a puzzle, so he spent $24. Therefore, he has $9 - $24 = $15 left. \n\nAnswer: 15",
+        "finish_reason": "eos",
+        "tokens": 65,
+        "metrics": {
+          "parsed_prediction": "15",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

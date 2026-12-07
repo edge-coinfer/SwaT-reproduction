@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 441,
+  "record_id": "gsm8k:test:00441",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Elizabeth has 1 pack of red and 2 packs of clear beads, totaling 3 packs, and each pack has 20 pieces, so 3 * 20 = 60 beads. Margareth has 3 packs of blue and 4 packs of red beads, totaling 7 packs, and each pack has 20 pieces, so 7 * 20 = 140 beads. The difference is 140 - 60 = 80.",
+        "finish_reason": "eos",
+        "tokens": 102,
+        "metrics": {
+          "parsed_prediction": "80",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Each pack contains 20 pieces of beads.  \nElizabeth has 1 pack of red and 2 packs of clear beads:  \n1×20 + 2×20 = 60 beads.  \nMargareth has 3 packs of blue and 4 packs of red beads:  \n3×20 + 4×20 = 140 beads.  \n\nElizabeth has 60 beads, Margareth has 140 beads.  \nThe difference is 140 - 60 = 80.  \n\nAnswer: 80",
+        "finish_reason": "eos",
+        "tokens": 118,
+        "metrics": {
+          "parsed_prediction": "80",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

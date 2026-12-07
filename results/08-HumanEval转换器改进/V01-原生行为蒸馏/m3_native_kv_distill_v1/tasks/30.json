@@ -1,0 +1,53 @@
+{
+  "protocol": "d3e4432f2ce7139dedeeca04dd50fc26764884e01330a4c9d53a6e89d66ed0a3",
+  "step": 720,
+  "task_id": "HumanEval/30",
+  "student": {
+    "answer_ids": [
+      73594,
+      12669,
+      198,
+      750,
+      633,
+      54160,
+      2333,
+      25,
+      1140,
+      982,
+      262,
+      4210,
+      5598,
+      1172,
+      6785,
+      5109,
+      304,
+      279,
+      1140,
+      14442,
+      262,
+      470,
+      508,
+      2413,
+      369,
+      1629,
+      304,
+      326,
+      421,
+      1629,
+      861,
+      220,
+      15,
+      921,
+      73594
+    ],
+    "prediction": "```python\ndef get_positive(l: list):\n    \"\"\"Return only positive numbers in the list.\"\"\"\n    return [num for num in l if num > 0]\n```",
+    "finish_reason": "eos",
+    "execution": {
+      "pass@1": 1.0,
+      "status": "passed"
+    }
+  },
+  "replay_control": null,
+  "native_pass": 1.0,
+  "original_pass": 0.0
+}

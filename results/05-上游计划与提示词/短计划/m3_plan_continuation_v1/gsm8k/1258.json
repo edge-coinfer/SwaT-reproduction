@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1258,
+  "record_id": "gsm8k:test:01258",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The main phone costs $20, and each additional phone costs twice as much as the main phone. So, the additional phones cost $20 * 2 = $40 each. There are five phones in total, so the total cost is $20 + $40 + $40 + $40 + $40 = $140.",
+        "finish_reason": "eos",
+        "tokens": 76,
+        "metrics": {
+          "parsed_prediction": "140",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The main phone costs $20. Each additional phone costs twice as much as the main phone, so each additional phone costs $10. There are five phones in total, so the cost of the additional four phones is $40. Adding the main phone's cost of $20 to the additional phones' cost of $40 gives a total of $60. \n\nThe answer is 60.",
+        "finish_reason": "eos",
+        "tokens": 85,
+        "metrics": {
+          "parsed_prediction": "60",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 512,
+  "record_id": "gsm8k:test:00512",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Hannah needs to drink 60 ml of water for each kilometer she runs.\n2. Each lap is 0.25 km, so she runs 8 laps.\n3. Calculate the total distance: 8 laps × 0.25 km/lap = 2 km.\n4. Multiply the distance by the water requirement per kilometer: 2 km × 60 ml/km = 120 ml.\n5. The answer is 120.",
+        "finish_reason": "eos",
+        "tokens": 102,
+        "metrics": {
+          "parsed_prediction": "120",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Hannah needs to drink 60 ml of water for each kilometer she runs. She runs 8 laps, each lap is 0.25 km. \n\nFirst, calculate the total distance: \n$$ 8 \\text{ laps} \\times 0.25 \\text{ km/lap} = 2 \\text{ km} $$\n\nNext, calculate the total water required: \n$$ 2 \\text{ km} \\times 60 \\text{ ml/km} = 120 \\text{ ml} $$\n\nAnswer: 120",
+        "finish_reason": "eos",
+        "tokens": 122,
+        "metrics": {
+          "parsed_prediction": "120",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

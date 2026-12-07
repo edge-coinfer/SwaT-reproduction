@@ -1,0 +1,16 @@
+{
+  "prediction": "#### 12\n\nThe largest value of $ n $ is 12.",
+  "tokens": 17,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nFind the largest value of $n$ such that $3x^2 +nx + 72$ can be factored as the product of two linear factors with integer coefficients.\n</TASK>\n\n<ANALYSIS>\nTo solve this problem, we need to find integer values $a$, $b$, $c$, and $d$ such that:\n\n$$\n3x^2 + nx + 72 = (ax + b)(cx + d)\n$$\n\nExpanding the right-hand side gives:\n\n$$\nacx^2 + (ad + bc)x + bd\n$$\n\nBy comparing coefficients, we get the following system of equations:\n\n1. $ac = 3$\n2. $ad + bc = n$\n3. $bd = 72$\n\nSince $a$, $b$, $c$, and $d$ are integers, we can find all possible integer factor pairs for 3 and 72. The goal is to maximize $n = ad + bc$.\n\nA useful consistency check is to ensure that the product of the roots of the quadratic (from the constant term) matches the product of the constants in the factored form, and that the sum of the roots (from the linear term) matches the sum of the products of the roots in the factored form. This helps verify that the factoring is correct.",
+    "tokens": 280,
+    "finish_reason": "eos"
+  },
+  "extracted": null,
+  "correct": false,
+  "gold": 217,
+  "index": 49,
+  "id": "MATH/train/algebra/1234",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

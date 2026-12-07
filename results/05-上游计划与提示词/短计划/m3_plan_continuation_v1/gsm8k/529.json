@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 529,
+  "record_id": "gsm8k:test:00529",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Tom paid $4 for a CD and a headphone set, totaling $48. If he had decided not to buy the headphone set, he would have paid $4 for the CD, which is $48 - $4 = $44. Therefore, he would have been able to buy 44 / $4 = 11 CDs. The answer is 11.",
+        "finish_reason": "eos",
+        "tokens": 79,
+        "metrics": {
+          "parsed_prediction": "11",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Tom paid $4 for the CD and $48 for the headphones set, totaling $52. He decided not to buy the headphones set, so he only paid $4 for the CD. The number of CDs he could have bought is $52 - $4 = $48. Therefore, he would have been able to buy 48 CDs.",
+        "finish_reason": "eos",
+        "tokens": 74,
+        "metrics": {
+          "parsed_prediction": "48",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "tasks": 164,
+  "manifest": "ed5f43e8ce76b307c19eab9e205781dcc4e6222d5f5ed835114cd4d4305e1760",
+  "selected_step": 1350,
+  "groups": {
+    "prefill_prefill_trained": {
+      "passed": 29,
+      "tasks": 164,
+      "pass_at_1": 0.17682926829268292
+    },
+    "decode_prefill_trained": {
+      "passed": 44,
+      "tasks": 164,
+      "pass_at_1": 0.2682926829268293
+    },
+    "decode_decode_trained": {
+      "passed": 39,
+      "tasks": 164,
+      "pass_at_1": 0.23780487804878048
+    }
+  },
+  "change_from_first": {
+    "prefill_prefill_trained": {
+      "gained": 13,
+      "lost": 15,
+      "delta_pp": -1.2195121951219512,
+      "ci95_pp": [
+        -7.317073170731707,
+        4.878048780487805
+      ]
+    },
+    "decode_prefill_trained": {
+      "gained": 18,
+      "lost": 14,
+      "delta_pp": 2.4390243902439024,
+      "ci95_pp": [
+        -4.2682926829268295,
+        9.146341463414634
+      ]
+    },
+    "decode_decode_trained": {
+      "gained": 11,
+      "lost": 6,
+      "delta_pp": 3.048780487804878,
+      "ci95_pp": [
+        -1.8292682926829267,
+        7.926829268292683
+      ]
+    }
+  },
+  "within_retest": {
+    "decode_prefill_trained_minus_prefill_prefill_trained": {
+      "gained": 20,
+      "lost": 5,
+      "delta_pp": 9.146341463414634,
+      "ci95_pp": [
+        3.6585365853658534,
+        15.24390243902439
+      ]
+    },
+    "decode_decode_trained_minus_decode_prefill_trained": {
+      "gained": 7,
+      "lost": 12,
+      "delta_pp": -3.048780487804878,
+      "ci95_pp": [
+        -8.536585365853659,
+        2.4390243902439024
+      ]
+    },
+    "decode_decode_trained_minus_prefill_prefill_trained": {
+      "gained": 14,
+      "lost": 4,
+      "delta_pp": 6.097560975609756,
+      "ci95_pp": [
+        1.2195121951219512,
+        11.585365853658537
+      ]
+    }
+  }
+}

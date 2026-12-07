@@ -1,0 +1,12 @@
+{
+  "prediction": "The average value of all the pennies, nickels, dimes, and quarters in Paula's purse is 20 cents. If she had one more quarter, the average value would be 21 cents. \n\nTo find how many dimes she has, we can set up the equation:\n\nLet $ x $ be the number of dimes. Then, the total value of the coins is:\n\n$$\n20x + 10y + 5z + 25q = 2000\n$$\n\nBut since we don't know the number of pennies, nickels, and quarters, we can use the given information to solve for $ x $.\n\nWe know that if she had one more quarter, the average value would be 21 cents. This means that the total value of the coins would be:\n\n$$\n21x + 10y + 5z + 25q = 2100\n$$\n\nSubtracting the two equations:\n\n$$\n(21x + 10y + 5z + 25q) - (20x + 10y + 5z + 25q) = 2100 - 2000\n$$\n\n$$\nx = 100\n$$\n\nSo, Paula has 100 dimes in her purse.\n\nAnswer: 10",
+  "tokens": 294,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 10,
+  "correct": false,
+  "gold": 0,
+  "index": 154,
+  "id": "MATH/train/prealgebra/217",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

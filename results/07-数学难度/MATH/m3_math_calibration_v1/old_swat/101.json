@@ -1,0 +1,12 @@
+{
+  "prediction": "We are given that $ m + \\frac{1}{m} = 8 $.\n\nLet $ m $ be the value we are looking for.\n\nWe are asked to find the value of $ m^2 + \\frac{1}{m^2} + 4 $.\n\nWe can use the identity:\n\n$$\nm^2 + \\frac{1}{m^2} = \\left(m + \\frac{1}{m}\\right)^2 - 2\n$$\n\nSubstituting the given value:\n\n$$\nm^2 + \\frac{1}{m^2} = 8^2 - 2 = 64 - 2 = 62\n$$\n\nNow, add 4 to this result:\n\n$$\nm^2 + \\frac{1}{m^2} + 4 = 62 + 4 = 66\n$$\n\nThe final answer is:\n\n$$\n\\boxed{66}\n$$",
+  "tokens": 199,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 66,
+  "correct": true,
+  "gold": 66,
+  "index": 101,
+  "id": "MATH/train/algebra/53",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

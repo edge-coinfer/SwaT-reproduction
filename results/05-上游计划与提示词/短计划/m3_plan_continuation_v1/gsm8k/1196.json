@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1196,
+  "record_id": "gsm8k:test:01196",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Each pack has 5 pens, so 5 packs = 5 * 5 = 25 pens. Alain's mom bought 5 packs of red pens and twice the amount of black pens than the red. So, black pens = 2 * 5 = 10. Total pens = 25 (red) + 10 (black) = 35.",
+        "finish_reason": "eos",
+        "tokens": 81,
+        "metrics": {
+          "parsed_prediction": "35",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Each pack has 5 pens, so 5 packs have $5 \\times 5 = 25$ pens. Alain's mom bought 5 packs of red pens and twice the amount of black pens than the red. So, the number of black pens is $2 \\times 25 = 50$. Adding the red and black pens together, $25 + 50 = 75$. \n\nFinal answer: 75",
+        "finish_reason": "eos",
+        "tokens": 94,
+        "metrics": {
+          "parsed_prediction": "75",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

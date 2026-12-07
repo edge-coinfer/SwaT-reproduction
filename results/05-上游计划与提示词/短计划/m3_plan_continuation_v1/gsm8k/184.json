@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 184,
+  "record_id": "gsm8k:test:00184",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The probability that he rolls a number greater than 3 is 0.5. The probability that he rolls two even numbers in a row is 0.25. The difference is 0.25, which is 25%.",
+        "finish_reason": "eos",
+        "tokens": 50,
+        "metrics": {
+          "parsed_prediction": "25",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The probability that Jerry rolls a number greater than 3 is 1/2. The probability that he rolls two even numbers in a row is 1/4. The difference between these probabilities is 1/2 - 1/4 = 1/4. Expressing this as a percentage, it is 25%. \n\nFinal answer: 25",
+        "finish_reason": "eos",
+        "tokens": 75,
+        "metrics": {
+          "parsed_prediction": "25",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

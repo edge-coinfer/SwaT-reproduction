@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 547,
+  "record_id": "hotpotqa_bridge:validation:5ae28b76554299495565daa8",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "personal earnings, business income, and capital gains.",
+        "finish_reason": "eos",
+        "tokens": 10,
+        "metrics": {
+          "parsed_prediction": "personal earnings business income and capital gains",
+          "exact_match": 0.0,
+          "f1": 0.7368421052631579
+        }
+      },
+      "plan": {
+        "prediction": "personal earnings, business income, and capital gains",
+        "finish_reason": "eos",
+        "tokens": 9,
+        "metrics": {
+          "parsed_prediction": "personal earnings business income and capital gains",
+          "exact_match": 0.0,
+          "f1": 0.7368421052631579
+        }
+      }
+    }
+  }
+}

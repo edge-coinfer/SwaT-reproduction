@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 4940,
+  "record_id": "hotpotqa_bridge:validation:5ac2b2e2554299218029dafa",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "National Hockey League",
+        "finish_reason": "eos",
+        "tokens": 3,
+        "metrics": {
+          "parsed_prediction": "national hockey league",
+          "exact_match": 0.0,
+          "f1": 0.8571428571428571
+        }
+      },
+      "plan": {
+        "prediction": "National Hockey League",
+        "finish_reason": "eos",
+        "tokens": 3,
+        "metrics": {
+          "parsed_prediction": "national hockey league",
+          "exact_match": 0.0,
+          "f1": 0.8571428571428571
+        }
+      }
+    }
+  }
+}

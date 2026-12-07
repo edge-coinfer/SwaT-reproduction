@@ -1,0 +1,12 @@
+{
+  "prediction": "We are given the digits 1, 2, 3, 4, 5, and we need to find how many even three-digit numbers less than 500 can be formed if each digit can be used more than once.\n\n### Step 1: Understand the constraints\n- The number must be a three-digit number.\n- The number must be less than 500.\n- The number must be even.\n\n### Step 2: Analyze the constraints\n- A three-digit number less than 500 means the hundreds digit can be 1, 2, 3, or 4.\n- The number must be even, so the last digit must be 2, 4, or 6, 8, or 0.\n\n### Step 3: Count the valid numbers\n- Hundreds digit: 1, 2, 3, 4 → 4 choices\n- Tens digit: 1, 2, 3, 4, 5 → 5 choices\n- Units digit: 2, 4, 6, 8, 0 → 5 choices\n\nHowever, we must ensure the number is **even**, so the units digit must be 2, 4, 6, 8, or 0.\n\n### Step 4: Count the valid combinations\n- Hundreds digit: 1, 2, 3, 4 → 4 choices\n- Tens digit: 1, 2, 3, 4, 5 → 5 choices\n- Units digit: 2, 4, 6, 8, 0 → 5 choices\n\nTotal valid numbers = 4 × 5 × 5 = 100\n\n### Final Answer:\n**100**",
+  "tokens": 372,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 100,
+  "correct": false,
+  "gold": 40,
+  "index": 14,
+  "id": "MATH/train/prealgebra/350",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

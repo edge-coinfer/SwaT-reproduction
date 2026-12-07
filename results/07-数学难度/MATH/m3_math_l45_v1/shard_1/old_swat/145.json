@@ -1,0 +1,12 @@
+{
+  "prediction": "The graphs of $2y + x + 3 = 0$ and $3y + ax + 2 = 0$ are perpendicular. To find $a$, we use the condition that the product of their slopes is $-1$. \n\n1. The slope of $2y + x + 3 = 0$ is $-2$.\n2. The slope of $3y + ax + 2 = 0$ is $-a$.\n3. The product of the slopes is $(-2)(-a) = 2a$.\n4. Since the graphs are perpendicular, $2a = -1$.\n5. Solving for $a$, we get $a = -\\frac{1}{2}$.\n\nFinal answer: $a = -\\frac{1}{2}$",
+  "tokens": 171,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": -6,
+  "index": 145,
+  "id": "MATH/train/algebra/1042",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

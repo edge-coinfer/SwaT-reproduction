@@ -1,0 +1,36 @@
+{
+  "id": "2023-II-1",
+  "gold": 220,
+  "year": 2023,
+  "signature": "9879bf4d445f9ff4f3497c79254652bf66bf50981bfe97ffdd3df2b1226856fc",
+  "t2t": {
+    "prediction": "#### 990\n\nThe greatest number of apples growing on any of the six trees is 990.",
+    "tokens": 24,
+    "finish_reason": "eos",
+    "sender": {
+      "prediction": "<TASK>\nThe numbers of apples growing on each of six apple trees form an arithmetic sequence where the greatest number of apples growing on any of the six trees is double the least number of apples growing on any of the six trees. The total number of apples growing on all six trees is $990.$ Find the greatest number of apples growing on any of the six trees.\n</TASK>\n\n<ANALYSIS>\nLet the six terms of the arithmetic sequence be $a - 5d, a - 4d, a - 3d, a - 2d, a - d, a$, where $a$ is the middle term and $d$ is the common difference. The greatest number of apples is $a$, and the least is $a - 5d$. According to the problem, $a = 2(a - 5d)$. This gives a relationship between $a$ and $d$. The sum of the sequence is $6a - 15d = 990$. Using these two equations, we can solve for $a$ and $d$. A useful consistency check is to ensure that the values of $a$ and $d$ result in all terms being positive integers.",
+      "tokens": 252,
+      "finish_reason": "eos"
+    },
+    "score": {
+      "extracted": null,
+      "correct": false,
+      "strict_format": false
+    }
+  },
+  "old_swat": {
+    "prediction": "The numbers of apples forming an arithmetic sequence are $ a, a + d, a + 2d, a + 3d, a + 4d, a + 5d $, where $ d $ is the common difference. The greatest number of apples is double the least number of apples, so $ a + 5d = 2a $, which gives $ d = a $. The total number of apples is $ 6a = 990 $, so $ a = 165 $. The greatest number of apples is $ 2a = 330 $. \n\nAnswer: 330",
+    "tokens": 132,
+    "finish_reason": "eos",
+    "sender_generated_tokens": 0,
+    "score": {
+      "extracted": 330,
+      "correct": false,
+      "strict_format": false
+    }
+  },
+  "checkpoint_stat": [
+    3033320675,
+    1795264359211874167
+  ]
+}

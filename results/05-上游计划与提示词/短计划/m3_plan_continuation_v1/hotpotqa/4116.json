@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 4116,
+  "record_id": "hotpotqa_bridge:validation:5ae7620f5542997ec2727627",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Ballon d'Or",
+        "finish_reason": "eos",
+        "tokens": 5,
+        "metrics": {
+          "parsed_prediction": "ballon dor",
+          "exact_match": 1.0,
+          "f1": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "FIFA Ball d'Or",
+        "finish_reason": "eos",
+        "tokens": 6,
+        "metrics": {
+          "parsed_prediction": "fifa ball dor",
+          "exact_match": 0.0,
+          "f1": 0.4
+        }
+      }
+    }
+  }
+}

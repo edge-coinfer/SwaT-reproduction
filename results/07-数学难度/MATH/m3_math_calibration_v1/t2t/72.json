@@ -1,0 +1,16 @@
+{
+  "prediction": "#### 9\n\nThe number is 9.",
+  "tokens": 10,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nTwenty-seven increased by twice a number is 39. What is the number?\n</TASK>\n\n<ANALYSIS>\nThe task can be translated into an algebraic equation. Let the unknown number be $ x $. The phrase \"twice a number\" translates to $ 2x $, and \"twenty-seven increased by twice a number\" translates to $ 27 + 2x $. The equation becomes $ 27 + 2x = 39 $. To solve for $ x $, subtract 27 from both sides and then divide by 2. A useful consistency check is to substitute the value of $ x $ back into the original equation to ensure both sides are equal.",
+    "tokens": 146,
+    "finish_reason": "eos"
+  },
+  "extracted": null,
+  "correct": false,
+  "gold": 6,
+  "index": 72,
+  "id": "MATH/train/prealgebra/442",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

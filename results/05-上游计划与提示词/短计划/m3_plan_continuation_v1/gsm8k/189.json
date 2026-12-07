@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 189,
+  "record_id": "gsm8k:test:00189",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Calculate the cost of food: $4.50 less than on the tickets. The tickets cost $20.25, so the food cost is $20.25 - $4.50 = $15.75.\n2. Calculate the cost of rides: $33 for each ride, and they went on 2 different rides, so total cost is $33 * 2 = $66.\n3. Total cost: $20.25 (tickets) + $15.75 (food) + $66 (rides) = $102.\n4. Divide the total cost by 3 friends: $102 / 3 = $34.\n\nAnswer: 34",
+        "finish_reason": "eos",
+        "tokens": 158,
+        "metrics": {
+          "parsed_prediction": "34",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Calculate the cost of food: $4.50 less than on the tickets. The tickets cost $20.25, so the food cost is $20.25 - $4.50 = $15.75.\n2. Calculate the cost of rides: $33 for each ride, and they went on 2 different rides, so total cost is $33 * 2 = $66.\n3. Total cost: $20.25 (tickets) + $15.75 (food) + $66 (rides) = $102.\n4. Divide the total cost by 3 to find how much each person paid: $102 / 3 = $34.\n\nAnswer: 34",
+        "finish_reason": "eos",
+        "tokens": 164,
+        "metrics": {
+          "parsed_prediction": "34",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

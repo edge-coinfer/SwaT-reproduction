@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1082,
+  "record_id": "gsm8k:test:01082",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "James walked 4 miles per hour. He had to walk 4 miles to reach the store, and then 4 miles back. The total distance is 8 miles. Time = distance / speed = 8 miles / 4 miles per hour = 2 hours.",
+        "finish_reason": "eos",
+        "tokens": 55,
+        "metrics": {
+          "parsed_prediction": "2",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "James walked 4 miles to the store, then realized he forgot something at home and had to walk back. Since his home is 4 miles from the store, the total distance he walked is 4 miles to the store and 4 miles back, totaling 8 miles. He walks at a speed of 4 miles per hour, so the time taken is 8 miles divided by 4 miles per hour, which equals 2 hours. \n\nAnswer: 2",
+        "finish_reason": "eos",
+        "tokens": 95,
+        "metrics": {
+          "parsed_prediction": "2",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

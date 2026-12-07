@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nThe perimeter of a rectangle is 56 meters. The ratio of its length to its width is 4:3. What is the length in meters of a diagonal of the rectangle?\n</TASK>\n\n<ANALYSIS>\nTo solve this problem, start by using the perimeter formula for a rectangle, which is $ P = 2(l + w) $, where $ l $ is the length and $ w $ is the width. Given the perimeter is 56 meters, we can set up the equation $ 2(l + w) = 56 $. Also, the ratio of length to width is 4:3, so we can express the length as $ 4x $ and the width as $ 3x $ for some positive value $ x $. Substitute these into the perimeter equation to solve for $ x $. Once you have the length and width, use the Pythagorean theorem to find the diagonal, since the diagonal of a rectangle forms a right triangle with the length and width as the legs. A useful consistency check is to ensure that the sum of the length and width multiplied by 2 equals the given perimeter. Additionally, the diagonal should be longer than either the length or the width.\n</ANALYSIS>",
+  "finish_reason": "eos",
+  "tokens": 255,
+  "index": 52,
+  "id": "MATH/train/prealgebra/14",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

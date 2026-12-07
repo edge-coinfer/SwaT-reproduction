@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 939,
+  "record_id": "gsm8k:test:00939",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "100",
+        "finish_reason": "eos",
+        "tokens": 3,
+        "metrics": {
+          "parsed_prediction": "100",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "After ten rounds, Craig has spelled out 20 words with 15 letters each, totaling 20 * 15 = 300 letters. His brother has spelled words with a total count of letters 50 more than Craig, so 300 + 50 = 350 letters. The total number of letters in the words they've spelled after the ten rounds is 350.",
+        "finish_reason": "eos",
+        "tokens": 89,
+        "metrics": {
+          "parsed_prediction": "350",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

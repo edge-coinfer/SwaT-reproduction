@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 1123,
+  "record_id": "hotpotqa_bridge:validation:5a8210f355429926c1cdae24",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Emmy Award",
+        "finish_reason": "eos",
+        "tokens": 3,
+        "metrics": {
+          "parsed_prediction": "emmy award",
+          "exact_match": 0.0,
+          "f1": 0.28571428571428575
+        }
+      },
+      "plan": {
+        "prediction": "Emmy Award",
+        "finish_reason": "eos",
+        "tokens": 3,
+        "metrics": {
+          "parsed_prediction": "emmy award",
+          "exact_match": 0.0,
+          "f1": 0.28571428571428575
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "tasks": 164,
+  "condition": "M3__humaneval__P4__sender_restated_q",
+  "groups": [
+    "prefill_original",
+    "decode_original",
+    "decode_continued"
+  ],
+  "prompts_digest": "88e01611517e44832ca56252a992c058d7bbe65d5be441e71f6dc7304fbf19d2",
+  "receiver_answer_limit": 512,
+  "thinking": false,
+  "precision": "bfloat16",
+  "greedy": true,
+  "source_limit": "EOS or model capacity with space reserved for native receiver suffix and answer",
+  "source_terminal_token": "forward every sampled token including EOS for decoded conditions",
+  "communication": "full converted sender KV, then frozen native receiver prompt with empty text field",
+  "checkpoints": [
+    {
+      "path": "/mnt/hd2/lewis/SwaT-MathQA-Code/outputs/m3_qwen3_4b_to_qwen3_0.6b/stage2_balanced_mqc/exit-checkpoint-24000/renderer.pt",
+      "sha256": "c7bc69709946e3bd84b33007dee1e113ab466e3ec76d392dd878fb50e37a8b8b",
+      "size": 3033320675,
+      "mtime_ns": 1795264359211874167
+    },
+    {
+      "path": "/mnt/hd2/lewis/SwaT-MathQA-Code/outputs/m3_plan_continuation_v1/checkpoint-1350/plan/renderer.pt",
+      "sha256": "641616455b6e7f7d3e651aabe063bc22622e2d3560e9648c6623747fb38569c2",
+      "size": 3033320867,
+      "mtime_ns": 1795673709288611849
+    }
+  ],
+  "files": {
+    "/mnt/hd2/lewis/SwaT-MathQA-Code/scripts/evaluate_t2t_prompts_kv.py": "edb502f04ced64e974893529acf58874be1979bad93db066530c0a64eee86d38",
+    "/mnt/hd2/lewis/SwaT-MathQA-Code/scripts/evaluate_plan_handoff.py": "1e7610b3357f06ccf55c685b1121fd7693d7a30a6f9bd0a32dfc0e0a69dad0a9",
+    "/mnt/hd2/lewis/diagnostics/multi_method_20261121/sources/t2t-experiments/src/protocols.py": "84cf27f372ff9851a4e269ef4c7e72c38255db7cc9f78e14f3b5a32cd64ff3bb",
+    "/mnt/hd2/lewis/diagnostics/multi_method_20261121/sources/t2t-experiments/src/runtime.py": "961b783f428ad0f25c827bdefe697af4ad508041ef5a30514e5f0cd71f2ae1c1",
+    "/mnt/hd2/lewis/diagnostics/multi_method_20261121/sources/t2t-experiments/src/config.py": "9548af9412d1c7defd50c42ecc3da7e3244c372874bdd5696867cbbbdaf0e0ba",
+    "/mnt/hd2/lewis/diagnostics/multi_method_20261121/sources/t2t-experiments/configs/prompts.json": "7cf8e435d5c4f89eb56ef8c9d78abe3fe83ed92bee98e504e7a3b0443ff9fe6e",
+    "/mnt/hd2/lewis/diagnostics/multi_method_20261121/sources/t2t-experiments/configs/experiment.json": "e8aa4b44b20143560370452901fd44b05b5f68ed6f63218c8dc9cdcffbff0cb6",
+    "/home/lewis/DenseLatentCommunication/提示词模板.zip": "830ea90cac0c4d415b0d883361cddce42cd8dfa3e11552a39bb9c9aac5d1ec17",
+    "/mnt/hd2/lewis/SwaT-MathQA-Code/outputs/m3_plan_continuation_v1/selected.json": "e6fe141c5d75f022b184f517f4b0a8988409e4cfedd9237e59ab1180d8ee1406",
+    "/mnt/hd2/lewis/Subproblem4UnifiedReproduction/data/canonical/eval/humaneval_test.jsonl": "2a019466a344b88f7baaebff8235c26d64534be49f71114039dcad13c02ecad6",
+    "/mnt/hd2/lewis/diagnostics/multi_method_20261121/sources/t2t-experiments/src/receiver_only/formatting.py": "44ad735a96d2127bf722af992b21e12e6e06d3cefaeb92edf98c163d5b670d73",
+    "/mnt/hd2/lewis/diagnostics/multi_method_20261121/sources/t2t-experiments/src/isolation.py": "c9bcf78ba6f498f85ae60468d257c66ab0154b32f6d5efb81d334f80d6ed0ba2",
+    "/mnt/hd2/lewis/diagnostics/multi_method_20261121/sources/t2t-experiments/third_party/humaneval_execution.py": "79901c6f5b59701c465b164aed290fa53abc35abc80a5378fc10f4dac1f9a84c"
+  }
+}

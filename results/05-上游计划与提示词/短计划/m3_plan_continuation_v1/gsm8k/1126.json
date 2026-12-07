@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1126,
+  "record_id": "gsm8k:test:01126",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The circumference of the earth is 40,000 kilometers. Alfie flies 400 kilometers every day. Half of the way around the earth is 20,000 kilometers. To find out how many days it will take Alfie to fly 20,000 kilometers, we divide the distance by the daily distance: 20,000 / 400 = 50. Therefore, it will take Alfie 50 days to fly a distance equal to half of the way around the earth.",
+        "finish_reason": "eos",
+        "tokens": 116,
+        "metrics": {
+          "parsed_prediction": "50",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The circumference of the Earth is 40,000 kilometers. Alfie flies 400 kilometers every day. Half of the circumference is 20,000 kilometers. To find out how many days it will take Alfie to fly 20,000 kilometers, we divide the distance by the daily distance: 20,000 / 400 = 50 days. \n\nAnswer: 50",
+        "finish_reason": "eos",
+        "tokens": 95,
+        "metrics": {
+          "parsed_prediction": "50",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

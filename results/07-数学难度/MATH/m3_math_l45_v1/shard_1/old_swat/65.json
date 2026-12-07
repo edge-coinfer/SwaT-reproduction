@@ -1,0 +1,12 @@
+{
+  "prediction": "The ratio of the areas of two squares is $\\frac{192}{80}$. Simplifying the ratio, we get $\\frac{12}{5}$. After rationalizing the denominator, the ratio of their side lengths is $\\frac{12}{5}$. The simplified form is $\\frac{a\\sqrt{b}}{c}$ where $a = 12$, $b = 5$, and $c = 5$. The sum $a + b + c = 12 + 5 + 5 = 22$. \n\nAnswer: 22",
+  "tokens": 124,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 22,
+  "correct": true,
+  "gold": 22,
+  "index": 65,
+  "id": "MATH/train/algebra/1563",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

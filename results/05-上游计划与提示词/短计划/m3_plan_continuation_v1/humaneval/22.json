@@ -1,0 +1,146 @@
+{
+  "dataset": "humaneval",
+  "index": 22,
+  "record_id": "humaneval:test:HumanEval/22",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "empty": {
+      "empty": {
+        "prediction": "    return [int(x) for x in values]\n",
+        "answer_ids": [
+          262,
+          470,
+          508,
+          396,
+          2075,
+          8,
+          369,
+          856,
+          304,
+          2750,
+          921
+        ],
+        "tokens": 11,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "TypeError"
+        }
+      },
+      "plan": {
+        "prediction": "    return [int(x) for x in values]\n",
+        "answer_ids": [
+          262,
+          470,
+          508,
+          396,
+          2075,
+          8,
+          369,
+          856,
+          304,
+          2750,
+          921
+        ],
+        "tokens": 11,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "TypeError"
+        }
+      }
+    },
+    "plan": {
+      "empty": {
+        "prediction": "    return [x for x in values if isinstance(x, int)]\n",
+        "answer_ids": [
+          262,
+          470,
+          508,
+          87,
+          369,
+          856,
+          304,
+          2750,
+          421,
+          11402,
+          2075,
+          11,
+          526,
+          5563
+        ],
+        "tokens": 14,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 1.0
+        },
+        "execution": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      },
+      "plan": {
+        "prediction": "    return [int(x) for x in values]\n",
+        "answer_ids": [
+          262,
+          470,
+          508,
+          396,
+          2075,
+          8,
+          369,
+          856,
+          304,
+          2750,
+          921
+        ],
+        "tokens": 11,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "TypeError"
+        }
+      }
+    },
+    "original": {
+      "empty": {
+        "prediction": "return [int(x) for x in values if isinstance(x, int)]",
+        "finish_reason": "eos",
+        "tokens": 16,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "SyntaxError"
+        }
+      },
+      "plan": {
+        "prediction": "return [int(x) for x in values if isinstance(x, int)]",
+        "finish_reason": "eos",
+        "tokens": 16,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "SyntaxError"
+        }
+      }
+    }
+  }
+}

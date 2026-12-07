@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 846,
+  "record_id": "gsm8k:test:00846",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "groups = 10 // 2 + 6 // 2 + 2 // 2\nprint(groups)",
+        "finish_reason": "eos",
+        "tokens": 24,
+        "metrics": {
+          "parsed_prediction": "2",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. The concert is 2 hours long, which is 120 minutes.\n2. Each group takes 2 minutes to get on stage, 6 minutes to perform, and 2 minutes to exit.\n3. The total time per group is 2 + 6 + 2 = 10 minutes.\n4. The concert allows a 10-minute intermission.\n5. The total time available for the concert is 120 minutes.\n6. The number of groups that can perform is 120 / 10 = 12.\n\nAnswer: 12",
+        "finish_reason": "eos",
+        "tokens": 123,
+        "metrics": {
+          "parsed_prediction": "12",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

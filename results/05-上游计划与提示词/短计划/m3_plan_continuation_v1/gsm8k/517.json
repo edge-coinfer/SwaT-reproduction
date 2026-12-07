@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 517,
+  "record_id": "gsm8k:test:00517",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Suzanne made 36 cookies. Josh made one-fourth of that, so 36 / 4 = 9. Kelsie made two times more than Josh, so 9 * 2 = 18. Therefore, Kelsie made 18 cookies.",
+        "finish_reason": "eos",
+        "tokens": 60,
+        "metrics": {
+          "parsed_prediction": "18",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Suzanne made 36 cookies.  \nJosh made one-fourth of that, so Josh made $ \\frac{1}{4} \\times 36 = 9 $ cookies.  \nKelsie made two times more than Josh, so Kelsie made $ 2 \\times 9 = 18 $ cookies.  \n\nAnswer: 18",
+        "finish_reason": "eos",
+        "tokens": 76,
+        "metrics": {
+          "parsed_prediction": "18",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

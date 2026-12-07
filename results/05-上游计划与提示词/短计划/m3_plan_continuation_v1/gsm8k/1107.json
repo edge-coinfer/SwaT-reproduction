@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1107,
+  "record_id": "gsm8k:test:01107",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Let the total number of students be $ S $. According to the problem, 40% of the school population is made up of 240 boys. Therefore, we have:\n\n$$\n0.4S = 240\n$$\n\nSolving for $ S $:\n\n$$\nS = \\frac{240}{0.4} = 600\n$$\n\nThus, the total number of students in the school is 600.",
+        "finish_reason": "eos",
+        "tokens": 98,
+        "metrics": {
+          "parsed_prediction": "600",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The school population is 240 boys. 40% of the population is made up of boys, so the total population is 240 / 0.4 = 600. Therefore, the number of girls is 600 - 240 = 360. \n\nAnswer: 360",
+        "finish_reason": "eos",
+        "tokens": 72,
+        "metrics": {
+          "parsed_prediction": "360",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

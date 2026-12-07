@@ -1,0 +1,16 @@
+{
+  "prediction": "#### 30",
+  "tokens": 4,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nTwenty switches in an office computer network are to be connected so that each switch has a direct connection to exactly three other switches. How many connections will be necessary?\n</TASK>\n\n<ANALYSIS>\nEach switch has three connections, so the total number of connections counted from all switches is $20 \\times 3 = 60$. However, each connection is counted twice in this total (once for each switch it connects). Therefore, the actual number of unique connections is $60 \\div 2 = 30$.\n\nA useful consistency check is to ensure that the total number of connections is an integer, which it is in this case (30). This confirms that the calculation is correct.",
+    "tokens": 147,
+    "finish_reason": "eos"
+  },
+  "extracted": 30,
+  "correct": true,
+  "gold": 30,
+  "index": 198,
+  "id": "MATH/train/prealgebra/669",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

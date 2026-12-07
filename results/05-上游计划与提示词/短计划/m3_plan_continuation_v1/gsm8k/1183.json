@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1183,
+  "record_id": "gsm8k:test:01183",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Two apples fell out of the tree.\n2. One apple landed on Newton's head.\n3. Newton picked up the two apples, put one in his pocket, and threw the other into the tree.\n4. The tree fell out 5 more apples.\n5. Newton picked up all but one of the remaining apples and threw the remaining one at the tree.\n6. This caused another 6 apples to fall out of the tree.\n7. Newton picked up all of the remaining apples and threw the remaining one at the tree.\n8. The total number of apples Newton brought home is 12.\n\nAnswer: 12",
+        "finish_reason": "eos",
+        "tokens": 129,
+        "metrics": {
+          "parsed_prediction": "12",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Two apples fell out of the tree.\n2. One apple landed on Newton's head.\n3. Newton picked up one apple and threw the other into the tree, causing 5 more apples to fall out.\n4. Newton picked up all but one apple and threw the remaining one at the tree.\n5. This caused another 6 apples to fall out.\n6. Newton picked up all the remaining apples and threw one at the tree.\n7. The total number of apples brought home is 12.\n\nAnswer: 12",
+        "finish_reason": "eos",
+        "tokens": 109,
+        "metrics": {
+          "parsed_prediction": "12",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

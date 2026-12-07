@@ -1,0 +1,12 @@
+{
+  "prediction": "f(-2) = 3(-2) + 2 = -6 + 2 = -4  \ng(-2) = (-2 - 1)^2 = (-3)^2 = 9  \nf(g(-2)) = 3(9) = 27",
+  "tokens": 59,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 29,
+  "index": 69,
+  "id": "MATH/train/algebra/1589",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

@@ -1,0 +1,11 @@
+{
+  "prediction": "The sum of the first $20$ positive even integers is:\n\n$$\n20 \\times 2 = 40\n$$\n\nThis sum is also the sum of four consecutive even integers. Let the four consecutive even integers be $x, x+2, x+4, x+6$. Their sum is:\n\n$$\nx + (x+2) + (x+4) + (x+6) = 4x + 12\n$$\n\nWe are told this sum is 40:\n\n$$\n4x + 12 = 40\n$$\n\nSubtract 12 from both sides:\n\n$$\n4x = 28\n$$\n\nDivide by 4:\n\n$$\nx = 7\n$$\n\nThe four consecutive even integers are $7, 9, 11, 13$. The largest of these is:\n\n$$\n\\boxed{13}\n$$",
+  "finish_reason": "eos",
+  "tokens": 194,
+  "extracted": 13,
+  "correct": false,
+  "gold": 108,
+  "index": 125,
+  "id": "MATH/train/algebra/1510",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

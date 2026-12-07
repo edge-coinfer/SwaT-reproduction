@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nGiven positive integers $x$ and $y$ such that $x\\neq y$ and $\\frac{1}{x} + \\frac{1}{y} = \\frac{1}{12}$, what is the smallest possible value for $x + y$?\n</TASK>\n\n<ANALYSIS>\nTo solve this problem, start by manipulating the equation $\\frac{1}{x} + \\frac{1}{y} = \\frac{1}{12}$. Combine the fractions on the left-hand side:\n\n$$\n\\frac{x + y}{xy} = \\frac{1}{12}\n$$\n\nCross-multiplying gives:\n\n$$\n12(x + y) = xy\n$$\n\nRearranging terms:\n\n$$\nxy - 12x - 12y = 0\n$$\n\nAdd 144 to both sides to complete the rectangle:\n\n$$\nxy - 12x - 12y + 144 = 144\n$$\n\nThis can be factored as:\n\n$$\n(x - 12)(y - 12) = 144\n$$\n\nNow, find pairs of positive integers $(a, b)$ such that $a \\cdot b = 144$, and then set $x = a + 12$, $y = b + 12$. Since $x \\neq y$, $a \\neq b$. The goal is to minimize $x + y = (a + 12) + (b + 12) = a + b + 24$. Therefore, the problem reduces to finding the pair of factors of 144 that sum to the smallest possible value.\n\nA useful consistency check is to ensure that the factor pairs of 144 are considered, and that the corresponding $x$ and $y$ values are distinct positive integers. For example, the factor pair (1, 144) gives $x = 13$, $y = 156$, and $x + y = 169$. Other pairs may yield smaller sums.",
+  "finish_reason": "eos",
+  "tokens": 449,
+  "index": 179,
+  "id": "MATH/train/algebra/1190",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

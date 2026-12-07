@@ -1,0 +1,80 @@
+{
+  "task_id": "HumanEval/47",
+  "conditions": {
+    "empty": {
+      "prediction": "```python\ndef prefix(l):\n    \"\"\"Return median of elements in the list l.\"\"\"\n    return median(l)\n```",
+      "answer_ids": [
+        73594,
+        12669,
+        198,
+        750,
+        9252,
+        2333,
+        982,
+        262,
+        4210,
+        5598,
+        22553,
+        315,
+        5424,
+        304,
+        279,
+        1140,
+        326,
+        14442,
+        262,
+        470,
+        22553,
+        2333,
+        340,
+        73594
+      ],
+      "finish_reason": "eos",
+      "execution": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "plan": {
+      "prediction": "```python\ndef prefix(l: list):\n    \"\"\"Return the prefix of the list l.\"\"\"\n    return l[:len(l)//2]\n```",
+      "answer_ids": [
+        73594,
+        12669,
+        198,
+        750,
+        9252,
+        2333,
+        25,
+        1140,
+        982,
+        262,
+        4210,
+        5598,
+        279,
+        9252,
+        315,
+        279,
+        1140,
+        326,
+        14442,
+        262,
+        470,
+        326,
+        3447,
+        2892,
+        2333,
+        27151,
+        17,
+        921,
+        73594
+      ],
+      "finish_reason": "eos",
+      "execution": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    }
+  }
+}

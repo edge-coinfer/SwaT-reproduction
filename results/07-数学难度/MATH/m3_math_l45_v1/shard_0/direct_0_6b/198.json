@@ -1,0 +1,11 @@
+{
+  "prediction": "Each switch must connect to exactly three other switches, and there are 20 switches. Since each connection involves two switches, the total number of connections required is:\n\n$$\n\\frac{20 \\times 3}{2} = 30\n$$\n\nThus, the number of connections necessary is:\n\n#### 30",
+  "finish_reason": "eos",
+  "tokens": 67,
+  "extracted": 30,
+  "correct": true,
+  "gold": 30,
+  "index": 198,
+  "id": "MATH/train/prealgebra/669",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

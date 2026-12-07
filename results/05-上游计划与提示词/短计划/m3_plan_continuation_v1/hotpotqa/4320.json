@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 4320,
+  "record_id": "hotpotqa_bridge:validation:5ac4d314554299076e296e02",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Kobe Johnson Jr.",
+        "finish_reason": "eos",
+        "tokens": 5,
+        "metrics": {
+          "parsed_prediction": "kobe johnson jr",
+          "exact_match": 0.0,
+          "f1": 0.5714285714285715
+        }
+      },
+      "plan": {
+        "prediction": "Kobe Bryant",
+        "finish_reason": "eos",
+        "tokens": 3,
+        "metrics": {
+          "parsed_prediction": "kobe bryant",
+          "exact_match": 0.0,
+          "f1": 0.0
+        }
+      }
+    }
+  }
+}

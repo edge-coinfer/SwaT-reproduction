@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 4730,
+  "record_id": "hotpotqa_bridge:validation:5ac55ba05542993e66e8233d",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Sri Lanka national cricket team",
+        "finish_reason": "eos",
+        "tokens": 6,
+        "metrics": {
+          "parsed_prediction": "sri lanka national cricket team",
+          "exact_match": 1.0,
+          "f1": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Sri Lanka national cricket team",
+        "finish_reason": "eos",
+        "tokens": 6,
+        "metrics": {
+          "parsed_prediction": "sri lanka national cricket team",
+          "exact_match": 1.0,
+          "f1": 1.0
+        }
+      }
+    }
+  }
+}

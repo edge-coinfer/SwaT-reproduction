@@ -1,0 +1,12 @@
+{
+  "prediction": "Simplify $\\frac{\\sqrt{507}}{\\sqrt{48}} - \\frac{\\sqrt{175}}{\\sqrt{112}}$:\n\n1. Simplify the square roots:\n   - $\\sqrt{507} = \\sqrt{9 \\times 56.333} = 3\\sqrt{56.333}$\n   - $\\sqrt{48} = \\sqrt{16 \\times 3} = 4\\sqrt{3}$\n   - $\\sqrt{175} = \\sqrt{25 \\times 7} = 5\\sqrt{7}$\n   - $\\sqrt{112} = \\sqrt{16 \\times 7} = 4\\sqrt{7}$\n\n2. Simplify the fractions:\n   - $\\frac{\\sqrt{507}}{\\sqrt{48}} = \\frac{3\\sqrt{56.333}}{4\\sqrt{3}} = \\frac{3}{4} \\cdot \\frac{\\sqrt{56.333}}{\\sqrt{3}}$\n   - $\\frac{\\sqrt{175}}{\\sqrt{112}} = \\frac{5\\sqrt{7}}{4\\sqrt{7}} = \\frac{5}{4}$\n\n3. Subtract the simplified fractions:\n   - $\\frac{3}{4} \\cdot \\frac{\\sqrt{56.333}}{\\sqrt{3}} - \\frac{5}{4} = \\frac{3}{4} \\cdot \\frac{\\sqrt{56.333}}{\\sqrt{3}} - \\frac{5}{4}$\n\n4. Simplify further:\n   - $\\frac{3}{4} \\cdot \\frac{\\sqrt{56.333}}{\\sqrt{3}} = \\frac{3}{4} \\cdot \\frac{\\sqrt{56.333}}{\\sqrt{3}} = \\frac{3}{4} \\cdot \\frac{\\sqrt{56.333}}{\\sqrt{3}}$\n\n5. Final result:\n   - $\\frac{3}{4} \\cdot \\frac{\\sqrt{56.333}}{\\sqrt{3}} - \\frac{5}{4} = \\frac{3}{4} \\cdot \\frac{\\sqrt{56.333}}{\\sqrt{3}} - \\frac{5}{4}$\n\nAfter simplifying, the final answer is:\n\n$\\frac{3}{4} \\cdot \\frac{\\sqrt{56.333}}{\\sqrt{3}} - \\frac{5}{4} = \\frac{3}{4} \\cdot \\frac{\\sqrt{56.333}}{\\sqrt{3}} - \\frac{5}{4}$\n\nThe final answer is:\n\n$\\frac{3}{4} \\cdot \\frac{\\sqrt{56.333}}{\\sqrt{3}} - \\frac{5}{4} = \\frac{3}{4} \\cdot \\frac{\\sqrt{56.333}}{\\sqrt{3}} - \\frac{5}{4}$",
+  "tokens": 684,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 2,
+  "index": 38,
+  "id": "MATH/train/prealgebra/336",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

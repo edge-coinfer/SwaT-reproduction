@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 3718,
+  "record_id": "hotpotqa_bridge:validation:5ab69f9a554299710c8d1ef8",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Adrian Conan Doyle and John Dickson Carr",
+        "finish_reason": "eos",
+        "tokens": 9,
+        "metrics": {
+          "parsed_prediction": "adrian conan doyle and john dickson carr",
+          "exact_match": 0.0,
+          "f1": 0.36363636363636365
+        }
+      },
+      "plan": {
+        "prediction": "Adrian Conan Doyle",
+        "finish_reason": "eos",
+        "tokens": 4,
+        "metrics": {
+          "parsed_prediction": "adrian conan doyle",
+          "exact_match": 0.0,
+          "f1": 0.5714285714285715
+        }
+      }
+    }
+  }
+}

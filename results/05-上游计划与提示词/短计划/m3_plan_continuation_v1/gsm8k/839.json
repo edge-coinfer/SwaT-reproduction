@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 839,
+  "record_id": "gsm8k:test:00839",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The farmer needs 25 liters of milk a day. Since he has 3 cows, he needs 25 / 3 ≈ 8.33 cows. To produce 25 liters, he needs 8 more cows. \n\nAnswer: 8",
+        "finish_reason": "eos",
+        "tokens": 55,
+        "metrics": {
+          "parsed_prediction": "8",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The farmer needs to have 3 cows to produce 25 liters of milk a day. Since he has 3 cows, he needs 25 / 3 = 8.33 cows. To get an exact answer, we round up to the next whole number, which is 9. Therefore, he needs 9 cows to produce 25 liters of milk a day. \n\nAnswer: 9",
+        "finish_reason": "eos",
+        "tokens": 85,
+        "metrics": {
+          "parsed_prediction": "9",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

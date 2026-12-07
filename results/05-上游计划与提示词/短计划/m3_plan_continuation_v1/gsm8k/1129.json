@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1129,
+  "record_id": "gsm8k:test:01129",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Let's solve the problem step by step:\n\n1. Let the number of eggs Arnold painted be $ A $.\n2. Since Arnold and Madeline painted the same number of eggs, let the number of eggs Madeline painted be $ A $ as well.\n3. The total number of eggs painted is 56.\n4. Camden and Sarah painted a total of 30 eggs, and Camden painted 12 more than Sarah.\n5. Let the number of eggs Sarah painted be $ S $. Then, Camden painted $ S + 12 $ eggs.\n6. The total number of eggs painted is $ A + A + (S + 12) + S = 56 $.\n7. Simplify the equation: $ 2A + 2S + 12 = 56 $.\n8. Divide both sides by 2: $ A + S + 6 = 28 $.\n9. Subtract 6 from both sides: $ A + S = 22 $.\n10. Since Camden painted 12 more than Sarah, $ A = S - 12 $.\n11. Substitute $ A = S - 12 $ into the equation $ A + S = 22 $: $ (S - 12) + S = 22 $.\n12. Simplify: $ 2S - 12 = 22 $.\n13. Add 12 to both sides: $ 2S = 34 $.\n14. Divide by 2: $ S = 17 $.\n15. Then, $ A = S - 12 = 17 - 12 = 5 $.\n\nNow, the number of eggs Camden painted is $ S + 12 = 17 + 12 = 29 $.\n\nThe difference between Camden and Arnold is $ 29 - 5 = 24 $.\n\nAnswer: 24",
+        "finish_reason": "eos",
+        "tokens": 412,
+        "metrics": {
+          "parsed_prediction": "24",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Let's solve the problem step by step:\n\n1. Let the number of eggs Arnold painted be $ A $.\n2. Since Arnold and Madeline painted the same number of eggs, let the number of eggs Madeline painted be $ A $.\n3. The total number of eggs painted is 56.\n4. The total number of eggs painted by Camden and Sarah is 30.\n5. Camden painted 12 more than Sarah, so if Sarah painted $ S $, Camden painted $ S + 12 $.\n6. The total eggs painted by Camden and Sarah is $ S + (S + 12) = 30 $.\n7. Solving the equation: $ 2S + 12 = 30 $, so $ 2S = 18 $, and $ S = 9 $.\n8. Therefore, Camden painted $ 9 + 12 = 21 $ eggs.\n9. The difference between Camden and Arnold is $ 21 - 9 = 12 $.\n\nThe answer is 12.",
+        "finish_reason": "eos",
+        "tokens": 225,
+        "metrics": {
+          "parsed_prediction": "12",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

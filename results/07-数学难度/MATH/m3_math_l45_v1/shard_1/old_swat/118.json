@@ -1,0 +1,12 @@
+{
+  "prediction": "Joe wants to find all the four-letter words that begin and end with the same letter. The number of combinations of letters that satisfy this property is 12.",
+  "tokens": 33,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 17576,
+  "index": 118,
+  "id": "MATH/train/prealgebra/177",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

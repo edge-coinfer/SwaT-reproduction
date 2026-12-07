@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nHow many cubic feet are in three cubic yards?\n</TASK>\n\n<ANALYSIS>\nTo solve this problem, we need to convert cubic yards to cubic feet. First, we know that 1 yard is equal to 3 feet. Therefore, 1 cubic yard is equal to $3 \\text{ feet} \\times 3 \\text{ feet} \\times 3 \\text{ feet} = 27 \\text{ cubic feet}$. \n\nA useful consistency check is to verify that the conversion factor from cubic yards to cubic feet is 27, as this is a standard unit conversion. This check ensures that the relationship between yards and feet is correctly applied in three dimensions. \n\nBy applying this conversion factor to three cubic yards, we can determine the equivalent volume in cubic feet. However, the actual computation of the final value is not required here.\n</ANALYSIS>",
+  "finish_reason": "eos",
+  "tokens": 184,
+  "index": 53,
+  "id": "MATH/train/algebra/683",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

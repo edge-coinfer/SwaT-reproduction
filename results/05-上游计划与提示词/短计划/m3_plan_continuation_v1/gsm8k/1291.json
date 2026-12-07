@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1291,
+  "record_id": "gsm8k:test:01291",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Timothy has 3 * 18 = 54 pens. Sarah has half as many as Timothy, so 54 / 2 = 27 pens.",
+        "finish_reason": "eos",
+        "tokens": 36,
+        "metrics": {
+          "parsed_prediction": "27",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Timothy has 18 pens, and he has three times as many pens as George. So Timothy has $ 3 \\times 18 = 54 $ pens.\n\nSarah has half as many pens as Timothy. So Sarah has $ \\frac{54}{2} = 27 $ pens.\n\nAnswer: 27",
+        "finish_reason": "eos",
+        "tokens": 70,
+        "metrics": {
+          "parsed_prediction": "27",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

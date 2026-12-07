@@ -1,0 +1,261 @@
+{
+  "dataset": "humaneval",
+  "index": 131,
+  "record_id": "humaneval:test:HumanEval/131",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "empty": {
+      "empty": {
+        "prediction": "    product = 0\n    for i in range(1, n + 1):\n        if i % 2 != 0:\n            product = product * i\n    return product\n",
+        "answer_ids": [
+          262,
+          1985,
+          284,
+          220,
+          15,
+          198,
+          262,
+          369,
+          600,
+          304,
+          2088,
+          7,
+          16,
+          11,
+          308,
+          488,
+          220,
+          16,
+          982,
+          286,
+          421,
+          600,
+          1018,
+          220,
+          17,
+          961,
+          220,
+          15,
+          510,
+          310,
+          1985,
+          284,
+          1985,
+          353,
+          600,
+          198,
+          262,
+          470,
+          1985,
+          198
+        ],
+        "tokens": 40,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "plan": {
+        "prediction": "    product = 1\n    for i in range(1, n + 1):\n        if i % 2 != 0:\n            product *= i\n    return product\n",
+        "answer_ids": [
+          262,
+          1985,
+          284,
+          220,
+          16,
+          198,
+          262,
+          369,
+          600,
+          304,
+          2088,
+          7,
+          16,
+          11,
+          308,
+          488,
+          220,
+          16,
+          982,
+          286,
+          421,
+          600,
+          1018,
+          220,
+          17,
+          961,
+          220,
+          15,
+          510,
+          310,
+          1985,
+          11404,
+          600,
+          198,
+          262,
+          470,
+          1985,
+          198
+        ],
+        "tokens": 38,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    "plan": {
+      "empty": {
+        "prediction": "    product = 0\n    for digit in n:\n        if digit % 2 != 0:\n            product = product * digit + digit\n    return product if product != 0 else 0\n",
+        "answer_ids": [
+          262,
+          1985,
+          284,
+          220,
+          15,
+          198,
+          262,
+          369,
+          15723,
+          304,
+          308,
+          510,
+          286,
+          421,
+          15723,
+          1018,
+          220,
+          17,
+          961,
+          220,
+          15,
+          510,
+          310,
+          1985,
+          284,
+          1985,
+          353,
+          15723,
+          488,
+          15723,
+          198,
+          262,
+          470,
+          1985,
+          421,
+          1985,
+          961,
+          220,
+          15,
+          770,
+          220,
+          15,
+          198
+        ],
+        "tokens": 43,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "TypeError"
+        }
+      },
+      "plan": {
+        "prediction": "    product = 0\n    for i in range(1, n + 1):\n        if i % 2 != 0:\n            product = product * i\n    return product\n",
+        "answer_ids": [
+          262,
+          1985,
+          284,
+          220,
+          15,
+          198,
+          262,
+          369,
+          600,
+          304,
+          2088,
+          7,
+          16,
+          11,
+          308,
+          488,
+          220,
+          16,
+          982,
+          286,
+          421,
+          600,
+          1018,
+          220,
+          17,
+          961,
+          220,
+          15,
+          510,
+          310,
+          1985,
+          284,
+          1985,
+          353,
+          600,
+          198,
+          262,
+          470,
+          1985,
+          198
+        ],
+        "tokens": 40,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    "original": {
+      "empty": {
+        "prediction": "product = 0\n    for i in range(0, n):\n        if i % 2 != 0:\n            product = product * i\n    return product",
+        "finish_reason": "eos",
+        "tokens": 37,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "IndentationError"
+        }
+      },
+      "plan": {
+        "prediction": "def digits(n):\n    \"\"\"Given a positive integer n, return the product of the odd digits.\n    Return 0 if all digits are even.\"\"\"\n    product = 0\n    for i in range(1, n + 1):\n        if i % 2 != 0:\n            product = product * i\n    return product",
+        "finish_reason": "eos",
+        "tokens": 70,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    }
+  }
+}

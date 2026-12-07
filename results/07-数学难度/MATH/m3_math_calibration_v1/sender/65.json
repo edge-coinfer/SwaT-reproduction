@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nIf $5a+2b=0$ and $a$ is two less than $b$, what is $7b$?\n</TASK>\n\n<ANALYSIS>\nWe are given two equations: $5a + 2b = 0$ and $a = b - 2$. The goal is to find $7b$. \n\nFirst, substitute $a = b - 2$ into the first equation to solve for $b$. This will allow us to express everything in terms of $b$ and solve for its value. \n\nA useful consistency check is to verify that the solution satisfies both original equations once $a$ and $b$ are found. This ensures that the substitution and algebraic manipulation were performed correctly. \n</ANALYSIS>",
+  "finish_reason": "eos",
+  "tokens": 160,
+  "index": 65,
+  "id": "MATH/train/algebra/1058",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

@@ -1,0 +1,12 @@
+{
+  "prediction": "To find the number of 3-digit numbers that are multiples of 20 but not of 55, we follow these steps:\n\n1. **Find all 3-digit multiples of 20**:\n   - The smallest 3-digit number is 100, and the largest is 999.\n   - The multiples of 20 in this range are: 100, 120, 140, 160, 180, 200, 220, 240, 260, 280, 300, 320, 340, 360, 380, 400, 420, 440, 460, 480, 500, 520, 540, 560, 580, 600, 620, 640, 660, 680, 700, 720, 740, 760, 780, 800, 820, 840, 860, 880, 900, 920, 940, 960, 980.\n\n2. **Check which of these numbers are not multiples of 55**:\n   - A number is a multiple of 55 if it is divisible by both 5 and 11.\n   - From the list above, we can eliminate numbers that are multiples of 55.\n\n3. **Count the remaining numbers**:\n   - After eliminating the multiples of 55, we find that there are 12 such numbers.\n\nThus, the number of 3-digit numbers that are multiples of 20 but not of 55 is **12**.",
+  "tokens": 423,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 12,
+  "correct": false,
+  "gold": 41,
+  "index": 170,
+  "id": "MATH/train/prealgebra/143",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

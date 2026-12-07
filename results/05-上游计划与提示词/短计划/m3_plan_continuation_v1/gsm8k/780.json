@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 780,
+  "record_id": "gsm8k:test:00780",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Ava's score: 8 enemies + 3 berries + 4 seconds = 15 points\nEmma's score: 0 enemies + 0 berries + 10 seconds = 10 points\nDifference: 5 points\n\nAnswer: 5",
+        "finish_reason": "eos",
+        "tokens": 54,
+        "metrics": {
+          "parsed_prediction": "5",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Let's calculate the scores for Ava and Emma:\n\n- Ava jumps on 8 more enemies than Emma. Let Emma's score be $ x $. Then Ava's score is $ x + 8 $.\n- Ava collects 3 more berries than Emma. Let Emma's score be $ x $. Then Ava's score is $ x + 3 $.\n- Ava finishes the level 4 seconds slower than Emma. Let Emma's score be $ x $. Then Ava's score is $ x - 4 $.\n\nNow, calculate the total scores:\n\n- Ava's total score: $ (x + 8) + (x + 3) + (x - 4) = 3x + 7 $\n- Emma's total score: $ x + x + x = 3x $\n\nThe difference between their scores is $ (3x + 7) - 3x = 7 $.\n\nAnswer: 7",
+        "finish_reason": "eos",
+        "tokens": 189,
+        "metrics": {
+          "parsed_prediction": "7",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

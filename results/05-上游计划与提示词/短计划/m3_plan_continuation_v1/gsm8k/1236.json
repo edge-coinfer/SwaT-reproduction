@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1236,
+  "record_id": "gsm8k:test:01236",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Madeline ate 6 grapes. Her brother used up 5 times as many grapes as Madeline, so he used 5 * 6 = 30 grapes. The mother used the remaining grapes to make 4 pies, and each pie requires 12 grapes. So, the total grapes used for pies is 4 * 12 = 48 grapes. Adding the grapes eaten by Madeline and her brother, the total grapes at the beginning is 6 + 30 + 48 = 84 grapes.",
+        "finish_reason": "eos",
+        "tokens": 111,
+        "metrics": {
+          "parsed_prediction": "84",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Madeline ate 6 grapes. Her brother used up 5 times as many grapes as Madeline, so he used 5 × 6 = 30 grapes. The mother used the remaining grapes to make 4 pies, and each pie requires 12 grapes. So, the total grapes used for pies is 4 × 12 = 48 grapes. Adding the grapes eaten by Madeline and her brother, the total grapes at the beginning is 6 + 30 + 48 = 84 grapes. However, the problem states that the pie recipe calls for 12 grapes per pie, and the mother used the remaining grapes to make 4 pies. Therefore, the total grapes used for pies is 4 × 12 = 48 grapes. Adding the grapes eaten by Madeline and her brother, the total grapes at the beginning is 6 + 30 + 48 = 84 grapes. But the problem states that the pie recipe calls for 12 grapes per pie, and the mother used the remaining grapes to make 4 pies. Therefore, the total grapes used for pies is 4 × 12 = 48 grapes. Adding the grapes eaten by Madeline and her brother, the total grapes at the beginning is 6 + 30 + 48 = 84 grapes. However, the problem states that the pie recipe calls for 12 grapes per pie, and the mother used the remaining grapes to make 4 pies. Therefore, the total grapes used for pies is 4 × 12 = 48 grapes. Adding the grapes eaten by Madeline and her brother, the total grapes at the beginning is 6 + 30 + 48 = 84 grapes. But the problem states that the pie recipe calls for 12 grapes per pie, and the mother used the remaining grapes to make 4 pies. Therefore, the total grapes used for pies is 4 × 12 = 48 grapes. Adding the grapes eaten by Madeline and her brother, the total grapes at the beginning is 6 + 30 + 48 = 84 grapes. However, the problem states that the pie recipe calls for 12 grapes per pie, and the mother used the remaining grapes to make 4 pies. Therefore, the total grapes used for pies is 4 × 12 = 48 grapes. Adding the grapes eaten by Madeline",
+        "finish_reason": "cutoff",
+        "tokens": 512,
+        "metrics": {
+          "parsed_prediction": "48",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

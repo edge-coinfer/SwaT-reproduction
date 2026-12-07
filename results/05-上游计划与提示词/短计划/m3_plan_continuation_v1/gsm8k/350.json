@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 350,
+  "record_id": "gsm8k:test:00350",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Monday: 1 hour\n2. Tuesday: 3 * 1 = 3 hours\n3. Wednesday: 0.5 * 3 = 1.5 hours\n4. Thursday: 0.5 * 1 = 0.5 hours\n5. Friday: 2 hours\n\nTotal: 1 + 3 + 1.5 + 0.5 + 2 = 8 hours\n\nAnswer: 8",
+        "finish_reason": "eos",
+        "tokens": 95,
+        "metrics": {
+          "parsed_prediction": "8",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Monday: 1 hour\n2. Tuesday: 3 × 1 = 3 hours\n3. Wednesday: 0.5 × 3 = 1.5 hours\n4. Thursday: 0.5 × 1.5 = 0.75 hours\n5. Friday: 2 hours\n\nTotal: 1 + 3 + 1.5 + 0.75 + 2 = 8 hours\n\nAnswer: 8",
+        "finish_reason": "eos",
+        "tokens": 99,
+        "metrics": {
+          "parsed_prediction": "8",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

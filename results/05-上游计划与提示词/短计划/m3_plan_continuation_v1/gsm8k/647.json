@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 647,
+  "record_id": "gsm8k:test:00647",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "# Calculate the time to dig through soil and clay\ntime_soil = 24 / 4 = 6 hours\ntime_clay = 8 / 0.5 = 16 hours\n\n# Total time = time_soil + time_clay = 6 + 16 = 22 hours\n\nAnswer: 22",
+        "finish_reason": "eos",
+        "tokens": 72,
+        "metrics": {
+          "parsed_prediction": "22",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Calculate the time to dig through soil:  \n   $ \\frac{24 \\text{ feet}}{4 \\text{ feet/hour}} = 6 \\text{ hours} $\n\n2. Calculate the time to dig through clay:  \n   $ \\frac{8 \\text{ feet}}{2 \\text{ feet/hour}} = 4 \\text{ hours} $\n\n3. Add the times together:  \n   $ 6 \\text{ hours} + 4 \\text{ hours} = 10 \\text{ hours} $\n\nAnswer: 10",
+        "finish_reason": "eos",
+        "tokens": 121,
+        "metrics": {
+          "parsed_prediction": "10",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

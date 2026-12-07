@@ -1,0 +1,12 @@
+{
+  "prediction": "The hypotenuse of an isosceles right triangle is $4\\sqrt{2}$ units. The area of the triangle is $\\frac{1}{2} \\times \\text{hypotenuse} \\times \\text{hypotenuse} = \\frac{1}{2} \\times 4\\sqrt{2} \\times 4\\sqrt{2} = 16$ square units.",
+  "tokens": 87,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 8,
+  "index": 92,
+  "id": "MATH/train/prealgebra/554",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

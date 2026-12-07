@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 465,
+  "record_id": "gsm8k:test:00465",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Calculate the total number of cards Miss Maria has:\n   - 6 decks × 25 basketball cards = 150 basketball cards\n   - 5 boxes × 40 baseball cards = 200 baseball cards\n   - Total cards = 150 + 200 = 350 cards\n\n2. Subtract the 50 cards she keeps:\n   - 350 - 50 = 300 cards\n\n3. Calculate the number of students:\n   - 300 cards × 10 cards per student = 3000 cards\n\n4. Divide by 10 to find the number of students:\n   - 3000 ÷ 10 = 300 students\n\nAnswer: 300",
+        "finish_reason": "eos",
+        "tokens": 168,
+        "metrics": {
+          "parsed_prediction": "300",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Calculate the total number of cards Miss Maria has:\n   - 6 decks × 25 basketball cards = 150 basketball cards\n   - 5 boxes × 40 baseball cards = 200 baseball cards\n   - Total cards = 150 + 200 = 350 cards\n\n2. Subtract the 50 cards she keeps:\n   - 350 - 50 = 300 cards\n\n3. Calculate the number of students:\n   - 300 cards × 10 cards per student = 3000 cards\n\n4. Divide by 10 to find the number of students:\n   - 3000 ÷ 10 = 300 students\n\nAnswer: 300",
+        "finish_reason": "eos",
+        "tokens": 168,
+        "metrics": {
+          "parsed_prediction": "300",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

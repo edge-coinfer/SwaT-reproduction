@@ -1,0 +1,11 @@
+{
+  "prediction": "$$\n\\lfloor 17.2 \\rfloor + \\lfloor -17.2 \\rfloor = 17 + (-18) = -1\n$$\n\n#### -1",
+  "finish_reason": "eos",
+  "tokens": 43,
+  "extracted": -1,
+  "correct": true,
+  "gold": -1,
+  "index": 9,
+  "id": "MATH/train/algebra/1543",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

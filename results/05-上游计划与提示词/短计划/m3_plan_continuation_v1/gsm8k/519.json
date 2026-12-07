@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 519,
+  "record_id": "gsm8k:test:00519",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Royce takes 40 minutes more than double Rob to shingle a house. If Rob takes 2 hours, then Royce takes 2 hours + 40 minutes = 2 hours 40 minutes.",
+        "finish_reason": "eos",
+        "tokens": 45,
+        "metrics": {
+          "parsed_prediction": "40",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Royce takes 40 minutes more than double Rob to shingle a house. If Rob takes 2 hours, then Royce takes 2 hours + 40 minutes = 2 hours 40 minutes. \n\nAnswer: 240",
+        "finish_reason": "eos",
+        "tokens": 52,
+        "metrics": {
+          "parsed_prediction": "240",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

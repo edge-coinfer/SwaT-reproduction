@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 672,
+  "record_id": "gsm8k:test:00672",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Christina's first eight days were good, her second eight days were bad, and her third eight days were neutral. The rest were neutral. Her first eight days were good, her second eight days were bad, and her third eight days were neutral. The rest were neutral. Her first eight days were good, her second eight days were bad, and her third eight days were neutral. The rest were neutral. Her first eight days were good, her second eight days were bad, and her third eight days were neutral. The rest were neutral. Her first eight days were good, her second eight days were bad, and her third eight days were neutral. The rest were neutral. Her first eight days were good, her second eight days were bad, and her third eight days were neutral. The rest were neutral. Her first eight days were good, her second eight days were bad, and her third eight days were neutral. The rest were neutral. Her first eight days were good, her second eight days were bad, and her third eight days were neutral. The rest were neutral. Her first eight days were good, her second eight days were bad, and her third eight days were neutral. The rest were neutral. Her first eight days were good, her second eight days were bad, and her third eight days were neutral. The rest were neutral. Her first eight days were good, her second eight days were bad, and her third eight days were neutral. The rest were neutral. Her first eight days were good, her second eight days were bad, and her third eight days were neutral. The rest were neutral. Her first eight days were good, her second eight days were bad, and her third eight days were neutral. The rest were neutral. Her first eight days were good, her second eight days were bad, and her third eight days were neutral. The rest were neutral. Her first eight days were good, her second eight days were bad, and her third eight days were neutral. The rest were neutral. Her first eight days were good, her second eight days were bad, and her third eight days were neutral. The rest were neutral. Her first eight days were good, her second eight days were bad, and her third eight days were neutral. The rest were neutral. Her first eight days were good, her second eight days were bad, and her third eight days were neutral. The rest were neutral. Her first eight days were good, her second eight days were bad, and her third eight days were neutral. The rest",
+        "finish_reason": "cutoff",
+        "tokens": 512,
+        "metrics": {
+          "parsed_prediction": "",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Christina's moods over the past 30 days were as follows:\n- 12 good days\n- 8 bad days\n- 8 neutral days\n- 12 good days (first 8 days)\n- 8 bad days (second 8 days)\n- 8 neutral days (third 8 days)\n\nThe next 3 days were good, neutral, and good. \n\nTotal good days = 12 + 8 + 8 + 3 = 31\n\nTotal days = 30 + 3 = 33\n\nGood days left = 31 - 12 = 19\n\nAnswer: 19",
+        "finish_reason": "eos",
+        "tokens": 139,
+        "metrics": {
+          "parsed_prediction": "19",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

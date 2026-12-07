@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 94,
+  "record_id": "gsm8k:test:00094",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The number of rabbits pets is twelve less than the combined number of pet dogs and cats. If there are two cats for every dog, and the number of dogs is 60, then the number of cats is 60 * 2 = 120. The combined number of pets is 60 + 120 = 180. The number of rabbits pets is 180 - 12 = 168. The total number of pets is 168 + 60 + 120 = 348. \n\nAnswer: 348",
+        "finish_reason": "eos",
+        "tokens": 127,
+        "metrics": {
+          "parsed_prediction": "348",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The number of rabbits is twelve less than the combined number of pet dogs and cats. Since there are 60 dogs, and the number of cats is 2 times the number of dogs, the number of cats is 120. The combined number of pets is 60 + 120 = 180. The number of rabbits is 12 less than 180, so 180 - 12 = 168. The total number of pets is 168 + 12 = 180. \n\nAnswer: 180",
+        "finish_reason": "eos",
+        "tokens": 126,
+        "metrics": {
+          "parsed_prediction": "180",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "prediction": "The mean is 1.5 times the mode. The mean is 31 + 58 + 98 + x + x = 180 + 2x. The mode is 31, so the mean is 1.5 times 31 = 46.5. Therefore, 180 + 2x = 46.5, so 2x = 46.5 - 180 = -133.5, so x = -66.5. However, the problem states that all integers are positive, so this is not possible. Therefore, there must be a mistake in the problem statement or the answer.",
+  "tokens": 146,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 34,
+  "index": 66,
+  "id": "MATH/train/prealgebra/1046",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

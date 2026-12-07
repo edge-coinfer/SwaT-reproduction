@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1088,
+  "record_id": "gsm8k:test:01088",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Calculate the total time John spends in a week:\n   - 6 periods per day * 7 days = 42 hours\n   - 2 extra classes * 40 minutes = 80 minutes\n   - 5 days a week * 40 minutes = 200 minutes\n   - 1/16 of the weekly minutes on Saturday and Sunday = 1/16 * 420 = 26.25 minutes\n\n2. Total time spent learning = 42 + 80 + 200 + 26.25 = 348.25 hours\n\n3. Convert hours to days: 348.25 / 24 = 14.51 days\n\n4. Add the extra learning time: 14.51 + 14.51 = 29 days\n\n5. Convert days to weeks: 29 / 7 = 4 weeks\n\n6. Total time spent learning = 4 weeks * 7 days = 28 days\n\n7. Convert days to hours: 28 * 24 = 672 hours\n\nAnswer: 672",
+        "finish_reason": "eos",
+        "tokens": 255,
+        "metrics": {
+          "parsed_prediction": "672",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Calculate the total number of hours John spends on classes:  \n   - 6 periods per day × 5 days/week = 30 hours  \n   - 2 extra classes × 40 minutes = 80 minutes  \n   - Convert 80 minutes to hours: 80 / 60 = 1.333 hours  \n\n2. Calculate the total number of hours he spends on learning:  \n   - 30 hours + 1.333 hours = 31.333 hours  \n\n3. Convert 31.333 hours to hours and minutes:  \n   - 31 hours + 20 minutes = 31 hours and 20 minutes  \n\n4. Convert 31 hours and 20 minutes to hours:  \n   - 31 + 20/60 = 31.333 hours  \n\n5. The answer is 31.333 hours, which is approximately 31 hours and 20 minutes.  \n\nAnswer: 31",
+        "finish_reason": "eos",
+        "tokens": 224,
+        "metrics": {
+          "parsed_prediction": "31",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

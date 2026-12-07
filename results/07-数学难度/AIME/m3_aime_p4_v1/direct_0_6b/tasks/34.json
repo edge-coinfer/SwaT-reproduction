@@ -1,0 +1,16 @@
+{
+  "id": "2023-I-13",
+  "index": 34,
+  "year": 2023,
+  "gold": 125,
+  "signature": "86193d06af4da7b85fb71f5c077580cf4ca88bc1448b3c2b4abc4fadc289d4e3",
+  "prompt_tokens": 297,
+  "prediction": "The problem involves two noncongruent parallelepipeds, each with all faces being rhombuses whose diagonals have lengths $\\sqrt{21}$ and $\\sqrt{31}$. We are to find the ratio of the volume of the larger polyhedron to the smaller, expressed as $\\frac{m}{n}$, where $m$ and $n$ are relatively prime positive integers, and then compute $m + n$.\n\n### Step 1: Volume of a Rhombus\n\nThe area of a rhombus is given by:\n\n$$\n\\text{Area} = \\frac{d_1 \\cdot d_2}{2}\n$$\n\nwhere $d_1$ and $d_2$ are the lengths of the diagonals.\n\n$$\n\\text{Area} = \\frac{\\sqrt{21} \\cdot \\sqrt{31}}{2} = \\frac{\\sqrt{651}}{2}\n$$\n\n### Step 2: Volume of a Parallelepiped\n\nA parallelepiped has 6 faces, each of which is a rhombus. Since the problem states that all faces are rhombuses, the volume of the parallelepiped is:\n\n$$\n\\text{Volume} = \\text{Area of one face} \\times \\text{Number of faces} = \\frac{\\sqrt{651}}{2} \\times 6 = \\frac{3\\sqrt{651}}{1}\n$$\n\n### Step 3: Ratio of Volumes\n\nLet the volume of the larger polyhedron be $V_1$ and the smaller be $V_2$. Then:\n\n$$\n\\frac{V_1}{V_2} = \\frac{\\frac{3\\sqrt{651}}{1}}{\\frac{\\sqrt{651}}{2}} = 6\n$$\n\n### Final Answer:\n\n$$\n\\boxed{6}\n$$",
+  "tokens": 408,
+  "finish_reason": "eos",
+  "score": {
+    "extracted": null,
+    "correct": false,
+    "strict_format": false
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "prediction": "The list of five positive integers has all of the following properties:\n\n- The only integer in the list that occurs more than once is 8.\n- The median is 9.\n- The average (mean) is 10.\n\nTo find the largest possible integer that could appear in the list, we can consider the following:\n\n- The median is 9, so the third number in the list must be 9.\n- The average is 10, so the sum of all five numbers is 50.\n- The only integer that occurs more than once is 8, so the other four numbers must be distinct and include 8.\n\nLet's assume the numbers are: 8, 8, 9, 10, and 11.\n\n- The median is 9.\n- The average is 10.\n- The only integer that occurs more than once is 8.\n\nThus, the largest possible integer that could appear in the list is 11.",
+  "tokens": 201,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 11,
+  "correct": false,
+  "gold": 15,
+  "index": 0,
+  "id": "MATH/train/prealgebra/410",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

@@ -1,0 +1,12 @@
+{
+  "prediction": "We are given that the points $ A $ and $ B $ are on the parabola $ y = 4x^2 + 7x - 1 $, and the origin is the midpoint of $ \\overline{AB} $. \n\nTo find the square of the length of $ \\overline{AB} $, we first find the coordinates of $ A $ and $ B $.\n\nLet $ A = (x_1, y_1) $ and $ B = (x_2, y_2) $. Since the origin is the midpoint of $ \\overline{AB} $, we have:\n\n$$\n\\frac{x_1 + x_2}{2} = 0 \\Rightarrow x_1 + x_2 = 0\n$$\n$$\n\\frac{y_1 + y_2}{2} = 0 \\Rightarrow y_1 + y_2 = 0\n$$\n\nSince $ A $ and $ B $ lie on the parabola, we have:\n\n$$\ny_1 = 4x_1^2 + 7x_1 - 1\n$$\n$$\ny_2 = 4x_2^2 + 7x_2 - 1\n$$\n\nSubstituting $ x_2 = -x_1 $ into the equation for $ y_2 $, we get:\n\n$$\ny_2 = 4x_2^2 + 7x_2 - 1 = 4x_1^2 - 7x_1 - 1\n$$\n\nNow, the length of $ \\overline{AB} $ is:\n\n$$\n\\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2} = \\sqrt{(x_1 - (-x_1))^2 + (y_2 - y_1)^2} = \\sqrt{(2x_1)^2 + (y_2 - y_1)^2}\n$$\n\nSubstituting $ y_2 = 4x_1^2 - 7x_1 - 1 $ and $ y_1 = 4x_1^2 + 7x_1 - 1 $, we get:\n\n$$\ny_2 - y_1 = (4x_1^2 - 7x_1 - 1) - (4x_1^2 + 7x_1 - 1) = -14x_1\n$$\n\nSo, the length of $ \\overline{AB} $ is:\n\n$$\n\\sqrt{(2x_1)^2 + (-14x_1)^2} = \\sqrt{4x_1^2 + 196x_1^2} = \\sqrt{200x_1^2} = 10\\sqrt{2}x_1\n$$\n\nNow, the square of the length of $ \\overline{AB} $ is:\n\n$$\n(10\\sqrt{2}x_1)^2 = 100 \\cdot 2x_1^2 = 200x_1^2\n$$\n\nSince $ x_1 $ is arbitrary, the square of the length of $ \\overline{AB} $ is:\n\n$$\n\\boxed{200}\n$$",
+  "tokens": 709,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 200,
+  "correct": false,
+  "gold": 50,
+  "index": 131,
+  "id": "MATH/train/algebra/1415",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

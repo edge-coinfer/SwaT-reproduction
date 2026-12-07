@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 985,
+  "record_id": "gsm8k:test:00985",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "18 * 2 = 36\n36 / 7 = 5.142857\n5.142857 * 7 = 36",
+        "finish_reason": "eos",
+        "tokens": 41,
+        "metrics": {
+          "parsed_prediction": "36",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Edgar eats 18 pretzels a day. His brother eats 1/2 as many, so he eats 18 / 2 = 9 pretzels a day. In a week, there are 7 days, so 9 * 7 = 63. \n\nAnswer: 63",
+        "finish_reason": "eos",
+        "tokens": 67,
+        "metrics": {
+          "parsed_prediction": "63",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

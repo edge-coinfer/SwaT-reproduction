@@ -1,0 +1,11 @@
+{
+  "prediction": "To find the smallest positive value of $ m $ such that the quadratic equation $ 10x^2 - mx + 420 = 0 $ has integral solutions, we need to find integer values of $ x $ that satisfy the equation. Let's denote the roots of the equation as $ x_1 $ and $ x_2 $, which are integers.\n\nBy Vieta's formulas, we know:\n\n$$\nx_1 + x_2 = \\frac{m}{10} \\quad \\text{(sum of roots)}\n$$\n$$\nx_1 x_2 = 42 \\quad \\text{(product of roots)}\n$$\n\nWe need to find integer values of $ x_1 $ and $ x_2 $ such that their product is 42 and their sum is a rational number (since $ m = 10(x_1 + x_2) $).\n\nThe integer factor pairs of 42 are:\n\n- $ (1, 42) $\n- $ (2, 21) $\n- $ (3, 14) $\n- $ (6, 7) $\n\nLet's test each pair:\n\n1. $ x_1 = 1, x_2 = 42 $:\n   $$\n   m = 10(1 + 42) = 10 \\times 43 = 430\n   $$\n\n2. $ x_1 = 2, x_2 = 21 $:\n   $$\n   m = 10(2 + 21) = 10 \\times 23 = 230\n   $$\n\n3. $ x_1 = 3, x_2 = 14 $:\n   $$\n   m = 10(3 + 14) = 10 \\times 17 = 170\n   $$\n\n4. $ x_1 = 6, x_2 = 7 $:\n   $$\n   m = 10(6 + 7) = 10 \\times 13 = 130\n   $$\n\nAmong these, the smallest positive value of $ m $ is 130.\n\n#### 130",
+  "finish_reason": "eos",
+  "tokens": 476,
+  "extracted": 130,
+  "correct": true,
+  "gold": 130,
+  "index": 151,
+  "id": "MATH/train/algebra/864",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

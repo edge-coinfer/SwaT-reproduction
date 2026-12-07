@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 1850,
+  "record_id": "hotpotqa_bridge:validation:5addfdfa5542997dc790710b",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "eighteenth century",
+        "finish_reason": "eos",
+        "tokens": 3,
+        "metrics": {
+          "parsed_prediction": "eighteenth century",
+          "exact_match": 0.0,
+          "f1": 0.2857142857142857
+        }
+      },
+      "plan": {
+        "prediction": "18th century",
+        "finish_reason": "eos",
+        "tokens": 4,
+        "metrics": {
+          "parsed_prediction": "18th century",
+          "exact_match": 0.0,
+          "f1": 0.14285714285714285
+        }
+      }
+    }
+  }
+}

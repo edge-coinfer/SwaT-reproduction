@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 2082,
+  "record_id": "hotpotqa_bridge:validation:5ae18b555542997b2ef7d1f7",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "210 km west-southwest",
+        "finish_reason": "eos",
+        "tokens": 8,
+        "metrics": {
+          "parsed_prediction": "210 km westsouthwest",
+          "exact_match": 0.0,
+          "f1": 0.3333333333333333
+        }
+      },
+      "plan": {
+        "prediction": "210 km",
+        "finish_reason": "eos",
+        "tokens": 4,
+        "metrics": {
+          "parsed_prediction": "210 km",
+          "exact_match": 0.0,
+          "f1": 0.4
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "2023-II-15",
+  "index": 51,
+  "year": 2023,
+  "gold": 363,
+  "signature": "86193d06af4da7b85fb71f5c077580cf4ca88bc1448b3c2b4abc4fadc289d4e3",
+  "prompt_tokens": 149,
+  "prediction": "To solve the problem, we are given a sequence $ a_n $ defined as the least positive integer multiple of $ 23 $ such that $ a_n \\equiv 1 \\pmod{2^n} $. We are to find how many positive integers $ n \\leq 1000 $ satisfy $ a_n = a_{n+1} $.\n\n---\n\n### Step 1: Understanding the Sequence\n\nWe are told that $ a_n $ is the smallest positive integer multiple of 23 such that:\n\n$$\na_n \\equiv 1 \\pmod{2^n}\n$$\n\nThis means:\n\n$$\na_n = 23 \\cdot k_n \\quad \\text{for some integer } k_n\n$$\n\nand:\n\n$$\n23 \\cdot k_n \\equiv 1 \\pmod{2^n}\n$$\n\nThis implies that $ k_n $ must be the **multiplicative inverse** of 23 modulo $ 2^n $.\n\n---\n\n### Step 2: Finding $ a_n $\n\nWe are to find the smallest $ a_n $ such that:\n\n$$\na_n = 23 \\cdot k_n \\quad \\text{and} \\quad 23 \\cdot k_n \\equiv 1 \\pmod{2^n}\n$$\n\nThis is equivalent to finding the **multiplicative inverse** of 23 modulo $ 2^n $, and then multiplying by 23.\n\nThe multiplicative inverse of 23 modulo $ 2^n $ exists only if $ \\gcd(23, 2^n) = 1 $, which is true for all $ n \\geq 1 $, since 23 is odd and $ 2^n $ is a power of 2.\n\nSo, the smallest $ a_n $ is:\n\n$$\na_n = 23 \\cdot \\left( \\text{inverse of 23 modulo } 2^n \\right)\n$$\n\n---\n\n### Step 3: When $ a_n = a_{n+1} $\n\nWe are to find the number of $ n \\leq 1000 $ such that:\n\n$$\na_n = a_{n+1}\n$$\n\nThis happens when:\n\n$$\n23 \\cdot \\left( \\text{inverse of 23 modulo } 2^n \\right) = 23 \\cdot \\left( \\text{inverse of 23 modulo } 2^{n+1} \\right)\n$$\n\nThis implies that the inverses must be equal modulo $ 2^{n+1} $, which only happens when $ n+1 $ is a power of 2.\n\nSo, the values of $ n $ for which $ a_n = a_{n+1} $ are those for which $ n+1 $ is a power of 2.\n\n---\n\n### Step 4: Count the number of such $ n \\leq 1000 $\n\nWe need to count the number of integers $ n \\leq 1000 $ such that $ n+1 $ is a power of 2.\n\nLet $ n+1 = 2^k $, so $ n = 2^k - 1 $.\n\nWe need to find all $ k $ such that $ 2^k - 1 \\leq 1000 $.\n\nLet’s find the largest power of 2 less than or equal to 1000:\n\n- $ 2^9 = 512 $\n- $ 2^{10} = 1024 > 1000 $\n\nSo, the powers of 2 are $ 2^1, 2^2, \\dots, 2^9 $, which correspond to $ n = 1, 2, \\dots, 9 $.\n\nThus, there are **9** such values of $ n $.\n\n---\n\n### Final Answer:\n\n$$\n\\boxed{9}\n$$",
+  "tokens": 824,
+  "finish_reason": "eos",
+  "score": {
+    "extracted": null,
+    "correct": false,
+    "strict_format": false
+  }
+}

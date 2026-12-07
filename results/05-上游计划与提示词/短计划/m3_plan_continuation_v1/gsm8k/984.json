@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 984,
+  "record_id": "gsm8k:test:00984",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Pat's flower bed is 1111 feet long.  Pat needs to leave 1.5 feet between every plant.  Each plant is 12 inches wide, so there are 12 inches / 1.5 feet = 8 plants per foot.  Pat already owns 17 flowers, so she needs 1111 - 17 = 1094 more flowers.  Each flower costs $6, so 1094 * 6 = 6564.  Pat will spend $6564 at the store.",
+        "finish_reason": "eos",
+        "tokens": 123,
+        "metrics": {
+          "parsed_prediction": "6564",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Pat's flower bed is 111 feet long. Each plant needs 1.5 feet of space, so the number of plants needed is $ \\frac{111}{1.5} = 74 $. Pat already owns 17 flowers, so she needs $ 74 - 17 = 57 $ more plants. Each plant costs $6, so the total cost is $ 57 \\times 6 = 342 $. \n\nAnswer: 342",
+        "finish_reason": "eos",
+        "tokens": 106,
+        "metrics": {
+          "parsed_prediction": "342",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

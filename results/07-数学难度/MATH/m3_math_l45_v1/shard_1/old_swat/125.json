@@ -1,0 +1,12 @@
+{
+  "prediction": "The sum of 18 consecutive positive integers is a perfect square. The smallest possible value of this sum is 121.",
+  "tokens": 27,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 225,
+  "index": 125,
+  "id": "MATH/train/algebra/1139",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

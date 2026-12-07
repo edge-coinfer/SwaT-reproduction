@@ -1,0 +1,12 @@
+{
+  "prediction": "The problem is to find how many different ones digits are possible in numbers that Larry likes. Larry likes numbers divisible by 4, such as 20, 4,004, etc. The ones digit of such numbers can be 0, 4. Therefore, there are 2 different ones digits possible.",
+  "tokens": 66,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 5,
+  "index": 188,
+  "id": "MATH/train/prealgebra/56",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

@@ -1,0 +1,16 @@
+{
+  "prediction": "#### 1000 gallons, when it is completely full.",
+  "tokens": 14,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nA tank is to be filled with water. When the tank is one-sixth full, 130 gallons of water are added, making the tank three-fifths full. How many gallons does the tank contain when it is completely full?\n</TASK>\n\n<ANALYSIS>\nThe problem involves determining the total capacity of the tank based on the change in its volume when water is added. The key is to find the difference in the tank's volume between three-fifths full and one-sixth full, which is given as 130 gallons. This difference represents the amount of water added. By setting up an equation based on the fractions of the tank's capacity, we can solve for the total capacity.\n\nA useful consistency check is to ensure that the difference between three-fifths and one-sixth of the tank's capacity equals 130 gallons. This can be done by expressing the fractions with a common denominator and subtracting them. This will help verify that the relationship between the fractions and the added water is correct.",
+    "tokens": 214,
+    "finish_reason": "eos"
+  },
+  "extracted": null,
+  "correct": false,
+  "gold": 300,
+  "index": 36,
+  "id": "MATH/train/prealgebra/77",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

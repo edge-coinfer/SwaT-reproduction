@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 4432,
+  "record_id": "hotpotqa_bridge:validation:5ae361605542994393b9e69b",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Naval Submarine New London",
+        "finish_reason": "eos",
+        "tokens": 6,
+        "metrics": {
+          "parsed_prediction": "naval submarine new london",
+          "exact_match": 0.0,
+          "f1": 0.25
+        }
+      },
+      "plan": {
+        "prediction": "Home of the Submarine Force",
+        "finish_reason": "eos",
+        "tokens": 6,
+        "metrics": {
+          "parsed_prediction": "home of submarine force",
+          "exact_match": 1.0,
+          "f1": 1.0
+        }
+      }
+    }
+  }
+}

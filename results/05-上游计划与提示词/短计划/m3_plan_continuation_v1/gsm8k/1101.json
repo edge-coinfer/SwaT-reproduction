@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1101,
+  "record_id": "gsm8k:test:01101",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Let's solve the problem step by step:\n\n1. Amber ran 8 miles.\n2. Micah ran 3.5 times what Amber ran, so Micah ran $ 3.5 \\times 8 = 28 $ miles.\n3. The total distance ran by all three is 52 miles. So, Ahito ran $ 52 - 8 - 28 = 16 $ miles.\n\nFinal answer: 16",
+        "finish_reason": "eos",
+        "tokens": 95,
+        "metrics": {
+          "parsed_prediction": "16",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Let's solve the problem step by step:\n\n1. Amber ran 8 miles.\n2. Micah ran 3.5 times what Amber ran, so Micah ran $ 3.5 \\times 8 = 28 $ miles.\n3. The total distance ran by all three is 52 miles. So, the distance run by Ahito is $ 52 - 8 - 28 = 16 $ miles.\n\nFinal answer: 16",
+        "finish_reason": "eos",
+        "tokens": 99,
+        "metrics": {
+          "parsed_prediction": "16",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 292,
+  "record_id": "gsm8k:test:00292",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Susan earns $5 every 10 minutes for an online task she does. If she works between 8 a.m. and 11 a.m. and pauses in between for half an hour, the total time she works is 11 a.m. - 8 a.m. = 3 hours = 180 minutes. She works for 180 minutes, so she earns 180 * 5 = 900. However, she pauses for half an hour, so the total time is 180 - 30 = 150 minutes. Therefore, she earns 150 * 5 = 750. The answer is 750.",
+        "finish_reason": "eos",
+        "tokens": 149,
+        "metrics": {
+          "parsed_prediction": "750",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Susan earns $5 every 10 minutes for an online task she does. If she works between 8 a.m. and 11 a.m. and pauses in between for half an hour, the total time she works is 11 a.m. - 8 a.m. = 3 hours = 180 minutes. She works 180 minutes, and earns $5 every 10 minutes, so she earns 180 / 10 = 18 dollars. \n\nAnswer: 18",
+        "finish_reason": "eos",
+        "tokens": 111,
+        "metrics": {
+          "parsed_prediction": "18",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

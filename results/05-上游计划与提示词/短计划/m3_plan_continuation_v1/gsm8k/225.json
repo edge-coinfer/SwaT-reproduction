@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 225,
+  "record_id": "gsm8k:test:00225",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. The time to travel by bus is 6 days.\n2. The time to travel by car is half as many days, so 6 / 2 = 3 days.\n3. The total time for the round trip is 6 + 3 = 9 days.\n\nAnswer: 9",
+        "finish_reason": "eos",
+        "tokens": 62,
+        "metrics": {
+          "parsed_prediction": "9",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "1. The time to travel by bus is 6 days.\n2. The time to travel by car is half as many days, so 6 / 2 = 3 days.\n3. The total time for the round trip is 6 + 3 = 9 days.\n\nAnswer: 9",
+        "finish_reason": "eos",
+        "tokens": 62,
+        "metrics": {
+          "parsed_prediction": "9",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

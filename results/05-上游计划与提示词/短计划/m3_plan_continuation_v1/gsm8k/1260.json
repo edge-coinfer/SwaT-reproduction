@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1260,
+  "record_id": "gsm8k:test:01260",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Jade has taken 210 photos.\n2. She uploads 7 photos in one batch and 6 batches each day.\n3. To find the number of days, divide the total number of photos by the number of photos per batch.\n4. 210 photos / 7 photos per batch = 30 batches.\n5. 30 batches / 6 batches per day = 5 days.\n\nAnswer: 5",
+        "finish_reason": "eos",
+        "tokens": 91,
+        "metrics": {
+          "parsed_prediction": "5",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Jade has taken 210 photos in total.\n2. She uploads 7 photos in one batch and 6 batches each day.\n3. To find the number of days, divide the total number of photos by the number of photos per batch.\n4. $ \\frac{210}{7} = 30 $.\n5. Since she uploads 6 batches each day, divide the number of batches by 6 to find the number of days.\n6. $ \\frac{30}{6} = 5 $.\n\nAnswer: 5",
+        "finish_reason": "eos",
+        "tokens": 117,
+        "metrics": {
+          "parsed_prediction": "5",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

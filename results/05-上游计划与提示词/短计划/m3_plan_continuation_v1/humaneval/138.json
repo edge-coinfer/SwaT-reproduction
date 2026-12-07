@@ -1,0 +1,198 @@
+{
+  "dataset": "humaneval",
+  "index": 138,
+  "record_id": "humaneval:test:HumanEval/138",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "empty": {
+      "empty": {
+        "prediction": "    sum = 0\n    for i in range(4):\n        sum += n\n    return sum == 0\n",
+        "answer_ids": [
+          262,
+          2629,
+          284,
+          220,
+          15,
+          198,
+          262,
+          369,
+          600,
+          304,
+          2088,
+          7,
+          19,
+          982,
+          286,
+          2629,
+          1421,
+          308,
+          198,
+          262,
+          470,
+          2629,
+          621,
+          220,
+          15,
+          198
+        ],
+        "tokens": 26,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "plan": {
+        "prediction": "    sum = 0\n    for i in range(4):\n        sum += n\n    return sum == 0\n",
+        "answer_ids": [
+          262,
+          2629,
+          284,
+          220,
+          15,
+          198,
+          262,
+          369,
+          600,
+          304,
+          2088,
+          7,
+          19,
+          982,
+          286,
+          2629,
+          1421,
+          308,
+          198,
+          262,
+          470,
+          2629,
+          621,
+          220,
+          15,
+          198
+        ],
+        "tokens": 26,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    "plan": {
+      "empty": {
+        "prediction": "    if n >= 8:\n        return True\n    else:\n        return False\n",
+        "answer_ids": [
+          262,
+          421,
+          308,
+          2604,
+          220,
+          23,
+          510,
+          286,
+          470,
+          3007,
+          198,
+          262,
+          770,
+          510,
+          286,
+          470,
+          3557,
+          198
+        ],
+        "tokens": 18,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "plan": {
+        "prediction": "    sum = 0\n    for i in range(4):\n        sum += 2 * i\n    return sum == n\n",
+        "answer_ids": [
+          262,
+          2629,
+          284,
+          220,
+          15,
+          198,
+          262,
+          369,
+          600,
+          304,
+          2088,
+          7,
+          19,
+          982,
+          286,
+          2629,
+          1421,
+          220,
+          17,
+          353,
+          600,
+          198,
+          262,
+          470,
+          2629,
+          621,
+          308,
+          198
+        ],
+        "tokens": 28,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    "original": {
+      "empty": {
+        "prediction": "sum = 0\n    for i in range(1, n + 1):\n        if i % 2 == 0:\n            sum += i\n    return sum == n",
+        "finish_reason": "eos",
+        "tokens": 40,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "IndentationError"
+        }
+      },
+      "plan": {
+        "prediction": "def is_equal_to_sum_even(n):\n    sum = 0\n    for i in range(1, n + 1):\n        sum += i\n        if sum % 4 == 0:\n            return True\n    return False",
+        "finish_reason": "eos",
+        "tokens": 49,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    }
+  }
+}

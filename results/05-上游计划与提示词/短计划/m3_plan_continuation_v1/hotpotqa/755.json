@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 755,
+  "record_id": "hotpotqa_bridge:validation:5ab8634e5542990e739ec8de",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Claiming that Fama and Bogle's research is period dependent.",
+        "finish_reason": "eos",
+        "tokens": 14,
+        "metrics": {
+          "parsed_prediction": "claiming that fama and bogles research is period dependent",
+          "exact_match": 0.0,
+          "f1": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "that Fama and French's research is period dependent.",
+        "finish_reason": "eos",
+        "tokens": 11,
+        "metrics": {
+          "parsed_prediction": "that fama and frenchs research is period dependent",
+          "exact_match": 0.0,
+          "f1": 0.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 365,
+  "record_id": "gsm8k:test:00365",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "6 + 12 = 18",
+        "finish_reason": "eos",
+        "tokens": 9,
+        "metrics": {
+          "parsed_prediction": "18",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The park has 6 girls and twice the number of boys. Let the number of boys be $ x $. Then, the number of girls is 6, and the total number of kids is $ 6 + 2x $. Since there are 6 girls, the number of boys is $ x = 6 $. Therefore, the total number of kids is $ 6 + 2 \\times 6 = 18 $. \n\nAnswer: 18",
+        "finish_reason": "eos",
+        "tokens": 94,
+        "metrics": {
+          "parsed_prediction": "18",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

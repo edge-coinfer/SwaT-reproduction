@@ -1,0 +1,11 @@
+{
+  "prediction": "The equation is $x^2 + ax = -14$. To find integer solutions for $x$, we can rewrite it as:\n\n$$\nx^2 + ax + 14 = 0\n$$\n\nThis is a quadratic equation in $x$. For the solutions to be integers, the discriminant must be a perfect square. The discriminant is:\n\n$$\na^2 - 4(1)(14) = a^2 - 56\n$$\n\nWe are given that $a$ is a positive integer, and the solutions must be integers. Let's denote the solutions as $x_1$ and $x_2$. Then:\n\n$$\nx_1 + x_2 = -a \\quad \\text{and} \\quad x_1 x_2 = 14\n$$\n\nWe need to find integer pairs $(x_1, x_2)$ such that their product is 14 and their sum is $-a$. The possible integer pairs that multiply to 14 are:\n\n- (1, 14)\n- (2, 7)\n- (-1, -14)\n- (-2, -7)\n\nLet's check each pair:\n\n1. $x_1 = 1$, $x_2 = 14$: Sum = 15, so $a = -15$ (not positive)\n2. $x_1 = 2$, $x_2 = 7$: Sum = 9, so $a = -9$ (not positive)\n3. $x_1 = -1$, $x_2 = -14$: Sum = -15, so $a = 15$ (positive)\n4. $x_1 = -2$, $x_2 = -7$: Sum = -9, so $a = 9$ (positive)\n\nThe greatest possible value of $a$ is:\n\n$$\n\\boxed{15}\n$$",
+  "finish_reason": "eos",
+  "tokens": 410,
+  "extracted": 15,
+  "correct": true,
+  "gold": 15,
+  "index": 73,
+  "id": "MATH/train/algebra/1649",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

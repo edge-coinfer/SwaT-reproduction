@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nIf $x + 2y= 4$ and $xy = -8$, what is the value of $x^2 + 4y^2$?\n</TASK>\n\n<ANALYSIS>\nWe are given two equations: $x + 2y = 4$ and $xy = -8$. We need to find the value of $x^2 + 4y^2$.\n\nOne approach is to recognize that $x^2 + 4y^2$ can be rewritten using the identity $(x + 2y)^2 = x^2 + 4y^2 + 4xy$. Since we know $x + 2y = 4$ and $xy = -8$, we can substitute these values into the identity to find $x^2 + 4y^2$.\n\nA useful consistency check is to verify that the values of $x$ and $y$ derived from the equations satisfy both original equations. This ensures that the solution is correct.",
+  "finish_reason": "eos",
+  "tokens": 211,
+  "index": 7,
+  "id": "MATH/train/algebra/1060",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

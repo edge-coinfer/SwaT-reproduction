@@ -1,0 +1,12 @@
+{
+  "prediction": "We are given:\n\n- 1200 people polled.\n- 30% do not like radio: $ 0.30 \\times 1200 = 360 $ people.\n- 10% of the people who do not like radio also do not like music: $ 0.10 \\times 360 = 36 $ people.\n\nSo, the number of people who do not like both radio and music is $ 36 $.\n\nFinal answer: 36",
+  "tokens": 109,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 36,
+  "correct": true,
+  "gold": 36,
+  "index": 204,
+  "id": "MATH/train/prealgebra/1125",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

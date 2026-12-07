@@ -1,0 +1,12 @@
+{
+  "prediction": "The length of the side parallel to the barn that will maximize the area of the pasture is 120 feet.",
+  "tokens": 24,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 120,
+  "index": 95,
+  "id": "MATH/train/algebra/1443",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

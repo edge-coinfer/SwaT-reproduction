@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nIf $x \\cdot (x+y) = x^2 + 8$, what is the value of $xy$?\n</TASK>\n\n<ANALYSIS>\nWe start with the equation $x \\cdot (x+y) = x^2 + 8$. Expanding the left side gives $x^2 + xy = x^2 + 8$. Subtracting $x^2$ from both sides simplifies to $xy = 8$. A useful consistency check is to substitute $xy = 8$ back into the original equation to verify that it holds true for any $x$ and $y$ that satisfy this relationship. This confirms that the value of $xy$ is consistent with the given equation.",
+  "finish_reason": "eos",
+  "tokens": 151,
+  "index": 61,
+  "id": "MATH/train/algebra/1365",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

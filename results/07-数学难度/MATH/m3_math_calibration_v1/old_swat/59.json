@@ -1,0 +1,12 @@
+{
+  "prediction": "We are told that $x\\&=7-x$ and $\\&x = x - 7$.  \nFor $x = 12$, we calculate:  \n$12\\&=7 - 12 = -5$  \n$\\&12 = 12 - 7 = 5$  \nThus, $\\&12\\& = -5 - 5 = -10$.  \n\nFinal answer: 10",
+  "tokens": 93,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 10,
+  "correct": false,
+  "gold": -12,
+  "index": 59,
+  "id": "MATH/train/algebra/349",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 91,
+  "record_id": "gsm8k:test:00091",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Cindy has 4 pets. Marcia has 2 more pets than Cindy, so Marcia has 4 + 2 = 6 pets. Jan has three times the number of pets as Marcia, so Jan has 3 * 6 = 18 pets. The total number of pets is 18 + 6 + 4 = 28.",
+        "finish_reason": "eos",
+        "tokens": 77,
+        "metrics": {
+          "parsed_prediction": "28",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Cindy has 4 pets.  \nMarcia has 2 more pets than Cindy, so Marcia has 4 + 2 = 6 pets.  \nJan has three times the number of pets as Marcia, so Jan has 3 × 6 = 18 pets.  \n\nTotal pets = 4 (Cindy) + 6 (Marcia) + 18 (Jan) = 28.  \n\nAnswer: 28",
+        "finish_reason": "eos",
+        "tokens": 94,
+        "metrics": {
+          "parsed_prediction": "28",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

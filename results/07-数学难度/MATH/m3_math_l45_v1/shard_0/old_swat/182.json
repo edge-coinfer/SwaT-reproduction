@@ -1,0 +1,12 @@
+{
+  "prediction": "The shop has four kinds of donuts, and Bill is to get at least one of each kind. To satisfy this requirement, Bill must choose exactly one donut of each kind, and the total number of combinations is 4.",
+  "tokens": 47,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 10,
+  "index": 182,
+  "id": "MATH/train/prealgebra/479",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

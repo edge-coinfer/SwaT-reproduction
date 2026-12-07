@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 520,
+  "record_id": "gsm8k:test:00520",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "2 + 4 + 12 + 1 + 2 = 23",
+        "finish_reason": "eos",
+        "tokens": 18,
+        "metrics": {
+          "parsed_prediction": "23",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Martha needs to buy wool for 2 skeins for each hat, 4 for a scarf, 12 for a sweater, 1 for a pair of mittens, and 2 for a pair of socks. \n\nCalculating the total skeins needed:\n- Hats: 3 grandchildren × 2 skeins = 6 skeins\n- Scarf: 1 skein\n- Sweater: 12 skeins\n- Mittens: 1 skein\n- Socks: 2 skeins\n\nTotal skeins = 6 + 1 + 12 + 1 + 2 = 22 skeins\n\nAnswer: 22",
+        "finish_reason": "eos",
+        "tokens": 140,
+        "metrics": {
+          "parsed_prediction": "22",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

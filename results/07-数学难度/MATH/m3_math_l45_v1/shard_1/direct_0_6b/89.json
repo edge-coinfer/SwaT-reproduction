@@ -1,0 +1,11 @@
+{
+  "prediction": "To find Mary's average speed for the round trip, we first calculate the total distance and the total time taken.\n\n- The distance uphill is 1 km.\n- The distance downhill is also 1 km.\n- Total distance for the round trip is $1 + 1 = 2$ km.\n\n- Time uphill: 30 minutes.\n- Time downhill: 10 minutes.\n\nTotal time for the round trip: $30 + 10 = 40$ minutes.\n\nConvert the total time to hours: $40 \\text{ minutes} = \\frac{40}{60} = \\frac{2}{3} \\text{ hours}$.\n\nAverage speed = Total distance / Total time = $2 \\text{ km} / \\frac{2}{3} \\text{ hours} = 3 \\text{ km/hr}$.\n\n#### 3",
+  "finish_reason": "eos",
+  "tokens": 181,
+  "extracted": 3,
+  "correct": true,
+  "gold": 3,
+  "index": 89,
+  "id": "MATH/train/algebra/275",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

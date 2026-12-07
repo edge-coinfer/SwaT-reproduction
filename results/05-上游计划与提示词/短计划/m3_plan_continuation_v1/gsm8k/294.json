@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 294,
+  "record_id": "gsm8k:test:00294",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The oldest son is 8 years old, the youngest is half as old as the oldest, so the youngest is 4 years old. When he asks his 2 sons to wash as many oranges as they are years old, they wash 8 and 4 oranges respectively. The total number of oranges washed is 8 + 4 = 12. Since he starts with 15 oranges, the number of oranges left unwashed is 15 - 12 = 3.",
+        "finish_reason": "eos",
+        "tokens": 101,
+        "metrics": {
+          "parsed_prediction": "3",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The oldest son is 8 years old, the youngest is half as old as the oldest, so the youngest is 4 years old. When the oldest son asks his 2 sons to wash as many oranges as they are years old, they wash 8 and 4 oranges respectively. The total number of oranges washed is 8 + 4 = 12. Since Will buys 15 oranges and 12 are washed, the number of oranges left unwashed is 15 - 12 = 3. \n\nAnswer: 3",
+        "finish_reason": "eos",
+        "tokens": 113,
+        "metrics": {
+          "parsed_prediction": "3",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

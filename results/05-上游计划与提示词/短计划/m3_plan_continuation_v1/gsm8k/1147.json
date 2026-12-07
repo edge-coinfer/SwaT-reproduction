@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1147,
+  "record_id": "gsm8k:test:01147",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Calculate the total number of picture scenes:  \n   45 large + 36 medium + 49 small = 120 scenes.\n\n2. Calculate the total number of days required:  \n   120 scenes / 5 large scenes/day = 24 days.  \n   120 scenes / 6 medium scenes/day = 20 days.  \n   120 scenes / 7 small scenes/day = 17.14 days.  \n\n3. Since the project requires all scenes, and she can only draw one type per day, the minimum number of days is 24.  \n\nAnswer: 24",
+        "finish_reason": "eos",
+        "tokens": 139,
+        "metrics": {
+          "parsed_prediction": "24",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Calculate the number of days required to complete each type of picture scene:\n   - Large: 45 / 5 = 9 days\n   - Medium: 36 / 6 = 6 days\n   - Small: 49 / 7 = 7 days\n\n2. Add the number of days for each type of scene:\n   - 9 + 6 + 7 = 22 days\n\nAnswer: 22",
+        "finish_reason": "eos",
+        "tokens": 95,
+        "metrics": {
+          "parsed_prediction": "22",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

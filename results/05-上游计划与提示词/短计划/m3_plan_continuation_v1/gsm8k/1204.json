@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1204,
+  "record_id": "gsm8k:test:01204",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "# Calculate the number of shells found by each group\nAlphas = 0.4 * 700\nThe_finders = 0.6 * (700 - Alphas)\nGogetters = 700 - Alphas - The_finders\n\n# Output the result\nprint(Gogetters)",
+        "finish_reason": "eos",
+        "tokens": 68,
+        "metrics": {
+          "parsed_prediction": "700",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The total number of shells is 700. Team Alphas found 40% of the shells, which is 700 * 0.4 = 280. Team The finders found 60% of the remaining shells, which is 700 - 280 = 420. Team Gogetters found 60% of the remaining shells, which is 420 * 0.6 = 252. \n\nThe answer is 252.",
+        "finish_reason": "eos",
+        "tokens": 111,
+        "metrics": {
+          "parsed_prediction": "252",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "2022-II-7",
+  "index": 27,
+  "year": 2022,
+  "gold": 192,
+  "signature": "3fb232d76af2d499162e361ab8f14750e6ba11f246189d5a0b2e8cb08fdd1eb7",
+  "prompt_tokens": 113,
+  "prediction": "We are given two circles with radii 6 and 24 that are externally tangent. We are to find the area of the triangular region bounded by the three common tangent lines of these two circles.\n\n---\n\n### Step 1: Understand the Geometry\n\n- The two circles are **externally tangent**, so the distance between their centers is the sum of their radii:\n  $$\n  d = 6 + 24 = 30\n  $$\n\n- The **three common tangent lines** of two circles are:\n  1. The **common external tangent** that does not cross between the circles.\n  2. The **common internal tangent** that crosses between the circles.\n  3. The **line connecting the centers** of the two circles.\n\n- The triangle is formed by the **three common tangents**.\n\n---\n\n### Step 2: Use Similar Triangles\n\nLet’s consider the triangle formed by the two centers and the point of tangency of the internal tangent.\n\n- The triangle formed by the centers and the point of tangency is a **right triangle** with:\n  - One leg = 6 (radius of smaller circle)\n  - Another leg = 24 (radius of larger circle)\n  - Hypotenuse = 30 (distance between centers)\n\nThis is a **3-4-5 triangle** scaled by 6.\n\n---\n\n### Step 3: Use Similarity to Find the Area\n\nThe triangle formed by the three common tangents is **similar** to the triangle formed by the centers and the point of tangency.\n\nThe **area of the triangle formed by the centers and the point of tangency** is:\n$$\n\\text{Area} = \\frac{1}{2} \\cdot 6 \\cdot 24 = 72\n$$\n\nSince the triangle formed by the three common tangents is **similar** to this triangle, and the scale factor is the same as the ratio of the radii (6:24 = 1:4), the area of the larger triangle is:\n$$\n\\text{Area} = 72 \\cdot 4^2 = 72 \\cdot 16 = 1152\n$$\n\n---\n\n### Final Answer\n\n#### 1152",
+  "tokens": 470,
+  "finish_reason": "eos",
+  "score": {
+    "extracted": null,
+    "correct": false,
+    "strict_format": false
+  }
+}

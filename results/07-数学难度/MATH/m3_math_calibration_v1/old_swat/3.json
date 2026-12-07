@@ -1,0 +1,12 @@
+{
+  "prediction": "The ball is dropped from a height of 243 cm. After each bounce, it bounces back to $\\frac{2}{3}$ of the height. We need to find after how many bounces the ball first rises less than 30 cm.\n\n1. First bounce: $243 \\times \\frac{2}{3} = 162$ cm\n2. Second bounce: $162 \\times \\frac{2}{3} = 108$ cm\n3. Third bounce: $108 \\times \\frac{2}{3} = 72$ cm\n4. Fourth bounce: $72 \\times \\frac{2}{3} = 48$ cm\n\nAfter the fourth bounce, the ball rises less than 30 cm. Therefore, the answer is 4.",
+  "tokens": 178,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 4,
+  "correct": false,
+  "gold": 6,
+  "index": 3,
+  "id": "MATH/train/algebra/1567",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

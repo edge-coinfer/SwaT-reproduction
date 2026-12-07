@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 134,
+  "record_id": "gsm8k:test:00134",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Tom gets 4 car washes a month.  If each car wash costs $15 how much does he pay in a year?\n\n1. Calculate the monthly cost: 4 car washes * $15 = $60\n2. Multiply by 12 months: $60 * 12 = $720\n\nAnswer: 720",
+        "finish_reason": "eos",
+        "tokens": 77,
+        "metrics": {
+          "parsed_prediction": "720",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Tom gets 4 car washes a month. If each car wash costs $15, then in a year he pays $15 * 4 * 12 = $720.",
+        "finish_reason": "eos",
+        "tokens": 41,
+        "metrics": {
+          "parsed_prediction": "720",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

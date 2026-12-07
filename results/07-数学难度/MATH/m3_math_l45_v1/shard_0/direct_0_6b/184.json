@@ -1,0 +1,11 @@
+{
+  "prediction": "To find the number of different prime factors in the prime factorization of $87 \\cdot 89 \\cdot 91 \\cdot 93$, we first factor each number:\n\n- $87 = 3 \\cdot 29$\n- $89$ is a prime number\n- $91 = 7 \\cdot 13$\n- $93 = 3 \\cdot 31$\n\nNow, combining all the prime factors:\n\n- $3 \\cdot 29 \\cdot 89 \\cdot 7 \\cdot 13 \\cdot 3 \\cdot 31$\n\nCombining like terms, we get:\n\n- $3^2 \\cdot 7 \\cdot 13 \\cdot 29 \\cdot 31 \\cdot 89$\n\nSo, the different prime factors are: $3, 7, 13, 29, 31, 89$\n\nThere are **6 different prime factors**.\n\n#### NUMBER, 6",
+  "finish_reason": "eos",
+  "tokens": 210,
+  "extracted": null,
+  "correct": false,
+  "gold": 6,
+  "index": 184,
+  "id": "MATH/train/prealgebra/1037",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

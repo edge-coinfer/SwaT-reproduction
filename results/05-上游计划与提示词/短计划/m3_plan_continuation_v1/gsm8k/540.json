@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 540,
+  "record_id": "gsm8k:test:00540",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "18",
+        "finish_reason": "eos",
+        "tokens": 3,
+        "metrics": {
+          "parsed_prediction": "18",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Start with $18.\n2. The eldest added $5 to his share, so his total becomes $23.\n3. He added another $10, making his total $33.\n4. He spent $8, leaving him with $25.\n5. He saved some money and spent $8, leaving him with $17.\n6. He tripled the amount he had left, so he now has $51.\n\nAnswer: 51",
+        "finish_reason": "eos",
+        "tokens": 99,
+        "metrics": {
+          "parsed_prediction": "51",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

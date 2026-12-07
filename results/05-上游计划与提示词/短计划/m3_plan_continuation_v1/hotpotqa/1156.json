@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 1156,
+  "record_id": "hotpotqa_bridge:validation:5ade450b5542997c77adedc5",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Boston, Providence, Hartford, Philadelphia, Wilmington, Baltimore, Washington, D.C.",
+        "finish_reason": "eos",
+        "tokens": 17,
+        "metrics": {
+          "parsed_prediction": "boston providence hartford philadelphia wilmington baltimore washington dc",
+          "exact_match": 0.0,
+          "f1": 0.8
+        }
+      },
+      "plan": {
+        "prediction": "Providence, Hartford, Boston, Philadelphia, and Wilmington, D.C.",
+        "finish_reason": "eos",
+        "tokens": 15,
+        "metrics": {
+          "parsed_prediction": "providence hartford boston philadelphia and wilmington dc",
+          "exact_match": 0.0,
+          "f1": 0.7368421052631579
+        }
+      }
+    }
+  }
+}

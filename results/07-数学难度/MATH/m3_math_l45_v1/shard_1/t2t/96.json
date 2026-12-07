@@ -1,0 +1,16 @@
+{
+  "prediction": "#### 25\n\n#### 25",
+  "tokens": 9,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nThe hypotenuse of a right triangle measures 10 inches and one angle is $45^{\\circ}$. What is the number of square inches in the area of the triangle?\n</TASK>\n\n<ANALYSIS>\nThis is a right triangle with one angle of $45^{\\circ}$, which means it is a 45-45-90 triangle. In such triangles, the legs are equal in length, and the hypotenuse is $\\sqrt{2}$ times the length of each leg. Given the hypotenuse is 10 inches, each leg can be calculated as $10 / \\sqrt{2}$. The area of the triangle can then be found using the formula $\\frac{1}{2} \\times \\text{base} \\times \\text{height}$, where both the base and height are equal to $10 / \\sqrt{2}$.\n\nA useful consistency check is to verify that the legs are equal and that the hypotenuse squared equals the sum of the squares of the legs. This ensures the triangle is correctly identified as a 45-45-90 triangle.",
+    "tokens": 241,
+    "finish_reason": "eos"
+  },
+  "extracted": 25,
+  "correct": true,
+  "gold": 25,
+  "index": 96,
+  "id": "MATH/train/prealgebra/785",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

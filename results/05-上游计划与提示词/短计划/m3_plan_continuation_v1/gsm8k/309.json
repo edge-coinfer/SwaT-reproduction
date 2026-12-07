@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 309,
+  "record_id": "gsm8k:test:00309",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "15 / 3 = 5\n15 / 5 = 3\n5 + 3 = 8\nAnswer: 8",
+        "finish_reason": "eos",
+        "tokens": 30,
+        "metrics": {
+          "parsed_prediction": "8",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "After fifteen days, Helena's serum causes a person to grow an extra arm every three days and an extra leg every five days. The total number of limbs grown is calculated as follows:\n\n- Arms: 15 days / 3 days = 5 arms\n- Legs: 15 days / 5 days = 3 legs\n\nTotal limbs grown: 5 arms + 3 legs = 8 limbs\n\nAnswer: 8",
+        "finish_reason": "eos",
+        "tokens": 89,
+        "metrics": {
+          "parsed_prediction": "8",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "2025-dataset-8",
+  "gold": 62,
+  "year": 2025,
+  "signature": "9879bf4d445f9ff4f3497c79254652bf66bf50981bfe97ffdd3df2b1226856fc",
+  "t2t": {
+    "prediction": "#### 15\n\nThe y-coordinate of the unique point in the fourth quadrant is $ \\frac{a - \\sqrt{b}}{c} $, where $ a = 15 $, $ b = 25 $, and $ c = 1 $. Therefore, $ a + b + c = 15 + 25 + 1 = 41 $. \n\n#### 41",
+    "tokens": 86,
+    "finish_reason": "eos",
+    "sender": {
+      "prediction": "<TASK>\nThe parabola with equation $y = x^2 - 4$ is rotated $60^\\circ$ counterclockwise around the origin. The unique point in the fourth quadrant where the original parabola and its image intersect has $y$-coordinate $\\frac{a - \\sqrt{b}}{c}$, where $a$, $b$, and $c$ are positive integers, and $a$ and $c$ are relatively prime. Find $a + b + c$.\n</TASK>\n\n<ANALYSIS>\nTo solve this problem, we need to find the intersection of the original parabola $y = x^2 - 4$ and its image after a $60^\\circ$ counterclockwise rotation about the origin. \n\nFirst, we derive the equation of the rotated parabola. A rotation of a point $(x, y)$ by $60^\\circ$ counterclockwise around the origin transforms it to:\n$$\n(x', y') = (x\\cos 60^\\circ - y\\sin 60^\\circ, x\\sin 60^\\circ + y\\cos 60^\\circ)\n$$\nUsing $\\cos 60^\\circ = \\frac{1}{2}$ and $\\sin 60^\\circ = \\frac{\\sqrt{3}}{2}$, the transformation becomes:\n$$\nx' = \\frac{1}{2}x - \\frac{\\sqrt{3}}{2}y, \\quad y' = \\frac{\\sqrt{3}}{2}x + \\frac{1}{2}y\n$$\nTo find the equation of the rotated parabola, we solve for $x$ and $y$ in terms of $x'$ and $y'$, and substitute into the original equation $y = x^2 - 4$.\n\nNext, we find the intersection points of the original parabola and the rotated parabola. Since the problem specifies a unique point in the fourth quadrant, we focus on that intersection.\n\nA useful consistency check is to verify that the intersection point satisfies both the original and rotated equations, and that it lies in the fourth quadrant (i.e., $x > 0$, $y < 0$). This ensures that the solution is correct and matches the problem's conditions.",
+      "tokens": 490,
+      "finish_reason": "eos"
+    },
+    "score": {
+      "extracted": 41,
+      "correct": false,
+      "strict_format": true
+    }
+  },
+  "old_swat": {
+    "prediction": "The unique point in the fourth quadrant where the original parabola and its image intersect has $y$-coordinate $\\frac{a - \\sqrt{b}}{c}$, where $a$ and $c$ are relatively prime. The answer is 12.",
+    "tokens": 56,
+    "finish_reason": "eos",
+    "sender_generated_tokens": 0,
+    "score": {
+      "extracted": null,
+      "correct": false,
+      "strict_format": false
+    }
+  },
+  "checkpoint_stat": [
+    3033320739,
+    1796028083007004456
+  ],
+  "aime_swat": {
+    "prediction": "Let $x^2 - 4y = 0$ be the original equation. The parabola is rotated counterclockwise by $60^\\circ$ . The equation of the rotated parabola is $x^2 - 4y = 0$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y) = (0, 0)$ . The point of intersection is $(x, y)",
+    "tokens": 2048,
+    "finish_reason": "cutoff",
+    "sender_generated_tokens": 0,
+    "score": {
+      "extracted": null,
+      "correct": false,
+      "strict_format": false
+    }
+  }
+}

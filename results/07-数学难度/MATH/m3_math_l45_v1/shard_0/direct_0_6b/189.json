@@ -1,0 +1,11 @@
+{
+  "prediction": "To find the value of $ k $, we need to find the point of intersection of the three lines:\n\n1. $ y = 5x + 3 $\n2. $ y = -2x - 25 $\n3. $ y = 3x + k $\n\nWe can find the point of intersection by solving the system of equations. Let's find the intersection of the first two lines:\n\nSet $ 5x + 3 = -2x - 25 $:\n\n$$\n5x + 3 = -2x - 25 \\\\\n5x + 2x = -25 - 3 \\\\\n7x = -28 \\\\\nx = -4\n$$\n\nNow substitute $ x = -4 $ into one of the equations to find $ y $. Let's use the first equation:\n\n$$\ny = 5(-4) + 3 = -20 + 3 = -17\n$$\n\nNow we have the point of intersection: $ (-4, -17) $.\n\nSince the lines intersect at the same point, we can now find $ k $ by substituting $ x = -4 $ and $ y = -17 $ into the third equation $ y = 3x + k $:\n\n$$\n-17 = 3(-4) + k \\\\\n-17 = -12 + k \\\\\nk = -17 + 12 \\\\\nk = -5\n$$\n\nThe value of $ k $ is:\n\n$$\n\\boxed{-5}\n$$",
+  "finish_reason": "eos",
+  "tokens": 318,
+  "extracted": -5,
+  "correct": true,
+  "gold": -5,
+  "index": 189,
+  "id": "MATH/train/algebra/1115",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

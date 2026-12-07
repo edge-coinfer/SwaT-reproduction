@@ -1,0 +1,16 @@
+{
+  "id": "2025-dataset-0",
+  "index": 90,
+  "year": 2025,
+  "gold": 70,
+  "signature": "3fb232d76af2d499162e361ab8f14750e6ba11f246189d5a0b2e8cb08fdd1eb7",
+  "prompt_tokens": 104,
+  "prediction": "We are given that $ 17_b $ is a divisor of $ 97_b $, and we are to find the sum of all integer bases $ b > 9 $ for which this is true.\n\n---\n\n### Step 1: Convert the numbers to base 10\n\nIn base $ b $, the number $ 17_b $ is:\n\n$$\n1 \\cdot b + 7 = b + 7\n$$\n\nSimilarly, the number $ 97_b $ is:\n\n$$\n9 \\cdot b + 7 = 9b + 7\n$$\n\nWe are told that $ 17_b $ divides $ 97_b $, so:\n\n$$\nb + 7 \\mid 9b + 7\n$$\n\n---\n\n### Step 2: Use the divisibility condition\n\nWe want:\n\n$$\nb + 7 \\mid 9b + 7\n$$\n\nThis means that $ 9b + 7 $ is divisible by $ b + 7 $. So we can write:\n\n$$\n9b + 7 = k(b + 7)\n$$\n\nfor some integer $ k $. Let's solve for $ k $:\n\n$$\n9b + 7 = k(b + 7)\n$$\n\n$$\n9b + 7 = kb + 7k\n$$\n\n$$\n9b - kb = 7k - 7\n$$\n\n$$\nb(9 - k) = 7(k - 1)\n$$\n\n$$\nb = \\frac{7(k - 1)}{9 - k}\n$$\n\nWe now look for integer values of $ k $ such that $ b > 9 $ and $ b $ is an integer.\n\n---\n\n### Step 3: Try integer values of $ k $\n\nWe want $ b > 9 $, so we try values of $ k $ such that $ b $ is an integer and $ b > 9 $.\n\nTry $ k = 8 $:\n\n$$\nb = \\frac{7(8 - 1)}{9 - 8} = \\frac{7 \\cdot 7}{1} = 49\n$$\n\nTry $ k = 7 $:\n\n$$\nb = \\frac{7(7 - 1)}{9 - 7} = \\frac{7 \\cdot 6}{2} = 21\n$$\n\nTry $ k = 6 $:\n\n$$\nb = \\frac{7(6 - 1)}{9 - 6} = \\frac{7 \\cdot 5}{3} = \\frac{35}{3} \\quad \\text{(not an integer)}\n$$\n\nTry $ k = 5 $:\n\n$$\nb = \\frac{7(5 - 1)}{9 - 5} = \\frac{7 \\cdot 4}{4} = 7 \\quad \\text{(too small)}\n$$\n\nTry $ k = 10 $:\n\n$$\nb = \\frac{7(10 - 1)}{9 - 10} = \\frac{7 \\cdot 9}{-1} = -63 \\quad \\text{(not valid)}\n$$\n\nSo the only valid values of $ b > 9 $ are:\n\n$$\nb = 21, 49\n$$\n\n---\n\n### Step 4: Sum the valid bases\n\n$$\n21 + 49 = 70\n$$\n\n---\n\n#### 70",
+  "tokens": 729,
+  "finish_reason": "eos",
+  "score": {
+    "extracted": 70,
+    "correct": true,
+    "strict_format": true
+  }
+}

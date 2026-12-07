@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nA company that sells widgets has to pay $\\$500$ in maintenance fees each day and then it pays each worker $\\$15$ per hour. Each worker makes 5 widgets per hour, which are sold at $\\$3.10$ each. What is the least number of workers the company has to hire in order to make a profit in an 8-hour workday?\n</TASK>\n\n<ANALYSIS>\nTo determine the least number of workers needed for the company to make a profit, we need to calculate the total revenue from selling widgets and compare it to the total costs (maintenance fees and worker wages). \n\nFirst, calculate the revenue per worker per day: each worker makes 5 widgets per hour, and there are 8 hours in a workday. So, each worker produces $5 \\times 8 = 40$ widgets per day. Each widget is sold for $\\$3.10$, so the revenue per worker per day is $40 \\times 3.10 = \\$124$.\n\nNext, calculate the total daily cost for the company. The company has a fixed maintenance fee of $\\$500$ per day. Each worker is paid $\\$15$ per hour for 8 hours, so each worker's daily wage is $15 \\times 8 = \\$120$. Therefore, the total cost for $n$ workers is $500 + 120n$.\n\nTo make a profit, the total revenue must be greater than the total cost. So, we need $124n > 500 + 120n$. Solving this inequality will give the minimum number of workers needed.\n\nA useful consistency check is to verify that the revenue per worker is indeed $\\$124$ and that the daily wage per worker is $\\$120$. This ensures that the calculations are correct before solving the inequality.",
+  "finish_reason": "eos",
+  "tokens": 403,
+  "index": 74,
+  "id": "MATH/train/prealgebra/346",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

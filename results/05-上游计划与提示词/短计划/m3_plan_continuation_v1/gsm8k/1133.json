@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1133,
+  "record_id": "gsm8k:test:01133",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Grandma walks 2 miles on the beach and 1 mile on the sidewalk.  On the beach, she walks at twice the rate of speed.  If 40 minutes of her walk is spent on the beach, then the time it takes to complete the entire 3-mile walk is 40 minutes + (1 mile / 2 miles per hour) * 60 minutes.  The answer is 40 + 30 = 70.",
+        "finish_reason": "eos",
+        "tokens": 97,
+        "metrics": {
+          "parsed_prediction": "70",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Grandma walks 2 miles on the beach and 1 mile on the sidewalk. The rate on the beach is twice the rate on the sidewalk. If 40 minutes are spent on the beach, then the time on the sidewalk is 40 minutes / 2 = 20 minutes. The total time is 40 + 20 = 60 minutes. However, the problem states that the entire walk is 3 miles. The time on the beach is 40 minutes, and the time on the sidewalk is 20 minutes. The total time is 60 minutes. But the problem says that the entire walk is 3 miles. The time on the beach is 40 minutes, and the time on the sidewalk is 20 minutes. The total time is 60 minutes. However, the problem says that the entire walk is 3 miles. The time on the beach is 40 minutes, and the time on the sidewalk is 20 minutes. The total time is 60 minutes. But the problem says that the entire walk is 3 miles. The time on the beach is 40 minutes, and the time on the sidewalk is 20 minutes. The total time is 60 minutes. However, the problem says that the entire walk is 3 miles. The time on the beach is 40 minutes, and the time on the sidewalk is 20 minutes. The total time is 60 minutes. But the problem says that the entire walk is 3 miles. The time on the beach is 40 minutes, and the time on the sidewalk is 20 minutes. The total time is 60 minutes. However, the problem says that the entire walk is 3 miles. The time on the beach is 40 minutes, and the time on the sidewalk is 20 minutes. The total time is 60 minutes. But the problem says that the entire walk is 3 miles. The time on the beach is 40 minutes, and the time on the sidewalk is 20 minutes. The total time is 60 minutes. However, the problem says that the entire walk is 3 miles. The time on the beach is 40 minutes, and the time on the sidewalk is 20 minutes. The total time is 60 minutes. But the problem says that the entire walk is 3 miles. The time on the beach is 40 minutes,",
+        "finish_reason": "cutoff",
+        "tokens": 512,
+        "metrics": {
+          "parsed_prediction": "40",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

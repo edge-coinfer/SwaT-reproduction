@@ -1,0 +1,11 @@
+{
+  "prediction": "We know that $7$ oranges weigh the same as $5$ apples. So, the weight of $1$ orange is equal to $\\frac{5}{7}$ apples.\n\nSince Jimmy has $28$ oranges, the number of apples needed to equal the weight of his $28$ oranges is:\n\n$$\n28 \\times \\frac{5}{7} = 20\n$$\n\nThus, Jimmy would need $20$ apples to equal the weight of his $28$ oranges.\n\n#### 20 apples.",
+  "finish_reason": "eos",
+  "tokens": 112,
+  "extracted": null,
+  "correct": false,
+  "gold": 20,
+  "index": 126,
+  "id": "MATH/train/prealgebra/327",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

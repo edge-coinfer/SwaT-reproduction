@@ -1,0 +1,12 @@
+{
+  "prediction": "The prime dates occurred on 2/7 and 2/11. Therefore, the number of prime dates occurred in 2007 is 2.",
+  "tokens": 34,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 52,
+  "index": 46,
+  "id": "MATH/train/prealgebra/664",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

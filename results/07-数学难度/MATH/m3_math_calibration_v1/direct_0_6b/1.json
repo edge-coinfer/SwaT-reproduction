@@ -1,0 +1,11 @@
+{
+  "prediction": "We are given the following:\n\n- $ p > 1 $, $ q > 1 $\n- $ \\frac{1}{p} + \\frac{1}{q} = 1 $\n- $ pq = 4 $\n\nWe are to find $ q $.\n\n### Step 1: Use the second equation to express $ p $ in terms of $ q $.\n\nFrom $ pq = 4 $, we get:\n\n$$\np = \\frac{4}{q}\n$$\n\n### Step 2: Substitute into the first equation.\n\n$$\n\\frac{1}{p} + \\frac{1}{q} = 1\n$$\n\nSubstitute $ p = \\frac{4}{q} $:\n\n$$\n\\frac{1}{\\frac{4}{q}} + \\frac{1}{q} = 1\n$$\n\n$$\n\\frac{q}{4} + \\frac{1}{q} = 1\n$$\n\n### Step 3: Multiply through by $ 4q $ to eliminate denominators:\n\n$$\nq^2 + 4 = 4q\n$$\n\n$$\nq^2 - 4q + 4 = 0\n$$\n\n### Step 4: Solve the quadratic equation.\n\n$$\nq^2 - 4q + 4 = 0\n$$\n\nThis factors as:\n\n$$\n(q - 2)^2 = 0\n$$\n\nSo, $ q = 2 $\n\n### Final Answer:\n\n$$\n\\boxed{2}\n$$",
+  "finish_reason": "eos",
+  "tokens": 317,
+  "extracted": 2,
+  "correct": true,
+  "gold": 2,
+  "index": 1,
+  "id": "MATH/train/algebra/1453",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

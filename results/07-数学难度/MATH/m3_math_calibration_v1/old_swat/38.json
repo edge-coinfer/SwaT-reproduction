@@ -1,0 +1,12 @@
+{
+  "prediction": "Baxter received 6 more raisins than Carter, and Carter received half the number of raisins Bryce received. Let's solve this step by step:\n\n1. Let Carter's number of raisins be $ x $.\n2. Then Bryce's number of raisins is $ x + 6 $.\n3. According to the problem, Carter received half the number of raisins Bryce received, so $ x = \\frac{1}{2}(x + 6) $.\n4. Multiply both sides by 2: $ 2x = x + 6 $.\n5. Subtract $ x $ from both sides: $ x = 6 $.\n6. Therefore, Bryce's number of raisins is $ 6 + 6 = 12 $.\n\nFinal answer: 12",
+  "tokens": 164,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 12,
+  "correct": true,
+  "gold": 12,
+  "index": 38,
+  "id": "MATH/train/prealgebra/35",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

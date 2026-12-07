@@ -1,0 +1,12 @@
+{
+  "prediction": "John must deliver 10 pizzas for each delivery, and he spends $3 on gas for each pizza. The total cost for the car is $5000. To earn back the money, he must deliver 10 pizzas for $100, which is $5000 divided by $100 per pizza. Therefore, the minimum number of pizzas is 10.",
+  "tokens": 82,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 715,
+  "index": 148,
+  "id": "MATH/train/prealgebra/312",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

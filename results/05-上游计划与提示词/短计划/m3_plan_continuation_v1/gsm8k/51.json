@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 51,
+  "record_id": "gsm8k:test:00051",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Tom's ship can travel at 10 miles per hour.  He is sailing from 1 to 4 PM.  He then travels back at a rate of 6 mph.  The time it takes him to get back is 1 hour.",
+        "finish_reason": "eos",
+        "tokens": 52,
+        "metrics": {
+          "parsed_prediction": "1",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Tom's ship travels at 10 mph from 1 to 4 PM, then at 6 mph back. The time to travel from 1 to 4 PM is 3 hours, and the time to travel back is 3 hours. The total time is 6 hours.",
+        "finish_reason": "eos",
+        "tokens": 59,
+        "metrics": {
+          "parsed_prediction": "6",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

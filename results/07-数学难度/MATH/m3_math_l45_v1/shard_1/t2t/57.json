@@ -1,0 +1,16 @@
+{
+  "prediction": "#### 2000\n\nThe ball travels 100 feet to the first hit. Each subsequent bounce contributes twice the rebound distance (up and down). The first drop is 100 feet. The second drop is half of 100 feet, so 50 feet. The third drop is half of 50 feet, so 25 feet. The fourth drop is half of 25 feet, so 12.5 feet. The total distance is 100 + 2*50 + 2*25 + 2*12.5 = 100 + 100 + 50 + 25 = 275 feet. However, the fourth hit only counts once, so the total distance is 100 + 2*50 + 2*25 = 275 feet. \n\n#### 275",
+  "tokens": 193,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nA super ball is dropped from 100 feet and rebounds half the distance it falls each time it bounces. How many feet will the ball have traveled when it hits the ground the fourth time?\n</TASK>\n\n<ANALYSIS>\nThe ball is initially dropped from 100 feet, so it travels 100 feet to the first hit. Each subsequent bounce involves the ball traveling up and then down again, with the distance halved each time. To find the total distance traveled when it hits the ground the fourth time, we need to account for the initial drop and the subsequent bounces. The key is to recognize that each bounce (except the first drop) contributes twice the rebound distance (up and down), except for the final hit, which only counts once. A useful consistency check is to verify that the total distance increases with each bounce, and that the distances form a geometric sequence. \n</ANALYSIS>",
+    "tokens": 193,
+    "finish_reason": "eos"
+  },
+  "extracted": 275,
+  "correct": true,
+  "gold": 275,
+  "index": 57,
+  "id": "MATH/train/algebra/1370",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

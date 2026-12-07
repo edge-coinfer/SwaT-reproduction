@@ -1,0 +1,12 @@
+{
+  "prediction": "The least common multiple of $x$, $10$, and $14$ is $70$. To find the greatest possible value of $x$, we need to find the largest number that is a divisor of $70$ and is less than or equal to $14$. The divisors of $70$ are $1, 2, 5, 7, 10, 14, 35, 70$. The largest divisor less than or equal to $14$ is $14$. Therefore, the greatest possible value of $x$ is $14$.",
+  "tokens": 128,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 70,
+  "index": 76,
+  "id": "MATH/train/prealgebra/1009",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

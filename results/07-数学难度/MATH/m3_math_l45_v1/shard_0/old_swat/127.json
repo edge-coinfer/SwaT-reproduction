@@ -1,0 +1,12 @@
+{
+  "prediction": "We are given the equation $f(-2) + f(2) + f(a) = 0$, where $f(n) = \\left\\lfloor n^2 - 2 \\right\\rfloor$ if $n < 0$, and $f(n) = 2n - 20$ if $n \\geq 0$.\n\n1. Calculate $f(-2)$:  \n   $f(-2) = (-2)^2 - 2 = 4 - 2 = 2$\n\n2. Calculate $f(2)$:  \n   $f(2) = 2(2) - 20 = 4 - 20 = -16$\n\n3. Set up the equation:  \n   $2 + (-16) + f(a) = 0$  \n   $f(a) = 14$\n\n4. Solve for $a$:  \n   $f(a) = 14$  \n   Since $f(a) = 2a - 20$, we have:  \n   $2a - 20 = 14$  \n   $2a = 34$  \n   $a = 17$\n\n5. The positive difference between $a$ and $-2$ is:  \n   $|17 - (-2)| = 19$\n\nAnswer: 19",
+  "tokens": 290,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 19,
+  "correct": false,
+  "gold": 21,
+  "index": 127,
+  "id": "MATH/train/algebra/1287",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

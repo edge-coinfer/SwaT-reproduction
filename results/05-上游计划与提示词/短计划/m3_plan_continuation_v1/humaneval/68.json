@@ -1,0 +1,243 @@
+{
+  "dataset": "humaneval",
+  "index": 68,
+  "record_id": "humaneval:test:HumanEval/68",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "empty": {
+      "empty": {
+        "prediction": "    return [min((i for i, x in enumerate(arr) if x % 2 == 0), i) for i, x in enumerate(arr)]\n",
+        "answer_ids": [
+          262,
+          470,
+          508,
+          1065,
+          1188,
+          72,
+          369,
+          600,
+          11,
+          856,
+          304,
+          13252,
+          10939,
+          8,
+          421,
+          856,
+          1018,
+          220,
+          17,
+          621,
+          220,
+          15,
+          701,
+          600,
+          8,
+          369,
+          600,
+          11,
+          856,
+          304,
+          13252,
+          10939,
+          5563
+        ],
+        "tokens": 33,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "TypeError"
+        }
+      },
+      "plan": {
+        "prediction": "    for i in range(len(arr)):\n        if arr[i] % 2 == 0:\n            return arr[i], i\n    return None\n",
+        "answer_ids": [
+          262,
+          369,
+          600,
+          304,
+          2088,
+          6901,
+          10939,
+          9957,
+          286,
+          421,
+          2890,
+          989,
+          60,
+          1018,
+          220,
+          17,
+          621,
+          220,
+          15,
+          510,
+          310,
+          470,
+          2890,
+          989,
+          1125,
+          600,
+          198,
+          262,
+          470,
+          2240,
+          198
+        ],
+        "tokens": 31,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    "plan": {
+      "empty": {
+        "prediction": "    for i in range(len(arr)):\n        if arr[i] % 2 == 0:\n            return [arr[i], i]\n    return []",
+        "answer_ids": [
+          262,
+          369,
+          600,
+          304,
+          2088,
+          6901,
+          10939,
+          9957,
+          286,
+          421,
+          2890,
+          989,
+          60,
+          1018,
+          220,
+          17,
+          621,
+          220,
+          15,
+          510,
+          310,
+          470,
+          508,
+          1118,
+          989,
+          1125,
+          600,
+          921,
+          262,
+          470,
+          3056
+        ],
+        "tokens": 31,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "plan": {
+        "prediction": "    for i in range(len(arr)):\n        for j in range(i + 1):\n            if arr[j] % 2 == 0 and arr[j] == min(arr):\n                return [arr[j], i]\n    return []\n",
+        "answer_ids": [
+          262,
+          369,
+          600,
+          304,
+          2088,
+          6901,
+          10939,
+          9957,
+          286,
+          369,
+          502,
+          304,
+          2088,
+          1956,
+          488,
+          220,
+          16,
+          982,
+          310,
+          421,
+          2890,
+          3809,
+          60,
+          1018,
+          220,
+          17,
+          621,
+          220,
+          15,
+          323,
+          2890,
+          3809,
+          60,
+          621,
+          1308,
+          10939,
+          982,
+          394,
+          470,
+          508,
+          1118,
+          3809,
+          1125,
+          600,
+          921,
+          262,
+          470,
+          4167
+        ],
+        "tokens": 48,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    "original": {
+      "empty": {
+        "prediction": "def pluck(arr):\n    for i in range(len(arr)):\n        if arr[i] % 2 == 0:\n            return [arr[i], i]\n    return []",
+        "finish_reason": "eos",
+        "tokens": 36,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "plan": {
+        "prediction": "def pluck(arr):\n    for i in range(len(arr)):\n        for j in range(len(arr[i])):\n            if arr[i][j] % 2 == 0:\n                return [arr[i][j], i]\n    return []",
+        "finish_reason": "eos",
+        "tokens": 49,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "TypeError"
+        }
+      }
+    }
+  }
+}

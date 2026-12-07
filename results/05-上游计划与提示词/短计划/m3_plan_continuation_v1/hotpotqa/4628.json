@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 4628,
+  "record_id": "hotpotqa_bridge:validation:5a7293655542991f9a20c4ff",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "David Brock's book.",
+        "finish_reason": "eos",
+        "tokens": 5,
+        "metrics": {
+          "parsed_prediction": "david brocks book",
+          "exact_match": 0.0,
+          "f1": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The Seduction of Hillary Rodham",
+        "finish_reason": "eos",
+        "tokens": 7,
+        "metrics": {
+          "parsed_prediction": "seduction of hillary rodham",
+          "exact_match": 1.0,
+          "f1": 1.0
+        }
+      }
+    }
+  }
+}

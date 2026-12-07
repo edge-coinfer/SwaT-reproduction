@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 260,
+  "record_id": "gsm8k:test:00260",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The problem states that two cups of flour are needed to make a dozen cookies. Carla is making 36 cookies today and 30 cookies tomorrow. \n\nTo find the total number of cups of flour needed, we first calculate the number of dozen cookies for each day and then multiply by 2 (since each dozen requires 2 cups).\n\n- Today: 36 cookies / 12 = 3 dozen\n- Tomorrow: 30 cookies / 12 = 2.5 dozen\n\nTotal flour needed = (3 dozen + 2.5 dozen) * 2 cups = 5.5 dozen * 2 cups = 11 cups\n\nAnswer: 11",
+        "finish_reason": "eos",
+        "tokens": 142,
+        "metrics": {
+          "parsed_prediction": "11",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "To determine how many cups of flour Carla will need to bake the cookies today and tomorrow, we start by noting that each dozen cookies requires 2 cups of flour. \n\n- Today, Carla is making 36 cookies, which is 3 dozen.\n- Tomorrow, she is making 30 cookies, which is 2.5 dozen.\n\nCalculating the total flour needed:\n- Today: $36 \\text{ cookies} \\times 2 \\text{ cups per dozen} = 72 \\text{ cups}$\n- Tomorrow: $30 \\text{ cookies} \\times 2 \\text{ cups per dozen} = 60 \\text{ cups}$\n\nAdding both amounts:\n- Total flour needed = $72 + 60 = 132$ cups\n\nAnswer: 132",
+        "finish_reason": "eos",
+        "tokens": 171,
+        "metrics": {
+          "parsed_prediction": "132",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "prediction": "The square of the distance between the midpoint of $\\overline{AB}$ and an endpoint of $\\overline{AB}$ is equal to $t^2/2$. The midpoint of $\\overline{AB}$ is $(t-2, -1)$, and the endpoint of $\\overline{AB}$ is $(t-4, -1)$. The distance between these points is $t$. The square of the distance is $t^2$. Setting this equal to $t^2/2$, we get $t^2 = t^2/2$, which implies $t = 2$. \n\nAnswer: 2",
+  "tokens": 131,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 2,
+  "correct": false,
+  "gold": -5,
+  "index": 183,
+  "id": "MATH/train/algebra/322",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

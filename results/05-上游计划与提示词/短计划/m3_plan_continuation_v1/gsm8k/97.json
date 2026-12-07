@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 97,
+  "record_id": "gsm8k:test:00097",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Freda's last batch of tomato sauce made 32 ounces of sauce. Each 16 ounce can of tomatoes contains three tomatoes. So, the number of tomatoes used is 32 ounces / 16 ounces per can * 3 tomatoes per can = 6.",
+        "finish_reason": "eos",
+        "tokens": 57,
+        "metrics": {
+          "parsed_prediction": "6",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Each 16 ounce can of tomatoes contains 3 tomatoes.\n2. Freda's last batch of tomato sauce made 32 ounces.\n3. To find the number of tomatoes, multiply the number of cans by the number of tomatoes per can.\n4. 32 ounces / 16 ounces per can = 2 cans.\n5. 2 cans * 3 tomatoes per can = 6 tomatoes.\n\nAnswer: 6",
+        "finish_reason": "eos",
+        "tokens": 91,
+        "metrics": {
+          "parsed_prediction": "6",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

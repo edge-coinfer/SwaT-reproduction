@@ -1,0 +1,12 @@
+{
+  "prediction": "The parents have 20 service providers. Since Laura and her 2 younger brothers are the children, there are 3 children in total. The number of ways to grant the children their phones is calculated as follows:\n\n- Choose 1 provider for Laura: $20$ ways\n- Choose 1 provider for her younger brother: $19$ ways\n- Choose 1 provider for the other younger brother: $18$ ways\n\nTotal number of ways: $20 \\times 19 \\times 18 = 6840$\n\nFinal answer: 6840",
+  "tokens": 124,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 6840,
+  "correct": true,
+  "gold": 6840,
+  "index": 164,
+  "id": "MATH/train/prealgebra/1191",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

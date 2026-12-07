@@ -1,0 +1,11 @@
+{
+  "prediction": "To find the inverse of $ f(x) = \\frac{2x - 1}{x + 5} $, we start by solving for $ x $ in terms of $ y $:\n\n$$\ny = \\frac{2x - 1}{x + 5}\n$$\n\nMultiply both sides by $ x + 5 $:\n\n$$\ny(x + 5) = 2x - 1\n$$\n\n$$\nyx + 5y = 2x - 1\n$$\n\n$$\n5y = 2x - 1 - yx\n$$\n\n$$\n5y = x(2 - y)\n$$\n\n$$\nx = \\frac{5y}{2 - y}\n$$\n\nNow, solve for $ y $ in terms of $ x $:\n\n$$\ny = \\frac{2x - 1}{x + 5}\n$$\n\nThis is the original function, so we have:\n\n$$\nf^{-1}(x) = \\frac{2x - 1}{x + 5}\n$$\n\nComparing this with the form $ \\frac{ax + b}{cx + d} $, we identify:\n\n- $ a = 2 $\n- $ b = -1 $\n- $ c = 1 $\n- $ d = 5 $\n\nWe are asked to find $ \\frac{a}{c} = \\frac{2}{1} = 2 $.\n\nFinal answer:\n\n$$\n\\boxed{2}\n$$",
+  "finish_reason": "eos",
+  "tokens": 310,
+  "extracted": 2,
+  "correct": false,
+  "gold": -5,
+  "index": 135,
+  "id": "MATH/train/algebra/196",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

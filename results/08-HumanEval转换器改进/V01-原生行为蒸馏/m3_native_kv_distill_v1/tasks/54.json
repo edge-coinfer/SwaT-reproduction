@@ -1,0 +1,49 @@
+{
+  "protocol": "d3e4432f2ce7139dedeeca04dd50fc26764884e01330a4c9d53a6e89d66ed0a3",
+  "step": 720,
+  "task_id": "HumanEval/54",
+  "student": {
+    "answer_ids": [
+      73594,
+      12669,
+      198,
+      750,
+      1852,
+      37418,
+      1141,
+      15,
+      25,
+      607,
+      11,
+      274,
+      16,
+      25,
+      607,
+      8,
+      1464,
+      1807,
+      510,
+      262,
+      470,
+      738,
+      1141,
+      15,
+      8,
+      621,
+      738,
+      1141,
+      16,
+      340,
+      73594
+    ],
+    "prediction": "```python\ndef same_chars(s0: str, s1: str) -> bool:\n    return set(s0) == set(s1)\n```",
+    "finish_reason": "eos",
+    "execution": {
+      "pass@1": 1.0,
+      "status": "passed"
+    }
+  },
+  "replay_control": null,
+  "native_pass": 1.0,
+  "original_pass": 1.0
+}

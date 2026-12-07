@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 975,
+  "record_id": "gsm8k:test:00975",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Robert has 30 cherries, and has 10 more than Richard. So, Richard has 30 - 10 = 20 cherries. Robert has 30, and Jerry has 20. The difference between Robert and Jerry is 30 - 20 = 10.",
+        "finish_reason": "eos",
+        "tokens": 67,
+        "metrics": {
+          "parsed_prediction": "10",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Robert has 30 cherries.\n2. Robert has 10 more than Richard, so Richard has 30 - 10 = 20 cherries.\n3. The total number of cherries is 60, so Jerry has 60 - 30 - 20 = 10 cherries.\n4. The difference between Robert and Jerry is 30 - 10 = 20.\n\nAnswer: 20",
+        "finish_reason": "eos",
+        "tokens": 98,
+        "metrics": {
+          "parsed_prediction": "20",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "prediction": "The sum of the distinct prime factors of $5^5 - 5^3$ is $2 + 3 + 5 = 10$.",
+  "tokens": 32,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 10,
+  "index": 5,
+  "id": "MATH/train/algebra/725",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

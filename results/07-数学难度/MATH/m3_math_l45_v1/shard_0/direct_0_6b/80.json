@@ -1,0 +1,11 @@
+{
+  "prediction": "To find how many cans of red paint Ben needs, we first determine the total volume of paint required for 30 cans. The ratio of red to white paint is 3:2, so the total parts are 3 + 2 = 5 parts.\n\nBen wants to make 30 cans, so we divide 30 by 5 to find how many parts of the mixture he needs:\n\n$$\n\\frac{30}{5} = 6 \\text{ parts}\n$$\n\nSince the ratio is 3:2, the red paint corresponds to 3 parts, so:\n\n$$\n3 \\times 6 = 18 \\text{ cans of red paint}\n$$\n\nThe final answer is:\n\n#### 18",
+  "finish_reason": "eos",
+  "tokens": 153,
+  "extracted": 18,
+  "correct": true,
+  "gold": 18,
+  "index": 80,
+  "id": "MATH/train/prealgebra/224",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

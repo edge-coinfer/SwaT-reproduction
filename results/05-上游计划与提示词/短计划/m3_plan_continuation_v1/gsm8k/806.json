@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 806,
+  "record_id": "gsm8k:test:00806",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "# Calculate the pass rate for each grade\npass_rate_3rd = 340 / 500\npass_rate_4th = 40 / 100\npass_rate_5th = 400 / 500\n\n# Calculate the overall pass rate\noverall_pass_rate = (pass_rate_3rd + pass_rate_4th + pass_rate_5th) / 3\n\n# Round to two decimal places\noverall_pass_rate_rounded = round(overall_pass_rate, 2)\n\n# Output the result\nprint(overall_pass_rate_rounded)",
+        "finish_reason": "eos",
+        "tokens": 125,
+        "metrics": {
+          "parsed_prediction": "2",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The school's overall pass rate is 80%.",
+        "finish_reason": "eos",
+        "tokens": 11,
+        "metrics": {
+          "parsed_prediction": "80",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "prediction": "To find $ f(g(-2)) $, we first evaluate $ g(-2) $, and then substitute that result into $ f(x) $.\n\n1. Evaluate $ g(-2) $:\n   $$\n   g(-2) = (-2 - 1)^2 = (-3)^2 = 9\n   $$\n\n2. Substitute into $ f(x) $:\n   $$\n   f(9) = 3(9) + 2 = 27 + 2 = 29\n   $$\n\nThus, the final answer is:\n#### 29",
+  "finish_reason": "eos",
+  "tokens": 123,
+  "extracted": 29,
+  "correct": true,
+  "gold": 29,
+  "index": 69,
+  "id": "MATH/train/algebra/1589",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

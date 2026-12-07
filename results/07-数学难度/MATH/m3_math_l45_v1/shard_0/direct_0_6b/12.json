@@ -1,0 +1,11 @@
+{
+  "prediction": "The square root of $ x $ is greater than 3 and less than 4. This means $ 3 < \\sqrt{x} < 4 $. Squaring all parts of the inequality, we get:\n\n$$\n3^2 < x < 4^2\n$$\n$$\n9 < x < 16\n$$\n\nNow, we need to find the integer values of $ x $ that satisfy this condition. The integers between 9 and 16 are:\n\n$$\n10, 11, 12, 13, 14, 15\n$$\n\nThere are 6 integer values.\n\n#### 6",
+  "finish_reason": "eos",
+  "tokens": 136,
+  "extracted": 6,
+  "correct": true,
+  "gold": 6,
+  "index": 12,
+  "id": "MATH/train/prealgebra/102",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

@@ -1,0 +1,16 @@
+{
+  "prediction": "#### 84",
+  "tokens": 4,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nJaclyn, Marcelle, Susanna and Wanda are tutors in their school math lab. Their schedule is as follows: Jaclyn works every third school day, Marcelle works every fourth school day, Susanna works every sixth school day, and Wanda works every seventh school day. Today, they are all working in the math lab. In how many school days from today will they next be together tutoring in the lab?\n</TASK>\n\n<ANALYSIS>\nTo determine when Jaclyn, Marcelle, Susanna, and Wanda will next be together tutoring in the lab, we need to find the least common multiple (LCM) of their working schedules. Jaclyn works every 3 days, Marcelle every 4 days, Susanna every 6 days, and Wanda every 7 days. The LCM of these numbers will give the number of school days until they all meet again.\n\nA useful consistency check is to ensure that the LCM of 3, 4, 6, and 7 is correctly calculated. Since 3 and 4 are coprime, their LCM is 12. The LCM of 12 and 6 is 12, and the LCM of 12 and 7 is 84. Therefore, the LCM of 3, 4, 6, and 7 is 84. This means they will all be together again in 84 school days.",
+    "tokens": 303,
+    "finish_reason": "eos"
+  },
+  "extracted": 84,
+  "correct": true,
+  "gold": 84,
+  "index": 40,
+  "id": "MATH/train/prealgebra/138",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

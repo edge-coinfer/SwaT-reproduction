@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 2989,
+  "record_id": "hotpotqa_bridge:validation:5a7b3fc155429931da12ca3a",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "other individuals or organization",
+        "finish_reason": "eos",
+        "tokens": 4,
+        "metrics": {
+          "parsed_prediction": "other individuals or organization",
+          "exact_match": 0.0,
+          "f1": 0.6
+        }
+      },
+      "plan": {
+        "prediction": "Jewish community",
+        "finish_reason": "eos",
+        "tokens": 3,
+        "metrics": {
+          "parsed_prediction": "jewish community",
+          "exact_match": 0.0,
+          "f1": 0.0
+        }
+      }
+    }
+  }
+}

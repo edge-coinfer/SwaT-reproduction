@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1305,
+  "record_id": "gsm8k:test:01305",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The Adams family has made 7995 + 3075 + x = 11070. So, x = 11070 - 7995 - 3075 = 1000.",
+        "finish_reason": "eos",
+        "tokens": 55,
+        "metrics": {
+          "parsed_prediction": "1000",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The Adams family has made 7995 cookies in total. They have made 3075 oatmeal cookies and 2595 rainbow cookies. To find the number of chocolate chip cookies, subtract the number of rainbow and oatmeal cookies from the total:\n\n7995 - 3075 - 2595 = 2325\n\nThe number of chocolate chip cookies they have made is 2325.",
+        "finish_reason": "eos",
+        "tokens": 95,
+        "metrics": {
+          "parsed_prediction": "2325",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

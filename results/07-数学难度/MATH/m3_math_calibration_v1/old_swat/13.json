@@ -1,0 +1,12 @@
+{
+  "prediction": "The author completed the novel in 80 hours and wrote 40,000 words. To find the average number of words per hour, divide the total number of words by the total number of hours:\n\n$$\n\\frac{40,000}{80} = 500\n$$\n\nThe average number of words per hour is 500.",
+  "tokens": 80,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 500,
+  "index": 13,
+  "id": "MATH/train/algebra/1094",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

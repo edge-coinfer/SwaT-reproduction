@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 5708,
+  "record_id": "hotpotqa_bridge:validation:5ac38c0755429939154137bb",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Annonay, in Ardèche, France",
+        "finish_reason": "eos",
+        "tokens": 10,
+        "metrics": {
+          "parsed_prediction": "annonay in ardèche france",
+          "exact_match": 0.0,
+          "f1": 0.8571428571428571
+        }
+      },
+      "plan": {
+        "prediction": "Annonay, in Ardèche, France",
+        "finish_reason": "eos",
+        "tokens": 10,
+        "metrics": {
+          "parsed_prediction": "annonay in ardèche france",
+          "exact_match": 0.0,
+          "f1": 0.8571428571428571
+        }
+      }
+    }
+  }
+}

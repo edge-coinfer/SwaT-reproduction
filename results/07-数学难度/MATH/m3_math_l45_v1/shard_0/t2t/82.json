@@ -1,0 +1,16 @@
+{
+  "prediction": "#### 105\n\nThe two-digit divisors of 105 are 5 and 21. The sum of these values is $5 + 21 = 26$. \n\n#### 26",
+  "tokens": 46,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nLet $d$ be a positive number such that when $109$ is divided by $d$, the remainder is $4.$ Compute the sum of all possible two-digit values of $d$.\n</TASK>\n\n<ANALYSIS>\nWe are given that when 109 is divided by $d$, the remainder is 4. This means that $109 \\equiv 4 \\pmod{d}$, or equivalently, $109 - 4 = 105$ is divisible by $d$. Therefore, $d$ must be a divisor of 105.\n\nWe are asked to find all two-digit values of $d$ that divide 105, and then compute their sum.\n\nA useful consistency check is to verify that for each two-digit divisor $d$ of 105, the remainder when 109 is divided by $d$ is indeed 4. This ensures that our divisors are correct and that the condition of the problem is satisfied.",
+    "tokens": 214,
+    "finish_reason": "eos"
+  },
+  "extracted": 26,
+  "correct": false,
+  "gold": 71,
+  "index": 82,
+  "id": "MATH/train/prealgebra/656",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

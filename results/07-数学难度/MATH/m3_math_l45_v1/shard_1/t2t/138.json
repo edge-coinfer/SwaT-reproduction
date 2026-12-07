@@ -1,0 +1,16 @@
+{
+  "prediction": "#### 12\n\n#### 12",
+  "tokens": 9,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nIn right triangle $PQR$, we have $\\angle Q = \\angle R$ and $PR = 6\\sqrt{2}$.  What is the area of $\\triangle PQR$?\n</TASK>\n\n<ANALYSIS>\nThis is a right triangle with two equal angles, which means it is an isosceles right triangle. In such a triangle, the two legs are equal in length, and the hypotenuse is $ \\sqrt{2} $ times the length of each leg. Since $PR$ is given as the hypotenuse, we can use this relationship to find the lengths of the legs. A useful consistency check is to verify that the Pythagorean theorem holds with the calculated leg lengths.",
+    "tokens": 152,
+    "finish_reason": "eos"
+  },
+  "extracted": 12,
+  "correct": false,
+  "gold": 36,
+  "index": 138,
+  "id": "MATH/train/prealgebra/840",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

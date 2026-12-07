@@ -1,0 +1,240 @@
+{
+  "dataset": "humaneval",
+  "index": 41,
+  "record_id": "humaneval:test:HumanEval/41",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "empty": {
+      "empty": {
+        "prediction": "    collisions = 0\n    for i in range(n):\n        for j in range(i + 1, n):\n            if i < j:\n                collisions += 1\n    return collisions\n",
+        "answer_ids": [
+          262,
+          47353,
+          284,
+          220,
+          15,
+          198,
+          262,
+          369,
+          600,
+          304,
+          2088,
+          1445,
+          982,
+          286,
+          369,
+          502,
+          304,
+          2088,
+          1956,
+          488,
+          220,
+          16,
+          11,
+          308,
+          982,
+          310,
+          421,
+          600,
+          366,
+          502,
+          510,
+          394,
+          47353,
+          1421,
+          220,
+          16,
+          198,
+          262,
+          470,
+          47353,
+          198
+        ],
+        "tokens": 41,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "plan": {
+        "prediction": "    collisions = 0\n    for i in range(n):\n        for j in range(i + 1, n):\n            if i < j:\n                if i < j:\n                    if i < j:\n                        collisions += 1\n    return collisions\n",
+        "answer_ids": [
+          262,
+          47353,
+          284,
+          220,
+          15,
+          198,
+          262,
+          369,
+          600,
+          304,
+          2088,
+          1445,
+          982,
+          286,
+          369,
+          502,
+          304,
+          2088,
+          1956,
+          488,
+          220,
+          16,
+          11,
+          308,
+          982,
+          310,
+          421,
+          600,
+          366,
+          502,
+          510,
+          394,
+          421,
+          600,
+          366,
+          502,
+          510,
+          503,
+          421,
+          600,
+          366,
+          502,
+          510,
+          664,
+          47353,
+          1421,
+          220,
+          16,
+          198,
+          262,
+          470,
+          47353,
+          198
+        ],
+        "tokens": 53,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    "plan": {
+      "empty": {
+        "prediction": "    return n * n\n",
+        "answer_ids": [
+          262,
+          470,
+          308,
+          353,
+          308,
+          198
+        ],
+        "tokens": 6,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 1.0
+        },
+        "execution": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      },
+      "plan": {
+        "prediction": "    collisions = 0\n    for i in range(n):\n        for j in range(i + 1, n):\n            if i < j:\n                collisions += 1\n    return collisions\n",
+        "answer_ids": [
+          262,
+          47353,
+          284,
+          220,
+          15,
+          198,
+          262,
+          369,
+          600,
+          304,
+          2088,
+          1445,
+          982,
+          286,
+          369,
+          502,
+          304,
+          2088,
+          1956,
+          488,
+          220,
+          16,
+          11,
+          308,
+          982,
+          310,
+          421,
+          600,
+          366,
+          502,
+          510,
+          394,
+          47353,
+          1421,
+          220,
+          16,
+          198,
+          262,
+          470,
+          47353,
+          198
+        ],
+        "tokens": 41,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    "original": {
+      "empty": {
+        "prediction": "return 0",
+        "finish_reason": "eos",
+        "tokens": 5,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "SyntaxError"
+        }
+      },
+      "plan": {
+        "prediction": "collisions = 0\n    for i in range(n):\n        for j in range(i + 1, n):\n            if i < j:\n                if i < j:\n                    collisions += 1\n    return collisions",
+        "finish_reason": "eos",
+        "tokens": 46,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "IndentationError"
+        }
+      }
+    }
+  }
+}

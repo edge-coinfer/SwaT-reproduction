@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1013,
+  "record_id": "gsm8k:test:01013",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "10000 / 20 = 500\nJanet makes $10 per hour from wages and $15 per hour from tips. 10 + 15 = 25. 25 * 40 = 1000. 1000 / 500 = 2. 2 weeks = 14 weeks. 14 weeks = 14 weeks. 14 weeks = 14 weeks. 14 weeks = 14 weeks. 14 weeks = 14 weeks. 14 weeks = 14 weeks. 14 weeks = 14 weeks. 14 weeks = 14 weeks. 14 weeks = 14 weeks. 14 weeks = 14 weeks. 14 weeks = 14 weeks. 14 weeks = 14 weeks. 14 weeks = 14 weeks. 14 weeks = 14 weeks. 14 weeks = 14 weeks. 14 weeks = 14 weeks. 14 weeks = 14 weeks. 14 weeks = 14 weeks. 14 weeks = 14 weeks. 14 weeks = 14 weeks. 14 weeks = 14 weeks. 14 weeks = 14 weeks. 14 weeks = 14 weeks. 14 weeks = 14 weeks. 14 weeks = 14 weeks. 14 weeks = 14 weeks. 14 weeks = 14 weeks. 14 weeks = 14 weeks. 14 weeks = 14 weeks. 14 weeks = 14 weeks. 14 weeks = 14 weeks. 14 weeks = 14 weeks. 14 weeks = 14 weeks. 14 weeks = 14 weeks. 14 weeks = 14 weeks. 14 weeks = 14 weeks. 14 weeks = 14 weeks. 14 weeks = 14 weeks. 14 weeks = 14 weeks. 14 weeks = 14 weeks. 14 weeks = 14 weeks. 14 weeks = 14 weeks. 14 weeks = 14 weeks. 14 weeks = 14 weeks",
+        "finish_reason": "cutoff",
+        "tokens": 512,
+        "metrics": {
+          "parsed_prediction": "14",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Calculate the total earnings per week:\n   - Wages: $10/hour * 40 hours/week = $400\n   - Tips: $15/hour * 40 hours/week = $600\n   - Total weekly earnings: $400 + $600 = $1000\n\n2. Calculate the down payment amount:\n   - Down payment: 20% of $10,000 = $2,000\n\n3. Calculate the number of weeks needed to save the down payment:\n   - Weeks needed: $2,000 / $1000 = 2 weeks\n\nAnswer: 2",
+        "finish_reason": "eos",
+        "tokens": 149,
+        "metrics": {
+          "parsed_prediction": "2",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

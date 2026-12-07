@@ -1,0 +1,12 @@
+{
+  "prediction": "Evaluate $\\lfloor 0.999 \\rfloor + \\lceil 2.001 \\rceil$.\n\n1. $\\lfloor 0.999 \\rfloor = 0$\n2. $\\lceil 2.001 \\rceil = 2$\n\nResult: 0 + 2 = 2",
+  "tokens": 74,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 3,
+  "index": 103,
+  "id": "MATH/train/algebra/1559",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

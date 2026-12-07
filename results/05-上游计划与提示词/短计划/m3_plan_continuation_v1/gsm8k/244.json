@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 244,
+  "record_id": "gsm8k:test:00244",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Griffin had 24 french fries, but Kyle took 5 of them.  Billy took twice as many as Kyle, so Billy took 10 fries.  Ginger gave Griffin a handful of her fries, and then Colby took from Griffin 3 less than the number of fries that Kyle had taken.  In the end, Griffin had 27 fries.  So, Ginger gave Griffin 27 - 10 - 3 = 14 fries.  Therefore, the answer is 14.",
+        "finish_reason": "eos",
+        "tokens": 108,
+        "metrics": {
+          "parsed_prediction": "14",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Griffin had 24 french fries, but Kyle took 5. Billy took twice as many as Kyle, so Billy took 10 fries. Ginger gave Griffin a handful of her fries, and then Colby took from Griffin 3 less than the number of fries that Kyle had taken. In the end, Griffin had 27 fries. \n\nLet's calculate the total number of fries:\n\n- Griffin started with 24.\n- Kyle took 5.\n- Billy took 10.\n- Ginger gave Griffin some fries, let's call the number of fries she gave to Griffin as G.\n- Colby took 3 less than Kyle's 5, so Colby took 2 fries.\n\nTotal fries Griffin had at the end: 24 (initial) - 5 (Kyle) - 10 (Billy) + G (Ginger) - 2 (Colby) = 27.\n\nSolving for G:\n24 - 5 - 10 + G - 2 = 27\n17 + G = 27\nG = 10\n\nAnswer: 10",
+        "finish_reason": "eos",
+        "tokens": 233,
+        "metrics": {
+          "parsed_prediction": "10",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

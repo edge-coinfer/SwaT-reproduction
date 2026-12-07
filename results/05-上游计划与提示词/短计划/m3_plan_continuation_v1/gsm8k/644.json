@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 644,
+  "record_id": "gsm8k:test:00644",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Steve is 60 years old. His wife is 4 years older than him, so she is 64 years old. Their son is half as old as his mom, so he is 32 years old. Their son's wife is 3 years younger than her husband, so she is 32 + 3 = 35 years old. \n\nAnswer: 35",
+        "finish_reason": "eos",
+        "tokens": 81,
+        "metrics": {
+          "parsed_prediction": "35",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Steve is 60 years old. His wife is 4 years older than him, so she is 64 years old. Their son is half as old as his mom, so the son is 32 years old. Their son's wife is 3 years younger than her husband, so the wife is 32 + 3 = 35 years old. \n\nAnswer: 35",
+        "finish_reason": "eos",
+        "tokens": 83,
+        "metrics": {
+          "parsed_prediction": "35",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

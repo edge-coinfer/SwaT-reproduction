@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 2811,
+  "record_id": "hotpotqa_bridge:validation:5a72644b5542997f8278399a",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Solleymane \"Sol\" Bamba",
+        "finish_reason": "eos",
+        "tokens": 9,
+        "metrics": {
+          "parsed_prediction": "solleymane sol bamba",
+          "exact_match": 0.0,
+          "f1": 0.6666666666666666
+        }
+      },
+      "plan": {
+        "prediction": "Solleymane \"Sol\" Bamba",
+        "finish_reason": "eos",
+        "tokens": 9,
+        "metrics": {
+          "parsed_prediction": "solleymane sol bamba",
+          "exact_match": 0.0,
+          "f1": 0.6666666666666666
+        }
+      }
+    }
+  }
+}

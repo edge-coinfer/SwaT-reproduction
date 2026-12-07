@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1202,
+  "record_id": "gsm8k:test:01202",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Amy had 2 palettes with 4 colors each: 2 * 4 = 8 colors.\n2. Her sister steals one of the palettes: 8 - 4 = 4 colors left.\n3. She has 3 makeup sets with 6 colors each: 3 * 6 = 18 colors.\n4. She uses up half of the colors from one makeup set: 18 / 2 = 9 colors used.\n5. Total eyeshadow colors left: 4 (from palettes) + 9 (from makeup set) = 13.\n\nAnswer: 13",
+        "finish_reason": "eos",
+        "tokens": 131,
+        "metrics": {
+          "parsed_prediction": "13",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Amy had 2 palettes with 4 colors each, totaling 8 colors. Her sister stole one palette, so she has 7 colors left. She used up half of the 6 colors in one makeup set, so she has 6 - 3 = 3 colors left. The total number of eyeshadow colors she has is 7 + 3 = 10. \n\nAnswer: 10",
+        "finish_reason": "eos",
+        "tokens": 86,
+        "metrics": {
+          "parsed_prediction": "10",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

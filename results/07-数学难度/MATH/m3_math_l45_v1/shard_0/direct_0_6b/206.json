@@ -1,0 +1,11 @@
+{
+  "prediction": "The equation is $\\sqrt{(x+3)^2} = 7$. Since the square root of a square is the absolute value, we have:\n\n$$\n|x + 3| = 7\n$$\n\nThis gives two cases:\n\n1. $x + 3 = 7 \\Rightarrow x = 4$\n2. $x + 3 = -7 \\Rightarrow x = -10$\n\nThe sum of all values of $x$ is:\n\n$$\n4 + (-10) = -6\n$$\n\n#### -6",
+  "finish_reason": "eos",
+  "tokens": 112,
+  "extracted": -6,
+  "correct": true,
+  "gold": -6,
+  "index": 206,
+  "id": "MATH/train/prealgebra/133",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

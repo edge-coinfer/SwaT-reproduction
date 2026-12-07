@@ -1,0 +1,11 @@
+{
+  "prediction": "Each team plays every other team in its own division twice, so in a division of 7 teams, there are $ \\binom{7}{2} \\times 2 = 21 \\times 2 = 42 $ games. There are 2 divisions, so the total number of games in each division is 42, and the total number of games in the entire season is $ 42 \\times 2 = 84 $.\n\n#### 84",
+  "finish_reason": "eos",
+  "tokens": 100,
+  "extracted": 84,
+  "correct": false,
+  "gold": 133,
+  "index": 50,
+  "id": "MATH/train/prealgebra/1098",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

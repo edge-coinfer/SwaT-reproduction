@@ -1,0 +1,16 @@
+{
+  "prediction": "#### 12\n\n#### 12",
+  "tokens": 9,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nPoints $A$ and $B$ are on parabola $y=4x^2+7x-1$, and the origin is the midpoint of $\\overline{AB}$. Find the square of the length of $\\overline{AB}$.\n</TASK>\n\n<ANALYSIS>\nTo solve this problem, we can use the fact that the origin is the midpoint of segment $\\overline{AB}$. Let the coordinates of points $A$ and $B$ be $(x_1, y_1)$ and $(x_2, y_2)$, respectively. Since the origin is the midpoint, we have:\n\n$$\n\\frac{x_1 + x_2}{2} = 0 \\quad \\text{and} \\quad \\frac{y_1 + y_2}{2} = 0\n$$\n\nThis implies:\n\n$$\nx_1 + x_2 = 0 \\quad \\text{and} \\quad y_1 + y_2 = 0\n$$\n\nSo, $x_2 = -x_1$ and $y_2 = -y_1$. Since both points lie on the parabola $y = 4x^2 + 7x - 1$, we can substitute $x_2 = -x_1$ into the equation to find the corresponding $y_2$:\n\n$$\ny_2 = 4(-x_1)^2 + 7(-x_1) - 1 = 4x_1^2 - 7x_1 - 1\n$$\n\nBut we also know that $y_2 = -y_1$, and since $y_1 = 4x_1^2 + 7x_1 - 1$, we have:\n\n$$\n- (4x_1^2 + 7x_1 - 1) = 4x_1^2 - 7x_1 - 1\n$$\n\nSimplifying this equation will allow us to solve for $x_1$, and from there, we can find the coordinates of $A$ and $B$, and then compute the square of the length of $\\overline{AB}$.\n\nA useful consistency check is to verify that the midpoint of the segment connecting the two points is indeed the origin, and that both points lie on the given parabola. This ensures that our solution is correct.",
+    "tokens": 509,
+    "finish_reason": "eos"
+  },
+  "extracted": 12,
+  "correct": false,
+  "gold": 50,
+  "index": 131,
+  "id": "MATH/train/algebra/1415",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

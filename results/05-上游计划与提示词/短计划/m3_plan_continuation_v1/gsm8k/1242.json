@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1242,
+  "record_id": "gsm8k:test:01242",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Half of the hats are red, so 100 / 2 = 50 hats are red.  \n3/5 of the remaining hats are blue, so 3/5 of 50 = 30 hats are blue.  \nThe rest are white, so 100 - 50 - 30 = 20 hats are white.  \n\nAnswer: 20",
+        "finish_reason": "eos",
+        "tokens": 84,
+        "metrics": {
+          "parsed_prediction": "20",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Half of the hats are red: $ \\frac{1}{2} \\times 100 = 50 $.\n\nThree-fifths of the remaining hats are blue: $ \\frac{3}{5} \\times 50 = 30 $.\n\nThe rest are white: $ 100 - 50 - 30 = 20 $.\n\nAnswer: 20",
+        "finish_reason": "eos",
+        "tokens": 86,
+        "metrics": {
+          "parsed_prediction": "20",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

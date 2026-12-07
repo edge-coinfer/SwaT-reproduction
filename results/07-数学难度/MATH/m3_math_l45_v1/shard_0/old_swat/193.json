@@ -1,0 +1,12 @@
+{
+  "prediction": "We are given:\n- $ x + y = 9 $\n- $ xy = 10 $\n\nWe are to find the value of $ x^3 + y^3 $.\n\nWe can use the identity:\n$$\nx^3 + y^3 = (x + y)^3 - 3xy(x + y)\n$$\n\nSubstituting the given values:\n$$\nx^3 + y^3 = 9^3 - 3 \\cdot 10 \\cdot 9 = 729 - 270 = 459\n$$\n\nFinal answer: 459",
+  "tokens": 128,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 459,
+  "correct": true,
+  "gold": 459,
+  "index": 193,
+  "id": "MATH/train/algebra/998",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

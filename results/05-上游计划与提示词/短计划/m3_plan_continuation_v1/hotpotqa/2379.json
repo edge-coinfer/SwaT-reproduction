@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 2379,
+  "record_id": "hotpotqa_bridge:validation:5a8cddd1554299441c6b9f3a",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Cyprus and Hong Kong",
+        "finish_reason": "eos",
+        "tokens": 5,
+        "metrics": {
+          "parsed_prediction": "cyprus and hong kong",
+          "exact_match": 0.0,
+          "f1": 0.75
+        }
+      },
+      "plan": {
+        "prediction": "Hong Kong and China",
+        "finish_reason": "eos",
+        "tokens": 4,
+        "metrics": {
+          "parsed_prediction": "hong kong and china",
+          "exact_match": 0.0,
+          "f1": 0.75
+        }
+      }
+    }
+  }
+}

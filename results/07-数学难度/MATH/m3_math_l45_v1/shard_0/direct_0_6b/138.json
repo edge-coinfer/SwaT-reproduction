@@ -1,0 +1,11 @@
+{
+  "prediction": "To find the number of different negative values of $ x $ such that $ \\sqrt{x + 150} $ is a positive integer, we start by letting:\n\n$$\n\\sqrt{x + 150} = k\n$$\n\nwhere $ k $ is a positive integer. Squaring both sides:\n\n$$\nx + 150 = k^2\n$$\n\n$$\nx = k^2 - 150\n$$\n\nWe are looking for **negative** values of $ x $, so:\n\n$$\nx = k^2 - 150 < 0\n$$\n\n$$\nk^2 < 150\n$$\n\nNow, find the integer values of $ k $ such that $ k^2 < 150 $. The largest integer $ k $ satisfying this is:\n\n$$\nk = 12 \\quad \\text{(since } 12^2 = 144 < 150 \\text{ and } 13^2 = 169 > 150)\n$$\n\nSo the possible values of $ k $ are $ 1, 2, 3, \\dots, 12 $. This gives us 12 different values of $ k $.\n\nFor each $ k $, $ x = k^2 - 150 $, and since $ x $ must be negative, we have:\n\n$$\nx = 12^2 - 150 = 144 - 150 = -6\n$$\n\nThus, there is only **one** negative value of $ x $ that satisfies the condition.\n\n#### NUMBER = -6",
+  "finish_reason": "eos",
+  "tokens": 349,
+  "extracted": -6,
+  "correct": false,
+  "gold": 12,
+  "index": 138,
+  "id": "MATH/train/prealgebra/504",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

@@ -1,0 +1,12 @@
+{
+  "prediction": "The numbers on the red faces don't add up to 7. So, there are 2 ways to paint two faces of a die red, so that the numbers on the red faces don't add up to 7.",
+  "tokens": 46,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 12,
+  "index": 70,
+  "id": "MATH/train/prealgebra/125",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

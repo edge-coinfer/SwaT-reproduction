@@ -1,0 +1,11 @@
+{
+  "prediction": "To find out how many pages can be copied for $20, we start by calculating the cost per page. The cost is $2.5 cents per page. \n\nFirst, convert the total cost to cents: $20 = 2000 cents.\n\nNext, divide the total cents by the cost per page: $2000 / 2.5 = 800.\n\nTherefore, the number of pages that can be copied is 800.\n\n#### 800",
+  "finish_reason": "eos",
+  "tokens": 104,
+  "extracted": 800,
+  "correct": true,
+  "gold": 800,
+  "index": 72,
+  "id": "MATH/train/prealgebra/240",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

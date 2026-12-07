@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 622,
+  "record_id": "gsm8k:test:00622",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Jim has a 20 pack of gum. He chews 1 piece for every 2 hours at school over a school day that lasts 8 hours. He chews 1 piece on the way home from school and 1 stick after dinner. He also gives half the gum he has remaining to his sister when she asks for some right before bed. \n\nCalculating the total number of pieces he chews:\n\n- School day: 8 hours, 2 hours per piece = 16 pieces\n- On the way home: 1 piece\n- After dinner: 1 stick\n\nTotal pieces chews: 16 + 1 + 1 = 18 pieces\n\nRemaining gum: 20 - 18 = 2 pieces\n\nHe gives half to his sister: 2 / 2 = 1 piece\n\nFinal answer: 1",
+        "finish_reason": "eos",
+        "tokens": 179,
+        "metrics": {
+          "parsed_prediction": "1",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Jim has a 20-pack of gum. He chews 1 piece for every 2 hours at school over a school day that lasts 8 hours. He chews 1 piece on the way home from school and 1 stick after dinner. He also gives half the gum to his sister when she asks for some right before bed. \n\nTotal gum consumed: \n- School day: 20 pieces * (1 piece / 2 hours) = 10 pieces\n- On the way home: 1 piece\n- After dinner: 1 stick\n- Total consumed: 10 + 1 + 1 = 12 pieces\n\nGum remaining: 20 - 12 = 8 pieces\n\nAnswer: 8",
+        "finish_reason": "eos",
+        "tokens": 156,
+        "metrics": {
+          "parsed_prediction": "8",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

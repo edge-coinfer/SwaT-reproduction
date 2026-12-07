@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 4363,
+  "record_id": "hotpotqa_bridge:validation:5a796c805542990784727805",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Chief of the Operations Staff of the Armed Forces High Command (Oberkommando der Wehrmacht)",
+        "finish_reason": "eos",
+        "tokens": 22,
+        "metrics": {
+          "parsed_prediction": "chief of operations staff of armed forces high command oberkommando der wehrmacht",
+          "exact_match": 0.0,
+          "f1": 0.8571428571428571
+        }
+      },
+      "plan": {
+        "prediction": "Chief of the Operations Staff of the Armed Forces High Command (Oberkommando der Wehrmacht)",
+        "finish_reason": "eos",
+        "tokens": 22,
+        "metrics": {
+          "parsed_prediction": "chief of operations staff of armed forces high command oberkommando der wehrmacht",
+          "exact_match": 0.0,
+          "f1": 0.8571428571428571
+        }
+      }
+    }
+  }
+}

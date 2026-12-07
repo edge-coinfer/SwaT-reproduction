@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 638,
+  "record_id": "gsm8k:test:00638",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "# Calculate the total cost\ncost_per_apple = 5.20\ncost_per_orange = 3.30\n\n# Calculate the total cost for 5 apples and 5 oranges\ntotal_cost = (5 * cost_per_apple) + (5 * cost_per_orange)\n\n# Output the result\nprint(total_cost)",
+        "finish_reason": "eos",
+        "tokens": 71,
+        "metrics": {
+          "parsed_prediction": "5",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The total cost for 5 apples and 5 oranges is $5.20 * 5 + $3.30 * 5 = $26 + $16.50 = $42.50.",
+        "finish_reason": "eos",
+        "tokens": 48,
+        "metrics": {
+          "parsed_prediction": "42.50",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 380,
+  "record_id": "gsm8k:test:00380",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Let the monthly payment be $ x $. Since she borrowed $3,650 for 5 months, the total amount she has to pay is $3,650. She has to pay an equal amount every month, so the total amount paid is $ x \\times 5 = 3,650 $. Solving for $ x $, we get $ x = \\frac{3,650}{5} = 730 $. Therefore, she has to pay $730 per month.",
+        "finish_reason": "eos",
+        "tokens": 109,
+        "metrics": {
+          "parsed_prediction": "730",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Let the monthly payment be $ x $. Since she borrowed $3,650 for 5 months at an interest rate of 10%, the total amount paid is $ 3,650 + 10\\% \\times 3,650 \\times 5 = 3,650 + 1,825 = 5,475 $. Since she has to pay an equal amount every month, the monthly payment is $ 5,475 / 5 = 1,095 $.\n\nAnswer: 1095",
+        "finish_reason": "eos",
+        "tokens": 123,
+        "metrics": {
+          "parsed_prediction": "1095",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

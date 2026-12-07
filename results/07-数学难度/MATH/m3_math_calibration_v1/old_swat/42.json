@@ -1,0 +1,12 @@
+{
+  "prediction": "The table shows that the total number of females surveyed is 102.",
+  "tokens": 16,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 68,
+  "index": 42,
+  "id": "MATH/train/prealgebra/32",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

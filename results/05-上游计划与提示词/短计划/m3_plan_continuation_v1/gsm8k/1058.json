@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1058,
+  "record_id": "gsm8k:test:01058",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Leo had 100 stickers two years ago. Last year he collected 50 stickers, so he had 100 + 50 = 150 stickers. This year he collected twice the number of stickers as the previous year, so he collected 2 * 50 = 100 stickers. Adding that to his collection, he has 150 + 100 = 250 stickers in his collection.",
+        "finish_reason": "eos",
+        "tokens": 95,
+        "metrics": {
+          "parsed_prediction": "250",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Leo had 100 stickers two years ago. Last year he collected 50 stickers, so he had 100 + 50 = 150 stickers. This year, he collected twice the number of stickers as the previous year, so he collected 2 * 50 = 100 stickers. Adding that to his collection, he now has 150 + 100 = 250 stickers. \n\nAnswer: 250",
+        "finish_reason": "eos",
+        "tokens": 101,
+        "metrics": {
+          "parsed_prediction": "250",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

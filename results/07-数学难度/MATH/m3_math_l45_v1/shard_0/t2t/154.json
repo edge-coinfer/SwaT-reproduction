@@ -1,0 +1,16 @@
+{
+  "prediction": "#### 4\n\nThe number of dimes Paula has in her purse is 4.",
+  "tokens": 18,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nThe average value of all the pennies, nickels, dimes, and quarters in Paula's purse is 20 cents.  If she had one more quarter, the average value would be 21 cents.  How many dimes does she have in her purse?\n</TASK>\n\n<ANALYSIS>\nLet's denote the total number of coins in Paula's purse as $ n $, and the total value of these coins as $ V $. The average value is given as 20 cents, so we have:\n\n$$\n\\frac{V}{n} = 20 \\implies V = 20n\n$$\n\nIf Paula had one more quarter (25 cents), the total number of coins would be $ n + 1 $, and the total value would be $ V + 25 $. The new average is 21 cents, so:\n\n$$\n\\frac{V + 25}{n + 1} = 21 \\implies V + 25 = 21(n + 1)\n$$\n\nSubstituting $ V = 20n $ into the second equation:\n\n$$\n20n + 25 = 21(n + 1)\n$$\n\nSimplifying:\n\n$$\n20n + 25 = 21n + 21 \\implies 25 - 21 = 21n - 20n \\implies 4 = n\n$$\n\nSo, Paula has 4 coins in her purse. Now, we need to determine how many of these are dimes.\n\nA useful consistency check is to verify that with 4 coins and an average value of 20 cents, the total value is $ 4 \\times 20 = 80 $ cents. Adding a quarter (25 cents) gives a total of 105 cents with 5 coins, which gives an average of $ \\frac{105}{5} = 21 $ cents, confirming the solution.",
+    "tokens": 426,
+    "finish_reason": "eos"
+  },
+  "extracted": null,
+  "correct": false,
+  "gold": 0,
+  "index": 154,
+  "id": "MATH/train/prealgebra/217",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

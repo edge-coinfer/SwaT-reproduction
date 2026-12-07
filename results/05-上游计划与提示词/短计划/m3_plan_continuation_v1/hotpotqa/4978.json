@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 4978,
+  "record_id": "hotpotqa_bridge:validation:5ab928c255429934fafe6e6e",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Der Rosenkavalier, Elektra, Salome",
+        "finish_reason": "eos",
+        "tokens": 12,
+        "metrics": {
+          "parsed_prediction": "der rosenkavalier elektra salome",
+          "exact_match": 0.0,
+          "f1": 0.6666666666666666
+        }
+      },
+      "plan": {
+        "prediction": "Der Rosenkavalier, Elektra, Salome",
+        "finish_reason": "eos",
+        "tokens": 12,
+        "metrics": {
+          "parsed_prediction": "der rosenkavalier elektra salome",
+          "exact_match": 0.0,
+          "f1": 0.6666666666666666
+        }
+      }
+    }
+  }
+}

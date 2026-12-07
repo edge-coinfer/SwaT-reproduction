@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1136,
+  "record_id": "gsm8k:test:01136",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Bob starts with a certain number of marbles.\n2. If he receives 2 dozen (24) more marbles, he will have 60 marbles.\n3. Therefore, the initial number of marbles is 60 - 24 = 36.\n4. If he loses 10 marbles, he will have 36 - 10 = 26 marbles.\n\nAnswer: 26",
+        "finish_reason": "eos",
+        "tokens": 93,
+        "metrics": {
+          "parsed_prediction": "26",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Bob starts with a certain number of marbles.\n2. If he receives 2 dozen (24) more marbles, he will have 60 marbles.\n3. Therefore, the initial number of marbles is 60 - 24 = 36.\n4. If he loses 10 marbles, he will have 36 - 10 = 26 marbles.\n\nAnswer: 26",
+        "finish_reason": "eos",
+        "tokens": 93,
+        "metrics": {
+          "parsed_prediction": "26",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

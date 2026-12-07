@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1043,
+  "record_id": "gsm8k:test:01043",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The total population in South America is 26 countries × 5 cities × 1000 people per city = 130,000 people.",
+        "finish_reason": "eos",
+        "tokens": 35,
+        "metrics": {
+          "parsed_prediction": "130000",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The total number of people in South America is calculated by multiplying the number of countries by the number of cities per country and then by the number of people per city. \n\n1. There are 26 countries in South America.\n2. Each country has 5 cities.\n3. Each city has 1000 people.\n\nCalculations:\n- 26 countries × 5 cities = 130 cities\n- 130 cities × 1000 people = 130,000 people\n\nAnswer: 130000",
+        "finish_reason": "eos",
+        "tokens": 119,
+        "metrics": {
+          "parsed_prediction": "130000",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

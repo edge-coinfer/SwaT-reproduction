@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 187,
+  "record_id": "gsm8k:test:00187",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Mandy owes Benedict $100. The monthly interest rate is 2%, and she was able to pay it after 3 months. To calculate the total amount she should give to Benedict, we first calculate the interest for 3 months: 100 * 2% * 3 = $6. Then, we add the interest to the principal: 100 + 6 = $106. Therefore, the answer is 106.",
+        "finish_reason": "eos",
+        "tokens": 98,
+        "metrics": {
+          "parsed_prediction": "106",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Mandy owes Benedict $100. The monthly interest rate is 2%, so after 3 months, the total amount she should pay is calculated as follows:\n\n- Start with $100.\n- Multiply by 1.02 (for 2 months of interest).\n- Multiply by 1.02 again for the third month.\n- Add the interest to the principal.\n\nAfter performing the calculations, Mandy should give Benedict $120. \n\nAnswer: 120",
+        "finish_reason": "eos",
+        "tokens": 102,
+        "metrics": {
+          "parsed_prediction": "120",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

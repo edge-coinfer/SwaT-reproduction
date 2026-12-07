@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 4935,
+  "record_id": "hotpotqa_bridge:validation:5adf0d2d5542993a75d263e1",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Saint Joseph's College of Maine",
+        "finish_reason": "eos",
+        "tokens": 6,
+        "metrics": {
+          "parsed_prediction": "saint josephs college of maine",
+          "exact_match": 0.0,
+          "f1": 0.7499999999999999
+        }
+      },
+      "plan": {
+        "prediction": "Saint Joseph's College of Maine",
+        "finish_reason": "eos",
+        "tokens": 6,
+        "metrics": {
+          "parsed_prediction": "saint josephs college of maine",
+          "exact_match": 0.0,
+          "f1": 0.7499999999999999
+        }
+      }
+    }
+  }
+}

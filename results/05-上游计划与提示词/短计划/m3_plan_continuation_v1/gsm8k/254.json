@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 254,
+  "record_id": "gsm8k:test:00254",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Mitchel went down the slide 30 times.  \nAnne went down the slide 30% less than Mitchel, so 30% of 30 is 9, and 30 - 9 = 21.  \nRobert went down the slide 4 times as much as Anne, so 21 * 4 = 84.  \n\nAnswer: 84",
+        "finish_reason": "eos",
+        "tokens": 83,
+        "metrics": {
+          "parsed_prediction": "84",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Mitchel went down the slide 30 times.\n2. Anne went down the slide 30% less than Mitchel, which is 30 * 0.7 = 21 times.\n3. Robert went down the slide 4 times as much as Anne, which is 21 * 4 = 84 times.\n4. The total number of times Robert went down the slide is 84.\n\nAnswer: 84",
+        "finish_reason": "eos",
+        "tokens": 96,
+        "metrics": {
+          "parsed_prediction": "84",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

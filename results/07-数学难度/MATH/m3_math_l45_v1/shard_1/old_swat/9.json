@@ -1,0 +1,12 @@
+{
+  "prediction": "17.2 is greater than 17, so the floor of 17.2 is 17.  \n-17.2 is less than 17, so the floor of -17.2 is -18.  \nAdd the two results: 17 + (-18) = -1.",
+  "tokens": 70,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": -1,
+  "index": 9,
+  "id": "MATH/train/algebra/1543",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 299,
+  "record_id": "gsm8k:test:00299",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Calculate the total distance driven in a year:  \n   - 30 miles/day × 5 days/week × 50 weeks/year = 7500 miles/year.\n\n2. Calculate the total cost of driving:  \n   - 7500 miles/year × $2/mile = $15,000/year.\n\n3. Add the bonus:  \n   - $1500/month × 12 months/year = $1,800/year.\n\n4. Total cost:  \n   - $15,000 + $1,800 = $16,800/year.\n\nAnswer: 16800",
+        "finish_reason": "eos",
+        "tokens": 144,
+        "metrics": {
+          "parsed_prediction": "16800",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Calculate the total number of days John works: 5 days/week * 50 weeks/year = 250 days/year.\n2. Calculate the total distance he travels: 250 days * 30 miles/day = 7500 miles.\n3. Calculate the total cost of driving: 7500 miles * $2/mile = $15,000.\n4. Add the bonus: $15,000 * $150/month = $2,250,000.\n5. Total cost: $15,000 + $2,250,000 = $2,265,000.\n\nAnswer: 2265000",
+        "finish_reason": "eos",
+        "tokens": 163,
+        "metrics": {
+          "parsed_prediction": "2265000",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

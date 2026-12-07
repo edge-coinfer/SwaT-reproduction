@@ -1,0 +1,12 @@
+{
+  "prediction": "We are given the product $(3x^2 - 5x - 4)(7 - 2x)$, and we are to find the sum $8a + 4b + 2c + d$ where $a, b, c, d$ are real numbers.\n\nFirst, expand the product:\n\n$$\n(3x^2 - 5x - 4)(7 - 2x) = 3x^2 \\cdot 7 - 3x^2 \\cdot 2x - 5x \\cdot 7 + 5x \\cdot 2x - 4 \\cdot 7 + 4 \\cdot 2x\n$$\n\n$$\n= 21x^2 - 6x^3 - 35x + 10x^2 - 28 + 8x\n$$\n\n$$\n= -6x^3 + 31x^2 - 27x - 28\n$$\n\nNow, identify the coefficients:\n\n- $a = -6$\n- $b = 31$\n- $c = -27$\n- $d = -28$\n\nNow, calculate $8a + 4b + 2c + d$:\n\n$$\n8(-6) + 4(31) + 2(-27) + (-28) = -48 + 124 - 54 - 28 = 2\n$$\n\nThe final answer is: 2",
+  "tokens": 318,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 2,
+  "correct": false,
+  "gold": 18,
+  "index": 153,
+  "id": "MATH/train/algebra/1085",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

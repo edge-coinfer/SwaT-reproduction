@@ -1,0 +1,11 @@
+{
+  "prediction": "To solve the problem, we first determine how much time Mr. Fat and Mr. Thin each take to eat a pound of cereal:\n\n- Mr. Fat takes 20 minutes per pound.\n- Mr. Thin takes 30 minutes per pound.\n\nTogether, they eat a pound of cereal in the time it takes for Mr. Fat to eat a pound, which is 20 minutes. Therefore, the time for them to eat 3 pounds of cereal together is:\n\n$$ 20 \\text{ minutes} \\times 3 = 60 \\text{ minutes} $$\n\nThus, the answer is:\n\n#### 60",
+  "finish_reason": "eos",
+  "tokens": 130,
+  "extracted": 60,
+  "correct": false,
+  "gold": 36,
+  "index": 1,
+  "id": "MATH/train/algebra/773",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

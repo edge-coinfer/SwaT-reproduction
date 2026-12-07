@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 437,
+  "record_id": "gsm8k:test:00437",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Sitti and Juris bought 34 and 22 oranges, respectively. If they decide to share them equally with their 6 other friends, the total number of oranges is 34 + 22 = 56. Dividing 56 by 6 (since there are 6 other friends) gives 9.333... oranges per person. However, since the problem states to use the final numerical answer in the form of a number, we round it to the nearest whole number, which is 9.",
+        "finish_reason": "eos",
+        "tokens": 111,
+        "metrics": {
+          "parsed_prediction": "9",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Sitti and Juris bought 34 and 22 oranges, respectively. If they share them equally with their 6 other friends, the total number of people sharing is 2 + 6 = 8. The total number of oranges is 34 + 22 = 56. Each person gets 56 / 8 = 7 oranges. \n\nAnswer: 7",
+        "finish_reason": "eos",
+        "tokens": 82,
+        "metrics": {
+          "parsed_prediction": "7",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

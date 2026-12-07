@@ -1,0 +1,11 @@
+{
+  "prediction": "The total amount of work is 240 square feet. The ratio of work done by Allen to Ben is 3:5. Let's find out how much Ben paints.\n\nLet the amount of work Ben does be $ x $. Then Allen does $ 3x $, and the total work is $ 3x + x = 4x $. We know the total work is 240 square feet:\n\n$$\n4x = 240\n$$\n\n$$\nx = 60\n$$\n\nSo, Ben paints $ 60 $ square feet.\n\n#### 60",
+  "finish_reason": "eos",
+  "tokens": 124,
+  "extracted": 60,
+  "correct": false,
+  "gold": 150,
+  "index": 76,
+  "id": "MATH/train/prealgebra/335",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

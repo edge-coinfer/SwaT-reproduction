@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 774,
+  "record_id": "gsm8k:test:00774",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Jack drives 75 mph to the museum and 75 mph back.  The distance is 150 miles.  The time to drive to the museum is 150 / 75 = 2 hours.  The time to drive back is also 2 hours.  The total time is 4 hours.  He spends 6 hours at the museum.  The total time from home is 4 hours - 6 hours = 2 hours.  The answer is 2.",
+        "finish_reason": "eos",
+        "tokens": 105,
+        "metrics": {
+          "parsed_prediction": "2",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Jack drives 75 mph to the museum and 75 mph back. The distance is 150 miles. Time taken to drive to the museum is $ \\frac{150}{75} = 2 $ hours. Time taken to drive back is also 2 hours. Total time is $ 2 + 2 = 4 $ hours. However, he spends 6 hours at the museum, so the total time from home is $ 4 - 6 = 2 $ hours. \n\nAnswer: 2",
+        "finish_reason": "eos",
+        "tokens": 111,
+        "metrics": {
+          "parsed_prediction": "2",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

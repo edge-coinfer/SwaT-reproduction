@@ -1,0 +1,50 @@
+{
+  "manifest": "d4aaa48ad300c6f4115c6b439c32544fe1d12f2f924f4865b2c1fdfc5148f9e8",
+  "tasks": 164,
+  "groups": {
+    "prefill_original": {
+      "passed": 31,
+      "tasks": 164,
+      "pass_at_1": 0.18902439024390244
+    },
+    "decode_original": {
+      "passed": 40,
+      "tasks": 164,
+      "pass_at_1": 0.24390243902439024
+    },
+    "decode_continued": {
+      "passed": 34,
+      "tasks": 164,
+      "pass_at_1": 0.2073170731707317
+    }
+  },
+  "paired": {
+    "decode_original_minus_prefill_original": {
+      "gained": 20,
+      "lost": 11,
+      "delta_pp": 5.487804878048781,
+      "ci95_pp": [
+        -1.2195121951219512,
+        12.195121951219512
+      ]
+    },
+    "decode_continued_minus_decode_original": {
+      "gained": 13,
+      "lost": 19,
+      "delta_pp": -3.6585365853658534,
+      "ci95_pp": [
+        -10.365853658536585,
+        3.048780487804878
+      ]
+    },
+    "decode_continued_minus_prefill_original": {
+      "gained": 18,
+      "lost": 15,
+      "delta_pp": 1.8292682926829267,
+      "ci95_pp": [
+        -4.878048780487805,
+        8.536585365853659
+      ]
+    }
+  }
+}

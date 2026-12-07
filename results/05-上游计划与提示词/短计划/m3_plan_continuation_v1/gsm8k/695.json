@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 695,
+  "record_id": "gsm8k:test:00695",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "50 deer in a field. 50 percent of them are bucks. 20 percent of the bucks are 8 points. 8 points = 8 points. 20 percent of 50 percent is 8. 50 percent of 50 percent is 25. 25 divided by 20 is 1.25. 1.25 times 8 is 10. 10 divided by 5 is 2. 2 is the answer.",
+        "finish_reason": "eos",
+        "tokens": 108,
+        "metrics": {
+          "parsed_prediction": "2",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The problem states that there are 50 deer in a field, and 50% of them are bucks. 20% of the bucks are 8 points. To find the number of 8 point bucks, we can follow these steps:\n\n1. Calculate the number of bucks: 50 deer * 50% = 25 bucks.\n2. Calculate the number of 8 point bucks: 25 bucks * 20% = 5 bucks.\n3. The answer is 5.\n\nFinal answer: 5",
+        "finish_reason": "eos",
+        "tokens": 113,
+        "metrics": {
+          "parsed_prediction": "5",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

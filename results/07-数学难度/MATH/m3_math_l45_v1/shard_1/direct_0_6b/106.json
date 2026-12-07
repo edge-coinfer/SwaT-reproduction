@@ -1,0 +1,11 @@
+{
+  "prediction": "Let $ x $ be the number of new trailer homes added two years ago. \n\nWe know that the average age of all the trailer homes on Elm Street today is 14 years. \n\n- The original number of trailer homes was 20.\n- The average age of the original trailer homes was 18 years.\n- The new trailer homes added two years ago have an average age of $ 14 - 18 = -4 $ years (since they are newer).\n\nThe total number of trailer homes today is $ 20 + x $.\n\nThe total age of all the trailer homes today is:\n$$\n(20 + x) \\times 14\n$$\n\nThe total age of the original trailer homes is:\n$$\n20 \\times 18 = 360\n$$\n\nThe total age of the new trailer homes is:\n$$\nx \\times (-4) = -4x\n$$\n\nSince the total age of all the trailer homes today is the sum of the original and new trailer homes' ages, we have:\n$$\n360 - 4x = 20 \\times 14 = 280\n$$\n\nSolving for $ x $:\n$$\n360 - 4x = 280 \\\\\n4x = 360 - 280 \\\\\n4x = 80 \\\\\nx = 20\n$$\n\nThe number of new trailer homes added two years ago is $ \\boxed{20} $.",
+  "finish_reason": "eos",
+  "tokens": 315,
+  "extracted": 20,
+  "correct": false,
+  "gold": 10,
+  "index": 106,
+  "id": "MATH/train/prealgebra/802",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1104,
+  "record_id": "gsm8k:test:01104",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Chris is 4, Ben is two times older than Chris, so Ben is 8. Caroline is three times older than Ben, so Caroline is 24.",
+        "finish_reason": "eos",
+        "tokens": 34,
+        "metrics": {
+          "parsed_prediction": "24",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Chris is 4 years old. Ben is two times older than Chris, so Ben is 2 * 4 = 8 years old. Caroline is three times older than Ben, so Caroline is 3 * 8 = 24 years old. \n\nAnswer: 24",
+        "finish_reason": "eos",
+        "tokens": 58,
+        "metrics": {
+          "parsed_prediction": "24",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

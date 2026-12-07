@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 119,
+  "record_id": "gsm8k:test:00119",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Adrien's salary four years ago was $40,000. Four years later, his salary had increased by 40% more than what he was making four years ago. So, his salary four years later is $40,000 + 40% of $40,000 = $40,000 + $16,000 = $56,000.\n\nLylah's salary four years ago was also $40,000. Four years later, her salary had increased by 40% more than what she was making four years ago. So, her salary four years later is $40,000 + 40% of $40,000 = $40,000 + $16,000 = $56,000.\n\nThe total salary the two were receiving four years later is $56,000 + $56,000 = $112,000.\n\nAnswer: 112000",
+        "finish_reason": "eos",
+        "tokens": 231,
+        "metrics": {
+          "parsed_prediction": "112000",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Let’s solve the problem step by step:\n\n1. **Initial salary**:  \n   Adrien's salary was $40,000 four years ago.\n\n2. **Salary increase over 4 years**:  \n   Four years later, his salary increased by 40% more than what he was making four years ago.  \n   So, his salary increased by $40,000 × 40% = $16,000.\n\n3. **Total salary four years later**:  \n   $40,000 + $16,000 = $56,000.\n\n4. **Total salary for both Adrien and Lylah**:  \n   Since Lylah's salary was not mentioned, we assume it was the same as Adrien's initial salary.  \n   So, total salary = $56,000 + $40,000 = $96,000.\n\n5. **Final answer**:  \n   The total salary the two were receiving four years later is **$96,000**.\n\nAnswer: 96000",
+        "finish_reason": "eos",
+        "tokens": 238,
+        "metrics": {
+          "parsed_prediction": "96000",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

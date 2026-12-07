@@ -1,0 +1,11 @@
+{
+  "prediction": "Each of the nine teams plays exactly three games with each of the other teams. Since there are 9 teams, the total number of games can be calculated as follows:\n\n- Each team plays 3 games against each of the other 8 teams: $ 9 \\times 3 \\times 8 $\n- However, this counts each game twice (once for each team), so we divide by 2.\n\n$$\n\\text{Total games} = \\frac{9 \\times 3 \\times 8}{2} = 108\n$$\n\n#### 108",
+  "finish_reason": "eos",
+  "tokens": 120,
+  "extracted": 108,
+  "correct": true,
+  "gold": 108,
+  "index": 178,
+  "id": "MATH/train/prealgebra/245",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

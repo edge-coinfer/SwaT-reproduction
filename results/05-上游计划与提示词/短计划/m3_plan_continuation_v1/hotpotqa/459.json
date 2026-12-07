@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 459,
+  "record_id": "hotpotqa_bridge:validation:5add63845542992ae4cec541",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "April 29, 2005 for US$129.95.",
+        "finish_reason": "eos",
+        "tokens": 20,
+        "metrics": {
+          "parsed_prediction": "april 29 2005 for us12995",
+          "exact_match": 1.0,
+          "f1": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "March 24, 2001 for US$129.",
+        "finish_reason": "eos",
+        "tokens": 17,
+        "metrics": {
+          "parsed_prediction": "march 24 2001 for us129",
+          "exact_match": 0.0,
+          "f1": 0.20000000000000004
+        }
+      }
+    }
+  }
+}

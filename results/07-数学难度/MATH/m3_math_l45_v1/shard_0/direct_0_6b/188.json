@@ -1,0 +1,11 @@
+{
+  "prediction": "To determine how many different ones digits are possible in numbers divisible by 4, we consider the possible last digits of such numbers.\n\nA number is divisible by 4 if its last two digits form a number divisible by 4. The possible last two digits (i.e., the ones and tens digits) that form a number divisible by 4 are:\n\n- 00\n- 04\n- 08\n- 12\n- 16\n- 20\n- 24\n- 28\n- 32\n- 36\n- 40\n- 44\n- 48\n- 52\n- 56\n- 60\n- 64\n- 68\n- 72\n- 76\n- 80\n- 84\n- 88\n- 92\n- 96\n\nThese are the possible last two digits. Since the ones digit (the tens digit) can be any digit from 0 to 9, the total number of possible ones digits is:\n\n$$\n10 \\text{ (for the tens digit)} \\times 2 \\text{ (for the last two digits)} = 20\n$$\n\nThus, the number of different ones digits possible in numbers divisible by 4 is:\n\n#### 20",
+  "finish_reason": "eos",
+  "tokens": 288,
+  "extracted": 20,
+  "correct": false,
+  "gold": 5,
+  "index": 188,
+  "id": "MATH/train/prealgebra/56",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

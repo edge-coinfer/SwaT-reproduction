@@ -1,0 +1,8 @@
+{
+  "prediction": "< TASK >\nGrandma gave Bryce and Carter some raisins. Bryce received 6 more raisins than Carter, and Carter received half the number of raisins Bryce received. How many raisins did Bryce receive?\n</ TASK >\n\n< ANALYSIS >\nLet's denote the number of raisins Bryce received as B and the number of raisins Carter received as C. According to the problem, Bryce received 6 more raisins than Carter, so we can write this as B = C + 6. Additionally, Carter received half the number of raisins Bryce received, so C = B / 2. These two equations can be used to solve for B. A useful consistency check is to substitute one equation into the other to ensure that the values are consistent with both conditions. For example, substituting C = B / 2 into B = C + 6 gives B = (B / 2) + 6, which can be solved to find B.",
+  "finish_reason": "eos",
+  "tokens": 195,
+  "index": 38,
+  "id": "MATH/train/prealgebra/35",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

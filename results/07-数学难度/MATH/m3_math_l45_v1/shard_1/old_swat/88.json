@@ -1,0 +1,12 @@
+{
+  "prediction": "We are given:\n- 7 knicks = 2 knacks\n- 3 knacks = 4 knocks\n\nFirst, convert the second equation to the first equation:\n- 3 knacks = 4 knocks  \n  => 1 knock = 3/4 knacks\n\nNow, substitute into the first equation:\n- 7 knicks = 2 knacks  \n  => 7 knicks = 2 * (3/4) knacks  \n  => 7 knicks = 6/4 knacks  \n  => 7 knicks = 3/2 knacks\n\nNow, convert 3/2 knacks to knocks:\n- 3/2 knacks = 4 knocks  \n  => 1 knock = 3/2 knacks\n\nNow, substitute into the previous equation:\n- 7 knicks = 3/2 knocks  \n  => 7 knicks = 4 knocks\n\nTherefore, the number of knicks equal to 24 knocks is 24 / 4 = 6.\n\nFinal answer: 6",
+  "tokens": 221,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 6,
+  "correct": false,
+  "gold": 63,
+  "index": 88,
+  "id": "MATH/train/prealgebra/1135",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

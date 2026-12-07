@@ -1,0 +1,129 @@
+{
+  "methods": {
+    "direct_4b": {
+      "n": 120,
+      "correct": 17,
+      "unparsed": 67,
+      "cutoff": 55
+    },
+    "t2t": {
+      "n": 120,
+      "correct": 3,
+      "unparsed": 65,
+      "cutoff": 4
+    },
+    "old_swat": {
+      "n": 120,
+      "correct": 0,
+      "unparsed": 106,
+      "cutoff": 17
+    },
+    "aime_swat": {
+      "n": 120,
+      "correct": 0,
+      "unparsed": 116,
+      "cutoff": 100
+    }
+  },
+  "paired": {
+    "t2t": {
+      "direct_only": [
+        "2022-I-1",
+        "2022-I-2",
+        "2022-II-1",
+        "2022-II-3",
+        "2023-I-2",
+        "2023-II-1",
+        "2023-II-4",
+        "2024-I-1",
+        "2024-I-3",
+        "2024-I-4",
+        "2024-I-7",
+        "2024-II-5",
+        "2025-dataset-2",
+        "2025-dataset-20",
+        "2025-dataset-5"
+      ],
+      "other_only": [
+        "2025-dataset-15"
+      ],
+      "both": [
+        "2024-I-2",
+        "2025-dataset-0"
+      ]
+    },
+    "old_swat": {
+      "direct_only": [
+        "2022-I-1",
+        "2022-I-2",
+        "2022-II-1",
+        "2022-II-3",
+        "2023-I-2",
+        "2023-II-1",
+        "2023-II-4",
+        "2024-I-1",
+        "2024-I-2",
+        "2024-I-3",
+        "2024-I-4",
+        "2024-I-7",
+        "2024-II-5",
+        "2025-dataset-0",
+        "2025-dataset-2",
+        "2025-dataset-20",
+        "2025-dataset-5"
+      ],
+      "other_only": [],
+      "both": []
+    },
+    "aime_swat": {
+      "direct_only": [
+        "2022-I-1",
+        "2022-I-2",
+        "2022-II-1",
+        "2022-II-3",
+        "2023-I-2",
+        "2023-II-1",
+        "2023-II-4",
+        "2024-I-1",
+        "2024-I-2",
+        "2024-I-3",
+        "2024-I-4",
+        "2024-I-7",
+        "2024-II-5",
+        "2025-dataset-0",
+        "2025-dataset-2",
+        "2025-dataset-20",
+        "2025-dataset-5"
+      ],
+      "other_only": [],
+      "both": []
+    }
+  },
+  "direct_by_year": {
+    "2022": {
+      "n": 30,
+      "correct": 4,
+      "unparsed": 20,
+      "cutoff": 16
+    },
+    "2023": {
+      "n": 30,
+      "correct": 3,
+      "unparsed": 15,
+      "cutoff": 14
+    },
+    "2024": {
+      "n": 30,
+      "correct": 6,
+      "unparsed": 16,
+      "cutoff": 14
+    },
+    "2025": {
+      "n": 30,
+      "correct": 4,
+      "unparsed": 16,
+      "cutoff": 11
+    }
+  },
+  "signature": "3fb232d76af2d499162e361ab8f14750e6ba11f246189d5a0b2e8cb08fdd1eb7"
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 45,
+  "record_id": "gsm8k:test:00045",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "# Calculate the total hours spent writing articles in the three days\n# Monday: 5 articles, average time per article is 4 hours\n# Tuesday: 5/2 times more than Monday, so 5 + (5/2)*4 = 5 + 10 = 15 articles\n# Wednesday: twice the number of articles on Tuesday, so 15 * 2 = 30 articles\n\n# Total hours\ntotal_hours = (5 * 4) + (15 * 4) + (30 * 4)\nprint(total_hours)  # Output: 180",
+        "finish_reason": "eos",
+        "tokens": 129,
+        "metrics": {
+          "parsed_prediction": "180",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. On Monday, she wrote 5 articles.\n2. On Tuesday, she wrote $5 \\times \\frac{2}{5} = 2$ articles.\n3. On Wednesday, she wrote $2 \\times 2 = 4$ articles.\n\nTotal hours spent writing articles:  \n$5 + 2 + 4 = 11$ articles.  \nEach article takes 4 hours, so total hours:  \n$11 \\times 4 = 44$ hours.\n\nAnswer: 44",
+        "finish_reason": "eos",
+        "tokens": 108,
+        "metrics": {
+          "parsed_prediction": "44",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

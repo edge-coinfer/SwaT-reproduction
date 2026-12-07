@@ -1,0 +1,12 @@
+{
+  "prediction": "The arithmetic mean of 12 scores is 82. When the highest and lowest scores are removed, the new mean becomes 84. The highest score is 98, so the lowest score is 12 - 98 = 26.",
+  "tokens": 55,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 46,
+  "index": 98,
+  "id": "MATH/train/prealgebra/921",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 593,
+  "record_id": "gsm8k:test:00593",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The beanstalk starts out 4 feet tall. It doubles its height every day. To be taller than Mark's window, which is 20 feet high, we need to find how many days it will take for the beanstalk to reach 24 feet. \n\nThe height after n days is 4 * 2^n. We set this equal to 24 and solve for n:\n\n4 * 2^n = 24  \n2^n = 6  \nn = log₂(6) ≈ 2.58496\n\nSince the beanstalk can't be half a day, we round up to 3 days. \n\nAnswer: 3",
+        "finish_reason": "eos",
+        "tokens": 139,
+        "metrics": {
+          "parsed_prediction": "3",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The beanstalk starts out 4 feet tall. Each day it doubles its height. To be taller than Mark's window, which is 20 feet off the ground, we need to find the number of days it takes for the beanstalk to reach 24 feet. \n\nThe height after 1 day is 4 * 2 = 8 feet. After 2 days, it's 16 feet. After 3 days, it's 32 feet. \n\nSince 32 feet is taller than 20 feet, the answer is 3 days. \n\nAnswer: 3",
+        "finish_reason": "eos",
+        "tokens": 124,
+        "metrics": {
+          "parsed_prediction": "3",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1135,
+  "record_id": "gsm8k:test:01135",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "3 + 2 + 1 = 6",
+        "finish_reason": "eos",
+        "tokens": 10,
+        "metrics": {
+          "parsed_prediction": "6",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Each tree has 7 blue birds.\n2. 3 trees have 7 blue birds each: $3 \\times 7 = 21$.\n3. 2 different trees have 4 blue birds each: $2 \\times 4 = 8$.\n4. 1 final tree has 3 blue birds: $1 \\times 3 = 3$.\n5. Add all the birds together: $21 + 8 + 3 = 32$.\n\nAnswer: 32",
+        "finish_reason": "eos",
+        "tokens": 109,
+        "metrics": {
+          "parsed_prediction": "32",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

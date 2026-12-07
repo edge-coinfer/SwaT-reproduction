@@ -1,0 +1,16 @@
+{
+  "prediction": "#### 1112",
+  "tokens": 6,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nReal numbers $x$ and $y$ have an arithmetic mean of 18 and a geometric mean of $\\sqrt{92}$. Find $x^2+y^2$.\n</TASK>\n\n<ANALYSIS>\nWe are given the arithmetic mean $\\frac{x + y}{2} = 18$, so $x + y = 36$. We are also given the geometric mean $\\sqrt{xy} = \\sqrt{92}$, so $xy = 92$. To find $x^2 + y^2$, we can use the identity $x^2 + y^2 = (x + y)^2 - 2xy$. Substituting the known values, we get $x^2 + y^2 = 36^2 - 2 \\cdot 92 = 1296 - 184 = 1112$. A useful consistency check is to ensure that the values of $x$ and $y$ derived from these equations are real numbers, which they are since the discriminant of the quadratic equation $t^2 - 36t + 92 = 0$ is positive.",
+    "tokens": 249,
+    "finish_reason": "eos"
+  },
+  "extracted": 1112,
+  "correct": true,
+  "gold": 1112,
+  "index": 205,
+  "id": "MATH/train/algebra/937",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

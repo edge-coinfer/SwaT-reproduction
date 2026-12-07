@@ -1,0 +1,12 @@
+{
+  "prediction": "The equation is $x - 5x - 12)^2 + 1 = -|x|$.  \nSimplifying the left-hand side:  \n$$\n(-6x - 12)^2 + 1 = -|x|\n$$  \n$$\n36x^2 + 144x + 144 + 1 = -|x|\n$$  \n$$\n36x^2 + 144x + 145 = -|x|\n$$  \nSince the right-hand side is negative, the left-hand side must also be negative.  \nThis implies that $36x^2 + 144x + 145 = -|x|$.  \nSolving this equation, we find that there are **no real solutions**.",
+  "tokens": 169,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 0,
+  "index": 171,
+  "id": "MATH/train/algebra/901",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

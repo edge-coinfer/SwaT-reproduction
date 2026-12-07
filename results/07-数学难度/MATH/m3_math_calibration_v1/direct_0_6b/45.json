@@ -1,0 +1,11 @@
+{
+  "prediction": "To find how many whole numbers are between $\\sqrt[3]{10}$ and $\\sqrt[3]{200}$, we first calculate the approximate values of these cube roots.\n\n- $\\sqrt[3]{10} \\approx 2.1544$\n- $\\sqrt[3]{200} \\approx 5.8480$\n\nThe whole numbers between these two values are 3, 4, and 5.\n\nThus, the number of whole numbers is:\n\n#### 3",
+  "finish_reason": "eos",
+  "tokens": 107,
+  "extracted": 3,
+  "correct": true,
+  "gold": 3,
+  "index": 45,
+  "id": "MATH/train/algebra/499",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

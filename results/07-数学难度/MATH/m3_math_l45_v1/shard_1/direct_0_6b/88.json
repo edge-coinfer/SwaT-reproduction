@@ -1,0 +1,11 @@
+{
+  "prediction": "We are given the relationships:\n\n- 7 knicks = 2 knacks  \n- 3 knacks = 4 knocks  \n\nWe need to find how many knicks are equal to 24 knocks.\n\nFirst, convert knocks to knicks using the given relationships:\n\n1. From 3 knacks = 4 knocks, we can write:  \n   $ \\frac{3 \\text{ knacks}}{4 \\text{ knocks}} = 1 $  \n   So, 1 knock = $ \\frac{3}{4} $ knacks.\n\n2. From 7 knicks = 2 knacks, we can write:  \n   $ \\frac{7 \\text{ knicks}}{2 \\text{ knacks}} = 1 $  \n   So, 1 knack = $ \\frac{7}{2} $ knicks.\n\nNow, combine these two relationships to find how many knicks correspond to 24 knocks:\n\n1. 1 knock = $ \\frac{3}{4} $ knacks  \n2. 1 knack = $ \\frac{7}{2} $ knicks\n\nSo, 1 knock = $ \\frac{3}{4} \\times \\frac{7}{2} $ knicks  \n$ = \\frac{21}{8} $ knicks\n\nNow, find how many knicks are in 24 knocks:\n\n$ 24 \\times \\frac{21}{8} = 63 $\n\nThus, the final answer is:  \n#### 63",
+  "finish_reason": "eos",
+  "tokens": 320,
+  "extracted": 63,
+  "correct": true,
+  "gold": 63,
+  "index": 88,
+  "id": "MATH/train/prealgebra/1135",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

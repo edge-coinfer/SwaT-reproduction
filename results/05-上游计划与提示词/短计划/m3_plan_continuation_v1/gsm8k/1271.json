@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1271,
+  "record_id": "gsm8k:test:01271",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The bag has 232 candies in total. The number of red candies is 54. The number of orange candies is twice that amount, so 2 * 54 = 108. The number of yellow candies is half as many as red candies, so 54 / 2 = 27. The number of pink candies is the remaining candies, which is 232 - 54 - 108 - 27 = 83. \n\nThe answer is 83.",
+        "finish_reason": "eos",
+        "tokens": 111,
+        "metrics": {
+          "parsed_prediction": "83",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The bag has 232 candies in total.  \n- 54 red candies.  \n- Twice that amount of orange candies: $ 2 \\times 54 = 108 $.  \n- Half as many yellow candies as red candies: $ \\frac{54}{2} = 27 $.  \n\nAdding these together: $ 54 + 108 + 27 = 232 $.  \n\nThe number of pink candies is $ 232 - 232 = 1 $.  \n\nAnswer: 1",
+        "finish_reason": "eos",
+        "tokens": 117,
+        "metrics": {
+          "parsed_prediction": "1",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

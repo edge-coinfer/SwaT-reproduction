@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1001,
+  "record_id": "gsm8k:test:01001",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. The cake requires 20 minutes to make the batter and 30 minutes to bake the cake, totaling 50 minutes.\n2. The cake requires 10 minutes to cool and 2 hours to frost, totaling 30 minutes.\n3. The total time required is 50 + 30 = 80 minutes.\n4. The cake needs to be ready at 5:00 pm, which is 17:00.\n5. The latest time that Jordan can start making the cake is 17:00 - 80 = 17:00 - 80 = 17:00 - 80 = 17:00 - 80 = 17:00 - 80 = 17:00 - 80 = 17:00 - 80 = 17:00 - 80 = 17:00 - 80 = 17:00 - 80 = 17:00 - 80 = 17:00 - 80 = 17:00 - 80 = 17:00 - 80 = 17:00 - 80 = 17:00 - 80 = 17:00 - 80 = 17:00 - 80 = 17:00 - 80 = 17:00 - 80 = 17:00 - 80 = 17:00 - 80 = 17:00 - 80 = 17:00 - 80 = 17:00 - 80 = 17:00 - 80 = 17:00 - 80 = 17:00 - 80 = 17:00 - 80 = 17:00 - 80 = 17:00 - 80 = 17:00 - 80 = 17:00 - 80 = 17:00 - 80 = 17:00 - 80 = 17:00 - 80 = 17:0",
+        "finish_reason": "cutoff",
+        "tokens": 512,
+        "metrics": {
+          "parsed_prediction": "0",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The latest time of day that Jordan can start making the cake to be ready to serve it at 5:00 pm is 3:00 pm.",
+        "finish_reason": "eos",
+        "tokens": 33,
+        "metrics": {
+          "parsed_prediction": "00",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

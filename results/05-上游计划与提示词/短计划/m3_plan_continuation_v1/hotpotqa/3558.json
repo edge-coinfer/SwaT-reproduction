@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 3558,
+  "record_id": "hotpotqa_bridge:validation:5a7271525542997f827839d0",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "blue, white, red",
+        "finish_reason": "eos",
+        "tokens": 5,
+        "metrics": {
+          "parsed_prediction": "blue white red",
+          "exact_match": 0.0,
+          "f1": 0.2222222222222222
+        }
+      },
+      "plan": {
+        "prediction": "red, white, and blue",
+        "finish_reason": "eos",
+        "tokens": 6,
+        "metrics": {
+          "parsed_prediction": "red white and blue",
+          "exact_match": 0.0,
+          "f1": 0.4
+        }
+      }
+    }
+  }
+}

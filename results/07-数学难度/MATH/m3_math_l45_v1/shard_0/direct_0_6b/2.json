@@ -1,0 +1,11 @@
+{
+  "prediction": "The number of groups of letters and numbers available for boat licenses is 2 * 10^5 = 200,000. \n\n#### 200000",
+  "finish_reason": "eos",
+  "tokens": 40,
+  "extracted": 200000,
+  "correct": true,
+  "gold": 200000,
+  "index": 2,
+  "id": "MATH/train/prealgebra/319",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

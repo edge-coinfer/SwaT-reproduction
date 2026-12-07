@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nIf $x$, $y$, and $z$ are positive with $xy=20\\sqrt[3]{2}$, $xz = 35\\sqrt[3]{2}$, and $yz=14\\sqrt[3]{2}$, then what is $xyz$?\n</TASK>\n\n<ANALYSIS>\nTo find $xyz$, we can multiply all three given equations together. This will give us $(xy)(xz)(yz) = (20\\sqrt[3]{2})(35\\sqrt[3]{2})(14\\sqrt[3]{2})$. Simplifying the left side, we get $x^2y^2z^2 = (xyz)^2$. Therefore, $xyz = \\sqrt{(20\\sqrt[3]{2})(35\\sqrt[3]{2})(14\\sqrt[3]{2})}$.\n\nA useful consistency check is to ensure that the product of the three given equations is a perfect square, which it is, since each term involves $\\sqrt[3]{2}$ raised to an even power when multiplied together. This confirms that the square root operation is valid and that the result is a real number.",
+  "finish_reason": "eos",
+  "tokens": 251,
+  "index": 101,
+  "id": "MATH/train/algebra/1146",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

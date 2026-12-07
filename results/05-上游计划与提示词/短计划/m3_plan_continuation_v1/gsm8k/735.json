@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 735,
+  "record_id": "gsm8k:test:00735",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The total number of votes is 100. Candidate A got 20% of the votes, which is 20. Candidate B got 50% more than candidate A's votes, which is 20 + 10 = 30. The rest of the votes (100 - 20 - 30 = 50) were given to candidate C. Therefore, candidate C got 50 votes.",
+        "finish_reason": "eos",
+        "tokens": 94,
+        "metrics": {
+          "parsed_prediction": "50",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The total number of voters is 100. Candidate A got 20% of the votes, which is 20. Candidate B got 50% more than candidate A's votes, which is 20 + 20 = 40. The rest of the votes (100 - 20 - 40 = 40) were given to candidate C. Therefore, candidate C got 40 votes. \n\nAnswer: 40",
+        "finish_reason": "eos",
+        "tokens": 100,
+        "metrics": {
+          "parsed_prediction": "40",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 946,
+  "record_id": "gsm8k:test:00946",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The bakery has 40 less than seven times as many loaves of bread as Sam had last Friday. If Sam had 70 loaves of bread last Friday, then the bakery has 7 * 70 - 40 = 490 loaves of bread.",
+        "finish_reason": "eos",
+        "tokens": 59,
+        "metrics": {
+          "parsed_prediction": "490",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The bakery has 40 less than seven times as many loaves of bread as Sam had last Friday. If Sam had 70 loaves of bread last Friday, then the number of loaves the bakery has is:\n\n7 × 70 - 40 = 490 - 40 = 450.\n\nThe answer is 450.",
+        "finish_reason": "eos",
+        "tokens": 78,
+        "metrics": {
+          "parsed_prediction": "450",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

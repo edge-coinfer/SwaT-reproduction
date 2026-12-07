@@ -1,0 +1,20 @@
+{
+  "protocol": "388613ca31a175713a7f0a5647010eccaba90cb5cf1142e3a091c3d65809a954",
+  "selection": {
+    "step": 0,
+    "protocol": "388613ca31a175713a7f0a5647010eccaba90cb5cf1142e3a091c3d65809a954",
+    "rank": [
+      25,
+      0,
+      -0.0571941251153166,
+      0
+    ]
+  },
+  "parent_run": "m3_execution_feedback_v5",
+  "selected_sha": "ee06bd8d5ec51eb567e36f28abbe507c3ccf82097b9d79745458f24d3d48bd90",
+  "steps": 1700,
+  "controls": 48,
+  "unchanged_parameter_tensors": 709,
+  "rule_pairs": 120,
+  "heldout_pairs": 24
+}

@@ -1,0 +1,11 @@
+{
+  "prediction": "$$\n\\frac{c-23}{2} = \\frac{2c +5}{7}\n$$\n\nMultiply both sides by 14 to eliminate denominators:\n\n$$\n14 \\cdot \\frac{c-23}{2} = 14 \\cdot \\frac{2c +5}{7}\n$$\n\n$$\n7(c - 23) = 2(2c + 5)\n$$\n\n$$\n7c - 161 = 4c + 10\n$$\n\n$$\n7c - 4c = 10 + 161\n$$\n\n$$\n3c = 171\n$$\n\n$$\nc = 57\n$$\n\n#### 57",
+  "finish_reason": "eos",
+  "tokens": 158,
+  "extracted": 57,
+  "correct": true,
+  "gold": 57,
+  "index": 0,
+  "id": "MATH/train/prealgebra/195",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

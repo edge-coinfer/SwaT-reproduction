@@ -1,0 +1,16 @@
+{
+  "prediction": "#### 29",
+  "tokens": 4,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nFive consecutive two-digit positive integers, each less than 30, are not prime. What is the largest of these five integers?\n</TASK>\n\n<ANALYSIS>\nWe are looking for five consecutive two-digit integers, all less than 30, that are not prime. To solve this, we need to identify a sequence of five consecutive numbers where none are prime. Since the numbers are two-digit and less than 30, they range from 10 to 29.\n\nA useful consistency check is to consider the properties of consecutive numbers. In any set of five consecutive numbers, at least one of them must be divisible by 5. Additionally, among any five consecutive numbers, there will be at least one even number (divisible by 2), and one number divisible by 3. This means that it's possible for all five numbers to be composite if they avoid being prime.\n\nTo find the sequence, we can start checking from the lower end of the range (10 to 29) and look for a sequence of five consecutive numbers where none are prime. The largest of these five numbers will be the answer.\n</ANALYSIS>",
+    "tokens": 240,
+    "finish_reason": "eos"
+  },
+  "extracted": 29,
+  "correct": false,
+  "gold": 28,
+  "index": 20,
+  "id": "MATH/train/prealgebra/147",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

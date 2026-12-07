@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 470,
+  "record_id": "gsm8k:test:00470",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The pen costs $2, and the paper costs $1 less than three times the price of the pen, so the paper costs $2 * 3 - 1 = $5. Theo gave the cashier $10, so the change she received is $10 - $2 - $5 = $3.",
+        "finish_reason": "eos",
+        "tokens": 65,
+        "metrics": {
+          "parsed_prediction": "3",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The pen costs $2, and the paper costs $1 less than three times the price of the pen. So, the paper costs $3*2 - $1 = $5. Theo gave the cashier $10. The amount of change Theo received is $10 - $2 - $5 = $3. \n\nThe answer is 3.",
+        "finish_reason": "eos",
+        "tokens": 73,
+        "metrics": {
+          "parsed_prediction": "3",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "prediction": "Misha is the 50th best and 50th worst student in her grade. This means there are 50 students in her grade.",
+  "tokens": 32,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 99,
+  "index": 50,
+  "id": "MATH/train/prealgebra/1120",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

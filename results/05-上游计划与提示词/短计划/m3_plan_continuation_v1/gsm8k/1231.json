@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1231,
+  "record_id": "gsm8k:test:01231",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The mean score is 70.",
+        "finish_reason": "eos",
+        "tokens": 8,
+        "metrics": {
+          "parsed_prediction": "70",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "To find the mean score, we add all the scores and divide by the number of scores:\n\n$$\n\\text{Mean} = \\frac{50 + 80 + 80 + 60 + 90 + 100 + 70 + 60}{8}\n$$\n\n$$\n\\text{Mean} = \\frac{50 + 80 + 80 + 60 + 90 + 100 + 70 + 60}{8} = 75\n$$\n\nThe mean score is 75.",
+        "finish_reason": "eos",
+        "tokens": 126,
+        "metrics": {
+          "parsed_prediction": "75",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

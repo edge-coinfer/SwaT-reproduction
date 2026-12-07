@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 822,
+  "record_id": "gsm8k:test:00822",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "John does 30 cycles of work a day.  Each cycle has 5 different tasks and each task pays $1.20.  He works a full 7 day week.  The total number of tasks is 30 cycles * 5 tasks = 150 tasks.  The total number of days is 7.  The total amount he makes is 150 tasks * $1.20 = $180.  The total amount he makes is $180.",
+        "finish_reason": "eos",
+        "tokens": 107,
+        "metrics": {
+          "parsed_prediction": "180",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "John works 7 days a week, and each day he does 30 cycles of work. Each cycle has 5 tasks, and each task pays $1.20. \n\nFirst, calculate the total number of tasks per day:  \n30 cycles/day × 5 tasks/cycle = 150 tasks/day.\n\nNext, calculate the total earnings per day:  \n150 tasks/day × $1.20/task = $180/day.\n\nFinally, calculate the total earnings for the week:  \n$180/day × 7 days/week = $1260.\n\nAnswer: 1260",
+        "finish_reason": "eos",
+        "tokens": 133,
+        "metrics": {
+          "parsed_prediction": "1260",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

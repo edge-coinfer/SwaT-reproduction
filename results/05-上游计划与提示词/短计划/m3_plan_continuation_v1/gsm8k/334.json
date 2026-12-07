@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 334,
+  "record_id": "gsm8k:test:00334",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "# Calculate the total number of guns\ntotal_guns = 8 + 10 + 1 + 5 = 24\n\n# Divide the total number of guns equally among the four people\neach_gun = total_guns // 4\n\n# Output the result\neach_gun\n# 6",
+        "finish_reason": "eos",
+        "tokens": 65,
+        "metrics": {
+          "parsed_prediction": "6",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "To find out how many guns each person would have if they were to share their guns equally, we first need to calculate the total number of guns and then divide by the number of people.\n\n1. **Total number of guns**:\n   - DJ has 8 guns\n   - Nick has 10 guns\n   - RJ has 1 gun\n   - Richard has 5 guns\n\n   Total guns = 8 + 10 + 1 + 5 = 24 guns\n\n2. **Number of people**:\n   - Nick, Richard, Jason, and DJ = 4 people\n\n3. **Equal distribution**:\n   - Total guns = 24\n   - Each person gets 24 / 4 = 6 guns\n\n4. **Final answer**:\n   - Each person would have 6 guns.\n\nAnswer: 6",
+        "finish_reason": "eos",
+        "tokens": 178,
+        "metrics": {
+          "parsed_prediction": "6",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

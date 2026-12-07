@@ -1,0 +1,11 @@
+{
+  "prediction": "To find the cost of the painting in Chinese yuan, we first convert the cost from Namibian dollars to Chinese yuan. Since 1 US dollar is equivalent to 6 Chinese yuan and 1 US dollar is equivalent to 7 Namibian dollars, we can convert the cost of the painting from Namibian dollars to Chinese yuan by multiplying the number of Namibian dollars by the conversion rate from Namibian dollars to Chinese yuan.\n\nThe painting costs 105 Namibian dollars. Since 1 US dollar is equivalent to 6 Chinese yuan, and 1 US dollar is equivalent to 7 Namibian dollars, we can convert 105 Namibian dollars to Chinese yuan by multiplying 105 by 6.\n\n$$ 105 \\times 6 = 630 $$\n\nThe cost of the painting in Chinese yuan is 630.\n\n#### 630",
+  "finish_reason": "eos",
+  "tokens": 189,
+  "extracted": 630,
+  "correct": false,
+  "gold": 90,
+  "index": 16,
+  "id": "MATH/train/prealgebra/815",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

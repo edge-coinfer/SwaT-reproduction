@@ -1,0 +1,24 @@
+{
+  "eligible": 47,
+  "source": "612661b9020c21a054f17c76ef69627b47e053526a90e9da3f9e3849a7f6d27c",
+  "results": {
+    "m3_docstring_distill_v2": {
+      "block": 23,
+      "incremental": 21,
+      "gained": 0,
+      "lost": 2,
+      "same": 38,
+      "mean_kl": 0.00022678535724287243,
+      "top1_same": 0.9963071485783191
+    },
+    "m3_execution_feedback_v5": {
+      "block": 25,
+      "incremental": 25,
+      "gained": 1,
+      "lost": 1,
+      "same": 37,
+      "mean_kl": 0.00019777368265266055,
+      "top1_same": 0.9975546775980199
+    }
+  }
+}

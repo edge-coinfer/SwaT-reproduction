@@ -1,0 +1,12 @@
+{
+  "prediction": "The class has 2 girls for every 3 boys. There are 20 students in the class. \n\nWe can calculate the number of girls as follows:\n- There are 20 students in total.\n- For every 3 boys, there are 2 girls.\n- So, the number of girls is $ \\frac{2}{3} \\times 20 = 13 $.\n\nAnswer: 13",
+  "tokens": 88,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 13,
+  "correct": false,
+  "gold": 8,
+  "index": 110,
+  "id": "MATH/train/prealgebra/303",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

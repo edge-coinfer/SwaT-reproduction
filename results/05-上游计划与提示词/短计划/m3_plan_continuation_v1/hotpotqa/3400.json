@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 3400,
+  "record_id": "hotpotqa_bridge:validation:5a7a919455429941d65f26b5",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Loud",
+        "finish_reason": "eos",
+        "tokens": 2,
+        "metrics": {
+          "parsed_prediction": "loud",
+          "exact_match": 1.0,
+          "f1": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "What album was released first, \"Talk That Talk\" or \"Loud\"?",
+        "finish_reason": "eos",
+        "tokens": 16,
+        "metrics": {
+          "parsed_prediction": "what album was released first talk that talk or loud",
+          "exact_match": 0.0,
+          "f1": 0.18181818181818182
+        }
+      }
+    }
+  }
+}

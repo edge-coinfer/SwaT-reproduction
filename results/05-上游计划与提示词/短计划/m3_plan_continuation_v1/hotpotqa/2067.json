@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 2067,
+  "record_id": "hotpotqa_bridge:validation:5ab5ac345542992aa134a37f",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Frederick I, Elector of Saxony and his brother William II, Margrave of Meissen",
+        "finish_reason": "eos",
+        "tokens": 22,
+        "metrics": {
+          "parsed_prediction": "frederick i elector of saxony and his brother william ii margrave of meissen",
+          "exact_match": 0.0,
+          "f1": 0.5555555555555556
+        }
+      },
+      "plan": {
+        "prediction": "Frederic I, Elector of Saxony and his brother William II, Magnrave of Meissen",
+        "finish_reason": "eos",
+        "tokens": 22,
+        "metrics": {
+          "parsed_prediction": "frederic i elector of saxony and his brother william ii magnrave of meissen",
+          "exact_match": 0.0,
+          "f1": 0.4444444444444444
+        }
+      }
+    }
+  }
+}

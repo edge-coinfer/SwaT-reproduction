@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 194,
+  "record_id": "gsm8k:test:00194",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Violetta needs 5 crayons, each costing $2, so the total cost is $10.\n2. She has $20, so the change is $20 - $10 = $10.\n3. The change is $10.\n\nAnswer: 10",
+        "finish_reason": "eos",
+        "tokens": 62,
+        "metrics": {
+          "parsed_prediction": "10",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Violetta needs 5 different colors and $20 for the purchase.\n2. One crayon costs $2, so 5 crayons would cost $10.\n3. $20 - $10 = $10.\n4. $10 is the amount she will get in change.\n\nAnswer: 10",
+        "finish_reason": "eos",
+        "tokens": 70,
+        "metrics": {
+          "parsed_prediction": "10",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

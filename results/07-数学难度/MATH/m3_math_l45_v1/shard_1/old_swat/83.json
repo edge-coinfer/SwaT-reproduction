@@ -1,0 +1,12 @@
+{
+  "prediction": "The circle centered at (2,-1) with radius 4 intersects the circle centered at (2,5) with radius √10 at two points. The distance between the centers is 4 units. The distance between the two points is 2 units. The square of the distance is 4. Therefore, the answer is 4.",
+  "tokens": 71,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 4,
+  "correct": false,
+  "gold": 15,
+  "index": 83,
+  "id": "MATH/train/algebra/444",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

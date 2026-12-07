@@ -1,0 +1,12 @@
+{
+  "prediction": "We are given that $\\frac{x}{y} = \\frac{10}{4}$, and $y = 18$. To find $x$, we can solve the equation:\n\n$$\n\\frac{x}{18} = \\frac{10}{4}\n$$\n\nMultiply both sides by 18:\n\n$$\nx = \\frac{10}{4} \\times 18 = 45\n$$\n\nSo, the value of $x$ is 45.",
+  "tokens": 104,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 45,
+  "correct": true,
+  "gold": 45,
+  "index": 2,
+  "id": "MATH/train/prealgebra/422",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

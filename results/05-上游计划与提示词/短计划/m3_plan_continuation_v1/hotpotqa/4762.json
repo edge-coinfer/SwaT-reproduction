@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 4762,
+  "record_id": "hotpotqa_bridge:validation:5ade64b655429939a52fe89a",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Sulley Muntari",
+        "finish_reason": "eos",
+        "tokens": 6,
+        "metrics": {
+          "parsed_prediction": "sulley muntari",
+          "exact_match": 0.0,
+          "f1": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Sulley Muntari is the younger brother of former Inter Milan and A.C. Milan player Sulley Muntari.",
+        "finish_reason": "eos",
+        "tokens": 26,
+        "metrics": {
+          "parsed_prediction": "sulley muntari is younger brother of former inter milan and ac milan player sulley muntari",
+          "exact_match": 0.0,
+          "f1": 0.31578947368421056
+        }
+      }
+    }
+  }
+}

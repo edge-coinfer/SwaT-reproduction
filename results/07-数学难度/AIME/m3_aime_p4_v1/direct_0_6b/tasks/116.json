@@ -1,0 +1,16 @@
+{
+  "id": "2025-dataset-26",
+  "index": 116,
+  "year": 2025,
+  "gold": 19,
+  "signature": "86193d06af4da7b85fb71f5c077580cf4ca88bc1448b3c2b4abc4fadc289d4e3",
+  "prompt_tokens": 260,
+  "prediction": "We are given a non-convex 11-gon $A_1A_2A_3\\ldots A_{11}$ with the following properties:\n\n- The area of triangle $A_iA_1A_{i+1}$ is 1 for each $2 \\le i \\le 10$.\n- The cosine of the angle $\\angle A_iA_1A_{i+1}$ is $\\frac{12}{13}$ for each $2 \\le i \\le 10$.\n- The perimeter of the polygon is 20.\n- We are to find $A_1A_2 + A_1A_{11}$ expressed in the form $\\frac{m\\sqrt{n} - p}{q}$, where $m, n, p, q$ are positive integers, $n$ is square-free, and $\\gcd(m, p, q) = 1$, and then compute $m + n + p + q$.\n\nLet’s denote the side lengths as $A_1A_2 = a$, $A_1A_3 = b$, ..., $A_1A_{11} = x$. The perimeter is given as:\n\n$$\na + b + \\cdots + x = 20\n$$\n\nWe are to find $a + x$, and we are told that the area of each triangle $A_iA_1A_{i+1}$ is 1, and the cosine of the angle is $\\frac{12}{13}$.\n\nLet’s consider triangle $A_1A_2A_3$. The area of this triangle is 1, and the cosine of the angle between sides $A_1A_2$ and $A_1A_3$ is $\\frac{12}{13}$. Using the formula for the area of a triangle with two sides and the included angle:\n\n$$\n\\text{Area} = \\frac{1}{2}ab\\sin(\\theta)\n$$\n\nWe are given that the area is 1, and $\\cos(\\theta) = \\frac{12}{13}$, so:\n\n$$\n1 = \\frac{1}{2}ab\\sin(\\theta) \\Rightarrow ab\\sin(\\theta) = 2\n$$\n\nWe are also given that $\\cos(\\theta) = \\frac{12}{13}$, so:\n\n$$\n\\sin(\\theta) = \\sqrt{1 - \\left(\\frac{12}{13}\\right)^2} = \\sqrt{\\frac{121}{169}} = \\frac{11}{13}\n$$\n\nSubstituting into the area formula:\n\n$$\nab \\cdot \\frac{11}{13} = 2 \\Rightarrow ab = \\frac{26}{11}\n$$\n\nNow, we are to find $a + x$, where $a = A_1A_2$ and $x = A_1A_{11}$. Let’s denote $x = A_1A_{11}$, and since the polygon is non-convex, the side $A_1A_{11}$ is the longest side.\n\nLet’s assume that the side $A_1A_2 = a$, and the side $A_1A_{11} = x$. The perimeter is:\n\n$$\na + b + \\cdots + x = 20\n$$\n\nWe are to find $a + x$. Let’s denote $a + x = S$, and the remaining sides $b, c, \\ldots, x$ sum to $20 - S$.\n\nLet’s assume that the triangle $A_1A_2A_3$ has sides $a$, $b$, and $\\theta$, and the area is 1. We already found that $ab = \\frac{26}{11}$ and $\\sin(\\theta) = \\frac{11}{13}$.\n\nLet’s now consider the triangle $A_1A_3A_4$. The area is also 1, and the cosine of the angle between sides $A_1A_3$ and $A_1A_4$ is $\\frac{12}{13}$. Using the same logic:\n\n$$\n\\text{Area} = \\frac{1}{2}ab\\sin(\\theta) = 1 \\Rightarrow ab = \\frac{26}{11}\n$$\n\nThis suggests that the side lengths $a$ and $b$ are the same for all triangles, and the angle between them is the same. Therefore, the side lengths $a$ and $x$ are the same, and the perimeter is:\n\n$$\na + a + \\cdots + a = 20 \\Rightarrow 10a = 20 \\Rightarrow a = 2\n$$\n\nSo, $a = 2$, and $x = 2$, and $a + x = 4$.\n\nThus, the answer is:\n\n$$\n\\boxed{4}\n$$",
+  "tokens": 1071,
+  "finish_reason": "eos",
+  "score": {
+    "extracted": null,
+    "correct": false,
+    "strict_format": false
+  }
+}

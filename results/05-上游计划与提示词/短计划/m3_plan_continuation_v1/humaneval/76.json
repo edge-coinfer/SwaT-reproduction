@@ -1,0 +1,172 @@
+{
+  "dataset": "humaneval",
+  "index": 76,
+  "record_id": "humaneval:test:HumanEval/76",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "empty": {
+      "empty": {
+        "prediction": "    return n ** int(x) == x\n",
+        "answer_ids": [
+          262,
+          470,
+          308,
+          3070,
+          526,
+          2075,
+          8,
+          621,
+          856,
+          198
+        ],
+        "tokens": 10,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "plan": {
+        "prediction": "    return n ** int(x) == x\n",
+        "answer_ids": [
+          262,
+          470,
+          308,
+          3070,
+          526,
+          2075,
+          8,
+          621,
+          856,
+          198
+        ],
+        "tokens": 10,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    "plan": {
+      "empty": {
+        "prediction": "    for i in range(1, n + 1):\n        if n ** i == x:\n            return True\n    return False\n",
+        "answer_ids": [
+          262,
+          369,
+          600,
+          304,
+          2088,
+          7,
+          16,
+          11,
+          308,
+          488,
+          220,
+          16,
+          982,
+          286,
+          421,
+          308,
+          3070,
+          600,
+          621,
+          856,
+          510,
+          310,
+          470,
+          3007,
+          198,
+          262,
+          470,
+          3557,
+          198
+        ],
+        "tokens": 29,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "plan": {
+        "prediction": "    if n == 1:\n        return x\n    return is_simple_power(x, n // 2)\n",
+        "answer_ids": [
+          262,
+          421,
+          308,
+          621,
+          220,
+          16,
+          510,
+          286,
+          470,
+          856,
+          198,
+          262,
+          470,
+          374,
+          30015,
+          20421,
+          2075,
+          11,
+          308,
+          442,
+          220,
+          17,
+          340
+        ],
+        "tokens": 23,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    "original": {
+      "empty": {
+        "prediction": "return n ** int(x) == x",
+        "finish_reason": "eos",
+        "tokens": 10,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "SyntaxError"
+        }
+      },
+      "plan": {
+        "prediction": "def is_simple_power(x, n):\n    if n == 0:\n        return False\n    if x == 0:\n        return False\n    if n == 1:\n        return True\n    if x % n == 0:\n        return is_simple_power(x // n, n)\n    return False",
+        "finish_reason": "eos",
+        "tokens": 64,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    }
+  }
+}

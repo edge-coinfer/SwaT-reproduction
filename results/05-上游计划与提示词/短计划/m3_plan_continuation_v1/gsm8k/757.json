@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 757,
+  "record_id": "gsm8k:test:00757",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "11 + 2 * 11 + 4 * 11 + 6 + 11 = 11 + 22 + 44 + 6 + 11 = 94",
+        "finish_reason": "eos",
+        "tokens": 46,
+        "metrics": {
+          "parsed_prediction": "94",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Krissa needs to order shirts for 11 students who need size extra-small. Twice as many students need size small as extra-small, so 11 * 2 = 22 students need size small. Four less than the number of size small students need size medium, so 22 - 4 = 18 students need size medium. Half as many students need size large as size medium, so 18 / 2 = 9 students need size large. Six more students need size extra-large than size large, so 9 + 6 = 15 students need size extra-large.\n\nAdding all the students: 11 (extra-small) + 22 (size small) + 18 (size medium) + 9 (size large) + 15 (extra-large) = 75.\n\nKrissa ordered 75 shirts.",
+        "finish_reason": "eos",
+        "tokens": 182,
+        "metrics": {
+          "parsed_prediction": "75",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

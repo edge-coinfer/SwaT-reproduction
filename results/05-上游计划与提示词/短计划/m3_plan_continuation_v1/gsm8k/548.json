@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 548,
+  "record_id": "gsm8k:test:00548",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "10\n70",
+        "finish_reason": "eos",
+        "tokens": 5,
+        "metrics": {
+          "parsed_prediction": "70",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Let the initial weight be $ x $ pounds.\n2. Mark was unwell for 3 months, during which he lost 10 pounds per month.\n3. The final weight was 70 pounds.\n4. The total weight loss is $ 3 \\times 10 = 30 $ pounds.\n5. Initial weight $ x = 70 + 30 = 100 $ pounds.\n\nAnswer: 100",
+        "finish_reason": "eos",
+        "tokens": 95,
+        "metrics": {
+          "parsed_prediction": "100",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

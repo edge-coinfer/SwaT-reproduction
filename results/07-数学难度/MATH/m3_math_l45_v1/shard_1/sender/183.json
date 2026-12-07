@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nThere are values $A$ and $B$ such that\n$$\n\\frac{Bx-11}{x^2-7x+10}=\\frac{A}{x-2}+\\frac{3}{x-5}.\n$$\nFind $A+B$.\n</TASK>\n\n<ANALYSIS>\nTo solve this problem, we start by factoring the denominator on the left-hand side:\n\n$$\nx^2 - 7x + 10 = (x - 2)(x - 5).\n$$\n\nThis allows us to rewrite the equation as:\n\n$$\n\\frac{Bx - 11}{(x - 2)(x - 5)} = \\frac{A}{x - 2} + \\frac{3}{x - 5}.\n$$\n\nNext, we combine the right-hand side over a common denominator:\n\n$$\n\\frac{A}{x - 2} + \\frac{3}{x - 5} = \\frac{A(x - 5) + 3(x - 2)}{(x - 2)(x - 5)} = \\frac{A(x - 5) + 3(x - 2)}{(x - 2)(x - 5)}.\n$$\n\nNow, equating the numerators from both sides of the equation:\n\n$$\nBx - 11 = A(x - 5) + 3(x - 2).\n$$\n\nExpanding the right-hand side:\n\n$$\nBx - 11 = Ax - 5A + 3x - 6.\n$$\n\nGrouping like terms:\n\n$$\nBx - 11 = (A + 3)x - (5A + 6).\n$$\n\nNow, equating coefficients of $x$ and the constant terms:\n\n1. Coefficient of $x$: $B = A + 3$\n2. Constant term: $-11 = -5A - 6$\n\nFrom the constant term equation:\n\n$$\n-11 = -5A - 6 \\implies -5 = -5A \\implies A = 1.\n$$\n\nSubstitute $A = 1$ into the first equation:\n\n$$\nB = 1 + 3 = 4.\n$$\n\nThus, $A + B = 1 + 4 = 5$.\n\nA useful consistency check is to substitute $A = 1$ and $B = 4$ back into the original equation and verify that both sides are equal for a few values of $x$ (e.g., $x = 3$, $x = 4$, $x = 6$) to ensure the equality holds.",
+  "finish_reason": "eos",
+  "tokens": 567,
+  "index": 183,
+  "id": "MATH/train/algebra/637",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

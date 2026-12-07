@@ -1,0 +1,11 @@
+{
+  "prediction": "To find the number of different one- and two-topping pizzas that can be ordered, we need to consider all possible combinations of toppings.\n\n- For one-topping pizzas: There are 6 toppings, so there are $6$ one-topping options.\n- For two-topping pizzas: We need to choose 2 out of the 6 toppings. This is a combination problem, and the number of ways to choose 2 toppings from 6 is given by the combination formula $ \\binom{6}{2} = \\frac{6 \\times 5}{2 \\times 1} = 15 $.\n\nAdding both cases together:\n\n$$\n6 + 15 = 21\n$$\n\nThe final answer is:\n\n#### 21",
+  "finish_reason": "eos",
+  "tokens": 156,
+  "extracted": 21,
+  "correct": true,
+  "gold": 21,
+  "index": 6,
+  "id": "MATH/train/prealgebra/273",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

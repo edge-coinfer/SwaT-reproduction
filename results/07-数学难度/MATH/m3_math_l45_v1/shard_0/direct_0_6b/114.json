@@ -1,0 +1,11 @@
+{
+  "prediction": "To solve the problem, we need to consider the following steps:\n\n1. **Choose a president**: There are 8 people in total, and we need to choose 1 person for the president. This can be done in $8$ ways.\n\n2. **Choose a 2-person committee**: We need to choose 2 people from the remaining 7 people (since the president is already chosen). This can be done in $ \\binom{7}{2} $ ways.\n\n3. **Ensure the president is not on the committee**: Since the president is already chosen, we have already excluded him from the committee selection. This condition is already satisfied.\n\n4. **Calculate the total number of ways**:\n\n$$\n\\text{Total ways} = 8 \\times \\binom{7}{2}\n$$\n\n$$\n\\binom{7}{2} = \\frac{7 \\times 6}{2} = 21\n$$\n\n$$\n\\text{Total ways} = 8 \\times 21 = 168\n$$\n\n#### NUMBER = 168",
+  "finish_reason": "eos",
+  "tokens": 227,
+  "extracted": 168,
+  "correct": true,
+  "gold": 168,
+  "index": 114,
+  "id": "MATH/train/prealgebra/558",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

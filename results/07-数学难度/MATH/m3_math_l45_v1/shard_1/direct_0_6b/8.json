@@ -1,0 +1,11 @@
+{
+  "prediction": "To determine how many times the digit 6 is written when integers from 10 through 99 are included, we consider two-digit numbers:\n\n- The tens place: 6 appears in the tens place for the numbers 60 to 69. This is 10 numbers.\n- The units place: 6 appears in the units place for the numbers 61 to 69. This is also 10 numbers.\n\nThus, the total number of times the digit 6 is written is:\n\n#### 20",
+  "finish_reason": "eos",
+  "tokens": 110,
+  "extracted": 20,
+  "correct": false,
+  "gold": 19,
+  "index": 8,
+  "id": "MATH/train/prealgebra/493",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

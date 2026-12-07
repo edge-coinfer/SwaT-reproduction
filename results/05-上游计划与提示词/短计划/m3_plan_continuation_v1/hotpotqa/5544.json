@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 5544,
+  "record_id": "hotpotqa_bridge:validation:5ab997ad554299131ca4238c",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Viji Shankar Subramaniam (Viji Subramaniam)",
+        "finish_reason": "eos",
+        "tokens": 16,
+        "metrics": {
+          "parsed_prediction": "viji shankar subramaniam viji subramaniam",
+          "exact_match": 0.0,
+          "f1": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Viji Shankar Subramaniam (Viji Subramaniam) was noted for her performances of \"khyal\" and \"thumri\" and \"bhajans\".",
+        "finish_reason": "eos",
+        "tokens": 39,
+        "metrics": {
+          "parsed_prediction": "viji shankar subramaniam viji subramaniam was noted for her performances of khyal and thumri and bhajans",
+          "exact_match": 0.0,
+          "f1": 0.0
+        }
+      }
+    }
+  }
+}

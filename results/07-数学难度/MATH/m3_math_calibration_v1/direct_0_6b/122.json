@@ -1,0 +1,11 @@
+{
+  "prediction": "To find the number of students in both band and chorus, we can use the principle of inclusion-exclusion. The formula is:\n\n$$\n\\text{Students in band or chorus} = \\text{Students in band} + \\text{Students in chorus} - \\text{Students in both}\n$$\n\nGiven:\n- Students in band = 70\n- Students in chorus = 95\n- Students in band or chorus = 150\n\nSubstitute the values into the formula:\n\n$$\n150 = 70 + 95 - \\text{Students in both}\n$$\n\nSolve for the number of students in both:\n\n$$\n150 = 165 - \\text{Students in both}\n$$\n\n$$\n\\text{Students in both} = 165 - 150 = 15\n$$\n\n#### 15 students are in both band and chorus.",
+  "finish_reason": "eos",
+  "tokens": 194,
+  "extracted": null,
+  "correct": false,
+  "gold": 15,
+  "index": 122,
+  "id": "MATH/train/prealgebra/738",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

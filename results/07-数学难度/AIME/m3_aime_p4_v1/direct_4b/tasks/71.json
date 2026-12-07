@@ -1,0 +1,16 @@
+{
+  "id": "2024-I-6",
+  "index": 71,
+  "year": 2024,
+  "gold": 294,
+  "signature": "3fb232d76af2d499162e361ab8f14750e6ba11f246189d5a0b2e8cb08fdd1eb7",
+  "prompt_tokens": 129,
+  "prediction": "To solve the problem, we need to count the number of paths of length 16 on an $8 \\times 8$ grid that start at the lower left corner and end at the upper right corner, and that change direction **exactly four times**.\n\n---\n\n### Step 1: Understand the Grid and Path\n\nAn $8 \\times 8$ grid has 9 horizontal and 9 vertical lines. A path from the lower left to the upper right corner must consist of **8 right (R) moves** and **8 up (U) moves**, for a total of 16 moves.\n\nEach path is a sequence of 8 R's and 8 U's, and the total number of such paths is:\n\n$$\n\\binom{16}{8} = 12870\n$$\n\nHowever, we are only interested in those paths that **change direction exactly four times**.\n\n---\n\n### Step 2: Understand Direction Changes\n\nA path changes direction when it switches from R to U or U to R. For example, a path like RRUURRRUUU has direction changes at positions 2, 4, 7, and 10 (i.e., 4 changes).\n\nTo have **exactly four direction changes**, the path must alternate between R and U segments, with **five segments** in total (since each change increases the number of segments by 1).\n\nSo, the path must consist of **five segments**, alternating between R and U.\n\n---\n\n### Step 3: Determine the Number of R and U Segments\n\nSince there are 5 segments and the path must alternate between R and U, the number of R segments and U segments depends on whether the path starts with R or U.\n\n- If the path starts with R, the segments are: R, U, R, U, R → 3 R segments and 2 U segments.\n- If the path starts with U, the segments are: U, R, U, R, U → 2 R segments and 3 U segments.\n\nSo, there are two cases to consider:\n\n1. **3 R segments and 2 U segments**\n2. **2 R segments and 3 U segments**\n\n---\n\n### Step 4: Count the Number of Paths for Each Case\n\n#### Case 1: 3 R segments and 2 U segments\n\nLet the lengths of the R segments be $r_1, r_2, r_3$ and the lengths of the U segments be $u_1, u_2$.\n\nWe have:\n\n$$\nr_1 + r_2 + r_3 = 8 \\quad \\text{(total R moves)}\n$$\n$$\nu_1 + u_2 = 8 \\quad \\text{(total U moves)}\n$$\n\nWe need to count the number of integer solutions to these equations, where each $r_i \\geq 1$ and each $u_i \\geq 1$ (since each segment must have at least one move).\n\nThis is a **stars and bars** problem.\n\n- For the R segments: $r_1 + r_2 + r_3 = 8$, with $r_i \\geq 1$ → number of solutions is $\\binom{7}{2} = 21$\n- For the U segments: $u_1 + u_2 = 8$, with $u_i \\geq 1$ → number of solutions is $\\binom{6}{1} = 6$\n\nSo, the number of paths in this case is:\n\n$$\n21 \\times 6 = 126\n$$\n\n#### Case 2: 2 R segments and 3 U segments\n\nSimilarly:\n\n- $r_1 + r_2 = 8$, $r_i \\geq 1$ → $\\binom{6}{1} = 6$\n- $u_1 + u_2 + u_3 = 8$, $u_i \\geq 1$ → $\\binom{5}{2} = 10$\n\nSo, the number of paths in this case is:\n\n$$\n6 \\times 10 = 60\n$$\n\n---\n\n### Step 5: Total Number of Paths\n\nAdd the two cases:\n\n$$\n126 + 60 = 186\n$$\n\n---\n\n### Final Answer\n\n#### 186\n\n#### 186",
+  "tokens": 924,
+  "finish_reason": "eos",
+  "score": {
+    "extracted": 186,
+    "correct": false,
+    "strict_format": true
+  }
+}

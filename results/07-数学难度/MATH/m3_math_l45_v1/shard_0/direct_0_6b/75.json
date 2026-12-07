@@ -1,0 +1,11 @@
+{
+  "prediction": "We are given that $ k, a_2, a_3 $ and $ k, b_2, b_3 $ are both nonconstant geometric sequences with different common ratios. The equation given is:\n\n$$\na_3 - b_3 = 3(a_2 - b_2)\n$$\n\nLet’s denote the common ratios of the two sequences as $ r_1 $ and $ r_2 $, respectively. Since they are geometric sequences, we can express the terms as follows:\n\n- $ a_2 = k \\cdot r_1 $\n- $ a_3 = k \\cdot r_1^2 $\n- $ b_2 = k \\cdot r_2 $\n- $ b_3 = k \\cdot r_2^2 $\n\nSubstituting into the given equation:\n\n$$\nk \\cdot r_1^2 - k \\cdot r_2^2 = 3(k \\cdot r_1 - k \\cdot r_2)\n$$\n\nDivide both sides by $ k $:\n\n$$\nr_1^2 - r_2^2 = 3(r_1 - r_2)\n$$\n\nFactor the left-hand side:\n\n$$\n(r_1 - r_2)(r_1 + r_2) = 3(r_1 - r_2)\n$$\n\nNow, since $ r_1 \\neq r_2 $ (as the sequences are different), we can divide both sides by $ r_1 - r_2 $:\n\n$$\nr_1 + r_2 = 3\n$$\n\nThus, the sum of the common ratios is:\n\n$$\n\\boxed{3}\n$$",
+  "finish_reason": "eos",
+  "tokens": 348,
+  "extracted": 3,
+  "correct": true,
+  "gold": 3,
+  "index": 75,
+  "id": "MATH/train/algebra/1468",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

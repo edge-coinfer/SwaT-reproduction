@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 150,
+  "record_id": "gsm8k:test:00150",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Steve lives 3 miles from the school and can bike at 440 feet per minute. Tim lives 2 miles from the school and can ride his skateboard at 264 feet per minute.\n\nFirst, calculate the time it takes for Steve to bike to the school:\n- 3 miles = 3 * 5280 = 15840 feet\n- 15840 feet / 440 feet per minute = 36 minutes\n\nNext, calculate the time it takes for Tim to ride his skateboard to the school:\n- 2 miles = 2 * 5280 = 10560 feet\n- 10560 feet / 264 feet per minute = 40 minutes\n\nNow, determine who finishes the race first:\n- Steve finishes in 36 minutes\n- Tim finishes in 40 minutes\n\nThe winner is Steve, and he will be waiting at their house before the loser finishes the race. The time difference is 4 minutes.\n\nAnswer: 4",
+        "finish_reason": "eos",
+        "tokens": 221,
+        "metrics": {
+          "parsed_prediction": "4",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Steve lives 3 miles from the school, which is 912 feet. He can bike at 440 feet per minute. The time it takes for Steve to reach the school is 912 / 440 = 2.0636 minutes. Tim lives 2 miles from the school, which is 608 feet. He can ride his skateboard at 264 feet per minute. The time it takes for Tim to reach the school is 608 / 264 = 2.2727 minutes. The winner is Steve, so the time he will be waiting at their house before the loser finishes the race is 2.2727 - 2.0636 = 0.2091 minutes. Converting to seconds: 0.2091 * 60 = 12.546 seconds. The winner will be waiting at their house before the loser finishes the race for 12.546 seconds.",
+        "finish_reason": "eos",
+        "tokens": 217,
+        "metrics": {
+          "parsed_prediction": "12.546",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

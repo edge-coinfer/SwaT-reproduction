@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 5224,
+  "record_id": "hotpotqa_bridge:validation:5ae3f6775542991a06ce9a3f",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "doing what for her",
+        "finish_reason": "eos",
+        "tokens": 4,
+        "metrics": {
+          "parsed_prediction": "doing what for her",
+          "exact_match": 0.0,
+          "f1": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "for her to replace Judge Philip Schaefer",
+        "finish_reason": "eos",
+        "tokens": 9,
+        "metrics": {
+          "parsed_prediction": "for her to replace judge philip schaefer",
+          "exact_match": 0.0,
+          "f1": 0.0
+        }
+      }
+    }
+  }
+}

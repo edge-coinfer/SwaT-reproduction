@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 2262,
+  "record_id": "hotpotqa_bridge:validation:5abcf14f55429959677d6b5b",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Jean Cocteau",
+        "finish_reason": "eos",
+        "tokens": 5,
+        "metrics": {
+          "parsed_prediction": "jean cocteau",
+          "exact_match": 0.0,
+          "f1": 0.5714285714285715
+        }
+      },
+      "plan": {
+        "prediction": "Jean Cocteau",
+        "finish_reason": "eos",
+        "tokens": 5,
+        "metrics": {
+          "parsed_prediction": "jean cocteau",
+          "exact_match": 0.0,
+          "f1": 0.5714285714285715
+        }
+      }
+    }
+  }
+}

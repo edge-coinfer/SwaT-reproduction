@@ -1,0 +1,12 @@
+{
+  "prediction": "The quadratic $2(x - 4)^2 + 8$ can be expressed in the form $n(x - h)^2 + k$. Comparing, we find that $n = 2$, $k = 8$, and $h = 4$. Therefore, the value of $h$ is 4.",
+  "tokens": 67,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 4,
+  "index": 87,
+  "id": "MATH/train/algebra/1037",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

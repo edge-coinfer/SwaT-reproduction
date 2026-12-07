@@ -1,0 +1,11 @@
+{
+  "prediction": "We are given the equations:\n\n1. $ 3^a = 81^{b+2} $\n2. $ 125^b = 5^{a-3} $\n\n### Step 1: Express both sides with the same base\n\n- $ 81 = 3^4 $, so $ 81^{b+2} = (3^4)^{b+2} = 3^{4(b+2)} $\n- $ 125 = 5^3 $, so $ 125^b = (5^3)^b = 5^{3b} $\n\nNow substitute into the first equation:\n\n$$\n3^a = 3^{4(b+2)} \\Rightarrow a = 4(b+2)\n$$\n\n### Step 2: Use the second equation\n\n$$\n125^b = 5^{a-3} \\Rightarrow 5^{3b} = 5^{a-3}\n$$\n\nSince the bases are equal, we equate the exponents:\n\n$$\n3b = a - 3\n$$\n\n### Step 3: Substitute $ a = 4(b+2) $ into $ 3b = a - 3 $\n\n$$\n3b = 4(b+2) - 3 = 4b + 8 - 3 = 4b + 5\n$$\n\nSubtract $ 4b $ from both sides:\n\n$$\n3b - 4b = 5 \\Rightarrow -b = 5 \\Rightarrow b = -5\n$$\n\n### Step 4: Find $ a $\n\n$$\na = 4(b+2) = 4(-5 + 2) = 4(-3) = -12\n$$\n\n### Step 5: Compute $ ab $\n\n$$\nab = (-12)(-5) = 60\n$$\n\n#### Final Answer:\n60",
+  "finish_reason": "eos",
+  "tokens": 407,
+  "extracted": 60,
+  "correct": true,
+  "gold": 60,
+  "index": 83,
+  "id": "MATH/train/algebra/1073",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

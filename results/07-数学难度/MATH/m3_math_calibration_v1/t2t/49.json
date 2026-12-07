@@ -1,0 +1,16 @@
+{
+  "prediction": "#### 3",
+  "tokens": 3,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nWhat is the greatest possible positive integer value of $x$ if $\\displaystyle\\frac{x^4}{x^2} < 10$?\n</TASK>\n\n<ANALYSIS>\nThe inequality $\\frac{x^4}{x^2} < 10$ simplifies to $x^2 < 10$ because $\\frac{x^4}{x^2} = x^2$. Therefore, we are looking for the greatest positive integer $x$ such that $x^2 < 10$. A useful consistency check is to test integer values of $x$ starting from 1 and increasing until $x^2$ is no longer less than 10. For example, $x = 3$ gives $x^2 = 9$, which is less than 10, but $x = 4$ gives $x^2 = 16$, which is not less than 10. Thus, the greatest possible positive integer value of $x$ is 3.\n</ANALYSIS>",
+    "tokens": 219,
+    "finish_reason": "eos"
+  },
+  "extracted": 3,
+  "correct": true,
+  "gold": 3,
+  "index": 49,
+  "id": "MATH/train/algebra/1477",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

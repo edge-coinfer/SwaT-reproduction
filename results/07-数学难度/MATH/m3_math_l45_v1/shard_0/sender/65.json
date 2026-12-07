@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nThe quadratic $x^2 + 5x + c$ has roots in the form of $x = \\frac{-5 \\pm \\sqrt{c}}{2}$. What is the value of $c$?\n</TASK>\n\n<ANALYSIS>\nThe given quadratic equation is $x^2 + 5x + c = 0$. The roots are given as $x = \\frac{-5 \\pm \\sqrt{c}}{2}$. This form suggests that the quadratic is written in the standard form $x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$, where $a = 1$, $b = 5$, and $c$ is the constant term.\n\nTo find the value of $c$, we can compare the given root form with the standard quadratic formula. In the standard formula, the discriminant is $b^2 - 4ac$. In the given problem, the discriminant is $\\sqrt{c}$, which implies that $b^2 - 4ac = c$.\n\nA useful consistency check is to verify that the discriminant $b^2 - 4ac$ matches the expression under the square root in the given root form. This ensures that the given roots are consistent with the quadratic equation.",
+  "finish_reason": "eos",
+  "tokens": 273,
+  "index": 65,
+  "id": "MATH/train/algebra/885",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

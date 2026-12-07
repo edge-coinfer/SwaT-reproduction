@@ -1,0 +1,11 @@
+{
+  "prediction": "The given ratio of the areas of two squares is $\\frac{192}{80}$. To find the ratio of their side lengths, we first simplify the ratio:\n\n$$\n\\frac{192}{80} = \\frac{192 \\div 16}{80 \\div 16} = \\frac{12}{5}\n$$\n\nNow, the ratio of their side lengths is $\\frac{12}{5}$. This can be expressed in the form $\\frac{a\\sqrt{b}}{c}$, where $a = 12$, $b = 25$, and $c = 5$. Therefore, the sum $a + b + c$ is:\n\n$$\n12 + 25 + 5 = 42\n$$\n\nThe value of the sum is:\n\n$$\n\\boxed{42}\n$$",
+  "finish_reason": "eos",
+  "tokens": 187,
+  "extracted": 42,
+  "correct": false,
+  "gold": 22,
+  "index": 65,
+  "id": "MATH/train/algebra/1563",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

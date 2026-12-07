@@ -1,0 +1,233 @@
+{
+  "dataset": "humaneval",
+  "index": 122,
+  "record_id": "humaneval:test:HumanEval/122",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "empty": {
+      "empty": {
+        "prediction": "    sum = 0\n    for i in range(len(arr)):\n        if len(str(arr[i])) <= 2:\n            sum += arr[i]\n    return sum\n",
+        "answer_ids": [
+          262,
+          2629,
+          284,
+          220,
+          15,
+          198,
+          262,
+          369,
+          600,
+          304,
+          2088,
+          6901,
+          10939,
+          9957,
+          286,
+          421,
+          2422,
+          4199,
+          10939,
+          989,
+          9365,
+          2651,
+          220,
+          17,
+          510,
+          310,
+          2629,
+          1421,
+          2890,
+          989,
+          921,
+          262,
+          470,
+          2629,
+          198
+        ],
+        "tokens": 35,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "plan": {
+        "prediction": "    sum = 0\n    for i in range(len(arr)):\n        if len(str(arr[i])) <= 2:\n            sum += arr[i]\n    return sum\n",
+        "answer_ids": [
+          262,
+          2629,
+          284,
+          220,
+          15,
+          198,
+          262,
+          369,
+          600,
+          304,
+          2088,
+          6901,
+          10939,
+          9957,
+          286,
+          421,
+          2422,
+          4199,
+          10939,
+          989,
+          9365,
+          2651,
+          220,
+          17,
+          510,
+          310,
+          2629,
+          1421,
+          2890,
+          989,
+          921,
+          262,
+          470,
+          2629,
+          198
+        ],
+        "tokens": 35,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    "plan": {
+      "empty": {
+        "prediction": "    sum = 0\n    for i in arr[:k]:\n        if len(str(i)) <= 2:\n            sum += i\n    return sum\n",
+        "answer_ids": [
+          262,
+          2629,
+          284,
+          220,
+          15,
+          198,
+          262,
+          369,
+          600,
+          304,
+          2890,
+          3447,
+          74,
+          10343,
+          286,
+          421,
+          2422,
+          4199,
+          1956,
+          593,
+          2651,
+          220,
+          17,
+          510,
+          310,
+          2629,
+          1421,
+          600,
+          198,
+          262,
+          470,
+          2629,
+          198
+        ],
+        "tokens": 33,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 1.0
+        },
+        "execution": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      },
+      "plan": {
+        "prediction": "    sum = 0\n    for i in arr:\n        if len(str(i)) <= 2:\n            sum += i\n    return sum\n",
+        "answer_ids": [
+          262,
+          2629,
+          284,
+          220,
+          15,
+          198,
+          262,
+          369,
+          600,
+          304,
+          2890,
+          510,
+          286,
+          421,
+          2422,
+          4199,
+          1956,
+          593,
+          2651,
+          220,
+          17,
+          510,
+          310,
+          2629,
+          1421,
+          600,
+          198,
+          262,
+          470,
+          2629,
+          198
+        ],
+        "tokens": 31,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    "original": {
+      "empty": {
+        "prediction": "sum = 0\n    for i in range(0, k):\n        for j in range(0, 10):\n            if arr[i][j] > 9:\n                sum += arr[i][j]\n    return sum",
+        "finish_reason": "eos",
+        "tokens": 51,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "IndentationError"
+        }
+      },
+      "plan": {
+        "prediction": "sum = 0\n    for i in range(len(arr)):\n        if i < k:\n            if len(str(arr[i])) <= 2:\n                sum += arr[i]\n    return sum",
+        "finish_reason": "eos",
+        "tokens": 40,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "IndentationError"
+        }
+      }
+    }
+  }
+}

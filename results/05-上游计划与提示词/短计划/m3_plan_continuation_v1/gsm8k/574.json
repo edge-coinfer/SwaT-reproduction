@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 574,
+  "record_id": "gsm8k:test:00574",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The food truck sells 10 sandwiches for $7.00 each, so they make 100 sandwiches. Each loaf of bread makes 10 sandwiches, and they source their bread for $3.00 a loaf, so they spend $30.00 on bread. They spend $30.00 on cheeses and condiments per 10 sandwiches, so they spend $30.00 on cheese and condiments. \n\nTheir total revenue is $7.00 per sandwich * 100 sandwiches = $700.00. Their total cost is $30.00 (bread) + $30.00 (cheese and condiments) = $60.00. \n\nTheir net profit is $700.00 - $60.00 = $140.00. \n\nThe answer is 140.",
+        "finish_reason": "eos",
+        "tokens": 194,
+        "metrics": {
+          "parsed_prediction": "140",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The food truck sells 10 sandwiches for $7.00 each, so they make 10 × $7.00 = $70.00 in total revenue. They source their bread for $3.00 a loaf and each loaf makes 10 sandwiches, so they spend $3.00 × 10 = $30.00 on bread. They spend $30.00 on cheeses and condiments per 10 sandwiches, so they spend $30.00 / 10 = $3.00 per sandwich. Therefore, their total cost is $30.00 + $3.00 = $33.00. Their total revenue is $70.00, so their net profit is $70.00 - $33.00 = $37.00. \n\nThe answer is 37.",
+        "finish_reason": "eos",
+        "tokens": 194,
+        "metrics": {
+          "parsed_prediction": "37",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 5064,
+  "record_id": "hotpotqa_bridge:validation:5ab283d9554299449642c8d8",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "107 mi",
+        "finish_reason": "eos",
+        "tokens": 4,
+        "metrics": {
+          "parsed_prediction": "107 mi",
+          "exact_match": 0.0,
+          "f1": 0.5714285714285715
+        }
+      },
+      "plan": {
+        "prediction": "107 mi southwest",
+        "finish_reason": "eos",
+        "tokens": 5,
+        "metrics": {
+          "parsed_prediction": "107 mi southwest",
+          "exact_match": 0.0,
+          "f1": 0.7499999999999999
+        }
+      }
+    }
+  }
+}

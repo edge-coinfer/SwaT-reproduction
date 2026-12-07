@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 960,
+  "record_id": "gsm8k:test:00960",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The pirates dug 10 + 13 + 8 = 31 holes on the first three days. The island had four times as many holes as at the end of the first day, so the number of holes at the end of the first day was 31 / 4 = 7.75. However, the pirates filled in two holes early on the third day, so the number of holes at the end of the third day was 7.75 - 2 = 5.75. The island had four times as many holes as at the end of the first day, so the number of holes at the end of the fourth day was 5.75 * 4 = 23. The pirates dug 23 holes on the fourth day before finding the treasure chest. \n\nAnswer: 23",
+        "finish_reason": "eos",
+        "tokens": 175,
+        "metrics": {
+          "parsed_prediction": "23",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The pirates dug 10 + 13 + 8 = 31 holes on the first, second, and third days. They filled in 2 holes early on the third day. The island had four times as many holes as it did at the end of the first day. So, 31 + 2 = 33 holes. The answer is 33.",
+        "finish_reason": "eos",
+        "tokens": 80,
+        "metrics": {
+          "parsed_prediction": "33",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

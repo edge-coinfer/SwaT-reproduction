@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 359,
+  "record_id": "gsm8k:test:00359",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Billy's total change is $10 - $1.5 = $8.5. He takes half of that, which is $4.25, and spends it on gumballs. Each gumball costs $0.05, so the number of gumballs he can buy is $4.25 / $0.05 = 85. Since he bought 40 gumballs, the number of pounds of candy he bought is 40.",
+        "finish_reason": "eos",
+        "tokens": 102,
+        "metrics": {
+          "parsed_prediction": "40",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Billy's total change is $10 - $1.5 = $8.5. He takes half of that, which is $4.25, and spends it on gumballs. Each gumball costs $0.05, so the number of gumballs he bought is $4.25 / $0.05 = 85. Since he bought 40 gumballs, the number of pounds of candy he bought is 85.",
+        "finish_reason": "eos",
+        "tokens": 101,
+        "metrics": {
+          "parsed_prediction": "85",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

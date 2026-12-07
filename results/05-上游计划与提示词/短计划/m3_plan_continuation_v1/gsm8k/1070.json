@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1070,
+  "record_id": "gsm8k:test:01070",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Calculate the cost of butter needed for 6 dozen croissants:  \n   1 pound = 12 croissants  \n   6 dozen = 6 × 12 = 72 croissants  \n   72 croissants × 1 pound = 6 pounds of butter needed.\n\n2. Calculate the cost of 6 pounds of butter:  \n   6 pounds × $4.00 per pound = $24.00.\n\n3. Apply the promotion:  \n   $24.00 × 0.5 = $12.00.\n\nAnswer: 12",
+        "finish_reason": "eos",
+        "tokens": 132,
+        "metrics": {
+          "parsed_prediction": "12",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. The butter cost $4.00 per pound.\n2. He needs 6 pounds of butter.\n3. The promotion is buy one pound get half off.\n4. So, for 6 pounds, he pays $4.00 * 6 = $24.00.\n5. But he gets half off, so he pays $24.00 / 2 = $12.00.\n6. The total cost is $12.00.\n\nAnswer: 12",
+        "finish_reason": "eos",
+        "tokens": 108,
+        "metrics": {
+          "parsed_prediction": "12",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 656,
+  "record_id": "gsm8k:test:00656",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "10 pages/day * 30 days = 300 pages\n300 pages = 200 pages\n300 - 200 = 100 pages left\n100 pages / 10 pages/day = 10 days\n10 days before the deadline",
+        "finish_reason": "eos",
+        "tokens": 65,
+        "metrics": {
+          "parsed_prediction": "10",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The book has 200 pages and Mike reads 10 pages a day. To find out how many days before the deadline he will finish, we divide the total pages by the number of pages per day:\n\n$$\n\\frac{200}{10} = 20\n$$\n\nSo, Mike will finish his reading 20 days before the deadline.",
+        "finish_reason": "eos",
+        "tokens": 78,
+        "metrics": {
+          "parsed_prediction": "20",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

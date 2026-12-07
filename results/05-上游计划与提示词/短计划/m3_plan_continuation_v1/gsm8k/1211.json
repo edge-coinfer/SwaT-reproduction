@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1211,
+  "record_id": "gsm8k:test:01211",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Saanvi had to combine 14 mL of one medicine with 3 times that amount of the second medicine. So, the amount of medicine in the first dose is 14 mL, and the amount in the second dose is 3 × 14 = 42 mL. \n\nTo find the total amount in 8 doses, we calculate 14 + 42 = 56 mL per dose. Then, multiplying by 8 doses gives 56 × 8 = 448 mL. \n\nThe answer is 448.",
+        "finish_reason": "eos",
+        "tokens": 118,
+        "metrics": {
+          "parsed_prediction": "448",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Saanvi had to combine 14 mL of medicine with 3 times that amount of the second medicine. This means she combined 14 mL with 42 mL. Adding these together gives 14 + 42 = 56 mL. Since the question asks for 8 doses, we multiply 56 by 8 to get the total amount in 8 doses. \n\n56 * 8 = 448\n\nAnswer: 448",
+        "finish_reason": "eos",
+        "tokens": 99,
+        "metrics": {
+          "parsed_prediction": "448",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

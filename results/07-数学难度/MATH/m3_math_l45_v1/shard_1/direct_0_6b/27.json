@@ -1,0 +1,11 @@
+{
+  "prediction": "Given that $ h(x) = f(g(x)) + g(x) $, and the degree of $ h(x) $ is 6, we need to find the degree of $ g(x) $.\n\nLet the degree of $ f(x) $ be 2, and let the degree of $ g(x) $ be $ d $. Then:\n\n- The degree of $ f(g(x)) $ is $ 2d $, since the degree of a composition of two polynomials is the product of their degrees.\n- The degree of $ g(x) $ is $ d $.\n\nThe degree of $ h(x) $ is the sum of the degrees of $ f(g(x)) $ and $ g(x) $, so:\n\n$$\n\\text{deg}(h(x)) = 2d + d = 3d\n$$\n\nWe are told that $ \\text{deg}(h(x)) = 6 $, so:\n\n$$\n3d = 6 \\implies d = 2\n$$\n\nThus, the degree of $ g(x) $ is $ \\boxed{2} $.",
+  "finish_reason": "eos",
+  "tokens": 228,
+  "extracted": 2,
+  "correct": false,
+  "gold": 3,
+  "index": 27,
+  "id": "MATH/train/algebra/1710",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

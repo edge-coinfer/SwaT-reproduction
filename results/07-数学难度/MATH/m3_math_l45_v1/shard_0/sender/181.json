@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nThe product of three even consecutive positive integers is twenty times their sum. What is the sum of the three integers?\n</TASK>\n\n<ANALYSIS>\nLet the three even consecutive positive integers be $ x $, $ x+2 $, and $ x+4 $. The product of these integers is $ x(x+2)(x+4) $, and their sum is $ x + (x+2) + (x+4) = 3x + 6 $. According to the problem, the product is twenty times their sum, so we set up the equation:\n\n$$\nx(x+2)(x+4) = 20(3x + 6)\n$$\n\nExpanding the left side:\n\n$$\nx(x+2)(x+4) = x(x^2 + 6x + 8) = x^3 + 6x^2 + 8x\n$$\n\nSo the equation becomes:\n\n$$\nx^3 + 6x^2 + 8x = 60x + 120\n$$\n\nSimplifying:\n\n$$\nx^3 + 6x^2 - 52x - 120 = 0\n$$\n\nThis is a cubic equation. We can attempt to find integer solutions by testing small even integers. A useful consistency check is to test small even values of $ x $ to see if they satisfy the original equation. For example, try $ x = 4 $:\n\n- Product: $ 4 \\times 6 \\times 8 = 192 $\n- Sum: $ 4 + 6 + 8 = 18 $\n- 20 times the sum: $ 20 \\times 18 = 360 $\n\nSince $ 192 \\neq 360 $, $ x = 4 $ is not a solution. Continue testing even integers until a solution is found.",
+  "finish_reason": "eos",
+  "tokens": 406,
+  "index": 181,
+  "id": "MATH/train/algebra/651",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

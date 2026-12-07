@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 356,
+  "record_id": "gsm8k:test:00356",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Dean's total cost is $28. He bought 6 toy cars and 5 teddy bears. Each toy car costs $2 and each teddy bear costs $1. The total cost is 6*2 + 5*1 = 12 + 5 = $17. His mother gives him an extra $10. So, 28 - 17 + 10 = 11. The answer is 11.",
+        "finish_reason": "eos",
+        "tokens": 97,
+        "metrics": {
+          "parsed_prediction": "11",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Dean's total money is $28. He bought 6 toy cars and 5 teddy bears. Each toy car costs $2 and each teddy bear costs $1. The total cost is $2*6 + $1*5 = $17. His mother gives him an extra $10. So, his total money is $28 - $17 + $10 = $11. \n\nAnswer: 11",
+        "finish_reason": "eos",
+        "tokens": 93,
+        "metrics": {
+          "parsed_prediction": "11",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

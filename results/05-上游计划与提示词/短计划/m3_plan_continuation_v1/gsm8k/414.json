@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 414,
+  "record_id": "gsm8k:test:00414",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The regular price for each blouse is $20. Misha picks out 4 blouses from the 30% off rack. The total cost of the discounted blouses is 4 * $20 = $80.",
+        "finish_reason": "eos",
+        "tokens": 48,
+        "metrics": {
+          "parsed_prediction": "80",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The regular price for each blouse is $20. Misha picks out 4 blouses from the 30% off rack. The total cost of the discounted blouses is calculated by multiplying the regular price by 0.3 (since 30% off) and then multiplying by 4. \n\nThe total cost of the discounted blouses is $20 * 0.3 * 4 = $24. \n\nThe answer is 24.",
+        "finish_reason": "eos",
+        "tokens": 97,
+        "metrics": {
+          "parsed_prediction": "24",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

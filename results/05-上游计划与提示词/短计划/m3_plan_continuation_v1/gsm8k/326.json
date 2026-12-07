@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 326,
+  "record_id": "gsm8k:test:00326",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Start with 0 people on the bus.\n2. Add 5 people at the first stop: 5 people.\n3. Add 7 people at the second stop: 5 + 7 = 12 people.\n4. Add 8 people at the second stop: 12 + 8 = 20 people.\n5. The answer is 10 people.",
+        "finish_reason": "eos",
+        "tokens": 81,
+        "metrics": {
+          "parsed_prediction": "10",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The total number of people heading to the third stop is 20. The first stop had 5 more people, the second stop had 7 people getting down and 8 getting in, and the third stop had 20 people. \n\nTo find the number of people on the terminal, we start with the initial number of people and add the changes at each stop:\n\n- Start with 0 people.\n- Add 5: 5 people.\n- Add 7: 12 people.\n- Add 8: 20 people.\n\nThe number of people on the terminal is 10. \n\nAnswer: 10",
+        "finish_reason": "eos",
+        "tokens": 130,
+        "metrics": {
+          "parsed_prediction": "10",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

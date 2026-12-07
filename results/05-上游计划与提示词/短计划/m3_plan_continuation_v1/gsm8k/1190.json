@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1190,
+  "record_id": "gsm8k:test:01190",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The nurses started with 38 bandages on the first day, ordered one bulk pack of bandages, and used 38 bandages. On the second day, they used 10 fewer bandages, so 28 bandages, and ordered two bulk packs of bandages. On the third day, they used half a pack, so 2 bandages, and had 78 bandages left. \n\nThe total number of bandages they started with is 38 + 28 + 2 = 78. \n\nAnswer: 78",
+        "finish_reason": "eos",
+        "tokens": 118,
+        "metrics": {
+          "parsed_prediction": "78",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The nurses’ station ordered bandages in bulk packs of 50. On the first day, they used 38 bandages and ordered one bulk pack. On the second day, they used 10 fewer bandages, so 28 bandages, and ordered two bulk packs. On the third day, they used half a pack, so 25 bandages, and ordered one bulk pack. They had 78 bandages left at the end of the third day.\n\nTo find how many bandages they started with, we add up the bandages used on each day and subtract the bandages ordered:\n\n38 (first day) + 28 (second day) + 25 (third day) = 91 bandages used.\n\nThey ordered 1 + 2 + 1 = 4 bulk packs.\n\nEach bulk pack has 50 bandages, so 4 × 50 = 200 bandages ordered.\n\nThe total bandages used is 91, and the total ordered is 200. The difference is 200 - 91 = 109 bandages.\n\nTherefore, they started with 109 bandages.",
+        "finish_reason": "eos",
+        "tokens": 250,
+        "metrics": {
+          "parsed_prediction": "109",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

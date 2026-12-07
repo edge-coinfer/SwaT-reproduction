@@ -1,0 +1,12 @@
+{
+  "prediction": "The points $(-1, 4)$ and $(2, -3)$ are adjacent vertices of a square. The side length of the square can be calculated by finding the distance between these two points:\n\n$$\n\\text{Side length} = \\sqrt{(2 - (-1))^2 + (-3 - 4)^2} = \\sqrt{3^2 + (-7)^2} = \\sqrt{9 + 49} = \\sqrt{58}\n$$\n\nThe area of the square is:\n\n$$\n\\text{Area} = (\\text{Side length})^2 = (\\sqrt{58})^2 = 58\n$$\n\nThe area of the square is $58$.",
+  "tokens": 149,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 58,
+  "index": 109,
+  "id": "MATH/train/algebra/25",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

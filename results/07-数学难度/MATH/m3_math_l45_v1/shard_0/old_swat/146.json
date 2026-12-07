@@ -1,0 +1,12 @@
+{
+  "prediction": "The sum of the squares of the three side lengths is 1800. Let the lengths of the sides be $a$, $b$, and $c$. Then:\n\n$$\na^2 + b^2 + c^2 = 1800\n$$\n\nAssuming the triangle is right-angled, the hypotenuse $c$ satisfies:\n\n$$\nc^2 = a^2 + b^2\n$$\n\nSince the sum of the squares of the three side lengths is 1800, we have:\n\n$$\na^2 + b^2 + c^2 = 1800\n$$\n\nSubstituting $c^2 = a^2 + b^2$ into the equation:\n\n$$\na^2 + b^2 + (a^2 + b^2) = 1800\n$$\n\n$$\n2(a^2 + b^2) = 1800\n$$\n\n$$\na^2 + b^2 = 900\n$$\n\nNow, we need to find the length of the hypotenuse $c$. Since the triangle is right-angled, we can use the Pythagorean theorem:\n\n$$\nc^2 = a^2 + b^2 = 900\n$$\n\n$$\nc = \\sqrt{900} = 30\n$$\n\nThus, the length of the hypotenuse is 30.",
+  "tokens": 306,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 30,
+  "correct": true,
+  "gold": 30,
+  "index": 146,
+  "id": "MATH/train/prealgebra/1192",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

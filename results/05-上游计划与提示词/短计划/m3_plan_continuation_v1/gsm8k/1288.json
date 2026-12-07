@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1288,
+  "record_id": "gsm8k:test:01288",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "15 * 5 = 75\n75 + 1 * 4 = 75 + 4 = 79\n79 + 1 * 4 = 79 + 4 = 83\n83 + 1 * 4 = 83 + 4 = 87\n87 + 1 * 4 = 87 + 4 = 91\n91 + 1 * 4 = 91 + 4 = 95\n95 + 1 * 4 = 95 + 4 = 99\n99 + 1 * 4 = 99 + 4 = 103\n103 + 1 * 4 = 103 + 4 = 107\n107 + 1 * 4 = 107 + 4 = 111\n111 + 1 * 4 = 111 + 4 = 115\n115 + 1 * 4 = 115 + 4 = 119\n119 + 1 * 4 = 119 + 4 = 123\n123 + 1 * 4 = 123 + 4 = 127\n127 + 1 * 4 = 127 + 4 = 131\n131 + 1 * 4 = 131 + 4 = 135\n135 + 1 * 4 = 135 + 4 = 139\n139 + 1 * 4 = 139 + 4 = 143\n143 + 1 * 4 = 143 + 4 = 147\n147 + 1 * 4 = 147 + 4 = 151\n151 + 1 * 4 = 151 + 4 = 155\n155 + 1 * 4 = 155 + 4 = 159\n159 + 1 * 4 = 159 + 4 = 163\n163 + 1 * 4 = 163 +",
+        "finish_reason": "cutoff",
+        "tokens": 512,
+        "metrics": {
+          "parsed_prediction": "163",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Charisma meditates for 15 minutes each day.\n2. She practices yoga for 1 hour each day.\n3. In 4 weeks, there are 4 * 7 = 28 days.\n4. Total meditation time: 28 days * 15 minutes/day = 420 minutes.\n5. Total yoga time: 28 days * 1 hour/day = 28 hours.\n6. Convert 28 hours to minutes: 28 * 60 = 1680 minutes.\n7. Total time: 420 + 1680 = 2100 minutes.\n\nAnswer: 2100",
+        "finish_reason": "eos",
+        "tokens": 145,
+        "metrics": {
+          "parsed_prediction": "2100",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 832,
+  "record_id": "gsm8k:test:00832",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Roy has $100.00 + $20.00 = $120.00.  Roy has 40% more than Anthony, so Anthony has $100.00, Roy has $120.00.  The answer is 120.",
+        "finish_reason": "eos",
+        "tokens": 66,
+        "metrics": {
+          "parsed_prediction": "120",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Roy has $100.00 + $20.00 = $120.00.  \nRoy has 40% more than Anthony, so Anthony has $100.00, Roy has $120.00.  \nAnswer: 120",
+        "finish_reason": "eos",
+        "tokens": 64,
+        "metrics": {
+          "parsed_prediction": "120",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

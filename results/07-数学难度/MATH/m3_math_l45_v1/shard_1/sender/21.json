@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nThe Bank of Springfield's Super High Yield savings account compounds annually at a rate of one percent.  If Lisa invests 1000 dollars in one of these accounts, then how much interest will she earn after five years?  (Give your answer to the nearest dollar.)\n</TASK>\n\n<ANALYSIS>\nThis is a compound interest problem where the interest is compounded annually. The formula for compound interest is A = P(1 + r/n)^(nt), where A is the amount of money accumulated after n years, including interest. P is the principal amount (the initial amount of money), r is the annual interest rate (decimal), n is the number of times that interest is compounded per year, and t is the time the money is invested for in years. In this case, the interest is compounded annually, so n = 1. The principal amount P is $1000, the annual interest rate r is 1% or 0.01, and the time t is 5 years. The question asks for the interest earned, which is the amount A minus the principal P. A useful consistency check is to verify that the amount after 5 years is reasonable given the low interest rate and the compounding frequency. For example, after 5 years, the amount should be slightly more than $1050, since 1% interest per year on $1000 would result in $1050 after 5 years if it were simple interest. However, because it is compounded annually, the amount will be slightly more than $1050.\n</ANALYSIS>",
+  "finish_reason": "eos",
+  "tokens": 336,
+  "index": 21,
+  "id": "MATH/train/algebra/1718",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

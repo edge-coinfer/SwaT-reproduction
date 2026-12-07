@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 79,
+  "record_id": "gsm8k:test:00079",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "100 * 0.7 = 70",
+        "finish_reason": "eos",
+        "tokens": 12,
+        "metrics": {
+          "parsed_prediction": "70",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The groomer offers a 30% discount for being a new customer, so the total cost is $100 minus 30% of $100, which is $70. The final answer is $70.",
+        "finish_reason": "eos",
+        "tokens": 50,
+        "metrics": {
+          "parsed_prediction": "70",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

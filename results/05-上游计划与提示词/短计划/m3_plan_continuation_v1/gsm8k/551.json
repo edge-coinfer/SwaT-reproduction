@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 551,
+  "record_id": "gsm8k:test:00551",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The total cost is calculated as follows:\n\n- 5 hamburgers at $4 each: $5 × $4 = $20\n- 10 packs of potato fries at $0.30 each: $10 × $0.30 = $3\n- 5 cans of fruit drinks at $2 each: $5 × $2 = $10\n\nTotal cost: $20 + $3 + $10 = $33\n\nCarly gives one fifty-dollar bill, so the change is $50 - $33 = $17.\n\nAnswer: 17",
+        "finish_reason": "eos",
+        "tokens": 126,
+        "metrics": {
+          "parsed_prediction": "17",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Carly gives one fifty-dollar bill, so she pays $50. She orders five hamburgers at $4 each, which is $20. She orders ten packs of potato fries at $0.30 each, which is $3. She orders five cans of fruit drinks at $2 each, which is $10. Total cost is $20 + $3 + $10 = $33. Change is $50 - $33 = $17. \n\nAnswer: 17",
+        "finish_reason": "eos",
+        "tokens": 107,
+        "metrics": {
+          "parsed_prediction": "17",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

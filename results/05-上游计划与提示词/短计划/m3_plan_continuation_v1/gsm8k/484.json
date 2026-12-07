@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 484,
+  "record_id": "gsm8k:test:00484",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Let's solve the problem step by step:\n\n1. **Total oranges picked**: 60 oranges.\n2. **Oranges eaten by Stetson**: $ \\frac{2}{5} $ of 60 oranges = $ \\frac{2}{5} \\times 60 = 24 $.\n3. **Money given up**: $10 for each orange eaten = $10 \\times 24 = 240.\n\n**Answer**: 240",
+        "finish_reason": "eos",
+        "tokens": 102,
+        "metrics": {
+          "parsed_prediction": "240",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The total amount of money Stetson gave up is $10 for each orange he eats. He ate 2/5 of the 60 oranges, so he gave up $10 * (2/5) = $12. \n\nThe answer is 12.",
+        "finish_reason": "eos",
+        "tokens": 59,
+        "metrics": {
+          "parsed_prediction": "12",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

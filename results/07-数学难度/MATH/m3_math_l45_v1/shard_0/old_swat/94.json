@@ -1,0 +1,12 @@
+{
+  "prediction": "The problem states that Steve worked for 6 days and found that the 8 people had already done $\\frac{1}{3}$ of the job. If everyone works at the same rate, the least number of people he must keep on the job to ensure the job is completed on time is 2.",
+  "tokens": 62,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 4,
+  "index": 94,
+  "id": "MATH/train/prealgebra/388",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

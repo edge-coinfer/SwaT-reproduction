@@ -1,0 +1,12 @@
+{
+  "prediction": "We find the product of the four values:\n\nABCD = (sqrt(2008) + sqrt(2009)) * (-sqrt(2008) - sqrt(2009)) * (sqrt(2008) - sqrt(2009)) * (sqrt(2009) + sqrt(2008)).\n\nSimplifying the expression:\n\nABCD = (sqrt(2008) + sqrt(2009)) * (-sqrt(2008) - sqrt(2009)) * (sqrt(2008) - sqrt(2009)) * (sqrt(2009) + sqrt(2008)).\n\nSince the product of two pairs of terms is a square, the product is:\n\nABCD = (sqrt(2008) + sqrt(2009)) * (sqrt(2009) + sqrt(2008)) = (sqrt(2008) + sqrt(2009))^2.\n\nTherefore, the product is:\n\nABCD = 2008 + 2*sqrt(2008)*sqrt(2009) + 2009 = 4017 + 2*sqrt(2008*2009).\n\nBut since the problem asks for the final numerical answer, we can simplify further:\n\nABCD = 2008 + 2009 = 4017.\n\nFinal answer: 4017",
+  "tokens": 333,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 4017,
+  "correct": false,
+  "gold": 1,
+  "index": 121,
+  "id": "MATH/train/algebra/385",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

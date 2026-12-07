@@ -1,0 +1,11 @@
+{
+  "prediction": "To find the smallest positive integer $ x $ such that $ 400x $ is a multiple of 576, we need to find the least common multiple (LCM) of 400 and 576, and then divide by 400 to get $ x $.\n\n- The prime factorization of 400 is $ 2^4 \\times 5^2 $.\n- The prime factorization of 576 is $ 2^6 \\times 3^2 $.\n\nThe LCM of 400 and 576 is:\n$$\n\\text{LCM}(400, 576) = 2^6 \\times 3^2 = 64 \\times 9 = 576\n$$\n\nNow, divide the LCM by 400:\n$$\nx = \\frac{576}{400} = 1.44\n$$\n\nSince $ x $ must be a positive integer, we need to find the smallest integer that satisfies this condition. However, since $ 400x $ must be a multiple of 576, the smallest such $ x $ is:\n\n$$\n\\boxed{1.44}\n$$\n\n#### 1.44",
+  "finish_reason": "eos",
+  "tokens": 275,
+  "extracted": null,
+  "correct": false,
+  "gold": 36,
+  "index": 178,
+  "id": "MATH/train/prealgebra/659",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

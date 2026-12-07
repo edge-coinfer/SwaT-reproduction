@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 89,
+  "record_id": "gsm8k:test:00089",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Christina invited 16 friends, and 1/4 of them don't show up. So, 16 * 1/4 = 4 guests don't show up. Therefore, the number of guests who show up is 16 - 4 = 12. Each gift bag costs $2, so 12 * 2 = $24. Therefore, the total amount she will spend is $24.",
+        "finish_reason": "eos",
+        "tokens": 92,
+        "metrics": {
+          "parsed_prediction": "24",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Christina invited 16 friends, and 1/4 of them don't show up. So, 16 * 1/4 = 4 guests don't show up. Therefore, the number of guests who show up is 16 - 4 = 12. Each gift bag costs $2, so 12 gift bags will cost 12 * 2 = $24. \n\nAnswer: 24",
+        "finish_reason": "eos",
+        "tokens": 92,
+        "metrics": {
+          "parsed_prediction": "24",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

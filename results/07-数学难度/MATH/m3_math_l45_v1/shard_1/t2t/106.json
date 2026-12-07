@@ -1,0 +1,16 @@
+{
+  "prediction": "#### 20\n\nThe number of new trailer homes added two years ago is 20.",
+  "tokens": 20,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nTwo years ago there were 20 trailer homes on Elm Street with an average age of 18 years. At that time, a group of brand new trailer homes was then added to Elm Street. Today, the average age of all the trailer homes on Elm Street is 14 years. How many new trailer homes were added two years ago?\n</TASK>\n\n<ANALYSIS>\nWe need to determine the number of new trailer homes added two years ago. Let's denote the number of new trailer homes added as $ x $. \n\nTwo years ago, there were 20 trailer homes with an average age of 18 years, so the total age of these homes was $ 20 \\times 18 = 360 $ years. \n\nSince the new trailer homes were brand new, their age two years ago was 0 years. Therefore, the total age of all trailer homes two years ago was $ 360 + 0 \\times x = 360 $ years.\n\nToday, two years have passed, so each of the original 20 trailer homes is 2 years older, adding $ 20 \\times 2 = 40 $ years to the total age. The new trailer homes, being added two years ago, are now 2 years old, adding $ 2 \\times x $ years to the total age.\n\nThe total age of all trailer homes today is $ 360 + 40 + 2x = 400 + 2x $.\n\nThe total number of trailer homes today is $ 20 + x $.\n\nThe average age today is given as 14 years, so the total age can also be expressed as $ 14 \\times (20 + x) $.\n\nSetting these two expressions for total age equal to each other:\n\n$$\n400 + 2x = 14(20 + x)\n$$\n\nThis equation can be used to solve for $ x $, the number of new trailer homes added two years ago.\n\nA useful consistency check is to ensure that the total age calculated from both the original and new homes matches the total age derived from the average age today. This helps verify that the equation is set up correctly and that the solution is consistent with the given information.\n</ANALYSIS>",
+    "tokens": 481,
+    "finish_reason": "eos"
+  },
+  "extracted": null,
+  "correct": false,
+  "gold": 10,
+  "index": 106,
+  "id": "MATH/train/prealgebra/802",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

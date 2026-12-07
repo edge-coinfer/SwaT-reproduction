@@ -1,0 +1,116 @@
+{
+  "methods": {
+    "direct_0_6b": {
+      "n": 120,
+      "correct": 1,
+      "cutoff": 15,
+      "unparsed": 102
+    },
+    "direct_4b": {
+      "n": 120,
+      "correct": 17,
+      "cutoff": 55,
+      "unparsed": 67
+    },
+    "t2t": {
+      "n": 120,
+      "correct": 3,
+      "cutoff": 4,
+      "unparsed": 65
+    },
+    "old_swat": {
+      "n": 120,
+      "correct": 0,
+      "cutoff": 17,
+      "unparsed": 106
+    },
+    "aime_swat": {
+      "n": 120,
+      "correct": 0,
+      "cutoff": 100,
+      "unparsed": 116
+    }
+  },
+  "paired": {
+    "direct_4b": {
+      "small_only": [],
+      "other_only": [
+        "2022-I-1",
+        "2022-I-2",
+        "2022-II-1",
+        "2022-II-3",
+        "2023-I-2",
+        "2023-II-4",
+        "2024-I-1",
+        "2024-I-2",
+        "2024-I-3",
+        "2024-I-4",
+        "2024-I-7",
+        "2024-II-5",
+        "2025-dataset-0",
+        "2025-dataset-2",
+        "2025-dataset-20",
+        "2025-dataset-5"
+      ],
+      "both": [
+        "2023-II-1"
+      ],
+      "neither": 103
+    },
+    "t2t": {
+      "small_only": [
+        "2023-II-1"
+      ],
+      "other_only": [
+        "2024-I-2",
+        "2025-dataset-0",
+        "2025-dataset-15"
+      ],
+      "both": [],
+      "neither": 116
+    },
+    "old_swat": {
+      "small_only": [
+        "2023-II-1"
+      ],
+      "other_only": [],
+      "both": [],
+      "neither": 119
+    },
+    "aime_swat": {
+      "small_only": [
+        "2023-II-1"
+      ],
+      "other_only": [],
+      "both": [],
+      "neither": 119
+    }
+  },
+  "direct_by_year": {
+    "2022": {
+      "n": 30,
+      "correct": 0,
+      "cutoff": 6,
+      "unparsed": 25
+    },
+    "2023": {
+      "n": 30,
+      "correct": 1,
+      "cutoff": 3,
+      "unparsed": 25
+    },
+    "2024": {
+      "n": 30,
+      "correct": 0,
+      "cutoff": 3,
+      "unparsed": 25
+    },
+    "2025": {
+      "n": 30,
+      "correct": 0,
+      "cutoff": 3,
+      "unparsed": 27
+    }
+  },
+  "signature": "86193d06af4da7b85fb71f5c077580cf4ca88bc1448b3c2b4abc4fadc289d4e3"
+}

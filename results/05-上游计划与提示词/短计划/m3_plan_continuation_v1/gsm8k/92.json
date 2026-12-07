@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 92,
+  "record_id": "gsm8k:test:00092",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Amy is 5 years older than Jackson, and 2 years younger than Corey. James is 10 and 1 year younger than Corey. \n\nLet's solve the problem step by step:\n\n1. Let's denote the age of Corey as $ C $.\n2. James is 1 year younger than Corey, so James's age is $ C - 1 $.\n3. Amy is 2 years younger than Corey, so Amy's age is $ C - 2 $.\n4. Amy is 5 years older than Jackson, so Jackson's age is $ C - 5 $.\n\nWe are told that James is 10. So:\n\n$$\nC - 1 = 10\n$$\n\nSolving for $ C $:\n\n$$\nC = 11\n$$\n\nNow, we can find Jackson's age:\n\n$$\nJackson = C - 5 = 11 - 5 = 6\n$$\n\nSo, Jackson is 6 years old.\n\nAnswer: 6",
+        "finish_reason": "eos",
+        "tokens": 208,
+        "metrics": {
+          "parsed_prediction": "6",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Let's solve the problem step by step:\n\n1. **Given:**\n   - Emily has 4 kids: Amy, Jackson, Corey, and James.\n   - Amy is 5 years older than Jackson.\n   - Amy is 2 years younger than Corey.\n   - James is 10 and 1 year younger than Corey.\n\n2. **Find:**\n   - How old is Jackson?\n\n3. **Step-by-step:**\n   - Let's denote the age of Corey as $ C $.\n   - James is 1 year younger than Corey, so James's age is $ C - 1 $.\n   - From the problem, James is 10, so:\n     $$\n     C - 1 = 10 \\Rightarrow C = 11\n     $$\n   - Corey is 11 years old.\n   - Amy is 2 years younger than Corey, so:\n     $$\n     Amy = C - 2 = 11 - 2 = 9\n     $$\n   - Amy is 5 years older than Jackson, so:\n     $$\n     Amy = Jackson + 5 \\Rightarrow 9 = Jackson + 5 \\Rightarrow Jackson = 4\n     $$\n\n4. **Answer:**\n   - Jackson is 4 years old.\n\n**Answer:** 4",
+        "finish_reason": "eos",
+        "tokens": 273,
+        "metrics": {
+          "parsed_prediction": "4",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

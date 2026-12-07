@@ -1,0 +1,11 @@
+{
+  "prediction": "The system of equations is:\n\n$$\n\\begin{align*}\nxy &= 6 - 2x - 3y, \\\\\nyz &= 6 - 4y - 2z, \\\\\nxz &= 30 - 4x - 3z,\n\\end{align*}\n$$\n\nWe are to find the **positive solution** of $ x $.\n\n### Step 1: Rearrange the equations\n\n1. $ xy + 2x + 3y = 6 $\n2. $ yz + 4y + 2z = 6 $\n3. $ xz + 4x + 3z = 30 $\n\n### Step 2: Add all three equations\n\n$$\nxy + 2x + 3y + yz + 4y + 2z + xz + 4x + 3z = 6 + 6 + 30\n$$\n\n$$\nxy + yz + xz + 6x + 7y + 5z = 36\n$$\n\nThis is a symmetric equation in $ x, y, z $, but we don't have enough information to solve it directly.\n\n### Step 3: Try substitution or guess values\n\nLet’s try to guess a value for $ x $ and solve for $ y $ and $ z $.\n\nAssume $ x = 2 $:\n\n- From the first equation: $ 2y + 2(2) + 3y = 6 \\Rightarrow 5y + 4 = 6 \\Rightarrow y = \\frac{2}{5} $\n\n- From the second equation: $ yz + 4y + 2z = 6 $, substitute $ y = \\frac{2}{5} $:\n\n$$\n\\frac{2}{5}z + 4\\left(\\frac{2}{5}\\right) + 2z = 6 \\Rightarrow \\frac{2}{5}z + \\frac{8}{5} + 2z = 6\n$$\n\n$$\n\\frac{12}{5}z + \\frac{8}{5} = 6 \\Rightarrow \\frac{12}{5}z = \\frac{22}{5} \\Rightarrow z = \\frac{11}{6}\n$$\n\n- From the third equation: $ xz + 4x + 3z = 30 $, substitute $ x = 2 $, $ z = \\frac{11}{6} $:\n\n$$\n2 \\cdot \\frac{11}{6} + 4 \\cdot 2 + 3 \\cdot \\frac{11}{6} = \\frac{22}{6} + 8 + \\frac{33}{6} = \\frac{55}{6} + 8 = \\frac{55}{6} + \\frac{48}{6} = \\frac{103}{6} \\ne 30\n$$\n\nSo $ x = 2 $ is not a solution.\n\nTry $ x = 3 $:\n\n- First equation: $ 3y + 6 + 3y = 6 \\Rightarrow 6y = 0 \\Rightarrow y = 0 $\n\n- Second equation: $ 0z + 0 + 2z = 6 \\Rightarrow 2z = 6 \\Rightarrow z = 3 $\n\n- Third equation: $ 3 \\cdot 3 + 4 \\cdot 3 + 3 \\cdot 3 = 9 + 12 + 9 = 30 $ ✅\n\n### Final Answer:\n\n$$\n\\boxed{3}\n$$",
+  "finish_reason": "eos",
+  "tokens": 774,
+  "extracted": 3,
+  "correct": true,
+  "gold": 3,
+  "index": 47,
+  "id": "MATH/train/algebra/810",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

@@ -1,0 +1,12 @@
+{
+  "prediction": "To solve the problem, we need to find how many positive integers $ n $ less than 100 have a corresponding integer $ m $ divisible by 3 such that the roots of the quadratic equation $ x^2 - nx + m = 0 $ are consecutive positive integers.\n\nLet the roots be $ a $ and $ a+1 $, where $ a $ and $ a+1 $ are positive integers. Then, by Vieta's formulas, we have:\n\n$$\na + (a+1) = n \\quad \\text{and} \\quad a(a+1) = m\n$$\n\nFrom the first equation, we get:\n\n$$\n2a + 1 = n\n$$\n\nFrom the second equation, we get:\n\n$$\na^2 + a = m\n$$\n\nSince $ n $ must be less than 100, we have:\n\n$$\n2a + 1 < 100 \\Rightarrow a < 49.5\n$$\n\nSo, $ a $ can range from 1 to 49.\n\nNow, we need to find how many values of $ a $ make $ m = a^2 + a $ divisible by 3.\n\nWe can simplify the expression for $ m $:\n\n$$\nm = a(a+1)\n$$\n\nWe need $ a(a+1) \\equiv 0 \\mod 3 $. Since $ a $ and $ a+1 $ are consecutive integers, one of them must be divisible by 3. Therefore, $ a(a+1) $ is divisible by 3 if and only if one of $ a $ or $ a+1 $ is divisible by 3.\n\nSo, the values of $ a $ that satisfy this condition are all integers $ a $ such that $ a \\equiv 0 \\mod 3 $ or $ a \\equiv 2 \\mod 3 $.\n\nNow, we count how many such values of $ a $ are less than 50 (since $ 2a + 1 < 100 \\Rightarrow a < 49.5 $).\n\nThe values of $ a $ that satisfy $ a \\equiv 0 \\mod 3 $ are: 0, 3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33, 36, 39, 42, 45, 48.\n\nThe values of $ a $ that satisfy $ a \\equiv 2 \\mod 3 $ are: 2, 5, 8, 11, 14, 17, 20, 23, 26, 29, 32, 35, 38, 41, 44, 47.\n\nSo, the total number of such $ a $ is:\n\n$$\n14 + 14 = 28\n$$\n\nTherefore, the number of positive integers $ n $ less than 100 such that there exists an integer $ m $ divisible by 3 with the roots being consecutive positive integers is:\n\n$$\n\\boxed{28}\n$$",
+  "tokens": 675,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 28,
+  "correct": false,
+  "gold": 32,
+  "index": 23,
+  "id": "MATH/train/algebra/749",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

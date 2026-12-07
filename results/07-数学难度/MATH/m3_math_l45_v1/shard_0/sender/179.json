@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nWhat is the sum of all integer solutions to $1<(x-2)^2<25$?\n</TASK>\n\n<ANALYSIS>\nTo solve this inequality, first consider the compound inequality $1 < (x-2)^2 < 25$. This can be broken into two separate inequalities:\n\n1. $ (x-2)^2 > 1 $\n2. $ (x-2)^2 < 25 $\n\nSolving each inequality separately:\n\n- For $ (x-2)^2 > 1 $, take the square root of both sides, remembering to consider both positive and negative roots:\n  $$\n  |x - 2| > 1 \\implies x - 2 > 1 \\text{ or } x - 2 < -1 \\implies x > 3 \\text{ or } x < 1\n  $$\n\n- For $ (x-2)^2 < 25 $, take the square root of both sides:\n  $$\n  |x - 2| < 5 \\implies -5 < x - 2 < 5 \\implies -3 < x < 7\n  $$\n\nNow, combine the two results:\n- From $ x > 3 $ or $ x < 1 $, and $ -3 < x < 7 $, the valid integer solutions are:\n  - From $ x < 1 $: $ x = -2, -1, 0 $\n  - From $ x > 3 $: $ x = 4, 5, 6 $\n\nA useful consistency check is to verify that these values satisfy the original inequality $1 < (x-2)^2 < 25$. For example, plugging in $ x = 4 $: $ (4-2)^2 = 4 $, which satisfies $1 < 4 < 25$. Similarly, $ x = 0 $: $ (0-2)^2 = 4 $, which also satisfies the inequality.\n</ANALYSIS>",
+  "finish_reason": "eos",
+  "tokens": 429,
+  "index": 179,
+  "id": "MATH/train/algebra/1554",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

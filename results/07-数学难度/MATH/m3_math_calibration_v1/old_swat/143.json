@@ -1,0 +1,12 @@
+{
+  "prediction": "We start by solving the equation:\n\n$$\nx-3)(x+3) = 21x - 63\n$$\n\nFirst, expand the left-hand side:\n\n$$\nx^2 - 9 = 21x - 63\n$$\n\nMove all terms to one side:\n\n$$\nx^2 - 21x + 54 = 0\n$$\n\nNow, solve the quadratic equation using the quadratic formula:\n\n$$\nx = \\frac{-(-21) \\pm \\sqrt{(-21)^2 - 4(1)(54)}}{2(1)} = \\frac{21 \\pm \\sqrt{441 - 216}}{2} = \\frac{21 \\pm \\sqrt{225}}{2}\n$$\n\n$$\nx = \\frac{21 \\pm 15}{2}\n$$\n\nSo the two solutions are:\n\n$$\nx = 18 \\quad \\text{and} \\quad x = 6\n$$\n\nSince $p > q$, the value of $p - q$ is:\n\n$$\n18 - 6 = 12\n$$\n\nAnswer: 12",
+  "tokens": 256,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 12,
+  "correct": false,
+  "gold": 15,
+  "index": 143,
+  "id": "MATH/train/algebra/1371",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

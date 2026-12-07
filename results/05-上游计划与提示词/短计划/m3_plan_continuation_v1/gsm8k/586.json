@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 586,
+  "record_id": "gsm8k:test:00586",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "100 * 2 = 200\n500 * 2 = 1000\n600 * 1 = 600\n200 + 1000 + 600 = 1800\n1800 / 100 = 18\n18 ml of water does she need to drink.",
+        "finish_reason": "eos",
+        "tokens": 83,
+        "metrics": {
+          "parsed_prediction": "18",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Calculate the calories burned from aerobics:  \n   $ 500 \\, \\text{cal/hour} \\times 2 \\, \\text{hours} = 1000 \\, \\text{cal} $\n\n2. Calculate the calories burned from running:  \n   $ 600 \\, \\text{cal/hour} \\times 1 \\, \\text{hour} = 600 \\, \\text{cal} $\n\n3. Total calories burned:  \n   $ 1000 + 600 = 1600 \\, \\text{cal} $\n\n4. Calculate the amount of water needed:  \n   $ 100 \\, \\text{ml} \\times 1600 \\, \\text{cal} = 160000 \\, \\text{ml} $\n\n5. Final answer:  \n   $ 160000 \\, \\text{ml} $",
+        "finish_reason": "eos",
+        "tokens": 210,
+        "metrics": {
+          "parsed_prediction": "160000",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

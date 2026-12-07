@@ -1,0 +1,11 @@
+{
+  "prediction": "The hypotenuse of a right triangle is 10 inches, and one angle is $45^\\circ$. Since the triangle is a right triangle with one $45^\\circ$ angle, it must be an isosceles right triangle.\n\nIn an isosceles right triangle, the two legs are equal, and the hypotenuse is $10\\sqrt{2}$ inches. The area of a triangle is given by $\\frac{1}{2} \\times \\text{base} \\times \\text{height}$.\n\nSince the legs are equal and the hypotenuse is $10\\sqrt{2}$, each leg is $10\\sqrt{2} / 2 = 5\\sqrt{2}$ inches.\n\nThe area is:\n$$\n\\frac{1}{2} \\times 5\\sqrt{2} \\times 5\\sqrt{2} = \\frac{1}{2} \\times 25 \\times 2 = \\frac{1}{2} \\times 50 = 25\n$$\n\nThe number of square inches in the area of the triangle is:\n\n#### 25",
+  "finish_reason": "eos",
+  "tokens": 242,
+  "extracted": 25,
+  "correct": true,
+  "gold": 25,
+  "index": 96,
+  "id": "MATH/train/prealgebra/785",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

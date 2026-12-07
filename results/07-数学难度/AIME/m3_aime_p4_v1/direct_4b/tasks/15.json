@@ -1,0 +1,16 @@
+{
+  "id": "2022-II-1",
+  "index": 15,
+  "year": 2022,
+  "gold": 154,
+  "signature": "3fb232d76af2d499162e361ab8f14750e6ba11f246189d5a0b2e8cb08fdd1eb7",
+  "prompt_tokens": 144,
+  "prediction": "Let $ x $ be the initial number of people at the concert, and let $ a $ be the initial number of adults.\n\nWe are given:\n- Adults made up $ \\frac{5}{12} $ of the crowd:  \n  $$\n  a = \\frac{5}{12}x\n  $$\n\nAfter a bus carrying 50 more people arrives, the total number of people becomes $ x + 50 $, and the number of adults remains $ a $, since the bus passengers are not specified to be adults.\n\nWe are also given that adults now make up $ \\frac{11}{25} $ of the total crowd:\n$$\na = \\frac{11}{25}(x + 50)\n$$\n\nNow we equate the two expressions for $ a $:\n$$\n\\frac{5}{12}x = \\frac{11}{25}(x + 50)\n$$\n\nMultiply both sides by 300 (the least common multiple of 12 and 25) to eliminate denominators:\n$$\n300 \\cdot \\frac{5}{12}x = 300 \\cdot \\frac{11}{25}(x + 50)\n$$\n$$\n125x = 132(x + 50)\n$$\n$$\n125x = 132x + 6600\n$$\n$$\n-7x = 6600\n$$\n$$\nx = -942.857\n$$\n\nThis result is not valid, as the number of people cannot be negative. This suggests that the assumption that the bus passengers are not adults is incorrect.\n\nLet’s instead assume that the bus passengers include both adults and children, and that the number of adults increases by some amount.\n\nLet $ a $ be the number of adults before the bus arrives, and let $ a + y $ be the number of adults after the bus arrives, where $ y $ is the number of adults on the bus.\n\nWe are given:\n- $ a = \\frac{5}{12}x $\n- $ a + y = \\frac{11}{25}(x + 50) $\n\nSubstitute $ a = \\frac{5}{12}x $ into the second equation:\n$$\n\\frac{5}{12}x + y = \\frac{11}{25}(x + 50)\n$$\n\nSolve for $ y $:\n$$\ny = \\frac{11}{25}(x + 50) - \\frac{5}{12}x\n$$\n\nNow, we want to find the **minimum** number of adults after the bus arrives, which is $ a + y $.\n\nWe now look for integer values of $ x $ such that both $ \\frac{5}{12}x $ and $ \\frac{11}{25}(x + 50) $ are integers, and $ y $ is non-negative.\n\nTry $ x = 120 $:\n- $ a = \\frac{5}{12} \\cdot 120 = 50 $\n- $ a + y = \\frac{11}{25}(120 + 50) = \\frac{11}{25} \\cdot 170 = 74.8 $ → not an integer\n\nTry $ x = 120 + 60 = 180 $:\n- $ a = \\frac{5}{12} \\cdot 180 = 75 $\n- $ a + y = \\frac{11}{25}(180 + 50) = \\frac{11}{25} \\cdot 230 = 101.2 $ → not an integer\n\nTry $ x = 120 + 120 = 240 $:\n- $ a = \\frac{5}{12} \\cdot 240 = 100 $\n- $ a + y = \\frac{11}{25}(240 + 50) = \\frac{11}{25} \\cdot 290 = 127.6 $ → not an integer\n\nTry $ x = 120 + 180 = 300 $:\n- $ a = \\frac{5}{12} \\cdot 300 = 125 $\n- $ a + y = \\frac{11}{25}(300 + 50) = \\frac{11}{25} \\cdot 350 = 154 $\n\nThis is an integer. So the minimum number of adults after the bus arrives is:\n\n#### 154",
+  "tokens": 1030,
+  "finish_reason": "eos",
+  "score": {
+    "extracted": 154,
+    "correct": true,
+    "strict_format": true
+  }
+}

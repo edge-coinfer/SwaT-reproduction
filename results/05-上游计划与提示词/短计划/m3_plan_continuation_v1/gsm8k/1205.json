@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1205,
+  "record_id": "gsm8k:test:01205",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The first dog needs to walk 1 mile, the second 4 miles, the third 3 miles, and the last dog needs to walk 3 miles on average. The total distance is 1 + 4 + 3 + 3 = 11 miles. The average is 11 divided by 4, which is 2.75 miles. The last dog needs to walk 2.75 miles, which is 2.75 miles. The answer is 2.75.",
+        "finish_reason": "eos",
+        "tokens": 107,
+        "metrics": {
+          "parsed_prediction": "2.75",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The first dog needs to walk 1 mile, the second 4 miles, and the third 3 miles. The average is 3 miles per day. The last dog needs to walk 3 miles. \n\nAnswer: 3",
+        "finish_reason": "eos",
+        "tokens": 47,
+        "metrics": {
+          "parsed_prediction": "3",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

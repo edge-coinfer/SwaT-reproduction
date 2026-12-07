@@ -1,0 +1,12 @@
+{
+  "prediction": "The amount of algae doubling every day until it was completely covered in algae on day 30 of the month. On day 30, the pond was completely covered in algae. On day 29, the pond was 75% of the algae-free. Therefore, the day of the month was 29.",
+  "tokens": 67,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 28,
+  "index": 173,
+  "id": "MATH/train/algebra/231",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

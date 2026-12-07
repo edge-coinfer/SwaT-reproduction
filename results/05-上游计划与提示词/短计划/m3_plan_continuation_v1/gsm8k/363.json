@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 363,
+  "record_id": "gsm8k:test:00363",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Calculate the time taken to drive to the friend's house:  \n   Time = distance / speed = 200 miles / 70 mph = 2.8571 hours.\n\n2. Calculate the time taken to take a detour:  \n   Time = 10 miles / 70 mph = 0.1429 hours.\n\n3. Add the time taken to drive to the friend's house and the detour:  \n   Total time = 2.8571 + 0.1429 = 3.00 hours.\n\n4. Calculate the time taken to drive home:  \n   Time = 240 miles / 80 mph = 3 hours.\n\n5. Add the time taken to drive home:  \n   Total time = 3.00 + 3 = 6 hours.\n\nAnswer: 6",
+        "finish_reason": "eos",
+        "tokens": 184,
+        "metrics": {
+          "parsed_prediction": "6",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Calculate the time taken to drive to the friend's house:\n   - Distance: 200 miles\n   - Speed: 70 mph\n   - Time = 200 / 70 = 28.575 hours\n\n2. Calculate the time taken to take a detour:\n   - Distance: 10 miles\n   - Speed: 70 mph\n   - Time = 10 / 70 = 0.1429 hours\n\n3. Add the time taken to drive to the friend's house and the detour:\n   - Total time = 28.575 + 0.1429 = 28.7179 hours\n\n4. Calculate the time taken to drive home:\n   - Distance: 240 miles\n   - Speed: 80 mph\n   - Time = 240 / 80 = 3 hours\n\n5. Add the time taken to drive home:\n   - Total time = 28.7179 + 3 = 31.7179 hours\n\n6. Round to the nearest hour:\n   - Total time ≈ 31 hours\n\nAnswer: 31",
+        "finish_reason": "eos",
+        "tokens": 262,
+        "metrics": {
+          "parsed_prediction": "31",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

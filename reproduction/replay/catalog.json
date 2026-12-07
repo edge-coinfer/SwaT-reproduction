@@ -1,0 +1,273 @@
+{
+  "original": {
+    "folder": "01-原始SwaT",
+    "title": "原始 SwaT，两阶段完整 KV",
+    "models": {
+      "M1": "workspace/SwaTReproduction/outputs/subproblem4_original_recipe/m1_qwen3_0.6b_to_qwen3_1.7b/stage2/exit-checkpoint-24000/renderer.pt",
+      "M2": "workspace/SwaTReproduction/outputs/subproblem4_original_recipe/m2_qwen3_0.6b_to_qwen3_4b/stage2/exit-checkpoint-24000/renderer.pt",
+      "M3": "workspace/SwaTReproduction/outputs/subproblem4_original_recipe/m3_qwen3_4b_to_qwen3_0.6b/stage2/exit-checkpoint-24000/renderer.pt",
+      "M1-stage1": "workspace/SwaTReproduction/outputs/subproblem4_original_recipe/m1_qwen3_0.6b_to_qwen3_1.7b/stage1/exit-checkpoint-5000/renderer.pt",
+      "M2-stage1": "workspace/SwaTReproduction/outputs/subproblem4_original_recipe/m2_qwen3_0.6b_to_qwen3_4b/stage1/exit-checkpoint-5000/renderer.pt",
+      "M3-stage1": "workspace/SwaTReproduction/outputs/subproblem4_original_recipe/m3_qwen3_4b_to_qwen3_0.6b/stage1/exit-checkpoint-5000/renderer.pt"
+    },
+    "results": [
+      "workspace/SwaTReproduction/outputs/subproblem4_original_recipe/evaluations/swat_full_cache_no_am_v1",
+      "workspace/SwaTReproduction/outputs/subproblem4_original_recipe/evaluations/smoke_swat_no_am_v1"
+    ],
+    "kind": "unified",
+    "default": "M3"
+  },
+  "am": {
+    "folder": "02-AM压缩",
+    "title": "AM 中档、极低档及参考 query 上限",
+    "models": {
+      "M1": "workspace/SwaTReproduction/outputs/subproblem4_original_recipe/m1_qwen3_0.6b_to_qwen3_1.7b/stage2/exit-checkpoint-24000/renderer.pt",
+      "M2": "workspace/SwaTReproduction/outputs/subproblem4_original_recipe/m2_qwen3_0.6b_to_qwen3_4b/stage2/exit-checkpoint-24000/renderer.pt",
+      "M3": "workspace/SwaTReproduction/outputs/subproblem4_original_recipe/m3_qwen3_4b_to_qwen3_0.6b/stage2/exit-checkpoint-24000/renderer.pt",
+      "M1-query": "workspace/SwaTReproduction/outputs/subproblem4_original_recipe/am_query_transfer_original_recipe_v1/M1/exit-checkpoint-2000/query_transfer.pt",
+      "M2-query": "workspace/SwaTReproduction/outputs/subproblem4_original_recipe/am_query_transfer_original_recipe_v1/M2/exit-checkpoint-2000/query_transfer.pt",
+      "M3-query": "workspace/SwaTReproduction/outputs/subproblem4_original_recipe/am_query_transfer_original_recipe_v1/M3/exit-checkpoint-2000/query_transfer.pt"
+    },
+    "results": [
+      "workspace/SwaTReproduction/outputs/subproblem4_original_recipe/evaluations/swat_am_two_budget_v1",
+      "workspace/SwaTReproduction/outputs/subproblem4_original_recipe/evaluations/swat_am_medium_q10000_pro6000_v1"
+    ],
+    "kind": "am",
+    "default": "M3"
+  },
+  "code": {
+    "folder": "03-SwaT-Code",
+    "title": "SwaT-Code 纯代码续训",
+    "models": {
+      "M1": "workspace/SwaT-Code/outputs/m1_qwen3_0.6b_to_qwen3_1.7b/stage2_code_adaptation/exit-checkpoint-4000/renderer.pt",
+      "M2": "workspace/SwaT-Code/outputs/m2_qwen3_0.6b_to_qwen3_4b/stage2_code_adaptation/exit-checkpoint-4000/renderer.pt",
+      "M3": "workspace/SwaT-Code/outputs/m3_qwen3_4b_to_qwen3_0.6b/stage2_code_adaptation/exit-checkpoint-4000/renderer.pt"
+    },
+    "results": [
+      "workspace/SwaT-Code/evaluations/full_shared_tasks_code_adaptation_v1",
+      "workspace/SwaT-Code/evaluations/humaneval_p4_code_adaptation_v1"
+    ],
+    "kind": "unified",
+    "default": "M3"
+  },
+  "balanced": {
+    "folder": "04-SwaT-MathQA-Code",
+    "title": "SwaT-MathQA-Code 混合训练",
+    "models": {
+      "M1": "workspace/SwaT-MathQA-Code/outputs/m1_qwen3_0.6b_to_qwen3_1.7b/stage2_balanced_mqc/exit-checkpoint-24000/renderer.pt",
+      "M2": "workspace/SwaT-MathQA-Code/outputs/m2_qwen3_0.6b_to_qwen3_4b/stage2_balanced_mqc/exit-checkpoint-24000/renderer.pt",
+      "M3": "workspace/SwaT-MathQA-Code/outputs/m3_qwen3_4b_to_qwen3_0.6b/stage2_balanced_mqc/exit-checkpoint-24000/renderer.pt"
+    },
+    "results": [
+      "workspace/SwaT-MathQA-Code/evaluations/full_hotp3_gsm8k_humaneval_p4_v1"
+    ],
+    "kind": "unified",
+    "default": "M3"
+  },
+  "plan": {
+    "folder": "05-上游计划与提示词/短计划",
+    "title": "短计划及对应续训",
+    "models": {
+      "original": "workspace/SwaT-MathQA-Code/outputs/m3_qwen3_4b_to_qwen3_0.6b/stage2_balanced_mqc/exit-checkpoint-24000/renderer.pt",
+      "empty": "workspace/SwaT-MathQA-Code/outputs/m3_plan_continuation_v1/checkpoint-1350/empty/renderer.pt",
+      "plan": "workspace/SwaT-MathQA-Code/outputs/m3_plan_continuation_v1/checkpoint-1350/plan/renderer.pt"
+    },
+    "results": [
+      "workspace/SwaT-MathQA-Code/evaluations/humaneval_p4_m3_plan_handoff_v1",
+      "workspace/SwaT-MathQA-Code/evaluations/m3_plan_continuation_v1",
+      "workspace/SwaT-MathQA-Code/evaluations/humaneval_p4_scoring_audit_v1"
+    ],
+    "kind": "plan",
+    "default": "plan"
+  },
+  "aligned": {
+    "folder": "05-上游计划与提示词/T2T提示对齐",
+    "title": "提示对齐与两支补训",
+    "models": {
+      "original": "workspace/SwaT-MathQA-Code/outputs/m3_qwen3_4b_to_qwen3_0.6b/stage2_balanced_mqc/exit-checkpoint-24000/renderer.pt",
+      "old_plan": "workspace/SwaT-MathQA-Code/outputs/m3_plan_continuation_v1/checkpoint-1350/plan/renderer.pt",
+      "prefill": "workspace/SwaT-MathQA-Code/outputs/m3_t2t_prompt_continuation_v1/checkpoint-1350/prefill/renderer.pt",
+      "decode": "workspace/SwaT-MathQA-Code/outputs/m3_t2t_prompt_continuation_v1/checkpoint-1350/decode/renderer.pt"
+    },
+    "results": [
+      "workspace/SwaT-MathQA-Code/evaluations/m3_t2t_prompts_kv_v1",
+      "workspace/SwaT-MathQA-Code/evaluations/m3_t2t_prompts_kv_retest_v1"
+    ],
+    "kind": "aligned",
+    "default": "prefill"
+  },
+  "mixed": {
+    "folder": "06-机制定位/局部替换KV",
+    "title": "双向局部替换、分层和 K/V 干预",
+    "models": {
+      "aligned": "workspace/SwaT-MathQA-Code/outputs/m3_t2t_prompt_continuation_v1/checkpoint-1350/prefill/renderer.pt",
+      "short": "workspace/SwaT-MathQA-Code/outputs/m3_plan_continuation_v1/checkpoint-1350/plan/renderer.pt"
+    },
+    "results": [
+      "workspace/SwaT-MathQA-Code/evaluations/m3_humaneval_mixed_kv_v1"
+    ],
+    "kind": "mixed",
+    "default": "aligned"
+  },
+  "constraint": {
+    "folder": "06-机制定位/替换约束",
+    "title": "八对规则反事实实验",
+    "models": {
+      "aligned": "workspace/SwaT-MathQA-Code/outputs/m3_t2t_prompt_continuation_v1/checkpoint-1350/prefill/renderer.pt"
+    },
+    "results": [
+      "workspace/SwaT-MathQA-Code/evaluations/m3_constraint_pairs_v1"
+    ],
+    "kind": "constraint",
+    "default": "aligned"
+  },
+  "aime": {
+    "folder": "07-数学难度/AIME",
+    "title": "AIME 混合训练与基座对照",
+    "models": {
+      "original": "workspace/SwaT-MathQA-Code/outputs/m3_qwen3_4b_to_qwen3_0.6b/stage2_balanced_mqc/exit-checkpoint-24000/renderer.pt",
+      "competition": "workspace/SwaT-MathQA-Code/outputs/m3_aime_p4_v1/exit-checkpoint-24000/renderer.pt"
+    },
+    "results": [
+      "workspace/SwaT-MathQA-Code/evaluations/m3_aime_p4_v1"
+    ],
+    "kind": "math",
+    "default": "competition"
+  },
+  "math": {
+    "folder": "07-数学难度/MATH",
+    "title": "MATH L1–L5 难度校准",
+    "models": {
+      "original": "workspace/SwaT-MathQA-Code/outputs/m3_qwen3_4b_to_qwen3_0.6b/stage2_balanced_mqc/exit-checkpoint-24000/renderer.pt"
+    },
+    "results": [
+      "workspace/SwaT-MathQA-Code/evaluations/m3_math_calibration_v1",
+      "workspace/SwaT-MathQA-Code/evaluations/m3_math_l45_v1"
+    ],
+    "kind": "math",
+    "default": "original"
+  },
+  "v1": {
+    "folder": "08-HumanEval转换器改进/V01-原生行为蒸馏",
+    "title": "原生行为蒸馏",
+    "models": {
+      "selected": "workspace/SwaT-MathQA-Code/outputs/m3_native_kv_distill_v1/selected/renderer.pt"
+    },
+    "results": [
+      "workspace/SwaT-MathQA-Code/evaluations/m3_native_kv_distill_v1"
+    ],
+    "kind": "distill",
+    "default": "selected"
+  },
+  "v2": {
+    "folder": "08-HumanEval转换器改进/V02-代码示例与注意力对齐",
+    "title": "代码示例与注意力对齐",
+    "models": {
+      "selected": "workspace/SwaT-MathQA-Code/outputs/m3_docstring_distill_v2/selected/renderer.pt"
+    },
+    "results": [
+      "workspace/SwaT-MathQA-Code/evaluations/m3_docstring_distill_v2"
+    ],
+    "kind": "distill",
+    "default": "selected"
+  },
+  "v3": {
+    "folder": "08-HumanEval转换器改进/V03-逐层状态估计",
+    "title": "逐层状态估计",
+    "models": {
+      "selected": "workspace/SwaT-MathQA-Code/outputs/m3_layer_state_v3/selected/renderer.pt"
+    },
+    "results": [
+      "workspace/SwaT-MathQA-Code/evaluations/m3_layer_state_v3"
+    ],
+    "kind": "distill",
+    "default": "selected"
+  },
+  "v4": {
+    "folder": "08-HumanEval转换器改进/V04-逐层状态补训",
+    "title": "逐层状态补训",
+    "models": {
+      "selected": "workspace/SwaT-MathQA-Code/outputs/m3_layer_state_distill_v4/selected/renderer.pt"
+    },
+    "results": [
+      "workspace/SwaT-MathQA-Code/evaluations/m3_layer_state_distill_v4"
+    ],
+    "kind": "distill",
+    "default": "selected"
+  },
+  "v5": {
+    "folder": "08-HumanEval转换器改进/V05-执行反馈",
+    "title": "执行反馈",
+    "models": {
+      "selected": "workspace/SwaT-MathQA-Code/outputs/m3_execution_feedback_v5/selected/renderer.pt"
+    },
+    "results": [
+      "workspace/SwaT-MathQA-Code/evaluations/m3_execution_feedback_v5"
+    ],
+    "kind": "distill",
+    "default": "selected"
+  },
+  "v6": {
+    "folder": "08-HumanEval转换器改进/V06-成对约束",
+    "title": "成对约束",
+    "models": {
+      "selected": "workspace/SwaT-MathQA-Code/outputs/m3_paired_rule_distill_v6/selected/renderer.pt"
+    },
+    "results": [
+      "workspace/SwaT-MathQA-Code/evaluations/m3_paired_rule_distill_v6"
+    ],
+    "kind": "distill",
+    "default": "selected"
+  },
+  "v7": {
+    "folder": "08-HumanEval转换器改进/V07-单处代码错误",
+    "title": "单处代码错误",
+    "models": {
+      "selected": "workspace/SwaT-MathQA-Code/outputs/m3_mutation_distill_v7/selected/renderer.pt"
+    },
+    "results": [
+      "workspace/SwaT-MathQA-Code/evaluations/m3_mutation_distill_v7",
+      "workspace/SwaT-MathQA-Code/evaluations/m3_docstring_distill_v2/tasks"
+    ],
+    "kind": "distill",
+    "default": "selected"
+  },
+  "v8": {
+    "folder": "08-HumanEval转换器改进/V08-前缀幅值校准",
+    "title": "前缀幅值校准",
+    "models": {
+      "selected": "workspace/SwaT-MathQA-Code/outputs/m3_prefix_scale_v8/selected/renderer.pt"
+    },
+    "results": [
+      "workspace/SwaT-MathQA-Code/evaluations/m3_prefix_scale_v8"
+    ],
+    "kind": "distill",
+    "default": "selected"
+  },
+  "v9": {
+    "folder": "08-HumanEval转换器改进/V09-4B教师程序蒸馏",
+    "title": "4B教师程序蒸馏",
+    "models": {
+      "selected": "workspace/SwaT-MathQA-Code/outputs/m3_strong_code_teacher_v9/selected/renderer.pt"
+    },
+    "results": [
+      "workspace/SwaT-MathQA-Code/evaluations/m3_strong_code_teacher_v9"
+    ],
+    "kind": "distill",
+    "default": "selected"
+  },
+  "v10": {
+    "folder": "08-HumanEval转换器改进/V10-双语料逐层残差（仅准备）",
+    "title": "双语料逐层残差，仅完成数据准备",
+    "models": {
+      "parent": "workspace/SwaT-MathQA-Code/outputs/m3_docstring_distill_v2/selected/renderer.pt"
+    },
+    "results": [
+      "workspace/SwaT-MathQA-Code/outputs/m3_natural_code_distill_v10/reference_audit.json",
+      "workspace/SwaT-MathQA-Code/outputs/m3_natural_code_distill_v10/grade_summary.json",
+      "workspace/SwaT-MathQA-Code/outputs/m3_natural_code_distill_v10/protocol.json"
+    ],
+    "kind": "prepared",
+    "default": "parent"
+  }
+}

@@ -1,0 +1,258 @@
+{
+  "dataset": "humaneval",
+  "index": 148,
+  "record_id": "humaneval:test:HumanEval/148",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "empty": {
+      "empty": {
+        "prediction": "    planets = [planet1, planet2]\n    planets.sort()\n    return tuple(planets)\n",
+        "answer_ids": [
+          262,
+          32875,
+          284,
+          508,
+          50074,
+          16,
+          11,
+          11580,
+          17,
+          921,
+          262,
+          32875,
+          10614,
+          741,
+          262,
+          470,
+          14405,
+          74727,
+          1415,
+          340
+        ],
+        "tokens": 20,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "plan": {
+        "prediction": "    planets = []\n    for planet in planets:\n        if planet[0] == planet1 and planet[1] == planet2:\n            planets.append(planet)\n    planets.sort()\n    return planets\n",
+        "answer_ids": [
+          262,
+          32875,
+          284,
+          4167,
+          262,
+          369,
+          11580,
+          304,
+          32875,
+          510,
+          286,
+          421,
+          11580,
+          58,
+          15,
+          60,
+          621,
+          11580,
+          16,
+          323,
+          11580,
+          58,
+          16,
+          60,
+          621,
+          11580,
+          17,
+          510,
+          310,
+          32875,
+          2057,
+          7,
+          50074,
+          340,
+          262,
+          32875,
+          10614,
+          741,
+          262,
+          470,
+          32875,
+          198
+        ],
+        "tokens": 42,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    "plan": {
+      "empty": {
+        "prediction": "    planets = [planet1, planet2]\n    planets.sort()\n    for i in range(len(planets)):\n        if planets[i] == planet1 or planets[i] == planet2:\n            continue\n        else:\n            return (planets[i], planets[i+1])\n    return (planets)\n",
+        "answer_ids": [
+          262,
+          32875,
+          284,
+          508,
+          50074,
+          16,
+          11,
+          11580,
+          17,
+          921,
+          262,
+          32875,
+          10614,
+          741,
+          262,
+          369,
+          600,
+          304,
+          2088,
+          6901,
+          74727,
+          1415,
+          9957,
+          286,
+          421,
+          32875,
+          989,
+          60,
+          621,
+          11580,
+          16,
+          476,
+          32875,
+          989,
+          60,
+          621,
+          11580,
+          17,
+          510,
+          310,
+          3060,
+          198,
+          286,
+          770,
+          510,
+          310,
+          470,
+          320,
+          10393,
+          1415,
+          989,
+          1125,
+          32875,
+          989,
+          10,
+          16,
+          2546,
+          262,
+          470,
+          320,
+          10393,
+          1415,
+          340
+        ],
+        "tokens": 63,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "plan": {
+        "prediction": "    planets = [planet1, planet2]\n    planets.sort()\n    result = tuple([planet for planet in planets if planet in planets])\n    return result\n",
+        "answer_ids": [
+          262,
+          32875,
+          284,
+          508,
+          50074,
+          16,
+          11,
+          11580,
+          17,
+          921,
+          262,
+          32875,
+          10614,
+          741,
+          262,
+          1102,
+          284,
+          14405,
+          2561,
+          50074,
+          369,
+          11580,
+          304,
+          32875,
+          421,
+          11580,
+          304,
+          32875,
+          2546,
+          262,
+          470,
+          1102,
+          198
+        ],
+        "tokens": 33,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    "original": {
+      "empty": {
+        "prediction": "def bf(planet1, planet2):\n    planets = [planet1, planet2]\n    planets.sort()\n    result = []\n    for i in range(len(planets)):\n        if planets[i] in planets:\n            result.append(planets[i])\n    return result",
+        "finish_reason": "eos",
+        "tokens": 54,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "plan": {
+        "prediction": "def bf(planet1, planet2):\n    planets = ['Mercury', 'Venus', 'Earth', 'Mars', 'Jupiter', 'Saturn', 'Uranus', 'Neptune']\n    result = []\n    for planet in planets:\n        if planet in [planet1, planet2]:\n            continue\n        if planet in planets:\n            result.append(planet)\n    return result",
+        "finish_reason": "eos",
+        "tokens": 83,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    }
+  }
+}

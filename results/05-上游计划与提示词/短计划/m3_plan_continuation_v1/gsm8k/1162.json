@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1162,
+  "record_id": "gsm8k:test:01162",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Half of Haley's age is 26 / 2 = 13. Geb is 10 less than half of Haley's age, so Geb is 13 - 10 = 3.",
+        "finish_reason": "eos",
+        "tokens": 44,
+        "metrics": {
+          "parsed_prediction": "3",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Let's solve the problem step by step:\n\n1. We are told that Geb is 10 less than half the age of Haley.\n2. Haley is 26 years old.\n3. Half of Haley's age is $ \\frac{26}{2} = 13 $.\n4. Geb is 10 less than half of Haley's age, so Geb's age is $ 13 - 10 = 3 $.\n\nFinal answer: 3",
+        "finish_reason": "eos",
+        "tokens": 99,
+        "metrics": {
+          "parsed_prediction": "3",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

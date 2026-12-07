@@ -1,0 +1,12 @@
+{
+  "prediction": "The product of two positive integers is 18. The positive difference of these two integers is 3. Let the two integers be $ x $ and $ y $. Then:\n\n$$\nx \\times y = 18 \\\\\n|x - y| = 3\n$$\n\nWe can solve these equations. Let's assume $ x > y $. Then:\n\n$$\nx - y = 3 \\\\\nx \\times y = 18\n$$\n\nFrom the first equation, $ x = y + 3 $. Substitute into the second equation:\n\n$$\n(y + 3) \\times y = 18 \\\\\ny^2 + 3y - 18 = 0\n$$\n\nSolving this quadratic equation:\n\n$$\ny = \\frac{-3 \\pm \\sqrt{9 + 72}}{2} = \\frac{-3 \\pm \\sqrt{81}}{2} = \\frac{-3 \\pm 9}{2}\n$$\n\n$$\ny = \\frac{6}{2} = 3 \\quad \\text{or} \\quad y = \\frac{-12}{2} = -6\n$$\n\nSince the integers are positive, we take $ y = 3 $. Then $ x = y + 3 = 6 $.\n\nThe sum of the two integers is $ 3 + 6 = 9 $.\n\nFinal answer: 9",
+  "tokens": 291,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 9,
+  "correct": true,
+  "gold": 9,
+  "index": 60,
+  "id": "MATH/train/prealgebra/34",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

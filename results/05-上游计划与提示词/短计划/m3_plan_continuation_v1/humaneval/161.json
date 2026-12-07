@@ -1,0 +1,264 @@
+{
+  "dataset": "humaneval",
+  "index": 161,
+  "record_id": "humaneval:test:HumanEval/161",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "empty": {
+      "empty": {
+        "prediction": "    return s.swapcase() if any(c.isalpha() for c in s) else s.swapcase()\n",
+        "answer_ids": [
+          262,
+          470,
+          274,
+          54537,
+          5638,
+          368,
+          421,
+          894,
+          1337,
+          2079,
+          7141,
+          368,
+          369,
+          272,
+          304,
+          274,
+          8,
+          770,
+          274,
+          54537,
+          5638,
+          741
+        ],
+        "tokens": 22,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "plan": {
+        "prediction": "    if s[i] in \"abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ\":\n        s = s[:i] + s[i].upper() + s[i+1:]\n    else:\n        s = s[:i] + s[i+1:]\n    return s\n",
+        "answer_ids": [
+          262,
+          421,
+          274,
+          989,
+          60,
+          304,
+          330,
+          67512,
+          75902,
+          4660,
+          286,
+          274,
+          284,
+          274,
+          3447,
+          72,
+          60,
+          488,
+          274,
+          989,
+          936,
+          13574,
+          368,
+          488,
+          274,
+          989,
+          10,
+          16,
+          24135,
+          262,
+          770,
+          510,
+          286,
+          274,
+          284,
+          274,
+          3447,
+          72,
+          60,
+          488,
+          274,
+          989,
+          10,
+          16,
+          24135,
+          262,
+          470,
+          274,
+          198
+        ],
+        "tokens": 49,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "NameError"
+        }
+      }
+    },
+    "plan": {
+      "empty": {
+        "prediction": "    res = \"\"\n    for char in s:\n        if char.isalpha():\n            res += char.swapcase()\n        else:\n            res += char\n    if not res:\n        return res.swapcase()\n    return res\n",
+        "answer_ids": [
+          262,
+          592,
+          284,
+          8389,
+          262,
+          369,
+          1161,
+          304,
+          274,
+          510,
+          286,
+          421,
+          1161,
+          2079,
+          7141,
+          3932,
+          310,
+          592,
+          1421,
+          1161,
+          54537,
+          5638,
+          741,
+          286,
+          770,
+          510,
+          310,
+          592,
+          1421,
+          1161,
+          198,
+          262,
+          421,
+          537,
+          592,
+          510,
+          286,
+          470,
+          592,
+          54537,
+          5638,
+          741,
+          262,
+          470,
+          592,
+          198
+        ],
+        "tokens": 46,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "plan": {
+        "prediction": "    res = \"\"\n    for c in s:\n        if c.isalpha():\n            res += c.swapcase()\n        else:\n            res += c\n    if not res:\n        res = s[::-1]\n    return res\n",
+        "answer_ids": [
+          262,
+          592,
+          284,
+          8389,
+          262,
+          369,
+          272,
+          304,
+          274,
+          510,
+          286,
+          421,
+          272,
+          2079,
+          7141,
+          3932,
+          310,
+          592,
+          1421,
+          272,
+          54537,
+          5638,
+          741,
+          286,
+          770,
+          510,
+          310,
+          592,
+          1421,
+          272,
+          198,
+          262,
+          421,
+          537,
+          592,
+          510,
+          286,
+          592,
+          284,
+          274,
+          62154,
+          16,
+          921,
+          262,
+          470,
+          592,
+          198
+        ],
+        "tokens": 47,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    "original": {
+      "empty": {
+        "prediction": "if s.isalpha():\n        return s.swapcase()\n    else:\n        return s[::-1]",
+        "finish_reason": "eos",
+        "tokens": 21,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "IndentationError"
+        }
+      },
+      "plan": {
+        "prediction": "if s.isalpha():\n        s = s.swapcase()\n    else:\n        s = s[::-1]\n    return s",
+        "finish_reason": "eos",
+        "tokens": 26,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "IndentationError"
+        }
+      }
+    }
+  }
+}

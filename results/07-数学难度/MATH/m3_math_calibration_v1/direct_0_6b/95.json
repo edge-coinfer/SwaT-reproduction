@@ -1,0 +1,11 @@
+{
+  "prediction": "To find the real value of $ v $ such that $ \\frac{-21 - \\sqrt{301}}{10} $ is a root of the quadratic equation $ 5x^2 + 21x + v $, we substitute the root into the equation and solve for $ v $.\n\nSubstitute $ x = \\frac{-21 - \\sqrt{301}}{10} $ into the equation:\n\n$$\n5\\left(\\frac{-21 - \\sqrt{301}}{10}\\right)^2 + 21\\left(\\frac{-21 - \\sqrt{301}}{10}\\right) + v = 0\n$$\n\nFirst, simplify the expression:\n\n$$\n5\\left(\\frac{(-21 - \\sqrt{301})^2}{100}\\right) + 21\\left(\\frac{-21 - \\sqrt{301}}{10}\\right) + v = 0\n$$\n\n$$\n\\frac{5(-21 - \\sqrt{301})^2}{100} - \\frac{441(-21 - \\sqrt{301})}{100} + v = 0\n$$\n\n$$\n\\frac{(-21 - \\sqrt{301})^2 - 441(-21 - \\sqrt{301})}{100} + v = 0\n$$\n\nNow, expand $ (-21 - \\sqrt{301})^2 $:\n\n$$\n(-21 - \\sqrt{301})^2 = 441 + 42\\sqrt{301} + 301 = 742 + 42\\sqrt{301}\n$$\n\nSubstitute back:\n\n$$\n\\frac{742 + 42\\sqrt{301} + 441(-21 - \\sqrt{301})}{100} + v = 0\n$$\n\n$$\n\\frac{742 + 42\\sqrt{301} - 9261 - 42\\sqrt{301}}{100} + v = 0\n$$\n\n$$\n\\frac{-8519}{100} + v = 0\n$$\n\n$$\nv = \\frac{8519}{100}\n$$\n\n#### $ v = \\frac{8519}{100} $",
+  "finish_reason": "eos",
+  "tokens": 551,
+  "extracted": null,
+  "correct": false,
+  "gold": 7,
+  "index": 95,
+  "id": "MATH/train/algebra/1140",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

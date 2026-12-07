@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 664,
+  "record_id": "gsm8k:test:00664",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "12",
+        "finish_reason": "eos",
+        "tokens": 2,
+        "metrics": {
+          "parsed_prediction": "12",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Calculate the total number of hours in 6 weeks:  \n   $ 6 \\text{ weeks} \\times 2 \\text{ hours/week} = 12 \\text{ hours} $\n\n2. Calculate the total number of recipes learned:  \n   $ 12 \\text{ hours} \\times 1.5 \\text{ hours/recipe} = 18 \\text{ recipes} $\n\nAnswer: 18",
+        "finish_reason": "eos",
+        "tokens": 93,
+        "metrics": {
+          "parsed_prediction": "18",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

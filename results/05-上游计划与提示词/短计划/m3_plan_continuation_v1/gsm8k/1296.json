@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1296,
+  "record_id": "gsm8k:test:01296",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Ellen and Lani spent $100 + $5 + $30 + $100 + $100 + $100 = 435.",
+        "finish_reason": "eos",
+        "tokens": 38,
+        "metrics": {
+          "parsed_prediction": "435",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Ellen and Lani spent a total of $100 + $5 + $30 + $100 + $100 + $100 = 535.",
+        "finish_reason": "eos",
+        "tokens": 41,
+        "metrics": {
+          "parsed_prediction": "535",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 141,
+  "record_id": "gsm8k:test:00141",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The problem states that there are 700 bees in a hive. There are twice as many worker bees as baby bees, and twice as many babies as queens. Let's solve it step by step:\n\n1. Let the number of baby bees be $ x $.\n2. The number of worker bees is twice the number of baby bees: $ 2x $.\n3. The number of queens is twice the number of babies: $ 2x $.\n4. The total number of bees is the sum of worker bees, baby bees, and queens: $ 2x + x + 2x = 5x $.\n5. We are told that the total number of bees is 700, so $ 5x = 700 $.\n6. Solving for $ x $: $ x = 140 $.\n7. The number of worker bees is $ 2x = 280 $.\n\nAnswer: 280",
+        "finish_reason": "eos",
+        "tokens": 203,
+        "metrics": {
+          "parsed_prediction": "280",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "There are 700 bees in the hive.  \nThere are twice as many worker bees as baby bees, and twice as many babies as queens.  \n\nLet the number of queens be $ x $.  \nThen the number of babies is $ 2x $, and the number of worker bees is $ 2 \\times 2x = 4x $.  \n\nThe total number of bees is:  \n$ 700 = 4x + 2x + x $  \n$ 700 = 7x $  \n$ x = 100 $  \n\nSo, the number of worker bees is $ 4x = 400 $.  \n\nAnswer: 400",
+        "finish_reason": "eos",
+        "tokens": 145,
+        "metrics": {
+          "parsed_prediction": "400",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

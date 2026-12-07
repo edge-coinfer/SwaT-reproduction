@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1096,
+  "record_id": "gsm8k:test:01096",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "# Calculate the number of days Billy helps people\ndays_in_month = 31\ndays_in_period = 31  # March 1st to April 19th\n\n# Calculate the number of days Billy helps people\nhelp_days = (days_in_period - 20) * 2  # 20% off days\n\n# Calculate the number of people he helps\npeople_helped = help_days * 2  # 2 people per hour\n\n# Add the number of people he helps on the days he takes off\npeople_helped += (days_in_period - 20) * 2  # 2 people per hour\n\n# Add the number of people he helps on the days he takes off\npeople_helped += (days_in_period - 20) * 2  # 2 people per hour\n\n# Add the number of people he helps on the days he takes off\npeople_helped += (days_in_period - 20) * 2  # 2 people per hour\n\n# Add the number of people he helps on the days he takes off\npeople_helped += (days_in_period - 20) * 2  # 2 people per hour\n\n# Add the number of people he helps on the days he takes off\npeople_helped += (days_in_period - 20) * 2  # 2 people per hour\n\n# Add the number of people he helps on the days he takes off\npeople_helped += (days_in_period - 20) * 2  # 2 people per hour\n\n# Add the number of people he helps on the days he takes off\npeople_helped += (days_in_period - 20) * 2  # 2 people per hour\n\n# Add the number of people he helps on the days he takes off\npeople_helped += (days_in_period - 20) * 2  # 2 people per hour\n\n# Add the number of people he helps on the days he takes off\npeople_helped += (days_in_period - 20) * 2  # 2 people per hour\n\n# Add the number of people he helps on the days he takes off\npeople_helped += (days_in_period - 20) * 2  # 2 people per hour\n\n# Add the number of people he helps on the days he takes off\npeople_helped += (days_in_period -",
+        "finish_reason": "cutoff",
+        "tokens": 512,
+        "metrics": {
+          "parsed_prediction": "2",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The problem states that Billy can help 2 people per hour for 3 hours a day. He takes 20% of the days between March 1st and April 19th off. There are 31 days in March.\n\nFirst, calculate the number of days Billy can help:\n- March has 31 days, so 31 - 20% = 25 days.\n- April has 30 days, so 30 days.\n- Total days: 25 + 30 = 55 days.\n\nNext, calculate the number of people he helps:\n- 55 days * 2 people/hour * 3 hours/day = 330 people.\n\nAnswer: 330",
+        "finish_reason": "eos",
+        "tokens": 154,
+        "metrics": {
+          "parsed_prediction": "330",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

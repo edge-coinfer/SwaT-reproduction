@@ -1,0 +1,12 @@
+{
+  "prediction": "The distance between the center of the circle and the point $(13, 7)$ is calculated using the distance formula:\n\n$$\n\\sqrt{(13 - 0)^2 + (7 - 0)^2} = \\sqrt{169 + 49} = \\sqrt{218}\n$$\n\nThe distance is $\\sqrt{218}$.",
+  "tokens": 79,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 13,
+  "index": 13,
+  "id": "MATH/train/algebra/235",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

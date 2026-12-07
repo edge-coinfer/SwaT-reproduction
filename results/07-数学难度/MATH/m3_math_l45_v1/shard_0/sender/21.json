@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nThe graphs of $y=3-x^2+x^3$ and $y=1+x^2+x^3$ intersect in multiple points.  Find the maximum difference between the $y$-coordinates of these intersection points.\n</TASK>\n\n<ANALYSIS>\nTo find the maximum difference between the $y$-coordinates of the intersection points, first find the points of intersection by setting the two equations equal to each other: $3 - x^2 + x^3 = 1 + x^2 + x^3$. Simplify this equation to find the $x$-coordinates of the intersection points. Once you have the $x$-coordinates, substitute them back into either equation to find the corresponding $y$-coordinates. Then, calculate the difference between the $y$-coordinates for each pair of intersection points and find the maximum difference.\n\nA useful consistency check is to ensure that the difference between the two original functions, $ (3 - x^2 + x^3) - (1 + x^2 + x^3) = 2 - 2x^2 $, is zero at the intersection points. This confirms that the $x$-values found are indeed points where the two graphs intersect.",
+  "finish_reason": "eos",
+  "tokens": 258,
+  "index": 21,
+  "id": "MATH/train/algebra/519",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

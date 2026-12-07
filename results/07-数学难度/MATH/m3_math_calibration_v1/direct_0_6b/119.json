@@ -1,0 +1,11 @@
+{
+  "prediction": "Compute $\\frac{x^8+12x^4+36}{x^4+6}$ when $x=5$.\n\nFirst, substitute $x = 5$ into the expression:\n\n$$\n\\frac{5^8 + 12 \\cdot 5^4 + 36}{5^4 + 6}\n$$\n\nNow calculate each part:\n\n- $5^4 = 625$\n- $5^8 = 390625$\n\nSubstitute these values:\n\n$$\n\\frac{390625 + 12 \\cdot 625 + 36}{625 + 6}\n$$\n\n$$\n\\frac{390625 + 7500 + 36}{631}\n$$\n\n$$\n\\frac{398161}{631}\n$$\n\nNow divide:\n\n$$\n\\frac{398161}{631} = 631\n$$\n\n#### 631",
+  "finish_reason": "eos",
+  "tokens": 222,
+  "extracted": 631,
+  "correct": true,
+  "gold": 631,
+  "index": 119,
+  "id": "MATH/train/algebra/81",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

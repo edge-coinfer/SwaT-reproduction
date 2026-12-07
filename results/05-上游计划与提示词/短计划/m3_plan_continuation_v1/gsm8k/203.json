@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 203,
+  "record_id": "gsm8k:test:00203",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Carl ate a sandwich every day for lunch and used 2 slices of cheese on each sandwich. He ate cheese and egg omelets for breakfast 3 days using one more slice per omelet than per sandwich. So, for 3 days, he used 3 slices of cheese per omelet and 2 slices per sandwich, totaling 3*3 + 3*2 = 9 + 6 = 15 slices of cheese for breakfast.\n2. He made a big dish of macaroni and cheese using 8 slices of cheese.\n3. Total slices of cheese used: 15 (breakfast) + 8 (macaroni and cheese) = 23 slices.\n\nAnswer: 23",
+        "finish_reason": "eos",
+        "tokens": 153,
+        "metrics": {
+          "parsed_prediction": "23",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Carl's favorite food is cheese.\n2. He ate a sandwich every day for lunch this week for 7 days.\n3. He used 2 slices of cheese on each sandwich.\n4. He ate cheese and egg omelets for breakfast 3 days using one more slice per omelet than per sandwich.\n5. He made a big dish of macaroni and cheese using 8 slices of cheese.\n6. Total cheese used: 2 slices per sandwich * 7 days = 14 slices. \n   - For 3 days of breakfast, he used 1 slice per omelet * 3 days = 3 slices.\n   - For 8 slices of cheese in macaroni and cheese, he used 8 slices.\n7. Total cheese used: 14 + 3 + 8 = 25 slices.\n\nAnswer: 25",
+        "finish_reason": "eos",
+        "tokens": 182,
+        "metrics": {
+          "parsed_prediction": "25",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

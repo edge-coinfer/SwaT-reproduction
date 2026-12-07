@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 1839,
+  "record_id": "hotpotqa_bridge:validation:5a762f4755429976ec32bd44",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The East Division of Conference USA",
+        "finish_reason": "eos",
+        "tokens": 6,
+        "metrics": {
+          "parsed_prediction": "east division of conference usa",
+          "exact_match": 0.0,
+          "f1": 0.5714285714285715
+        }
+      },
+      "plan": {
+        "prediction": "2014–15 American Soccer League",
+        "finish_reason": "eos",
+        "tokens": 10,
+        "metrics": {
+          "parsed_prediction": "2014–15 american soccer league",
+          "exact_match": 0.0,
+          "f1": 0.0
+        }
+      }
+    }
+  }
+}

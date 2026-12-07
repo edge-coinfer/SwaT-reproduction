@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1048,
+  "record_id": "gsm8k:test:01048",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The price of the car depreciates at a constant rate of 21% per year. \n\nBen bought the car for $20,000 in 2007. \n\nThe price of the car in 2010 is calculated as follows:\n\n$$\n20000 \\times (1 - 0.21) \\times (1 - 0.21) = 20000 \\times 0.79 \\times 0.79 = 11849\n$$\n\nThe price of the car in the year 2010 is $11,849. \n\nAnswer: 11849",
+        "finish_reason": "eos",
+        "tokens": 147,
+        "metrics": {
+          "parsed_prediction": "11849",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The price of the car depreciates at a constant rate of 21% per year. \n\nBen bought the car for $20,000 in 2007. \n\nThe price in 2010 is calculated as follows:\n\n$$\n20,000 \\times (1 - 0.21) = 20,000 \\times 0.79 = 15,800\n$$\n\nThe price of the car in the year 2010 is $15,800. \n\nAnswer: 15800",
+        "finish_reason": "eos",
+        "tokens": 129,
+        "metrics": {
+          "parsed_prediction": "15800",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

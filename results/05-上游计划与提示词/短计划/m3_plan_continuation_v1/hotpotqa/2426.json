@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 2426,
+  "record_id": "hotpotqa_bridge:validation:5ab6e07b55429954757d33a0",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Group Captain Peter Townsend",
+        "finish_reason": "eos",
+        "tokens": 4,
+        "metrics": {
+          "parsed_prediction": "group captain peter townsend",
+          "exact_match": 0.0,
+          "f1": 0.5714285714285715
+        }
+      },
+      "plan": {
+        "prediction": "Group Captain Peter Townsend",
+        "finish_reason": "eos",
+        "tokens": 4,
+        "metrics": {
+          "parsed_prediction": "group captain peter townsend",
+          "exact_match": 0.0,
+          "f1": 0.5714285714285715
+        }
+      }
+    }
+  }
+}

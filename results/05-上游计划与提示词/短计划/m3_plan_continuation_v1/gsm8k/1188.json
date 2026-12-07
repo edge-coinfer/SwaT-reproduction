@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1188,
+  "record_id": "gsm8k:test:01188",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "John is 28 now, so he is 28 - 2 = 26. 26 - 2 = 24. 24 - 2 = 22. 22 - 2 = 20. 20 - 2 = 18. 18 - 2 = 16. 16 - 2 = 14. 14 - 2 = 12. 12 - 2 = 10. 10 - 2 = 8. 8 - 2 = 6. 6 - 2 = 4. 4 - 2 = 2. 2 - 2 = 0. 0 - 2 = 2. 2 - 2 = 0. 0 - 2 = 2. 2 - 2 = 0. 0 - 2 = 2. 2 - 2 = 0. 0 - 2 = 2. 2 - 2 = 0. 0 - 2 = 2. 2 - 2 = 0. 0 - 2 = 2. 2 - 2 = 0. 0 - 2 = 2. 2 - 2 = 0. 0 - 2 = 2. 2 - 2 = 0. 0 - 2 = 2. 2 - 2 = 0. 0 - 2 = 2. 2 - 2 = 0. 0 - 2 = 2. 2 - 2 = 0. 0 - 2 = 2. 2 - 2 = 0. 0 - 2 = 2. 2 - 2 = 0. 0 - 2 = 2. 2 - 2 = 0. 0 - 2 = 2. 2 - 2 = 0. 0 - 2 = 2. 2 - 2 = 0. 0 - 2 = 2. 2 - 2 = 0. 0 - 2 = 2. 2 - 2 = 0. 2 - 2 = 0. 2 - 2 = 0. 2 - 2 = 0. 2 - 2 =",
+        "finish_reason": "cutoff",
+        "tokens": 512,
+        "metrics": {
+          "parsed_prediction": "2",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Let Jim's current age be $ x $.\n2. John is twice as old as Jim, so John's current age is $ 2x $.\n3. The problem states that John is 28 now, so $ 2x = 28 $.\n4. Solving for $ x $: $ x = 14 $.\n\nAnswer: 14",
+        "finish_reason": "eos",
+        "tokens": 80,
+        "metrics": {
+          "parsed_prediction": "14",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

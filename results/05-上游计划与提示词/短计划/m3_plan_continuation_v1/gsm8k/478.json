@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 478,
+  "record_id": "gsm8k:test:00478",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The employees were divided into 3 groups of 200 employees each, and each group was assigned 7 tour guides. The total number of people going on the tour is 3 groups × 200 employees + 3 groups × 7 tour guides = 600 + 21 = 621. \n\nThe answer is 621.",
+        "finish_reason": "eos",
+        "tokens": 78,
+        "metrics": {
+          "parsed_prediction": "621",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The employees were divided into 3 groups of 200, so 3 × 200 = 600 employees. Each group had 7 tour guides, so 600 × 7 = 4200 tour guides. The total number of people going on the tour is 4200.",
+        "finish_reason": "eos",
+        "tokens": 70,
+        "metrics": {
+          "parsed_prediction": "4200",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

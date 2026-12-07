@@ -1,0 +1,11 @@
+{
+  "prediction": "We are given the quadratic equation $2x^2 + 6x - 14 = 0$ and asked to find the value of $(2a - 3)(4b - 6)$, where $a$ and $b$ are the solutions.\n\n### Step 1: Solve the quadratic equation\n\nWe solve the quadratic equation using the quadratic formula:\n\n$$\nx = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}\n$$\n\nFor the equation $2x^2 + 6x - 14 = 0$, we have:\n- $a = 2$\n- $b = 6$\n- $c = -14$\n\nSubstitute into the formula:\n\n$$\nx = \\frac{-6 \\pm \\sqrt{6^2 - 4(2)(-14)}}{2(2)} = \\frac{-6 \\pm \\sqrt{36 + 112}}{4} = \\frac{-6 \\pm \\sqrt{148}}{4}\n$$\n\nSimplify $\\sqrt{148} = \\sqrt{4 \\cdot 37} = 2\\sqrt{37}$:\n\n$$\nx = \\frac{-6 \\pm 2\\sqrt{37}}{4} = \\frac{-3 \\pm \\sqrt{37}}{2}\n$$\n\nSo, the solutions are:\n$$\na = \\frac{-3 + \\sqrt{37}}{2}, \\quad b = \\frac{-3 - \\sqrt{37}}{2}\n$$\n\n### Step 2: Compute $(2a - 3)(4b - 6)$\n\nWe compute each term:\n\n- $2a - 3 = 2 \\cdot \\frac{-3 + \\sqrt{37}}{2} - 3 = -3 + \\sqrt{37} - 3 = \\sqrt{37} - 6$\n- $4b - 6 = 4 \\cdot \\frac{-3 - \\sqrt{37}}{2} - 6 = -6 - 2\\sqrt{37} - 6 = -12 - 2\\sqrt{37}$\n\nNow multiply:\n\n$$\n(2a - 3)(4b - 6) = (\\sqrt{37} - 6)(-12 - 2\\sqrt{37})\n$$\n\nUse the distributive property:\n\n$$\n(\\sqrt{37} - 6)(-12 - 2\\sqrt{37}) = -12(\\sqrt{37} - 6) - 2\\sqrt{37}(\\sqrt{37} - 6)\n$$\n\n$$\n= -12\\sqrt{37} + 72 - 2\\sqrt{37}(\\sqrt{37}) + 12\\sqrt{37}\n$$\n\n$$\n= -12\\sqrt{37} + 72 - 2(37) + 12\\sqrt{37}\n$$\n\n$$\n= -12\\sqrt{37} + 72 - 74 + 12\\sqrt{37}\n$$\n\n$$\n= (72 - 74) + (-12\\sqrt{37} + 12\\sqrt{37}) = -2\n$$\n\n### Final Answer:\n\n$$\n\\boxed{-2}\n$$",
+  "finish_reason": "eos",
+  "tokens": 741,
+  "extracted": -2,
+  "correct": true,
+  "gold": -2,
+  "index": 187,
+  "id": "MATH/train/algebra/1240",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

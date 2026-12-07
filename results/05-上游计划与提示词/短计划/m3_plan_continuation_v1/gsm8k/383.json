@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 383,
+  "record_id": "gsm8k:test:00383",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Let's solve the problem step by step:\n\n1. **Calculate the total number of cups of lemonade Millie sells per hour:**\n   - Each pitcher holds 12 cups.\n   - She sells 4 cups per hour.\n   - Total cups per hour = 12 * 4 = 48 cups.\n\n2. **Calculate the total number of cups of lemonade she sells per day:**\n   - She sells 48 cups per hour.\n   - Assuming she runs the lemonade stand for 24 hours a day.\n   - Total cups per day = 48 * 24 = 1152 cups.\n\n3. **Calculate the total number of cups of lemonade she sells per day:**\n   - She sells all of the lemonade.\n   - Total cups per day = 1152 cups.\n\n4. **Calculate the profit per hour:**\n   - Each cup is sold for $1.\n   - Total profit per hour = 1152 * $1 = $1152.\n\n5. **Calculate the profit per hour:**\n   - Profit per hour = $1152 / 24 = $48.\n\nAnswer: 48",
+        "finish_reason": "eos",
+        "tokens": 254,
+        "metrics": {
+          "parsed_prediction": "48",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Calculate the total number of cups of lemonade Millie can make per hour:\n   - Each pitcher holds 12 cups.\n   - She sells 4 cups per hour.\n   - Total cups per hour: $12 \\times 4 = 48$ cups.\n\n2. Calculate the total number of hours she can make lemonade:\n   - She sells all of the lemonade.\n   - Total cups: $48$ cups.\n   - Total hours: $48 / 12 = 4$ hours.\n\n3. Calculate the total profit per hour:\n   - Each cup is sold for $1.\n   - Total profit per hour: $4 \\times 1 = 4$.\n\nAnswer: 4",
+        "finish_reason": "eos",
+        "tokens": 153,
+        "metrics": {
+          "parsed_prediction": "4",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

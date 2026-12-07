@@ -1,0 +1,11 @@
+{
+  "prediction": "The value of $\\log_{10}{28471}$ is between the consecutive integers $a$ and $b$. To find $a + b$, we need to determine the values of $a$ and $b$ such that $a < \\log_{10}{28471} < b$.\n\nWe know that:\n$$\n\\log_{10}{10000} = 4 \\quad \\text{and} \\quad \\log_{10}{1000000} = 6\n$$\n\nSince $28471$ is between $10000$ and $1000000$, we have:\n$$\n4 < \\log_{10}{28471} < 6\n$$\n\nThus, $a = 4$ and $b = 6$. Therefore, $a + b = 4 + 6 = 10$.\n\nThe final answer is:\n#### 10",
+  "finish_reason": "eos",
+  "tokens": 213,
+  "extracted": 10,
+  "correct": false,
+  "gold": 9,
+  "index": 15,
+  "id": "MATH/train/algebra/1003",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

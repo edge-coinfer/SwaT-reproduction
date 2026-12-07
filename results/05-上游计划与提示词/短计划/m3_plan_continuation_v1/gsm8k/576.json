@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 576,
+  "record_id": "gsm8k:test:00576",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The total cost to replace the carpet in Michael's bedroom is $12 per square foot for the carpet, plus $2 per square foot for padding, plus $4 per square foot for removing the old carpet, and $34 per square foot for installing the new carpet. The bedroom measures 18 feet by 12 feet, so the area is 18 * 12 = 216 square feet. \n\nCalculating the cost for the carpet: 12 * 216 = $2592. \n\nCalculating the cost for padding: 2 * 216 = $432. \n\nCalculating the cost for removing the old carpet: 4 * 216 = $864. \n\nCalculating the cost for installing the new carpet: 34 * 216 = $7344. \n\nAdding all the costs together: $2592 + $432 + $864 + $7344 = $12,164. \n\nThe answer is 12164.",
+        "finish_reason": "eos",
+        "tokens": 231,
+        "metrics": {
+          "parsed_prediction": "12164",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The total cost to replace the carpet in Michael's bedroom is calculated as follows:\n\n1. Calculate the cost of the carpet itself:\n   - Area of the bedroom: $18 \\text{ ft} \\times 12 \\text{ ft} = 216 \\text{ sq ft}$\n   - Cost of carpet: $216 \\text{ sq ft} \\times \\$12/\\text{sq ft} = \\$2,592$\n\n2. Calculate the cost of the padding:\n   - Area of the padding: $216 \\text{ sq ft} \\times 2/\\text{sq ft} = \\$432$\n\n3. Calculate the cost of removing the old carpet:\n   - Area of the old carpet: $216 \\text{ sq ft}$\n   - Cost of removing: $216 \\text{ sq ft} \\times \\$4/\\text{sq ft} = \\$864$\n\n4. Calculate the cost of installing the new carpet:\n   - Area of the new carpet: $216 \\text{ sq ft}$\n   - Cost of installing: $216 \\text{ sq ft} \\times \\$34/\\text{sq ft} = \\$7,488$\n\n5. Add all costs together:\n   - Total cost: $2,592 + \\$432 + \\$864 + \\$7,488 = \\$12,776$\n\nAnswer: 12776",
+        "finish_reason": "eos",
+        "tokens": 319,
+        "metrics": {
+          "parsed_prediction": "12776",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "prediction": "The ratio of red paint to white paint is 3 to 2. If Ben wants to make 30 cans of the mixture, the total number of cans is 30. To find the number of cans of red paint, we divide the total number of cans by the ratio of red paint to white paint. \n\n$$\n\\frac{30}{3} = 10\n$$\n\nAnswer: 10",
+  "tokens": 88,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 10,
+  "correct": false,
+  "gold": 18,
+  "index": 80,
+  "id": "MATH/train/prealgebra/224",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

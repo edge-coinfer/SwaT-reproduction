@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 207,
+  "record_id": "gsm8k:test:00207",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Joe's bag of candy has 25 chocolate bars and 80 candied apples. Each chocolate bar weighs 40g, and each candied apple weighs half of that, so 20g. The total weight is 25 chocolate bars * 40g + 80 candied apples * 20g = 1000g + 1600g = 2600g. \n\nAnswer: 2600",
+        "finish_reason": "eos",
+        "tokens": 100,
+        "metrics": {
+          "parsed_prediction": "2600",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Joe's bag of candy has 25 chocolate bars and 80 candied apples. Each chocolate bar weighs 40g, and each candied apple weighs half of that, so 20g. The total weight is 25 chocolate bars * 40g + 80 candied apples * 20g = 1000g + 1600g = 2600g. \n\nAnswer: 2600",
+        "finish_reason": "eos",
+        "tokens": 100,
+        "metrics": {
+          "parsed_prediction": "2600",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

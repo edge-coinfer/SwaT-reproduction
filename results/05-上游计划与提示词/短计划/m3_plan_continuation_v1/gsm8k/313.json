@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 313,
+  "record_id": "gsm8k:test:00313",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Let's solve the problem step by step:\n\n1. Let the current age of Cera be 46 years.\n2. Let the current age of Noah be $ x $ years.\n3. According to the problem, the population of Chile six years ago was 3000 times the age of Noah.\n4. Therefore, the population of Chile six years ago was $ 3000x $.\n5. The population of Chile six years ago was also equal to $ 2 \\times (46 + 6) $, since six years ago, Cera was half as old as Noah, and the population was half what it is now.\n6. Therefore, we have:\n   $$\n   3000x = 2 \\times (46 + 6)\n   $$\n7. Simplify the right-hand side:\n   $$\n   3000x = 2 \\times 52 = 104\n   $$\n8. Solve for $ x $:\n   $$\n   x = \\frac{104}{3000} = 0.034666...\n   $$\n9. However, this result doesn't make sense because ages can't be fractions. Let's re-examine the problem.\n\nWait, there's a mistake here. Let's correct the problem:\n\nThe problem states: \"the population of Chile six years ago was 3000 times the age of Noah.\"\n\nLet's re-express the problem correctly:\n\nLet the current age of Cera be 46 years.\n\nLet the current age of Noah be $ x $ years.\n\nSix years ago, Cera was half as old as Noah, so:\n$$\n46 - 6 = \\frac{x}{2}\n$$\n$$\n40 = \\frac{x}{2}\n$$\n$$\nx = 80\n$$\n\nSo, Noah was 80 years old six years ago.\n\nNow, the population of Chile six years ago was 3000 times the age of Noah, which is 3000 × 80 = 240,000.\n\nThe population of Chile now is 240,000 × 2 = 480,000.\n\nSo, the population of Chile now is 480,000.\n\nFinal answer: 480,000\n\nAnswer: 480",
+        "finish_reason": "cutoff",
+        "tokens": 512,
+        "metrics": {
+          "parsed_prediction": "480",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Let's solve the problem step by step:\n\n1. Let the current age of Cera be 46 years old.\n2. Let the current population of Chile be $ P $.\n3. The population of Chile six years ago was $ P - 6 \\times 2 = P - 12 $, since six years ago, Cera was half as old as she is now.\n4. The population of Chile six years ago was 3000 times the age of Noah. Let the age of Noah six years ago be $ x $. Then, $ 3000x = P - 12 $.\n5. Currently, Cera is 46 years old, so her age is $ 46 = x + 6 $, which means $ x = 40 $.\n6. Substituting $ x = 40 $ into the equation $ 3000x = P - 12 $, we get $ 3000 \\times 40 = P - 12 $, so $ P = 12000 + 12 = 12012 $.\n\nThe population of Chile now is 12012.\n\nAnswer: 12012",
+        "finish_reason": "eos",
+        "tokens": 264,
+        "metrics": {
+          "parsed_prediction": "12012",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

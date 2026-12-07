@@ -1,0 +1,47 @@
+{
+  "id": "2025-dataset-2",
+  "gold": 16,
+  "year": 2025,
+  "signature": "9879bf4d445f9ff4f3497c79254652bf66bf50981bfe97ffdd3df2b1226856fc",
+  "t2t": {
+    "prediction": "#### 1260\n\nThe number of different assignments of flavors to players that meet the conditions is 1260. Therefore, the remainder when 1260 is divided by 1000 is 260. \n\n#### 260",
+    "tokens": 57,
+    "finish_reason": "eos",
+    "sender": {
+      "prediction": "<TASK>\nThe $9$ members of a baseball team went to an ice-cream parlor after their game. Each player had a single scoop cone of chocolate, vanilla, or strawberry ice cream. At least one player chose each flavor, and the number of players who chose chocolate was greater than the number of players who chose vanilla, which was greater than the number of players who chose strawberry. Let $N$ be the number of different assignments of flavors to players that meet these conditions. Find the remainder when $N$ is divided by $1000.$\n</TASK>\n\n<ANALYSIS>\nWe are given that there are 9 players, each choosing one of three flavors: chocolate, vanilla, or strawberry. The constraints are:\n\n1. Each flavor is chosen by at least one player.\n2. The number of players who chose chocolate is greater than the number who chose vanilla, which is greater than the number who chose strawberry.\n\nLet the number of players who chose chocolate, vanilla, and strawberry be $c$, $v$, and $s$, respectively. Then:\n\n- $c + v + s = 9$\n- $c > v > s \\geq 1$\n\nWe need to find all valid integer solutions to these equations and then count the number of assignments of flavors to players for each solution. For each valid $(c, v, s)$, the number of assignments is $\\frac{9!}{c!v!s!}$, which is the multinomial coefficient.\n\nA useful consistency check is to ensure that for each valid $(c, v, s)$, the sum $c + v + s = 9$ and that $c > v > s \\geq 1$. For example, one possible solution is $c = 4$, $v = 3$, $s = 2$, which satisfies all conditions. We can then compute the number of assignments for this case and sum over all valid combinations.",
+      "tokens": 400,
+      "finish_reason": "eos"
+    },
+    "score": {
+      "extracted": 260,
+      "correct": false,
+      "strict_format": true
+    }
+  },
+  "old_swat": {
+    "prediction": "The number of different assignments of flavors to players that meet the conditions is 12. The remainder when divided by 1000 is 12.",
+    "tokens": 33,
+    "finish_reason": "eos",
+    "sender_generated_tokens": 0,
+    "score": {
+      "extracted": null,
+      "correct": false,
+      "strict_format": false
+    }
+  },
+  "checkpoint_stat": [
+    3033320739,
+    1796028083007004456
+  ],
+  "aime_swat": {
+    "prediction": "Let $x$ be the number of players who chose chocolate, $y$ be the number of players who chose vanilla, and $z$ be the number of players who chose strawberry. We are given that $x + y + z = 9$ and $x > y > z$ . We are also given that $x > y$ and $y > z$ . We are given that $x + y + z = 9$ and $x > y > z$ . We are also given that $x > y$ and $y > z$ . We are given that $x + y + z = 9$ and $x > y > z$ . We are also given that $x > y$ and $y > z$ . We are given that $x + y + z = 9$ and $x > y > z$ . We are given that $x + y + z = 9$ and $x > y > z$ . We are given that $x + y + z = 9$ and $x > y > z$ . We are given that $x + y + z = 9$ and $x > y > z$ . We are given that $x + y + z = 9$ and $x > y > z$ . We are given that $x + y + z = 9$ and $x > y > z$ . We are given that $x + y + z = 9$ and $x > y > z$ . We are given that $x + y + z = 9$ and $x > y > z$ . We are given that $x + y + z = 9$ and $x > y > z$ . We are given that $x + y + z = 9$ and $x > y > z$ . We are given that $x + y + z = 9$ and $x > y > z$ . We are given that $x + y + z = 9$ and $x > y > z$ . We are given that $x + y + z = 9$ and $x > y > z$ . We are given that $x + y + z = 9$ and $x > y > z$ . We are given that $x + y + z = 9$ and $x > y > z$ . We are given that $x + y + z = 9$ and $x > y > z$ . We are given that $x + y + z = 9$ and $x > y > z$ . We are given that $x + y + z = 9$ and $x > y > z$ . We are given that $x + y + z = 9$ and $x > y > z$ . We are given that $x + y + z = 9$ and $x > y > z$ . We are given that $x + y + z = 9$ and $x > y > z$ . We are given that $x + y + z = 9$ and $x > y > z$ . We are given that $x + y + z = 9$ and $x > y > z$ . We are given that $x + y + z = 9$ and $x > y > z$ . We are given that $x + y + z = 9$ and $x > y > z$ . We are given that $x + y + z = 9$ and $x > y > z$ . We are given that $x + y + z = 9$ and $x > y > z$ . We are given that $x + y + z = 9$ and $x > y > z$ . We are given that $x + y + z = 9$ and $x > y > z$ . We are given that $x + y + z = 9$ and $x > y > z$ . We are given that $x + y + z = 9$ and $x > y > z$ . We are given that $x + y + z = 9$ and $x > y > z$ . We are given that $x + y + z = 9$ and $x > y > z$ . We are given that $x + y + z = 9$ and $x > y > z$ . We are given that $x + y + z = 9$ and $x > y > z$ . We are given that $x + y + z = 9$ and $x > y > z$ . We are given that $x + y + z = 9$ and $x > y > z$ . We are given that $x + y + z = 9$ and $x > y > z$ . We are given that $x + y + z = 9$ and $x > y > z$ . We are given that $x + y + z = 9$ and $x > y > z$ . We are given that $x + y + z = 9$ and $x > y > z$ . We are given that $x + y + z = 9$ and $x > y > z$ . We are given that $x + y + z = 9$ and $x > y > z$ . We are given that $x + y + z = 9$ and $x > y > z$ . We are given that $x + y + z = 9$ and $x > y > z$ . We are given that $x + y + z = 9$ and $x > y > z$ . We are given that $x + y + z = 9$ and $x > y > z$ . We are given that $x + y + z = 9$ and $x > y > z$ . We are given that $x + y + z = 9$ and $x > y > z$ . We are given that $x + y + z = 9$ and $x > y > z$ . We are given that $x + y + z = 9$ and $x > y > z$ . We are given that $x + y + z = 9$ and $x > y > z$ . We are given that $x + y + z = 9$ and $x > y > z$ . We are given that $x + y + z = 9$ and $x > y > z$ . We are given that $x + y + z = 9$ and $x > y > z$ . We are given that $x + y + z = 9$ and $x > y > z$ . We are given that $x + y + z = 9$ and $x > y > z$ . We are given that $x + y + z = 9$ and $x > y > z$ . We are given that $x + y + z = 9$ and $x > y > z$ . We are given that $x + y + z = 9$ and $x > y > z$ . We are given that $x + y + z = 9$ and $x > y > z$ . We are given that $x + y + z = 9$ and $x > y > z$ . We are given that $x + y + z = 9$ and $x > y > z$ . We are given that $x + y + z = 9$ and $x > y > z$ . We are given that $x + y + z = 9$ and $x > y > z$ . We are given that $x + y + z = 9$ and $x > y > z$ . We are given that $x + y + z = 9$ and $x > y > z$ . We are given that $x + y + z = 9$ and $x > y > z$ . We are given that $x + y + z = 9$ and $x > y > z$ . We are given that $x + y + z = 9$ and $x > y > z$ . We are given that $x + y + z = 9$ and $x > y > z$ . We are given that $x + y + z = 9$ and $x > y > z$ . We are given that $x + y + z = 9$ and $x > y > z$ . We are given that $x + y + z = 9$ and $x > y > z$ . We are given that $x + y + z = 9$ and $x > y > z$ . We are given that $x + y + z = 9$ and $x > y > z$ . We are given that $x + y + z = 9$ and $x > y > z$ . We are given that $x + y + z = 9$ and $x > y > z$ . We are given that $x + y + z = 9$ and $x > y > z$ . We are given that $x + y + z = 9$ and $x > y > z$ . We are given that $x + y + z = 9$ and $x > y > z$ . We are given that $x + y + z = 9$ and $x > y > z$ . We are given that",
+    "tokens": 2048,
+    "finish_reason": "cutoff",
+    "sender_generated_tokens": 0,
+    "score": {
+      "extracted": null,
+      "correct": false,
+      "strict_format": false
+    }
+  }
+}

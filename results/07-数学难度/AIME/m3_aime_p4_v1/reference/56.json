@@ -1,0 +1,36 @@
+{
+  "id": "2023-II-6",
+  "gold": 35,
+  "year": 2023,
+  "signature": "9879bf4d445f9ff4f3497c79254652bf66bf50981bfe97ffdd3df2b1226856fc",
+  "t2t": {
+    "prediction": "#### 123\n\nThe probability that the midpoint of $ \\overline{AB} $ also lies inside the L-shaped region is $ \\frac{m}{n} $, where $ m $ and $ n $ are relatively prime positive integers. The final answer is $ \\boxed{123} $.",
+    "tokens": 65,
+    "finish_reason": "eos",
+    "sender": {
+      "prediction": "<TASK>\nConsider the L-shaped region formed by three unit squares joined at their sides, as shown below. Two points $A$ and $B$ are chosen independently and uniformly at random from inside the region. The probability that the midpoint of $\\overline{AB}$ also lies inside this L-shaped region can be expressed as $\\frac{m}{n},$ where $m$ and $n$ are relatively prime positive integers. Find $m+n.$\n[asy] unitsize(2cm); draw((0,0)--(2,0)--(2,1)--(1,1)--(1,2)--(0,2)--cycle); draw((0,1)--(1,1)--(1,0),dashed); [/asy]\n</TASK>\n\n<ANALYSIS>\nThe L-shaped region consists of three unit squares arranged in an L-shape, with total area 3. The key is to determine the probability that the midpoint of two randomly chosen points within this region also lies within the region.\n\nA useful consistency check is to consider the symmetry of the region and the uniform distribution of points. Since the region is symmetric, the probability should be the same regardless of the orientation of the L-shape. Additionally, the midpoint condition imposes a geometric constraint that can be analyzed using coordinate geometry and integration over the region.\n\nTo solve this, one can parameterize the coordinates of points $A = (x_1, y_1)$ and $B = (x_2, y_2)$ within the L-shaped region, compute the midpoint $(\\frac{x_1 + x_2}{2}, \\frac{y_1 + y_2}{2})$, and determine the probability that this midpoint also lies within the L-shaped region. This involves integrating over the region and considering the conditions under which the midpoint remains inside the region.",
+      "tokens": 382,
+      "finish_reason": "eos"
+    },
+    "score": {
+      "extracted": null,
+      "correct": false,
+      "strict_format": false
+    }
+  },
+  "old_swat": {
+    "prediction": "The probability that the midpoint of $\\overline{AB}$ also lies inside the L-shaped region is $\\frac{1}{4}$. Therefore, the answer is $\\boxed{1}$.",
+    "tokens": 39,
+    "finish_reason": "eos",
+    "sender_generated_tokens": 0,
+    "score": {
+      "extracted": null,
+      "correct": false,
+      "strict_format": false
+    }
+  },
+  "checkpoint_stat": [
+    3033320675,
+    1795264359211874167
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1239,
+  "record_id": "gsm8k:test:01239",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "# Calculate the percentage of their day spent cleaning classrooms\n# 1. Convert 8 hours to minutes: 8 * 60 = 480 minutes\n# 2. Multiply by 15 (minutes per classroom): 480 * 15 = 7200 minutes\n# 3. Divide by 480 (total minutes in a day): 7200 / 480 = 15\n# 4. Multiply by 100 to get percentage: 15 * 100 = 1500\n# 5. Divide by 100 to get percentage: 1500 / 100 = 15\n\n# Calculate the percentage of their day spent cleaning classrooms\npercentage = (7200 / 480) * 100\nprint(percentage)  # Output: 1500\n\n# Convert to percentage\npercentage = (7200 / 480) * 100\nprint(percentage)  # Output: 1500\n\n# Convert to percentage\npercentage = (7200 / 480) * 100\nprint(percentage)  # Output: 1500",
+        "finish_reason": "eos",
+        "tokens": 274,
+        "metrics": {
+          "parsed_prediction": "1500",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The custodian has 80 classrooms and 5 days to clean them. It takes them 15 minutes per classroom and they work an 8-hour day. \n\nFirst, calculate the total number of classrooms: 80 classrooms. \n\nNext, calculate the total time spent cleaning classrooms: \n- 80 classrooms × 15 minutes = 1200 minutes. \n- Convert 8 hours to minutes: 8 × 60 = 480 minutes. \n- Total time spent cleaning: 1200 minutes. \n\nNow, calculate the percentage of their day spent cleaning classrooms: \n- Total time in a day: 8 hours × 60 minutes = 480 minutes. \n- Percentage: (1200 / 480) × 100 = 250. \n\nThe answer is 250.",
+        "finish_reason": "eos",
+        "tokens": 186,
+        "metrics": {
+          "parsed_prediction": "250",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

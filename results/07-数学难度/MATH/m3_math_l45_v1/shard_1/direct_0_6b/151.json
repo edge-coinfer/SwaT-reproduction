@@ -1,0 +1,11 @@
+{
+  "prediction": "The function $ f(x) = \\dfrac{x - 3}{x - 4} $ is undefined when the denominator is zero. Setting the denominator equal to zero:\n\n$$\nx - 4 = 0 \\implies x = 4\n$$\n\nThus, $ f^{-1}(x) $ is undefined at $ x = 4 $.\n\n#### 4",
+  "finish_reason": "eos",
+  "tokens": 78,
+  "extracted": 4,
+  "correct": false,
+  "gold": 1,
+  "index": 151,
+  "id": "MATH/train/algebra/945",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1055,
+  "record_id": "gsm8k:test:01055",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "James has to pay $120 a month for insurance. Since he had an accident, it was 60% more than normal. The normal cost is $120 a month. 60% more than $120 is $120 * 1.6 = $192. 192 * 12 = $2304. 2304 is the total amount he pays a year. 2304 is the answer.",
+        "finish_reason": "eos",
+        "tokens": 104,
+        "metrics": {
+          "parsed_prediction": "2304",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "James has an accident, so the normal cost is 60% more than normal. The normal cost is $120 a month. To find the cost for a year, we first calculate the monthly cost with the 60% increase:\n\n$120 * 1.60 = $192\n\nTo find the annual cost, we multiply by 12 months:\n\n$192 * 12 = 2304\n\nThe answer is 2304.",
+        "finish_reason": "eos",
+        "tokens": 105,
+        "metrics": {
+          "parsed_prediction": "2304",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

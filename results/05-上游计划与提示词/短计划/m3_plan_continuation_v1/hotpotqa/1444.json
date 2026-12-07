@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 1444,
+  "record_id": "hotpotqa_bridge:validation:5adf3e835542993a75d26442",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Nick Fury, Agent of S.H.I.E.L.D.",
+        "finish_reason": "eos",
+        "tokens": 12,
+        "metrics": {
+          "parsed_prediction": "nick fury agent of shield",
+          "exact_match": 0.0,
+          "f1": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Nick Fury vs. S.H.I.E.L.D.",
+        "finish_reason": "eos",
+        "tokens": 11,
+        "metrics": {
+          "parsed_prediction": "nick fury vs shield",
+          "exact_match": 0.0,
+          "f1": 0.0
+        }
+      }
+    }
+  }
+}

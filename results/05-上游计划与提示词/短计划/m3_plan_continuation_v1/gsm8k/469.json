@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 469,
+  "record_id": "gsm8k:test:00469",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Mary has 6 jars of sprinkles, each jar can decorate 8 cupcakes, and each pan holds 12 cupcakes. To use up all of her sprinkles, she needs to calculate the total number of cupcakes she needs to bake.\n\n1. Calculate the total number of cupcakes needed:  \n   $ 6 \\text{ jars} \\times 8 \\text{ cupcakes per jar} = 48 \\text{ cupcakes} $\n\n2. Calculate the number of pans needed:  \n   $ 48 \\text{ cupcakes} \\div 12 \\text{ cupcakes per pan} = 4 \\text{ pans} $\n\nAnswer: 4",
+        "finish_reason": "eos",
+        "tokens": 135,
+        "metrics": {
+          "parsed_prediction": "4",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Mary has 6 jars of sprinkles, each jar can decorate 8 cupcakes, and each pan holds 12 cupcakes. To use up all of her sprinkles, she needs to calculate the total number of cupcakes she needs to bake.\n\n1. Calculate the total number of cupcakes needed:  \n   $ 6 \\text{ jars} \\times 8 \\text{ cupcakes per jar} = 48 \\text{ cupcakes} $\n\n2. Calculate the number of pans needed:  \n   $ 48 \\text{ cupcakes} \\div 12 \\text{ cupcakes per pan} = 4 \\text{ pans} $\n\nAnswer: 4",
+        "finish_reason": "eos",
+        "tokens": 135,
+        "metrics": {
+          "parsed_prediction": "4",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

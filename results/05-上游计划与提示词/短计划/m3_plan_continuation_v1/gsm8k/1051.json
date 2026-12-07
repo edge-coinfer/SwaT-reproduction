@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1051,
+  "record_id": "gsm8k:test:01051",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "16 cups in a gallon\n16 * 8 = 128\n128 * 30 = 3840\n3840 / 16 = 240\n240 gallons",
+        "finish_reason": "eos",
+        "tokens": 50,
+        "metrics": {
+          "parsed_prediction": "240",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. In a gallon, there are 16 cups of water.\n2. In 30 days, there are 30 × 8 = 240 cups of water.\n3. To find the number of gallons, divide the total cups by 16: 240 ÷ 16 = 15.\n4. Therefore, the answer is 15 gallons.",
+        "finish_reason": "eos",
+        "tokens": 84,
+        "metrics": {
+          "parsed_prediction": "15",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

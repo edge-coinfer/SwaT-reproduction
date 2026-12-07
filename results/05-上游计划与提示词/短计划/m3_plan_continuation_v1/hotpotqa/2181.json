@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 2181,
+  "record_id": "hotpotqa_bridge:validation:5ab3e07e55429969a97a81e5",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Surtees Racing Organisation",
+        "finish_reason": "eos",
+        "tokens": 4,
+        "metrics": {
+          "parsed_prediction": "surtees racing organisation",
+          "exact_match": 0.0,
+          "f1": 0.8571428571428571
+        }
+      },
+      "plan": {
+        "prediction": "Surtees",
+        "finish_reason": "eos",
+        "tokens": 2,
+        "metrics": {
+          "parsed_prediction": "surtees",
+          "exact_match": 0.0,
+          "f1": 0.4
+        }
+      }
+    }
+  }
+}

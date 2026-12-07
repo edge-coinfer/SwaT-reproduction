@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 157,
+  "record_id": "gsm8k:test:00157",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Blake runs back and forth 15 times, so she runs 15 * 2 = 30 yards. Kelly runs back and forth once, then 34 times, so she runs 34 * 2 = 68 yards. The winner runs 68 yards, and the loser runs 30 yards. The difference is 68 - 30 = 38 yards.",
+        "finish_reason": "eos",
+        "tokens": 86,
+        "metrics": {
+          "parsed_prediction": "38",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Blake runs back and forth 15 times, so she runs 15 * 2 = 30 yards. Kelly runs back and forth once, then 40 yards, so she runs 40 yards. The winner runs 30 yards, and the loser runs 40 yards. The difference is 10 yards. \n\nAnswer: 10",
+        "finish_reason": "eos",
+        "tokens": 77,
+        "metrics": {
+          "parsed_prediction": "10",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

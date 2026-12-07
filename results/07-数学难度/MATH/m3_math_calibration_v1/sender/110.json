@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nAngie's class has 2 girls for every 3 boys. If there are 20 students in the class, how many girls are in Angie's class?\n</TASK>\n\n<ANALYSIS>\nThe problem involves a ratio of girls to boys (2:3) and a total number of students (20). To solve this, we can find the total number of parts in the ratio (2 + 3 = 5 parts), then determine how many students each part represents (20 ÷ 5 = 4 students per part). Finally, multiply the number of parts for girls (2) by the value per part (4) to find the total number of girls.\n\nA useful consistency check is to ensure that the total number of students calculated from the number of girls and boys matches the given total (20). For example, if there are 8 girls, there should be 12 boys (since 8:12 simplifies to 2:3), and 8 + 12 = 20, which is consistent with the given total.",
+  "finish_reason": "eos",
+  "tokens": 225,
+  "index": 110,
+  "id": "MATH/train/prealgebra/303",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

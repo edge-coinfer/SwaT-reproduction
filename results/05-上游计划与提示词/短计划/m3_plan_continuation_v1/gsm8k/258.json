@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 258,
+  "record_id": "gsm8k:test:00258",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "# Calculate the total amount Nancy has to pay\n# She owes $0.50 cents per book\n# Plus a flat $2.00 fee for having at least one book over a week\n# She has 8 books\n\n# Calculate the cost of the books\nbooks_cost = 8 * 0.50\n\n# Add the flat fee\nflat_fee = 2.00\n\n# Total amount to pay\ntotal_amount = books_cost + flat_fee\n\n# Output the result\nprint(total_amount)",
+        "finish_reason": "eos",
+        "tokens": 108,
+        "metrics": {
+          "parsed_prediction": "2.00",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Calculate the cost of the overdue books:  \n   $0.50 cents per book × 8 books = $4.00.\n\n2. Add the flat fee:  \n   $4.00 + $2.00 = $6.00.\n\n3. Add the total cost to the overdue books:  \n   $6.00 + $0.50 = $6.50.\n\n4. Add the flat fee:  \n   $6.50 + $2.00 = $8.50.\n\n5. Add the flat fee:  \n   $8.50 + $2.00 = $10.50.\n\nAnswer: 10.50",
+        "finish_reason": "eos",
+        "tokens": 152,
+        "metrics": {
+          "parsed_prediction": "10.50",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

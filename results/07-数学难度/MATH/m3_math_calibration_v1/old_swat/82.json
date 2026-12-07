@@ -1,0 +1,12 @@
+{
+  "prediction": "We are given the equation:\n\n$$\n\\frac{4}{3} (r + s + t) = 12\n$$\n\nTo find the average of $ r $, $ s $, and $ t $, we first solve for $ r + s + t $:\n\n$$\nr + s + t = \\frac{12 \\times 3}{4} = 9\n$$\n\nThe average of $ r $, $ s $, and $ t $ is:\n\n$$\n\\frac{r + s + t}{3} = \\frac{9}{3} = 3\n$$\n\nThe average of $ r $, $ s $, and $ t $ is $ 3 $.",
+  "tokens": 149,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 3,
+  "index": 82,
+  "id": "MATH/train/prealgebra/937",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

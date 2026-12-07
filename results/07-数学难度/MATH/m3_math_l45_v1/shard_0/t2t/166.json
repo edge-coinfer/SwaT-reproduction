@@ -1,0 +1,16 @@
+{
+  "prediction": "#### 104\n\nThe total number of handshakes is 104.",
+  "tokens": 19,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nThere are 4 representatives from each of 4 companies at a convention. At the start of the convention, every person shakes hands once with every person except the other representatives from their company. How many handshakes are there?\n</TASK>\n\n<ANALYSIS>\nThe total number of handshakes if everyone shakes hands with everyone else can be calculated by considering the total number of people and using the combination formula C(n, 2) = n(n-1)/2. There are 4 companies with 4 representatives each, so there are 4 * 4 = 16 people in total. The total number of handshakes without any restrictions would be C(16, 2) = 16*15/2 = 120.\n\nHowever, we need to subtract the handshakes that do not occur: the handshakes between representatives from the same company. Each company has 4 representatives, and each representative does not shake hands with the other 3 representatives from their company. So, for each company, there are C(4, 2) = 4 handshakes that do not occur. Since there are 4 companies, the total number of handshakes that do not occur is 4 * 4 = 16.\n\nA useful consistency check is to ensure that the total number of handshakes calculated (120 - 16 = 104) is a reasonable number given the constraints. It should be less than the total possible handshakes (120) and more than the handshakes if only people from different companies shake hands. This check helps verify that the logic of subtracting the same-company handshakes is correct.",
+    "tokens": 356,
+    "finish_reason": "eos"
+  },
+  "extracted": null,
+  "correct": false,
+  "gold": 96,
+  "index": 166,
+  "id": "MATH/train/prealgebra/934",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

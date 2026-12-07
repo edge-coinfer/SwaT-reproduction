@@ -1,0 +1,16 @@
+{
+  "prediction": "#### 18 + 8 = 26\n\n#### 26",
+  "tokens": 16,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nThere are four points that are $5$ units from the line $y=13$ and $13$ units from the point $(7,13)$.  What is the sum of the $x$- and $y$-coordinates of all four of these points?\n</TASK>\n\n<ANALYSIS>\nThis problem involves finding points that satisfy two conditions: being a certain distance from a line and a certain distance from a point.  The first condition, being 5 units from the line $y=13$, implies that the points lie on two horizontal lines: $y = 13 + 5 = 18$ and $y = 13 - 5 = 8$.  The second condition, being 13 units from the point $(7,13)$, describes a circle with center $(7,13)$ and radius 13.\n\nThe intersection of these two conditions will give the four points we are looking for.  The key is to find the points that lie on both the circle and the two horizontal lines.  A useful consistency check is to verify that the distance from each point to the line $y=13$ is indeed 5 units and that the distance from each point to the point $(7,13)$ is indeed 13 units.  This will ensure that the points satisfy both conditions.\n</ANALYSIS>",
+    "tokens": 291,
+    "finish_reason": "eos"
+  },
+  "extracted": 26,
+  "correct": false,
+  "gold": 80,
+  "index": 127,
+  "id": "MATH/train/algebra/741",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

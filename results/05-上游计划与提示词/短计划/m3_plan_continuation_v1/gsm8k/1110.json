@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1110,
+  "record_id": "gsm8k:test:01110",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Soledad will hike 125 miles each day, and she will complete her journey on time. She will hike 125 miles per day, and she will complete her journey on time. She will hike 125 miles per day, and she will complete her journey on time. She will hike 125 miles per day, and she will complete her journey on time. She will hike 125 miles per day, and she will complete her journey on time. She will hike 125 miles per day, and she will complete her journey on time. She will hike 125 miles per day, and she will complete her journey on time. She will hike 125 miles per day, and she will complete her journey on time.",
+        "finish_reason": "eos",
+        "tokens": 162,
+        "metrics": {
+          "parsed_prediction": "125",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "To solve the problem, we need to determine how many more miles Soledad must hike per day to complete her journey on time.\n\n1. **Total distance to hike:** 9,300 miles  \n2. **Distance per day:** 125 miles  \n3. **Number of days in June:** 30  \n4. **Total distance covered in June:** $ 125 \\times 30 = 3,750 $ miles  \n5. **Remaining distance:** $ 9,300 - 3,750 = 5,550 $ miles  \n\nSo, Soledad must hike **5,550 miles** more per day to complete her journey on time.  \n\nAnswer: 5550",
+        "finish_reason": "eos",
+        "tokens": 161,
+        "metrics": {
+          "parsed_prediction": "5550",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

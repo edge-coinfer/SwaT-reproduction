@@ -1,0 +1,11 @@
+{
+  "prediction": "Let the lengths of the diagonals be $3x$ and $2x$, where $x$ is a positive real number. The area of a rhombus is given by:\n\n$$\n\\text{Area} = \\frac{1}{2} \\times \\text{product of the diagonals} = \\frac{1}{2} \\times 3x \\times 2x = 3x^2\n$$\n\nWe are told the area is 108 square units:\n\n$$\n3x^2 = 108\n$$\n\n$$\nx^2 = 36\n$$\n\n$$\nx = 6\n$$\n\nThe longest diagonal is $3x = 18$ units.\n\n#### 18",
+  "finish_reason": "eos",
+  "tokens": 157,
+  "extracted": 18,
+  "correct": true,
+  "gold": 18,
+  "index": 30,
+  "id": "MATH/train/prealgebra/753",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

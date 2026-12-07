@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1003,
+  "record_id": "gsm8k:test:01003",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The dance studio has 10 students and is rented 3 days a week. The cost is $25 per session plus $1.50 per student per session. The total number of sessions per week is 10 students * 3 days = 30 sessions. The total cost per week is 30 sessions * $25 + 30 sessions * $1.50 = $750 + $450 = $1,200. The total number of weeks in a month is 4. The total earnings per month is 4 * $1,200 = $4,800. \n\nThe expected earnings of the dance studio in a month are $4,800.",
+        "finish_reason": "eos",
+        "tokens": 155,
+        "metrics": {
+          "parsed_prediction": "4800",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The dance studio has 10 students and is rented 3 days a week. The cost to rent the studio is $25 per session, and the cost to provide a student per session is $1.50. \n\nThe total number of sessions per week is 10 students * 3 days = 30 sessions. \n\nThe total cost for the studio is 30 sessions * $25 = $750. \n\nThe total cost for the students is 30 sessions * $1.50 = $450. \n\nThe total earnings of the dance studio in a month is $750 + $450 = $1,200. \n\nThe answer is 1200.",
+        "finish_reason": "eos",
+        "tokens": 154,
+        "metrics": {
+          "parsed_prediction": "1200",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

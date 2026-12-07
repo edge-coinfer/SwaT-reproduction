@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 871,
+  "record_id": "gsm8k:test:00871",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Tobias bought a pizza with 60 pieces.\n2. He ate 2/5 of the pieces on the first day: $ \\frac{2}{5} \\times 60 = 24 $ pieces.\n3. He ate 10 pieces on the second day: $ 10 $ pieces.\n4. He ate 7/13 of the remaining pieces on the third day: $ \\frac{7}{13} \\times (60 - 24 - 10) = \\frac{7}{13} \\times 26 = 14 $ pieces.\n5. Total pieces eaten: $ 24 + 10 + 14 = 48 $.\n\nAnswer: 48",
+        "finish_reason": "eos",
+        "tokens": 159,
+        "metrics": {
+          "parsed_prediction": "48",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Tobias bought a pizza with 60 pieces.\n2. He ate 2/5 of the pieces on the first day: $ \\frac{2}{5} \\times 60 = 24 $ pieces.\n3. He ate 10 pieces on the second day: $ 10 $ pieces.\n4. He ate $ \\frac{7}{13} $ of the remaining pieces on the third day: $ \\frac{7}{13} \\times (60 - 24 - 10) = \\frac{7}{13} \\times 26 = 14 $ pieces.\n5. Total pieces eaten: $ 24 + 10 + 14 = 48 $.\n\nAnswer: 48",
+        "finish_reason": "eos",
+        "tokens": 164,
+        "metrics": {
+          "parsed_prediction": "48",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

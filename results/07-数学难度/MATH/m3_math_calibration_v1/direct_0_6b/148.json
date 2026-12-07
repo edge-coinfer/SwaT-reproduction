@@ -1,0 +1,11 @@
+{
+  "prediction": "To find the minimum whole number of pizzas John must deliver in order to earn back the money he spent on the car, we need to calculate the total earnings and subtract the cost of the car.\n\nJohn earns $10 per pizza and spends $3 on gas per pizza. So, for each pizza, he earns $10 - $3 = $7.\n\nWe need to find the smallest whole number of pizzas such that the total earnings are at least $5000.\n\nLet $ x $ be the number of pizzas:\n\n$$\n7x \\geq 5000\n$$\n\n$$\nx \\geq \\frac{5000}{7} \\approx 714.29\n$$\n\nSince $ x $ must be a whole number, the minimum whole number of pizzas is 715.\n\n#### 715",
+  "finish_reason": "eos",
+  "tokens": 177,
+  "extracted": 715,
+  "correct": true,
+  "gold": 715,
+  "index": 148,
+  "id": "MATH/train/prealgebra/312",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

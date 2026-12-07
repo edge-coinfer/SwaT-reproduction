@@ -1,0 +1,12 @@
+{
+  "prediction": "The length of the diagonal of a square with side length $50\\sqrt{2}$ cm is $100\\sqrt{2}$ cm.",
+  "tokens": 32,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 100,
+  "index": 116,
+  "id": "MATH/train/prealgebra/121",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

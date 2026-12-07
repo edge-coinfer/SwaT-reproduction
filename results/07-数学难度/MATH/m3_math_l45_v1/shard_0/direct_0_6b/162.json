@@ -1,0 +1,11 @@
+{
+  "prediction": "A convex polygon with seven sides has $ \\frac{7 \\times (7 - 1)}{2} = 21 $ diagonals. Since it has exactly one right angle, the number of diagonals is still $ 21 $.\n\n#### 21",
+  "finish_reason": "eos",
+  "tokens": 56,
+  "extracted": 21,
+  "correct": false,
+  "gold": 14,
+  "index": 162,
+  "id": "MATH/train/prealgebra/935",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

@@ -1,0 +1,12 @@
+{
+  "prediction": "The graph of the line $x + y = b$ is a perpendicular bisector of the line segment from $(0, 3)$ to $(6, 9)$. The midpoint of the segment is $(3, 6)$, and the slope of the line segment is $ \\frac{9 - 3}{6 - 0} = \\frac{6}{6} = 1 $. The slope of the perpendicular bisector is $ -1 $. Using the point-slope form, the equation of the perpendicular bisector is $ y - 6 = -1(x - 3) $, which simplifies to $ y = -x + 9 $. Comparing this with the equation $x + y = b$, we find that $b = 9$. \n\nFinal answer: 9",
+  "tokens": 166,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 9,
+  "correct": true,
+  "gold": 9,
+  "index": 93,
+  "id": "MATH/train/algebra/1001",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

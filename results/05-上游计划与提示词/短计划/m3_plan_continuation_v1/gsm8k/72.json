@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 72,
+  "record_id": "gsm8k:test:00072",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Tommy sells 43 brownies for $3 each, so 43 * 3 = $129. He sells 23 slices of cheesecake for $4 each, so 23 * 4 = $92. Total money raised is 129 + 92 = 221.",
+        "finish_reason": "eos",
+        "tokens": 70,
+        "metrics": {
+          "parsed_prediction": "221",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Tommy sells 43 brownies for $3 each, so he earns $43 * $3 = $129. He also sells 23 slices of cheesecake for $4 each, so he earns $23 * $4 = $92. Adding these together, $129 + $92 = $221. \n\nThe final answer is 221.",
+        "finish_reason": "eos",
+        "tokens": 85,
+        "metrics": {
+          "parsed_prediction": "221",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

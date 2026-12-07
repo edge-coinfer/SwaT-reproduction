@@ -1,0 +1,1426 @@
+{
+  "summary": {
+    "native_empty": {
+      "wrong_prefix": 93,
+      "recovered_by_renaming_only": 15
+    },
+    "native_plan": {
+      "wrong_prefix": 98,
+      "recovered_by_renaming_only": 22
+    },
+    "converted_empty": {
+      "wrong_prefix": 2,
+      "recovered_by_renaming_only": 1
+    },
+    "converted_plan": {
+      "wrong_prefix": 0,
+      "recovered_by_renaming_only": 0
+    },
+    "converted_neutral": {
+      "wrong_prefix": 7,
+      "recovered_by_renaming_only": 1
+    }
+  },
+  "affected": [
+    {
+      "route": "converted",
+      "branch": "neutral",
+      "task_id": "HumanEval/65",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "converted",
+      "branch": "neutral",
+      "task_id": "HumanEval/148",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "converted",
+      "branch": "empty",
+      "task_id": "HumanEval/130",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "converted",
+      "branch": "neutral",
+      "task_id": "HumanEval/130",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "converted",
+      "branch": "neutral",
+      "task_id": "HumanEval/10",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "converted",
+      "branch": "empty",
+      "task_id": "HumanEval/121",
+      "original_pass": 0,
+      "rename_pass": 1
+    },
+    {
+      "route": "converted",
+      "branch": "neutral",
+      "task_id": "HumanEval/18",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "converted",
+      "branch": "neutral",
+      "task_id": "HumanEval/23",
+      "original_pass": 0,
+      "rename_pass": 1
+    },
+    {
+      "route": "converted",
+      "branch": "neutral",
+      "task_id": "HumanEval/53",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "empty",
+      "task_id": "HumanEval/92",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "empty",
+      "task_id": "HumanEval/8",
+      "original_pass": 0,
+      "rename_pass": 1
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/8",
+      "original_pass": 0,
+      "rename_pass": 1
+    },
+    {
+      "route": "native",
+      "branch": "empty",
+      "task_id": "HumanEval/65",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/65",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "empty",
+      "task_id": "HumanEval/11",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/11",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "empty",
+      "task_id": "HumanEval/126",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/126",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "empty",
+      "task_id": "HumanEval/19",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "empty",
+      "task_id": "HumanEval/24",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "empty",
+      "task_id": "HumanEval/37",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/37",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "empty",
+      "task_id": "HumanEval/43",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/43",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "empty",
+      "task_id": "HumanEval/142",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/142",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "empty",
+      "task_id": "HumanEval/5",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/5",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "empty",
+      "task_id": "HumanEval/36",
+      "original_pass": 0,
+      "rename_pass": 1
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/36",
+      "original_pass": 0,
+      "rename_pass": 1
+    },
+    {
+      "route": "native",
+      "branch": "empty",
+      "task_id": "HumanEval/60",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/60",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "empty",
+      "task_id": "HumanEval/33",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/33",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "empty",
+      "task_id": "HumanEval/52",
+      "original_pass": 0,
+      "rename_pass": 1
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/52",
+      "original_pass": 0,
+      "rename_pass": 1
+    },
+    {
+      "route": "native",
+      "branch": "empty",
+      "task_id": "HumanEval/95",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/95",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/66",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "empty",
+      "task_id": "HumanEval/40",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/40",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "empty",
+      "task_id": "HumanEval/27",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/27",
+      "original_pass": 0,
+      "rename_pass": 1
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/152",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "empty",
+      "task_id": "HumanEval/50",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/50",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "empty",
+      "task_id": "HumanEval/93",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "empty",
+      "task_id": "HumanEval/161",
+      "original_pass": 0,
+      "rename_pass": 1
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/161",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/45",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/88",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "empty",
+      "task_id": "HumanEval/15",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/15",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "empty",
+      "task_id": "HumanEval/86",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/86",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "empty",
+      "task_id": "HumanEval/130",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/130",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "empty",
+      "task_id": "HumanEval/97",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/97",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "empty",
+      "task_id": "HumanEval/75",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/75",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/114",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "empty",
+      "task_id": "HumanEval/144",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/144",
+      "original_pass": 0,
+      "rename_pass": 1
+    },
+    {
+      "route": "native",
+      "branch": "empty",
+      "task_id": "HumanEval/107",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "empty",
+      "task_id": "HumanEval/10",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "empty",
+      "task_id": "HumanEval/117",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/117",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/125",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "empty",
+      "task_id": "HumanEval/136",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/136",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "empty",
+      "task_id": "HumanEval/57",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/57",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/111",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "empty",
+      "task_id": "HumanEval/138",
+      "original_pass": 0,
+      "rename_pass": 1
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/138",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "empty",
+      "task_id": "HumanEval/56",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/56",
+      "original_pass": 0,
+      "rename_pass": 1
+    },
+    {
+      "route": "native",
+      "branch": "empty",
+      "task_id": "HumanEval/157",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/157",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "empty",
+      "task_id": "HumanEval/132",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/132",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "empty",
+      "task_id": "HumanEval/143",
+      "original_pass": 0,
+      "rename_pass": 1
+    },
+    {
+      "route": "native",
+      "branch": "empty",
+      "task_id": "HumanEval/49",
+      "original_pass": 0,
+      "rename_pass": 1
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/49",
+      "original_pass": 0,
+      "rename_pass": 1
+    },
+    {
+      "route": "native",
+      "branch": "empty",
+      "task_id": "HumanEval/51",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/51",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/73",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/63",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "empty",
+      "task_id": "HumanEval/154",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/154",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "empty",
+      "task_id": "HumanEval/102",
+      "original_pass": 0,
+      "rename_pass": 1
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/102",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "empty",
+      "task_id": "HumanEval/149",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/149",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "empty",
+      "task_id": "HumanEval/18",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/18",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "empty",
+      "task_id": "HumanEval/123",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/42",
+      "original_pass": 0,
+      "rename_pass": 1
+    },
+    {
+      "route": "native",
+      "branch": "empty",
+      "task_id": "HumanEval/131",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/131",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "empty",
+      "task_id": "HumanEval/133",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/133",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "empty",
+      "task_id": "HumanEval/85",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/85",
+      "original_pass": 0,
+      "rename_pass": 1
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/109",
+      "original_pass": 0,
+      "rename_pass": 1
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/163",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "empty",
+      "task_id": "HumanEval/106",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/106",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/7",
+      "original_pass": 0,
+      "rename_pass": 1
+    },
+    {
+      "route": "native",
+      "branch": "empty",
+      "task_id": "HumanEval/151",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/151",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/100",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "empty",
+      "task_id": "HumanEval/61",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/61",
+      "original_pass": 0,
+      "rename_pass": 1
+    },
+    {
+      "route": "native",
+      "branch": "empty",
+      "task_id": "HumanEval/34",
+      "original_pass": 0,
+      "rename_pass": 1
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/34",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "empty",
+      "task_id": "HumanEval/59",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "empty",
+      "task_id": "HumanEval/139",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/139",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "empty",
+      "task_id": "HumanEval/162",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/162",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "empty",
+      "task_id": "HumanEval/110",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/110",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "empty",
+      "task_id": "HumanEval/94",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/94",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "empty",
+      "task_id": "HumanEval/26",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/26",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "empty",
+      "task_id": "HumanEval/69",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/69",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "empty",
+      "task_id": "HumanEval/77",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/77",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "empty",
+      "task_id": "HumanEval/158",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/158",
+      "original_pass": 0,
+      "rename_pass": 1
+    },
+    {
+      "route": "native",
+      "branch": "empty",
+      "task_id": "HumanEval/104",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/104",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "empty",
+      "task_id": "HumanEval/76",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/76",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "empty",
+      "task_id": "HumanEval/72",
+      "original_pass": 0,
+      "rename_pass": 1
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/72",
+      "original_pass": 0,
+      "rename_pass": 1
+    },
+    {
+      "route": "native",
+      "branch": "empty",
+      "task_id": "HumanEval/101",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/101",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/105",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "empty",
+      "task_id": "HumanEval/31",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/31",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "empty",
+      "task_id": "HumanEval/23",
+      "original_pass": 0,
+      "rename_pass": 1
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/23",
+      "original_pass": 0,
+      "rename_pass": 1
+    },
+    {
+      "route": "native",
+      "branch": "empty",
+      "task_id": "HumanEval/91",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/54",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "empty",
+      "task_id": "HumanEval/83",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/83",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/134",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "empty",
+      "task_id": "HumanEval/2",
+      "original_pass": 0,
+      "rename_pass": 1
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/2",
+      "original_pass": 0,
+      "rename_pass": 1
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/9",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "empty",
+      "task_id": "HumanEval/78",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "empty",
+      "task_id": "HumanEval/6",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "empty",
+      "task_id": "HumanEval/53",
+      "original_pass": 0,
+      "rename_pass": 1
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/53",
+      "original_pass": 0,
+      "rename_pass": 1
+    },
+    {
+      "route": "native",
+      "branch": "empty",
+      "task_id": "HumanEval/140",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/140",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "empty",
+      "task_id": "HumanEval/28",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/28",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "empty",
+      "task_id": "HumanEval/112",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/112",
+      "original_pass": 0,
+      "rename_pass": 1
+    },
+    {
+      "route": "native",
+      "branch": "empty",
+      "task_id": "HumanEval/150",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/150",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "empty",
+      "task_id": "HumanEval/48",
+      "original_pass": 0,
+      "rename_pass": 1
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/48",
+      "original_pass": 0,
+      "rename_pass": 1
+    },
+    {
+      "route": "native",
+      "branch": "empty",
+      "task_id": "HumanEval/38",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/38",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "empty",
+      "task_id": "HumanEval/22",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/22",
+      "original_pass": 0,
+      "rename_pass": 1
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/0",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "empty",
+      "task_id": "HumanEval/99",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/99",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "empty",
+      "task_id": "HumanEval/62",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/62",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "empty",
+      "task_id": "HumanEval/68",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "empty",
+      "task_id": "HumanEval/64",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "empty",
+      "task_id": "HumanEval/80",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/80",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/118",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/135",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "empty",
+      "task_id": "HumanEval/35",
+      "original_pass": 0,
+      "rename_pass": 1
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/35",
+      "original_pass": 0,
+      "rename_pass": 1
+    },
+    {
+      "route": "native",
+      "branch": "empty",
+      "task_id": "HumanEval/89",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/89",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "empty",
+      "task_id": "HumanEval/119",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "empty",
+      "task_id": "HumanEval/147",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "empty",
+      "task_id": "HumanEval/116",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/116",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "empty",
+      "task_id": "HumanEval/113",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/113",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "empty",
+      "task_id": "HumanEval/47",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/47",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "empty",
+      "task_id": "HumanEval/90",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/90",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "empty",
+      "task_id": "HumanEval/41",
+      "original_pass": 0,
+      "rename_pass": 0
+    },
+    {
+      "route": "native",
+      "branch": "plan",
+      "task_id": "HumanEval/41",
+      "original_pass": 0,
+      "rename_pass": 1
+    }
+  ]
+}

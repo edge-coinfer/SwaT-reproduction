@@ -1,0 +1,16 @@
+{
+  "id": "2024-II-7",
+  "index": 87,
+  "year": 2024,
+  "gold": 699,
+  "signature": "86193d06af4da7b85fb71f5c077580cf4ca88bc1448b3c2b4abc4fadc289d4e3",
+  "prompt_tokens": 146,
+  "prediction": "Let $ N $ be the greatest four-digit number such that whenever one of its digits is changed to $ 1 $, the resulting number is divisible by $ 7 $. Let $ Q $ and $ R $ be the quotient and remainder, respectively, when $ N $ is divided by $ 1000 $. We are to find $ Q + R $.\n\n### Step 1: Understand the problem\nWe are given that $ N $ is a four-digit number. When any digit is changed to $ 1 $, the resulting number must be divisible by $ 7 $. This implies that $ N $ must be such that:\n- Changing any digit to $ 1 $ results in a number divisible by $ 7 $.\n- Therefore, $ N $ must be such that:\n  - $ N - d $ is divisible by $ 7 $, where $ d $ is the digit in the number.\n  - $ N + d $ is divisible by $ 7 $, where $ d $ is the digit in the number.\n\nThis means that $ N $ must be congruent to $ 0 \\mod 7 $, because if $ N - d \\equiv 0 \\mod 7 $, then $ N \\equiv d \\mod 7 $, and similarly $ N + d \\equiv 0 \\mod 7 $.\n\nSo, $ N \\equiv 0 \\mod 7 $.\n\n### Step 2: Find the greatest four-digit number divisible by $ 7 $\nThe largest four-digit number divisible by $ 7 $ is $ 9999 $, and we check if $ 9999 \\mod 7 = 0 $.\n\nLet's compute:\n$$\n9999 \\div 7 = 1428.428571\\ldots\n$$\nSo, $ 9999 \\mod 7 = 3 $, which is not $ 0 $. Next, check $ 9999 - 3 = 9996 $, and $ 9996 \\mod 7 = 0 $.\n\nSo, $ 9996 $ is divisible by $ 7 $, and $ 9996 $ is a four-digit number.\n\n### Step 3: Find $ Q + R $\nWe are to find $ Q + R $, where $ Q $ is the quotient and $ R $ is the remainder when $ N $ is divided by $ 1000 $.\n\nSo, $ N = 9996 $, and:\n$$\n9996 \\div 1000 = 9 \\text{ remainder } 996\n$$\nSo, $ Q = 9 $, $ R = 996 $, and $ Q + R = 9 + 996 = 1005 $.\n\n### Final Answer:\n$$\n\\boxed{1005}\n$$",
+  "tokens": 617,
+  "finish_reason": "eos",
+  "score": {
+    "extracted": null,
+    "correct": false,
+    "strict_format": false
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "prediction": "To find out how many pages can be copied for $20, we first calculate the cost per page. Since it costs 5 cents to copy 3 pages, the cost per page is:\n\n$$\n\\frac{5 \\text{ cents}}{3 \\text{ pages}} = \\frac{5}{3} \\text{ cents per page}\n$$\n\nNow, divide $20 by the cost per page to find the number of pages:\n\n$$\n\\frac{20}{\\frac{5}{3}} = 20 \\times \\frac{3}{5} = 12\n$$\n\nSo, the number of pages that can be copied for $20 is:\n\n#### 12",
+  "finish_reason": "eos",
+  "tokens": 148,
+  "extracted": 12,
+  "correct": false,
+  "gold": 1200,
+  "index": 106,
+  "id": "MATH/train/prealgebra/1161",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

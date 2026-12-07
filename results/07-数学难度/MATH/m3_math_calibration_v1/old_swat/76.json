@@ -1,0 +1,12 @@
+{
+  "prediction": "The ratio of the amount of work Allen does to the amount of work Ben does is 3:5. The total work is 240 square feet. \n\nTo find the amount Ben paints:\n- The ratio of Ben's work to the total work is 5/8.\n- Multiply 240 by 5/8: $ 240 \\times \\frac{5}{8} = 150 $.\n\nBen paints 150 square feet. \n\nAnswer: 150",
+  "tokens": 107,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 150,
+  "correct": true,
+  "gold": 150,
+  "index": 76,
+  "id": "MATH/train/prealgebra/335",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

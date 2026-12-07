@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 88,
+  "record_id": "gsm8k:test:00088",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Let $ H $ be the number of copies Harald sold. We are told that the total number of copies sold is 88,000, and that Marilyn's record sold 10 times as many copies as Harald's. \n\nWe can set up the equation:\n\n$$\nH + 10H = 88,000\n$$\n\n$$\n11H = 88,000\n$$\n\n$$\nH = \\frac{88,000}{11} = 8,000\n$$\n\nTherefore, Harald sold 8,000 copies.",
+        "finish_reason": "eos",
+        "tokens": 133,
+        "metrics": {
+          "parsed_prediction": "8000",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Let $ H $ be the number of copies Harald sold. Since Marilyn's record sold 10 times as many copies as Harald's, we have:\n\n$$\n10H = 88,000\n$$\n\nSolving for $ H $:\n\n$$\nH = \\frac{88,000}{10} = 8,800\n$$\n\nAnswer: 8800",
+        "finish_reason": "eos",
+        "tokens": 90,
+        "metrics": {
+          "parsed_prediction": "8800",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

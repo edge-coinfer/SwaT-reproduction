@@ -1,0 +1,12 @@
+{
+  "prediction": "The area of the triangle is $ \\frac{1}{2} \\times 6 \\times 8 = 24 $ square units. The area of the rectangle is also 24 square units. The width of the rectangle is 4 units, so the length of the rectangle is $ \\frac{24}{4} = 6 $ units. The perimeter of the rectangle is $ 2 \\times (6 + 4) = 20 $ units. \n\nThe perimeter of the rectangle is 20 units. \n\nAnswer: 20",
+  "tokens": 117,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 20,
+  "correct": true,
+  "gold": 20,
+  "index": 60,
+  "id": "MATH/train/prealgebra/784",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

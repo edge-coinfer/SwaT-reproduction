@@ -1,0 +1,24 @@
+{
+  "task": "HumanEval/50",
+  "function": "decode_shift",
+  "assertions": 1,
+  "passed": 0,
+  "failed": 1,
+  "full_exception": "AssertionError",
+  "finish_reason": "eos",
+  "rows": [
+    {
+      "line": 15,
+      "condition": "assert candidate(copy.deepcopy(encoded_str)) == str",
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "converted": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    }
+  ]
+}

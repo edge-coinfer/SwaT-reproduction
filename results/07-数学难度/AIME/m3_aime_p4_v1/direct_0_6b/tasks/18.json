@@ -1,0 +1,16 @@
+{
+  "id": "2022-II-12",
+  "index": 18,
+  "year": 2022,
+  "gold": 23,
+  "signature": "86193d06af4da7b85fb71f5c077580cf4ca88bc1448b3c2b4abc4fadc289d4e3",
+  "prompt_tokens": 173,
+  "prediction": "We are given the equations:\n\n$$\n\\frac{x^2}{a^2} + \\frac{y^2}{a^2 - 16} = 1 \\quad \\text{(1)}\n$$\n$$\n\\frac{(x - 20)^2}{b^2 - 1} + \\frac{(y - 11)^2}{b^2} = 1 \\quad \\text{(2)}\n$$\n\nThese are two equations representing two circles in the $xy$-plane. The first circle has center $(0, 0)$ and radius $a$, and the second circle has center $(20, 11)$ and radius $b$. The circles are tangent to each other, so the distance between their centers is equal to the sum of their radii.\n\nThe distance between the centers is:\n\n$$\n\\sqrt{(20 - 0)^2 + (11 - 0)^2} = \\sqrt{400 + 121} = \\sqrt{521}\n$$\n\nSince the circles are tangent, the distance between their centers is equal to the sum of their radii:\n\n$$\n\\sqrt{521} = a + b\n$$\n\nThus, the least possible value of $a + b$ is:\n\n$$\n\\boxed{521}\n$$",
+  "tokens": 281,
+  "finish_reason": "eos",
+  "score": {
+    "extracted": null,
+    "correct": false,
+    "strict_format": false
+  }
+}

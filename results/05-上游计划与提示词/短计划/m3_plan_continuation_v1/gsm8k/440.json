@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 440,
+  "record_id": "gsm8k:test:00440",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The perimeter of the room is 24 feet.",
+        "finish_reason": "eos",
+        "tokens": 11,
+        "metrics": {
+          "parsed_prediction": "24",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The area of Billie's rectangular bedroom is 360 square feet. If the length of his room is 3 yards, then the width is 360 square feet divided by 3 yards, which is 120 square feet. The perimeter of a rectangle is calculated as 2 times the sum of the length and width. The perimeter is 2 times (3 yards + 120 square feet). Converting 120 square feet to yards, we get 120 square feet / 3 feet per yard = 40 yards. Adding the length and width in yards gives 3 yards + 40 yards = 43 yards. The perimeter in feet is 2 times 43 yards, which is 86 feet. \n\nThe perimeter of the room in feet is 86.",
+        "finish_reason": "eos",
+        "tokens": 174,
+        "metrics": {
+          "parsed_prediction": "86",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

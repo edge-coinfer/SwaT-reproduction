@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 1298,
+  "record_id": "hotpotqa_bridge:validation:5add4dd35542992ae4cec507",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "drum and bass and acid house sound",
+        "finish_reason": "eos",
+        "tokens": 8,
+        "metrics": {
+          "parsed_prediction": "drum and bass and acid house sound",
+          "exact_match": 0.0,
+          "f1": 0.5
+        }
+      },
+      "plan": {
+        "prediction": "they draw on a number of influences including drum and bass, acid house, and jazz.",
+        "finish_reason": "eos",
+        "tokens": 18,
+        "metrics": {
+          "parsed_prediction": "they draw on number of influences including drum and bass acid house and jazz",
+          "exact_match": 0.0,
+          "f1": 0.3157894736842105
+        }
+      }
+    }
+  }
+}

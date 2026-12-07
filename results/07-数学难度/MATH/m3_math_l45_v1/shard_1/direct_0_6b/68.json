@@ -1,0 +1,11 @@
+{
+  "prediction": "To ensure that everyone has gone up against each of the goalies, we need to calculate the total number of penalty kicks required. Since there are 20 players on the team and 3 goalies, the number of players who take a shot is 20 - 3 = 17. Therefore, the total number of penalty kicks required is 17.\n\n#### 17 penalty kicks must be taken to ensure that everyone has gone up against each of the goalies.",
+  "finish_reason": "eos",
+  "tokens": 99,
+  "extracted": null,
+  "correct": false,
+  "gold": 57,
+  "index": 68,
+  "id": "MATH/train/prealgebra/1187",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

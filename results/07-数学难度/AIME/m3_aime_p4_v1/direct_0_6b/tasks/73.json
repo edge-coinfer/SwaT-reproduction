@@ -1,0 +1,16 @@
+{
+  "id": "2024-I-8",
+  "index": 73,
+  "year": 2024,
+  "gold": 197,
+  "signature": "86193d06af4da7b85fb71f5c077580cf4ca88bc1448b3c2b4abc4fadc289d4e3",
+  "prompt_tokens": 169,
+  "prediction": "We are given:\n\n- Eight circles of radius $34$ are sequentially tangent.\n- Two of the circles are tangent to $AB$ and $BC$ of triangle $ABC$, respectively.\n- $2024$ circles of radius $1$ can be arranged in the same manner.\n- We are to find the inradius of triangle $ABC$, expressed as $\\frac{m}{n}$, where $m$ and $n$ are relatively prime positive integers, and then find $m + n$.\n\n---\n\n### Step 1: Understand the configuration\n\n- The triangle $ABC$ has two sides $AB$ and $BC$.\n- The two circles tangent to $AB$ and $BC$ are part of the triangle.\n- The remaining 6 circles (since 8 total minus 2) are tangent to each other and to the triangle.\n\nThis suggests that the triangle is **isosceles** with $AB = BC$, and the two circles tangent to $AB$ and $BC$ are at the base.\n\n---\n\n### Step 2: Use the formula for the inradius\n\nLet the inradius of triangle $ABC$ be $r$. The formula for the inradius is:\n\n$$\nr = \\frac{A}{s}\n$$\n\nwhere:\n- $A$ is the area of the triangle,\n- $s$ is the semiperimeter.\n\nWe are given that the inradius is $\\frac{m}{n}$, and we are to find $m + n$.\n\n---\n\n### Step 3: Use the given data\n\nLet’s denote:\n- The radius of each circle of radius $1$ as $r_1 = 1$,\n- The radius of each circle of radius $34$ as $r_2 = 34$,\n- The number of circles of radius $1$ as $N = 2024$.\n\nWe are told that the circles of radius $34$ are arranged in a way that they are tangent to each other and to the triangle. This suggests that the triangle is **inscribed** in a circle of radius $34$, and the circles of radius $1$ are arranged in a similar fashion.\n\nThis implies that the triangle is **inscribed** in a circle of radius $34$, and the circles of radius $1$ are arranged in a similar pattern.\n\n---\n\n### Step 4: Use the formula for the inradius\n\nLet’s denote the inradius of triangle $ABC$ as $r$. The area of triangle $ABC$ is:\n\n$$\nA = \\frac{1}{2} \\cdot AB \\cdot BC\n$$\n\nLet’s denote the side lengths of triangle $ABC$ as $AB = BC = x$, and the inradius as $r$. Then:\n\n$$\nr = \\frac{A}{s} = \\frac{\\frac{1}{2} x^2}{\\frac{x + x + r}{2}} = \\frac{x^2}{2x + r}\n$$\n\nWe are told that the inradius is $\\frac{m}{n}$, and we are to find $m + n$.\n\n---\n\n### Step 5: Use the given number of circles\n\nWe are told that $2024$ circles of radius $1$ can be arranged in the same manner. This suggests that the triangle is **inscribed** in a circle of radius $34$, and the circles of radius $1$ are arranged in a similar pattern.\n\nThis implies that the triangle is **inscribed** in a circle of radius $34$, and the circles of radius $1$ are arranged in a similar pattern.\n\n---\n\n### Final Answer:\n\n$$\n\\boxed{2024 + 1 = 2025}\n$$",
+  "tokens": 780,
+  "finish_reason": "eos",
+  "score": {
+    "extracted": null,
+    "correct": false,
+    "strict_format": false
+  }
+}

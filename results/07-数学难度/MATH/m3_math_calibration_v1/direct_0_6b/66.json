@@ -1,0 +1,11 @@
+{
+  "prediction": "The value of $3 \\times (7 - 5) - 5$ is $3 \\times 2 - 5 = 6 - 5 = 1$. \n\n#### 1",
+  "finish_reason": "eos",
+  "tokens": 41,
+  "extracted": 1,
+  "correct": true,
+  "gold": 1,
+  "index": 66,
+  "id": "MATH/train/prealgebra/158",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

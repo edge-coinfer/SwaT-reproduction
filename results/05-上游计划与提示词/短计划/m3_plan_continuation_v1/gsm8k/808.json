@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 808,
+  "record_id": "gsm8k:test:00808",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The beginning of the party had 10 quarts of tea. Four students each drank 1.5 quarts of tea, and 16 students each drank 2 quarts of tea. \n\nFirst, calculate the total amount of tea consumed by the students:\n\n- 4 students × 1.5 quarts = 6 quarts\n- 16 students × 2 quarts = 32 quarts\n\nAdd these together: 6 + 32 = 38 quarts\n\nConvert quarts to gallons (1 quart = 0.25 gallons): 38 quarts × 0.25 gallons/quart = 9.5 gallons\n\nThe beginning of the party had 9.5 gallons of tea. \n\nAnswer: 9.5",
+        "finish_reason": "eos",
+        "tokens": 164,
+        "metrics": {
+          "parsed_prediction": "9.5",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The total amount of tea consumed is:\n- 4 students × 1.5 quarts = 6 quarts\n- 16 students × 2 quarts = 32 quarts\n\nTotal tea consumed = 6 + 32 = 38 quarts\n\nConvert quarts to gallons: 1 gallon = 4 quarts\n\nTotal tea consumed = 38 quarts / 4 quarts/gallon = 9.5 gallons\n\nThe beginning of the party had 9.5 gallons of tea.",
+        "finish_reason": "eos",
+        "tokens": 111,
+        "metrics": {
+          "parsed_prediction": "9.5",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

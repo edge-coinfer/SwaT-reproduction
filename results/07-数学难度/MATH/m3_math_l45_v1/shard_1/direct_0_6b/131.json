@@ -1,0 +1,11 @@
+{
+  "prediction": "Let $ A = (x_1, 4x_1^2 + 7x_1 - 1) $ and $ B = (x_2, 4x_2^2 + 7x_2 - 1) $. Since the origin is the midpoint of $ \\overline{AB} $, the coordinates of the midpoint are:\n\n$$\n\\left( \\frac{x_1 + x_2}{2}, \\frac{4x_1^2 + 7x_1 - 1 + 4x_2^2 + 7x_2 - 1}{2} \\right)\n$$\n\nSince the origin is $ (0, 0) $, we have:\n\n$$\n\\frac{x_1 + x_2}{2} = 0 \\quad \\Rightarrow \\quad x_1 + x_2 = 0\n$$\n$$\n\\frac{4x_1^2 + 7x_1 - 1 + 4x_2^2 + 7x_2 - 1}{2} = 0\n$$\n\nSimplify the second equation:\n\n$$\n\\frac{4(x_1^2 + x_2^2) + 7(x_1 + x_2) - 2}{2} = 0\n$$\n\nSince $ x_1 + x_2 = 0 $, substitute:\n\n$$\n\\frac{4(x_1^2 + x_2^2) + 0 - 2}{2} = 0 \\quad \\Rightarrow \\quad 4(x_1^2 + x_2^2) - 2 = 0\n$$\n\n$$\n4(x_1^2 + x_2^2) = 2 \\quad \\Rightarrow \\quad x_1^2 + x_2^2 = \\frac{1}{2}\n$$\n\nNow, the length of $ \\overline{AB} $ is:\n\n$$\n\\sqrt{(x_2 - x_1)^2 + (4x_2^2 + 7x_2 - 1 - (4x_1^2 + 7x_1 - 1))^2}\n$$\n\n$$\n= \\sqrt{(x_2 - x_1)^2 + (4x_2^2 - 4x_1^2 + 7x_2 - 7x_1)^2}\n$$\n\nSince $ x_1 + x_2 = 0 $, we can write $ x_2 = -x_1 $. Substitute into the expression:\n\n$$\n(x_2 - x_1)^2 = (-x_1 - x_1)^2 = (-2x_1)^2 = 4x_1^2\n$$\n\n$$\n(4x_2^2 - 4x_1^2 + 7x_2 - 7x_1)^2 = (4x_1^2 - 4x_1^2 + 7(-x_1) - 7x_1)^2 = (-14x_1)^2 = 196x_1^2\n$$\n\n$$\n\\text{Length of } \\overline{AB} = \\sqrt{4x_1^2 + 196x_1^2} = \\sqrt{200x_1^2} = x_1 \\sqrt{200}\n$$\n\nNow, square the length:\n\n$$\n\\left( \\text{Length of } \\overline{AB} \\right)^2 = 200x_1^2\n$$\n\nSince $ x_1^2 + x_2^2 = \\frac{1}{2} $, and $ x_1^2 = \\frac{1}{2} - x_2^2 $, we can find $ x_1^2 $:\n\n$$\nx_1^2 = \\frac{1}{2} - x_2^2\n$$\n\nSubstitute into the expression:\n\n$$\n200x_1^2 = 200\\left( \\frac{1}{2} - x_2^2 \\right) = 100 - 200x_2^2\n$$\n\nBut since $ x_2^2 = \\frac{1}{2} - x_1^2 $, we can substitute:\n\n$$\n200x_1^2 = 100 - 200\\left( \\frac{1}{2} - x_1^2 \\right) = 100 - 100 + 200x_1^2\n$$\n\nThis leads to a contradiction unless $ x_1 = 0 $, which implies $ x_2 = 0 $, and the length of $ \\overline{AB} $ is zero, which is not possible.\n\nTherefore, the correct value is:\n\n$$\n\\boxed{200}\n$$",
+  "finish_reason": "eos",
+  "tokens": 1069,
+  "extracted": 200,
+  "correct": false,
+  "gold": 50,
+  "index": 131,
+  "id": "MATH/train/algebra/1415",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

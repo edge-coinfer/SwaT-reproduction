@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 40,
+  "record_id": "gsm8k:test:00040",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Suzy's iPhone is 1 year old, Ben's iPhone is two times older than Suzy's, and Brandon's iPhone is four times as old as Ben's. \n\n1. Suzy's iPhone is 1 year old.\n2. Ben's iPhone is 2 times older than Suzy's: $2 \\times 1 = 2$ years old.\n3. Brandon's iPhone is 4 times as old as Ben's: $4 \\times 2 = 8$ years old.\n\nAnswer: 8",
+        "finish_reason": "eos",
+        "tokens": 108,
+        "metrics": {
+          "parsed_prediction": "8",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Suzy's iPhone is 1 year old.\n2. Ben's iPhone is two times older than Suzy's iPhone, so Ben's iPhone is $2 \\times 1 = 2$ years old.\n3. Brandon's iPhone is four times as old as Ben's iPhone, so Brandon's iPhone is $4 \\times 2 = 8$ years old.\n\nAnswer: 8",
+        "finish_reason": "eos",
+        "tokens": 82,
+        "metrics": {
+          "parsed_prediction": "8",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

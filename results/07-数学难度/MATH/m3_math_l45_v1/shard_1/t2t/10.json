@@ -1,0 +1,16 @@
+{
+  "prediction": "#### 12\n\nThe number of women who attended the party is 12.",
+  "tokens": 18,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nAt a party, each man danced with exactly three women and each woman danced with exactly two men. Twelve men attended the party. How many women attended the party?\n</TASK>\n\n<ANALYSIS>\nWe can use the concept of handshakes or pairings in graph theory. Each man is connected to three women, and each woman is connected to two men. Let's denote the number of women as $ w $. \n\nEach man dances with 3 women, so the total number of man-woman pairings is $ 12 \\times 3 = 36 $. \n\nOn the other side, each woman dances with 2 men, so the total number of man-woman pairings is also $ w \\times 2 $. \n\nSince these two totals must be equal, we can set up the equation: $ 12 \\times 3 = w \\times 2 $.\n\nA useful consistency check is to ensure that the total number of pairings calculated from both perspectives (men's side and women's side) are equal, which confirms the solution is consistent.",
+    "tokens": 223,
+    "finish_reason": "eos"
+  },
+  "extracted": null,
+  "correct": false,
+  "gold": 18,
+  "index": 10,
+  "id": "MATH/train/prealgebra/1003",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

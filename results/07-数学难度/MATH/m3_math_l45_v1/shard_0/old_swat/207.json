@@ -1,0 +1,12 @@
+{
+  "prediction": "The range of $f(x) \\cdot g(x)$ is $[-2, 3]$. The largest possible value of $b$ is 3.",
+  "tokens": 33,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 10,
+  "index": 207,
+  "id": "MATH/train/algebra/251",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

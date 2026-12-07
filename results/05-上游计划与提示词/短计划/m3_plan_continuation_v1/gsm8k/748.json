@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 748,
+  "record_id": "gsm8k:test:00748",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Sean has 56 marbles.  \nSean has half as many marbles as Cal, so Cal has 56 * 2 = 112 marbles.  \nCarl has four times as many marbles as Sean, so Carl has 4 * 56 = 224 marbles.  \nCombined, Carl and Cal have 224 + 112 = 336 marbles.  \n\nAnswer: 336",
+        "finish_reason": "eos",
+        "tokens": 96,
+        "metrics": {
+          "parsed_prediction": "336",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Sean has 56 marbles.  \nSean has half as many marbles as Cal, so Cal has 56 × 2 = 112 marbles.  \nCarl has four times as many marbles as Sean, so Carl has 4 × 56 = 224 marbles.  \n\nCombined, Carl and Cal have 224 + 112 = 336 marbles.  \n\nAnswer: 336",
+        "finish_reason": "eos",
+        "tokens": 96,
+        "metrics": {
+          "parsed_prediction": "336",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

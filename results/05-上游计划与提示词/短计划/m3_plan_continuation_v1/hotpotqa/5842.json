@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 5842,
+  "record_id": "hotpotqa_bridge:validation:5a75227955429929fddd8508",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Westfield Tea Tree Plaza",
+        "finish_reason": "eos",
+        "tokens": 5,
+        "metrics": {
+          "parsed_prediction": "westfield tea tree plaza",
+          "exact_match": 0.0,
+          "f1": 0.3333333333333333
+        }
+      },
+      "plan": {
+        "prediction": "Westfield Tea Tree Plaza",
+        "finish_reason": "eos",
+        "tokens": 5,
+        "metrics": {
+          "parsed_prediction": "westfield tea tree plaza",
+          "exact_match": 0.0,
+          "f1": 0.3333333333333333
+        }
+      }
+    }
+  }
+}

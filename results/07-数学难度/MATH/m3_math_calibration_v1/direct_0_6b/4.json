@@ -1,0 +1,11 @@
+{
+  "prediction": "To find how many minutes less a 450-mile trip would take than a 475-mile trip, we first calculate the time for each trip using the formula:\n\n$$ \\text{Time} = \\frac{\\text{Distance}}{\\text{Speed}} $$\n\nFor the 450-mile trip:\n\n$$ \\text{Time}_{450} = \\frac{450}{50} = 9 \\text{ minutes} $$\n\nFor the 475-mile trip:\n\n$$ \\text{Time}_{475} = \\frac{475}{50} = 9.5 \\text{ minutes} $$\n\nThe difference in time is:\n\n$$ 9.5 - 9 = 0.5 \\text{ minutes} $$\n\nSo, the 450-mile trip would take **0.5 minutes less** than the 475-mile trip.\n\n#### 0.5",
+  "finish_reason": "eos",
+  "tokens": 197,
+  "extracted": null,
+  "correct": false,
+  "gold": 30,
+  "index": 4,
+  "id": "MATH/train/prealgebra/1146",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

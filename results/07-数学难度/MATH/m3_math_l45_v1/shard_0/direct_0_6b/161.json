@@ -1,0 +1,11 @@
+{
+  "prediction": "We are given the equation:\n\n$$\nxy + 5x + 4y = -5\n$$\n\nWe are to find the **greatest possible value of $ y $** where $ x $ and $ y $ are integers.\n\n---\n\n### Step 1: Factor the equation\n\nWe can factor the left-hand side:\n\n$$\nxy + 5x + 4y = x(y + 5) + 4y\n$$\n\nBut this doesn't immediately help. Let's try to rearrange the equation:\n\n$$\nxy + 5x + 4y = -5\n$$\n\nAdd 20 to both sides to complete the factorization:\n\n$$\nxy + 5x + 4y + 20 = 15\n$$\n\nNow factor the left-hand side:\n\n$$\n(x + 5)(y + 4) = 15\n$$\n\n---\n\n### Step 2: Find integer solutions\n\nWe now solve the equation:\n\n$$\n(x + 5)(y + 4) = 15\n$$\n\nWe need to find all integer pairs $(x + 5, y + 4)$ such that their product is 15. The integer factor pairs of 15 are:\n\n- (1, 15)\n- (3, 5)\n- (5, 3)\n- (15, 1)\n\nFor each pair, we can solve for $x$ and $y$:\n\n1. $x + 5 = 1$, $y + 4 = 15$  \n   $x = -4$, $y = 11$\n\n2. $x + 5 = 3$, $y + 4 = 5$  \n   $x = -2$, $y = 1$\n\n3. $x + 5 = 5$, $y + 4 = 3$  \n   $x = 0$, $y = -1$\n\n4. $x + 5 = 15$, $y + 4 = 1$  \n   $x = 10$, $y = -3$\n\n---\n\n### Step 3: Find the greatest possible value of $ y $\n\nFrom the above, the values of $ y $ are:\n\n- 11,  \n- 1,  \n- -1,  \n- -3\n\nThe **greatest** value of $ y $ is **11**.\n\n---\n\n### Final Answer:\n\n#### 11",
+  "finish_reason": "eos",
+  "tokens": 516,
+  "extracted": 11,
+  "correct": false,
+  "gold": 10,
+  "index": 161,
+  "id": "MATH/train/algebra/1560",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

@@ -1,0 +1,16 @@
+{
+  "prediction": "#### 10\n\n#### 10",
+  "tokens": 9,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nThe value of $2x+10$ is half of the value of $5x+30$. What is the value of $x$?\n</TASK>\n\n<ANALYSIS>\nThe problem states that $2x + 10$ is half of $5x + 30$. This means that $2x + 10 = \\frac{1}{2}(5x + 30)$. To solve for $x$, you can set up this equation and solve algebraically. A useful consistency check is to substitute the value of $x$ back into both expressions to ensure that $2x + 10$ is indeed half of $5x + 30$.\n</ANALYSIS>",
+    "tokens": 155,
+    "finish_reason": "eos"
+  },
+  "extracted": 10,
+  "correct": false,
+  "gold": -10,
+  "index": 24,
+  "id": "MATH/train/prealgebra/528",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nLet $m$ and $n$ satisfy $mn=4$ and $m+n=5$. What is $|m-n|$?\n</TASK>\n\n<ANALYSIS>\nWe are given two equations involving $m$ and $n$: $mn = 4$ and $m + n = 5$. To find $|m - n|$, we can use the identity $(m - n)^2 = (m + n)^2 - 4mn$. This identity relates the square of the difference of $m$ and $n$ to the sum and product of the two variables, which are given. This is a useful consistency check because it allows us to verify the relationship between the sum, product, and difference of the variables without explicitly solving for $m$ and $n$.",
+  "finish_reason": "eos",
+  "tokens": 166,
+  "index": 73,
+  "id": "MATH/train/algebra/477",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

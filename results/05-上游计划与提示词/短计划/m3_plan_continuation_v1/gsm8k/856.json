@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 856,
+  "record_id": "gsm8k:test:00856",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Mr. Jackson's class has 27 students.\n2. He wants to give each student 2 glue sticks.\n3. Each glue stick comes in a pack of 8.\n4. He can only buy whole packs.\n5. He expects to have some extra glue sticks left over.\n\n1. Calculate the total number of glue sticks needed: 27 students × 2 glue sticks = 54 glue sticks.\n2. Calculate the number of packs needed: 54 glue sticks ÷ 8 glue sticks per pack = 6.75 packs.\n3. Since he can only buy whole packs, he needs to buy 7 packs.\n4. He expects to have some extra glue sticks left over, so he will need to buy 7 packs.\n\nAnswer: 7",
+        "finish_reason": "eos",
+        "tokens": 163,
+        "metrics": {
+          "parsed_prediction": "7",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Mr. Jackson's class has 27 students.\n2. He wants to give each student 2 glue sticks.\n3. Each glue stick comes in a pack of 8.\n4. To find the number of packs needed, divide the total number of glue sticks by the number of sticks per pack.\n5. Total glue sticks needed: $27 \\times 2 = 54$.\n6. Number of packs needed: $54 \\div 8 = 6.75$.\n7. Since he can only buy whole packs, he needs to round up to 7 packs.\n8. However, he expects to have some extra glue sticks left over.\n9. The answer is 7 packs.",
+        "finish_reason": "eos",
+        "tokens": 150,
+        "metrics": {
+          "parsed_prediction": "7",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

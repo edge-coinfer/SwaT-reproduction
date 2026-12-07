@@ -1,0 +1,12 @@
+{
+  "prediction": "John surveyed 100 people.  \n- 86.8% of the people thought rats carried diseases: $ 100 \\times 0.868 = 86.8 $ people.  \n- 45.7% of the people who thought rats carried diseases said they frequently carried rabies: $ 86.8 \\times 0.457 = 39.7 $ people.  \n- The 21 people were mistaken, so the total number of people surveyed is $ 100 $.  \n\nAnswer: 100",
+  "tokens": 123,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 100,
+  "correct": false,
+  "gold": 53,
+  "index": 18,
+  "id": "MATH/train/prealgebra/97",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

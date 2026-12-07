@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 6,
+  "record_id": "hotpotqa_bridge:validation:5a7bbb64554299042af8f7cc",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Terrence \"Uncle Terry\" Richardson",
+        "finish_reason": "eos",
+        "tokens": 8,
+        "metrics": {
+          "parsed_prediction": "terrence uncle terry richardson",
+          "exact_match": 0.0,
+          "f1": 0.6666666666666666
+        }
+      },
+      "plan": {
+        "prediction": "Terrence \"Uncle Terry\" Richardson",
+        "finish_reason": "eos",
+        "tokens": 8,
+        "metrics": {
+          "parsed_prediction": "terrence uncle terry richardson",
+          "exact_match": 0.0,
+          "f1": 0.6666666666666666
+        }
+      }
+    }
+  }
+}

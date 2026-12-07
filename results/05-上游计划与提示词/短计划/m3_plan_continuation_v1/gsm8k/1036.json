@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1036,
+  "record_id": "gsm8k:test:01036",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "# There are 40 apples in one box. Uncle Franky ordered two boxes of apples. He is planning to pack the apples with 8 apples in one pack. How many packs of apples can he make with the two boxes of apples?\n\n# Calculate the total number of apples\ntotal_apples = 40 * 2\n\n# Calculate the number of packs\nnumber_of_packs = total_apples // 8\n\n# Output the result\nprint(number_of_packs)",
+        "finish_reason": "eos",
+        "tokens": 99,
+        "metrics": {
+          "parsed_prediction": "8",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. There are 40 apples in one box.\n2. Uncle Franky ordered two boxes, so he has 40 * 2 = 80 apples.\n3. He plans to pack the apples into 8 apples per pack.\n4. To find the number of packs, divide the total apples by the number of apples per pack: 80 / 8 = 10.\n5. Therefore, he can make 10 packs of apples.\n\nAnswer: 10",
+        "finish_reason": "eos",
+        "tokens": 102,
+        "metrics": {
+          "parsed_prediction": "10",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

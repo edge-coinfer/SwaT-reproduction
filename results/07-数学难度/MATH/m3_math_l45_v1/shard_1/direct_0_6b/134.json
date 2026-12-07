@@ -1,0 +1,11 @@
+{
+  "prediction": "To find the value of $ n $, we start with the equation:\n\n$$\n10^n = 10^{-5} \\times \\sqrt{\\frac{10^{73}}{0.001}}\n$$\n\nFirst, simplify the square root:\n\n$$\n\\sqrt{\\frac{10^{73}}{0.001}} = \\sqrt{10^{73} \\times 10^3} = \\sqrt{10^{76}} = 10^{38}\n$$\n\nNow substitute this back into the original equation:\n\n$$\n10^n = 10^{-5} \\times 10^{38}\n$$\n\nCombine the exponents:\n\n$$\n10^n = 10^{33}\n$$\n\nSince the bases are the same, we equate the exponents:\n\n$$\nn = 33\n$$\n\n#### 33",
+  "finish_reason": "eos",
+  "tokens": 194,
+  "extracted": 33,
+  "correct": true,
+  "gold": 33,
+  "index": 134,
+  "id": "MATH/train/prealgebra/103",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

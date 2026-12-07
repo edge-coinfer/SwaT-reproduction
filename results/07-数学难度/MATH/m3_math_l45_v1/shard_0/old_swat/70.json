@@ -1,0 +1,12 @@
+{
+  "prediction": "The product of the numerator and the denominator when $0.\\overline{009}$ is expressed as a fraction in lowest terms is 1009.",
+  "tokens": 34,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 111,
+  "index": 70,
+  "id": "MATH/train/prealgebra/153",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

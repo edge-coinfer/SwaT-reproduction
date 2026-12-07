@@ -1,0 +1,12 @@
+{
+  "prediction": "Simplify $\\sqrt{7\\cdot 2} \\cdot \\sqrt{2^3 \\cdot 7^3}$.\n\nFirst, simplify the radicals:\n\n$$\n\\sqrt{7 \\cdot 2} = \\sqrt{14}\n$$\n$$\n\\sqrt{2^3 \\cdot 7^3} = \\sqrt{2^3 \\cdot 7^3} = 2^{1.5} \\cdot 7^{1.5}\n$$\n\nNow multiply the simplified radicals:\n\n$$\n\\sqrt{14} \\cdot 2^{1.5} \\cdot 7^{1.5}\n$$\n\nConvert $2^{1.5}$ and $7^{1.5}$ to radicals:\n\n$$\n2^{1.5} = \\sqrt{2^3} = \\sqrt{8}\n$$\n$$\n7^{1.5} = \\sqrt{7^3} = \\sqrt{343}\n$$\n\nNow multiply the simplified radicals:\n\n$$\n\\sqrt{14} \\cdot \\sqrt{8} \\cdot \\sqrt{343}\n$$\n\nCombine the radicals:\n\n$$\n\\sqrt{14 \\cdot 8 \\cdot 343}\n$$\n\nSimplify the product inside the radical:\n\n$$\n14 \\cdot 8 = 112\n$$\n$$\n112 \\cdot 343 = 38,432\n$$\n\nNow take the square root:\n\n$$\n\\sqrt{38,432}\n$$\n\nThe simplified result is:\n\n$$\n\\sqrt{38,432} = 196\n$$",
+  "tokens": 350,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 196,
+  "index": 104,
+  "id": "MATH/train/prealgebra/651",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

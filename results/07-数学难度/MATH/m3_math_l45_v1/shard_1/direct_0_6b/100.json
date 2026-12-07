@@ -1,0 +1,11 @@
+{
+  "prediction": "To determine the number of ways the sorcerer can brew his potion, we need to consider the following:\n\n- He must choose **one root** out of **three**.\n- He must choose **one mineral** out of **five**.\n- However, **one of the minerals is incompatible with two of the roots**.\n\nThis means that for each mineral, there are **0 valid root choices** (since it's incompatible with two roots), and for each root, there are **4 valid minerals** (since one mineral is incompatible with that root).\n\nSo, the total number of valid combinations is:\n\n$$\n3 \\text{ (roots) } \\times 4 \\text{ (minerals) } = 12\n$$\n\n#### NUMBER, exactly in the form: 12\n\n$$\n\\boxed{12}\n$$",
+  "finish_reason": "eos",
+  "tokens": 172,
+  "extracted": 12,
+  "correct": false,
+  "gold": 13,
+  "index": 100,
+  "id": "MATH/train/prealgebra/287",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

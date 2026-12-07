@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1089,
+  "record_id": "gsm8k:test:01089",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The ball bounces to 2/3rds of its starting height with each bounce. If it is dropped from the third-floor balcony in the mall, where each story is 24 feet high, then the height on its second bounce is 2/3 * 24 = 16 feet.",
+        "finish_reason": "eos",
+        "tokens": 64,
+        "metrics": {
+          "parsed_prediction": "16",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The ball is dropped from the third-floor balcony in the mall, where each story is 24 feet high. Each bounce is 2/3rds of its starting height. \n\n1. The ball is dropped from the third floor, which is 24 feet high.\n2. The first bounce reaches 2/3 of 24 feet, which is 16 feet.\n3. The second bounce is 2/3 of 16 feet, which is 10.666... feet.\n4. The ball goes on its second bounce to a height of 10.666 feet.\n\nThe answer is 10.666... feet, which rounds to 10.67 feet. However, the task specifies to use the final numerical answer in the form of a number, and the correct answer is 10.67. \n\nFinal answer: 10.67",
+        "finish_reason": "eos",
+        "tokens": 194,
+        "metrics": {
+          "parsed_prediction": "10.67",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

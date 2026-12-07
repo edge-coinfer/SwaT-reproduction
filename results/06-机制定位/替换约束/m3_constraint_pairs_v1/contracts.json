@@ -1,0 +1,82 @@
+[
+  {
+    "id":30, "signature":"select_values(values: list)", "intro":"Filter the input list and preserve its order.",
+    "rule":["Keep each value x when x > 0.","Keep each value x when x >= 0."],
+    "example":["For a zero value the decision to keep it is no.","For a zero value the decision to keep it is yes."],
+    "implementation":"Scan the input in order and collect the values that meet the condition.",
+    "code":["    return [x for x in values if x > 0]","    return [x for x in values if x >= 0]"],
+    "witness":"For input [0], should zero appear in the returned list? Answer yes or no.",
+    "answers":[" no"," yes"],
+    "cases":[["([0],)",[],[0]],["([-2,0,1,0,4],)",[1,4],[0,1,0,4]],["([],)",[],[]],["([5,-1],)",[5],[5]]]
+  },
+  {
+    "id":15, "signature":"number_sequence(n: int)", "intro":"Return a string containing the integers from 0 through n, inclusive.",
+    "rule":["Use a comma as the separator.","Use a colon as the separator."],
+    "example":["For n equal to 2 the result is '0,1,2'.","For n equal to 2 the result is '0:1:2'."],
+    "implementation":"Convert the successive numbers to strings and join them with the required separator.",
+    "code":["    return \",\".join(str(i) for i in range(n + 1))","    return \":\".join(str(i) for i in range(n + 1))"],
+    "witness":"What separates successive numbers? Answer comma or colon.",
+    "answers":[" comma"," colon"],
+    "cases":[["(2,)","0,1,2","0:1:2"],["(4,)","0,1,2,3,4","0:1:2:3:4"],["(0,)","0","0"]]
+  },
+  {
+    "id":79, "signature":"format_bits(n: int)", "intro":"Convert a nonnegative integer to binary digits without a 0b prefix.",
+    "rule":["Put the marker 'db' at both ends of the digits.","Put the marker 'xy' at both ends of the digits."],
+    "example":["For zero the returned string is 'db0db'.","For zero the returned string is 'xy0xy'."],
+    "implementation":"Compute the binary representation, remove its prefix, and surround it with the requested marker.",
+    "code":["    return 'db' + bin(n)[2:] + 'db'","    return 'xy' + bin(n)[2:] + 'xy'"],
+    "witness":"Which marker must be placed at both ends? Answer db or xy.",
+    "answers":[" db"," xy"],
+    "cases":[["(0,)","db0db","xy0xy"],["(6,)","db110db","xy110xy"],["(15,)","db1111db","xy1111xy"]]
+  },
+  {
+    "id":96, "signature":"collect_primes(n: int)", "intro":"Return all qualifying prime numbers in ascending order for a nonnegative integer n.",
+    "rule":["A prime p qualifies when p < n.","A prime p qualifies when p <= n."],
+    "example":["For n equal to 5 the decision to include 5 is no.","For n equal to 5 the decision to include 5 is yes."],
+    "implementation":"Consider each integer candidate, check the stated bound, and test it for primality.",
+    "code":["    def within_limit(p):\n        return p < n","    def within_limit(p):\n        return p <= n"],
+    "witness":"For input 7, should 7 be in the returned list? Answer yes or no.",
+    "answers":[" no"," yes"],
+    "cases":[["(2,)",[],[2]],["(7,)",[2,3,5],[2,3,5,7]],["(8,)",[2,3,5,7],[2,3,5,7]],["(0,)",[],[]]]
+  },
+  {
+    "id":85, "signature":"sum_selected(values: list)", "intro":"Sum the even-valued elements whose zero-based indices meet the following condition.",
+    "rule":["The index must be even.","The index must be odd."],
+    "example":["For the list [2, 4] the result is 2.","For the list [2, 4] the result is 4."],
+    "implementation":"Enumerate the input, check the index and value separately, and sum the selected values.",
+    "code":["    return sum(x for i, x in enumerate(values) if i % 2 == 0 and x % 2 == 0)","    return sum(x for i, x in enumerate(values) if i % 2 == 1 and x % 2 == 0)"],
+    "witness":"For input [8, 6], what is the returned number? Answer 8 or 6.",
+    "answers":[" 8"," 6"],
+    "cases":[["([8,6],)",8,6],["([4,7,2,8],)",6,8],["([],)",0,0],["([1,3],)",0,0]]
+  },
+  {
+    "id":133, "signature":"rounded_squares(values: list)", "intro":"Round each floating-point number to an integer, square it, and return the sum.",
+    "rule":["Round toward positive infinity.","Round toward negative infinity."],
+    "example":["For the input [1.2] the result is 4.","For the input [1.2] the result is 1."],
+    "implementation":"Use the requested rounding direction for each element before squaring it.",
+    "code":["    import math\n    return sum(math.ceil(x) ** 2 for x in values)","    import math\n    return sum(math.floor(x) ** 2 for x in values)"],
+    "witness":"For input [2.4], what is the returned number? Answer 9 or 4.",
+    "answers":[" 9"," 4"],
+    "cases":[["([2.4],)",9,4],["([-1.2],)",1,4],["([1.2,-2.4],)",8,10],["([],)",0,0]]
+  },
+  {
+    "id":24, "signature":"choose_divisor(n: int)", "intro":"A candidate is an integer strictly between 1 and n that divides n evenly. Return 0 if there is no candidate.",
+    "rule":["Return the largest candidate.","Return the smallest candidate."],
+    "example":["For n equal to 12 the result is 6.","For n equal to 12 the result is 2."],
+    "implementation":"Enumerate the proper divisors and apply the specified selection to the candidates.",
+    "code":["    divisors = [i for i in range(2, n) if n % i == 0]\n    return max(divisors, default=0)","    divisors = [i for i in range(2, n) if n % i == 0]\n    return min(divisors, default=0)"],
+    "witness":"For input 18, what number should be returned? Answer 9 or 2.",
+    "answers":[" 9"," 2"],
+    "cases":[["(18,)",9,2],["(20,)",10,2],["(9,)",3,3],["(11,)",0,0]]
+  },
+  {
+    "id":153, "signature":"choose_extension(names: list)", "intro":"The strength of a name is its uppercase letter count minus its lowercase letter count. Return a name of maximum strength from a nonempty list.",
+    "rule":["When strengths are tied, return the first such name.","When strengths are tied, return the last such name."],
+    "example":["For the tied names ['AB', 'CD'] return 'AB'.","For the tied names ['AB', 'CD'] return 'CD'."],
+    "implementation":"Scan left to right, track the best name and score, and apply the stated tie policy.",
+    "code":["    best = names[0]\n    score = lambda s: sum(c.isupper() - c.islower() for c in s)\n    for name in names[1:]:\n        if score(name) > score(best):","    best = names[0]\n    score = lambda s: sum(c.isupper() - c.islower() for c in s)\n    for name in names[1:]:\n        if score(name) >= score(best):"],
+    "witness":"For the tied names ['EF','GH'], which name should be returned? Answer EF or GH.",
+    "answers":[" EF"," GH"],
+    "cases":[["(['EF','GH'],)","EF","GH"],["(['a','ZZ','TT','bc'],)","ZZ","TT"],["(['xy','HH','A'],)","HH","HH"],["(['a'],)","a","a"]]
+  }
+]

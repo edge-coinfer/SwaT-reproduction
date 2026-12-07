@@ -1,0 +1,12 @@
+{
+  "prediction": "The product of two 2-digit numbers is 3774. To find the smaller number, divide 3774 by 2, which gives 1887. The smaller number is 1887.",
+  "tokens": 49,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 51,
+  "index": 124,
+  "id": "MATH/train/prealgebra/576",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

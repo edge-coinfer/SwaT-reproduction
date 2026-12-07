@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 568,
+  "record_id": "gsm8k:test:00568",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Let's solve the problem step by step:\n\n1. Richie scored 80 goals.\n2. Richie scored 20 more goals than Mark, so Mark scored $ 80 - 20 = 60 $ goals.\n3. Richie scored 45 more goals than Anna, so Anna scored $ 80 - 45 = 35 $ goals.\n4. Adding all three goals together: $ 80 + 60 + 35 = 175 $.\n\nThe answer is 175.",
+        "finish_reason": "eos",
+        "tokens": 113,
+        "metrics": {
+          "parsed_prediction": "175",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Let's solve the problem step by step:\n\n1. Richie scored 80 goals.\n2. Richie scored 20 more goals than Mark, so Mark scored $ 80 - 20 = 60 $ goals.\n3. Richie scored 45 more goals than Anna, so Anna scored $ 80 - 45 = 35 $ goals.\n4. Adding all three goals together: $ 80 + 60 + 35 = 175 $.\n\nThe answer is 175.",
+        "finish_reason": "eos",
+        "tokens": 113,
+        "metrics": {
+          "parsed_prediction": "175",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

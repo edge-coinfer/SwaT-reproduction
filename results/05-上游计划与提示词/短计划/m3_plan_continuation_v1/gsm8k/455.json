@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 455,
+  "record_id": "gsm8k:test:00455",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The total volume of the potting soil needed is calculated by multiplying the area of the raised beds by the height of each bed. The area of each bed is 2 feet wide by 8 feet long, so the area is 2 * 8 = 16 square feet. The height of each bed is 2 feet, so the total volume is 16 * 2 = 32 cubic feet. Each bag holds 2 cubic feet, so the total number of bags needed is 32 / 2 = 16. The cost of each bag is $12, so the total cost is 16 * 12 = 192. \n\nThe potting soil cost him $192.",
+        "finish_reason": "eos",
+        "tokens": 153,
+        "metrics": {
+          "parsed_prediction": "192",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The total volume of the raised beds is calculated as follows:\n\n- Each bed has a volume of $2 \\times 8 \\times 2 = 32$ cubic feet.\n- There are 10 beds, so the total volume is $10 \\times 32 = 320$ cubic feet.\n\nEach bag of soil holds 2 cubic feet, so the number of bags needed is $320 / 2 = 160$ bags.\n\nThe cost of each bag is $12, so the total cost is $160 \\times 12 = 1920$.\n\nThe potting soil will cost Bob $1920.",
+        "finish_reason": "eos",
+        "tokens": 144,
+        "metrics": {
+          "parsed_prediction": "1920",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

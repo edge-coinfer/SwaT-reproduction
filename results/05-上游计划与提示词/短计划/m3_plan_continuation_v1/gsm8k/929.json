@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 929,
+  "record_id": "gsm8k:test:00929",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The bus travels 60 miles per hour for 5 hours, so it travels 60 * 5 = 300 miles. The car travels 30 miles per hour for 8 hours, so it travels 30 * 8 = 240 miles. The difference is 300 - 240 = 60 miles. \n\nThe answer is 60.",
+        "finish_reason": "eos",
+        "tokens": 86,
+        "metrics": {
+          "parsed_prediction": "60",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The bus travels 60 miles per hour for 5 hours, so it travels $60 \\times 5 = 300$ miles. The car travels 30 miles per hour for 8 hours, so it travels $30 \\times 8 = 240$ miles. The difference is $300 - 240 = 60$ miles. \n\nThe answer is 60.",
+        "finish_reason": "eos",
+        "tokens": 91,
+        "metrics": {
+          "parsed_prediction": "60",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

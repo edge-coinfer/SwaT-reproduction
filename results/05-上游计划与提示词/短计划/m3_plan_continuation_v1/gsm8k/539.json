@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 539,
+  "record_id": "gsm8k:test:00539",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "# Calculate the total amount to be paid\ntotal = 50 * 1.20\n\n# Calculate the tip\ntip = total * 0.20\n\n# Calculate the total amount paid\ntotal_amount = total + tip\n\n# Output the result\nprint(total_amount)",
+        "finish_reason": "eos",
+        "tokens": 59,
+        "metrics": {
+          "parsed_prediction": "0.20",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The total amount paid is $50.00. The wife wants an additional 20% tip on the $50.00 dinner bill. The tip amount is 20% of $50.00, which is $10.00. Adding this to the original bill, the total amount paid is $50.00 + $10.00 = $60.00. However, the task states that the wife wants to evenly split the check, and the additional tip is paid by the husband. Therefore, the amount paid by the husband is $60.00 - $10.00 = $50.00. \n\nThe final answer is 50.",
+        "finish_reason": "eos",
+        "tokens": 155,
+        "metrics": {
+          "parsed_prediction": "50",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

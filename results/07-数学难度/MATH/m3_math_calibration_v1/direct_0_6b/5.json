@@ -1,0 +1,11 @@
+{
+  "prediction": "To find the sum of the distinct prime factors of $5^5 - 5^3$, we first factorize the expression:\n\n$$\n5^5 - 5^3 = 5^3(5^2 - 1) = 5^3 \\cdot 24\n$$\n\nNow, factorize $24$:\n\n$$\n24 = 2^3 \\cdot 3\n$$\n\nSo the prime factors of $5^5 - 5^3$ are $2$, $3$, and $5$. The distinct prime factors are $2$, $3$, and $5$.\n\nThe sum of these distinct prime factors is:\n\n$$\n2 + 3 + 5 = 10\n$$\n\n#### 10",
+  "finish_reason": "eos",
+  "tokens": 159,
+  "extracted": 10,
+  "correct": true,
+  "gold": 10,
+  "index": 5,
+  "id": "MATH/train/algebra/725",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

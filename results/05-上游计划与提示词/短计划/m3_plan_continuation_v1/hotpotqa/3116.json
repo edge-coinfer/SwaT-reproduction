@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 3116,
+  "record_id": "hotpotqa_bridge:validation:5aba5e2555429955dce3edf1",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "at the Wanda Metropolitano",
+        "finish_reason": "eos",
+        "tokens": 8,
+        "metrics": {
+          "parsed_prediction": "at wanda metropolitano",
+          "exact_match": 0.0,
+          "f1": 0.8
+        }
+      },
+      "plan": {
+        "prediction": "at the Wanda Metropolitano",
+        "finish_reason": "eos",
+        "tokens": 8,
+        "metrics": {
+          "parsed_prediction": "at wanda metropolitano",
+          "exact_match": 0.0,
+          "f1": 0.8
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "prediction": "The equation is $-35 = -x^2 - 2x$. To find the product of the solutions, we first rewrite it in standard quadratic form:\n\n$$\nx^2 + 2x - 35 = 0\n$$\n\nThe product of the solutions of a quadratic equation $ax^2 + bx + c = 0$ is given by $c/a$. Here, $a = 1$, $b = 2$, and $c = -35$. Therefore, the product of the solutions is:\n\n$$\n\\frac{-35}{1} = -35\n$$\n\nThe final answer is:\n\n#### -35",
+  "finish_reason": "eos",
+  "tokens": 138,
+  "extracted": -35,
+  "correct": true,
+  "gold": -35,
+  "index": 111,
+  "id": "MATH/train/algebra/165",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

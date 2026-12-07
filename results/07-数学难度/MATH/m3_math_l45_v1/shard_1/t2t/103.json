@@ -1,0 +1,16 @@
+{
+  "prediction": "#### 65\n\nThe distance between points $A$ and $B$ is $\\frac{\\sqrt{65}}{4}$, so $m - n = 65 - 4 = 61$. \n\n#### 61",
+  "tokens": 51,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nThe line $y = 3$ intersects the graph of $y = 4x^2 + x - 1$ at the points $A$ and $B$. The distance between $A$ and $B$ can be written as $\\frac{\\sqrt{m}}{n}$, where $m$ and $n$ are positive integers that do not share any factors other than one. Find the value of $m - n$.\n</TASK>\n\n<ANALYSIS>\nTo find the points of intersection between the line $y = 3$ and the parabola $y = 4x^2 + x - 1$, set the two equations equal to each other:\n\n$$\n3 = 4x^2 + x - 1\n$$\n\nSimplify this equation:\n\n$$\n4x^2 + x - 4 = 0\n$$\n\nThis is a quadratic equation. The solutions to this equation will give the x-coordinates of points $A$ and $B$. Let the roots be $x_1$ and $x_2$. The distance between points $A$ and $B$ can be found using the distance formula. Since both points lie on the line $y = 3$, their y-coordinates are the same, so the distance between them is simply the absolute difference of their x-coordinates:\n\n$$\n\\text{Distance} = |x_1 - x_2|\n$$\n\nUsing the quadratic formula, the roots of $4x^2 + x - 4 = 0$ are:\n\n$$\nx = \\frac{-1 \\pm \\sqrt{1^2 - 4(4)(-4)}}{2(4)} = \\frac{-1 \\pm \\sqrt{1 + 64}}{8} = \\frac{-1 \\pm \\sqrt{65}}{8}\n$$\n\nSo, the distance between $A$ and $B$ is:\n\n$$\n\\left| \\frac{-1 + \\sqrt{65}}{8} - \\frac{-1 - \\sqrt{65}}{8} \\right| = \\left| \\frac{2\\sqrt{65}}{8} \\right| = \\frac{\\sqrt{65}}{4}\n$$\n\nThis matches the form $\\frac{\\sqrt{m}}{n}$, where $m = 65$ and $n = 4$. Since 65 and 4 are coprime, this is the simplified form.\n\nA useful consistency check is to verify that the discriminant of the quadratic equation is positive, which it is ($65 > 0$), ensuring that the line intersects the parabola at two distinct points. This confirms that the distance between $A$ and $B$ is indeed real and non-zero.",
+    "tokens": 588,
+    "finish_reason": "eos"
+  },
+  "extracted": 61,
+  "correct": true,
+  "gold": 61,
+  "index": 103,
+  "id": "MATH/train/algebra/743",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

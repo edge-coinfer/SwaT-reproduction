@@ -1,0 +1,12 @@
+{
+  "prediction": "We are given the equations:\n- $ xy = 24 $\n- $ xz = 48 $\n- $ yz = 72 $\n\nWe need to find the value of $ x + y + z $.\n\n1. From $ xz = 48 $, we can express $ z = \\frac{48}{x} $.\n2. Substitute $ z $ into $ yz = 72 $: $ y \\cdot \\frac{48}{x} = 72 $, so $ y = \\frac{72x}{48} = \\frac{3x}{2} $.\n3. Substitute $ y $ into $ xy = 24 $: $ x \\cdot \\frac{3x}{2} = 24 $, so $ \\frac{3x^2}{2} = 24 $, which gives $ x^2 = 16 $, so $ x = 4 $ (since $ x $ is positive).\n\n4. Using $ x = 4 $, we find:\n   - $ z = \\frac{48}{4} = 12 $\n   - $ y = \\frac{3x}{2} = \\frac{3 \\cdot 4}{2} = 6 $\n\n5. Therefore, $ x + y + z = 4 + 6 + 12 = 22 $.\n\nThe answer is $ 22 $.",
+  "tokens": 306,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 22,
+  "correct": true,
+  "gold": 22,
+  "index": 87,
+  "id": "MATH/train/algebra/1509",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

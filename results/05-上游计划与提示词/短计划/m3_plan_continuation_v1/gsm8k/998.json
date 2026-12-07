@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 998,
+  "record_id": "gsm8k:test:00998",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "100 guests\n15 cookies per guest\n1/2 of 15 = 7.5\n7.5 / 15 = 0.5\n0.5 * 15 = 7.5\n7.5 / 15 = 0.5\n0.5 * 15 = 7.5\n7.5 / 15 = 0.5\n0.5 * 15 = 7.5\n7.5 / 15 = 0.5\n0.5 * 15 = 7.5\n7.5 / 15 = 0.5\n0.5 * 15 = 7.5\n7.5 / 15 = 0.5\n0.5 * 15 = 7.5\n7.5 / 15 = 0.5\n0.5 * 15 = 7.5\n7.5 / 15 = 0.5\n0.5 * 15 = 7.5\n7.5 / 15 = 0.5\n0.5 * 15 = 7.5\n7.5 / 15 = 0.5\n0.5 * 15 = 7.5\n7.5 / 15 = 0.5\n0.5 * 15 = 7.5\n7.5 / 15 = 0.5\n0.5 * 15 = 7.5\n7.5 / 15 = 0.5\n0.5 * 15 = 7.5\n7.5 / 15 = 0.5\n0.5 * 15 = 7.5\n7.5 / 15 = 0.5\n0.5 * 15 = 7.5\n7.5 / 15 = 0.5\n0.5 * 15 = 7.5\n7.5 / 15 = 0.5\n0.5 * 15 = 7.5\n7.5 / 15 = 0.5\n0.5 * 15 = 7.5\n7.5 / 15 = 0.5\n0.5 * 15",
+        "finish_reason": "cutoff",
+        "tokens": 512,
+        "metrics": {
+          "parsed_prediction": "15",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. There are 100 guests in the reception, and each guest brought 15 cookies.  \n2. The total number of cookies is $ 100 \\times 15 = 1500 $.  \n3. The bride gave 1/2 of the cookies to the church next door.  \n4. Each person in the church next door got 15 cookies.  \n5. The number of people in the church next door is $ 1500 \\div 15 = 100 $.  \n\nAnswer: 100",
+        "finish_reason": "eos",
+        "tokens": 120,
+        "metrics": {
+          "parsed_prediction": "100",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

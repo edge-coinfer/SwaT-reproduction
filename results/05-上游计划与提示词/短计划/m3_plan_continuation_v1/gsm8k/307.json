@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 307,
+  "record_id": "gsm8k:test:00307",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Let's solve the problem step by step:\n\n1. Joey loses 8 pounds in 4 weeks.\n2. Sandy needs to lose the same amount of weight that Joey loses in a single week.\n3. To find out how many weeks it will take Sandy to lose the same amount of weight, we divide the total weight Joey loses by the weight he loses in a week.\n4. So, the number of weeks is $ \\frac{8 \\text{ pounds}}{8 \\text{ pounds/week}} = 1 \\text{ week} $.\n\nAnswer: 1",
+        "finish_reason": "eos",
+        "tokens": 118,
+        "metrics": {
+          "parsed_prediction": "1",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Let $ x $ be the number of weeks it takes Sandy to lose the same amount of weight that Joey loses in a single week. We are told that Joey loses 8 pounds in 4 weeks, so in one week, Joey loses $ \\frac{8}{4} = 2 $ pounds. Therefore, Sandy will lose 2 pounds per week. To lose 8 pounds, Sandy will take $ \\frac{8}{2} = 4 $ weeks. \n\nFinal answer: 4",
+        "finish_reason": "eos",
+        "tokens": 102,
+        "metrics": {
+          "parsed_prediction": "4",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

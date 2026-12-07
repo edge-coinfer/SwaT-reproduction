@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1080,
+  "record_id": "gsm8k:test:01080",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "# Calculate the number of jellyfish created by 5 springs working at the same rate in 4 hours\n# Each second, 1 jellyfish is created\n# 4 hours = 4 * 60 * 60 = 14400 seconds\n# 5 springs * 1 jellyfish per spring * 14400 seconds = 72000 jellyfish\n\n# Final answer\nfinal_answer = 5 * 14400\nfinal_answer = 72000\n\n# Output the result\nprint(final_answer)",
+        "finish_reason": "eos",
+        "tokens": 122,
+        "metrics": {
+          "parsed_prediction": "72000",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "1. **Determine the rate of jellyfish creation per second**:\n   - Every second, 1 jellyfish is created.\n   - So, the rate is 1 jellyfish per second.\n\n2. **Calculate the number of jellyfish created in 4 hours**:\n   - 4 hours = 4 × 3600 seconds = 14,400 seconds.\n   - Multiply the rate by the time: 1 jellyfish/second × 14,400 seconds = 14,400 jellyfish.\n\n3. **Answer**:\n   - The number of jellyfish created is 14,400.",
+        "finish_reason": "eos",
+        "tokens": 140,
+        "metrics": {
+          "parsed_prediction": "14400",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

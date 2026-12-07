@@ -1,0 +1,16 @@
+{
+  "prediction": "#### 12\n\nThe value of $x + y + z$ is 12.",
+  "tokens": 20,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nIf $x$, $y$, and $z$ are positive with $xy=24$, $xz = 48$, and $yz=72$, what is the value of $x+y+z$?\n</TASK>\n\n<ANALYSIS>\nWe are given three equations involving the products of pairs of variables: $xy = 24$, $xz = 48$, and $yz = 72$. To find $x + y + z$, we can first solve for the individual variables by multiplying all three equations together. This gives us $(xy)(xz)(yz) = 24 \\cdot 48 \\cdot 72$, which simplifies to $x^2 y^2 z^2 = 24 \\cdot 48 \\cdot 72$. Taking the square root of both sides, we get $xyz = \\sqrt{24 \\cdot 48 \\cdot 72}$. Once we have $xyz$, we can solve for each variable individually by dividing $xyz$ by the product of the other two variables. A useful consistency check is to verify that the values of $x$, $y$, and $z$ satisfy all three original equations.",
+    "tokens": 253,
+    "finish_reason": "eos"
+  },
+  "extracted": null,
+  "correct": false,
+  "gold": 22,
+  "index": 87,
+  "id": "MATH/train/algebra/1509",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

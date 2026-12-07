@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 236,
+  "record_id": "gsm8k:test:00236",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Ram uses 25 pens and then uses them to make new pens when the ink runs low. He can save money by mixing the ink from five empty pens to make one full pen. If he buys 25 pens and uses them to make new pens when the ink runs low, how many total pens does he get to have?\n\nSolve the problem. You may include necessary calculations. End with a separate final line exactly in the form of 25.\n\nRam uses 25 pens and then uses them to make new pens when the ink runs low. He can save money by mixing the ink from five empty pens to make one full pen. If he buys 25 pens and uses them to make new pens when the ink runs low, how many total pens does he get to have?\n\nSolve the problem. You may include necessary calculations. End with a separate final line exactly in the form of 25.\n\nRam uses 25 pens and then uses them to make new pens when the ink runs low. He can save money by mixing the ink from five empty pens to make one full pen. If he buys 25 pens and uses them to make new pens when the ink runs low, how many total pens does he get to have?\n\nSolve the problem. You may include necessary calculations. End with a separate final line exactly in the form of 25.\n\nRam uses 25 pens and then uses them to make new pens when the ink runs low. He can save money by mixing the ink from five empty pens to make one full pen. If he buys 25 pens and uses them to make new pens when the ink runs low, how many total pens does he get to have?\n\nSolve the problem. You may include necessary calculations. End with a separate final line exactly in the form of 25.\n\nRam uses 25 pens and then uses them to make new pens when the ink runs low. He can save money by mixing the ink from five empty pens to make one full pen. If he buys 25 pens and uses them to make new pens when the ink runs low, how many total pens does he get to have?",
+        "finish_reason": "eos",
+        "tokens": 444,
+        "metrics": {
+          "parsed_prediction": "25",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Ram uses 25 pens and mixes the ink from five empty pens to make one full pen. He then uses them to make new pens when the ink runs low. \n\n1. He buys 25 pens.\n2. He mixes 5 pens to make 1 full pen.\n3. He uses 25 pens to make 5 full pens.\n4. He uses 5 full pens to make 25 new pens.\n\nTotal pens: 25 + 5 = 30.\n\nAnswer: 30",
+        "finish_reason": "eos",
+        "tokens": 108,
+        "metrics": {
+          "parsed_prediction": "30",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

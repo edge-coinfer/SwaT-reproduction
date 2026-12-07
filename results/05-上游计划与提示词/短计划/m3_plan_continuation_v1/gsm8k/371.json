@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 371,
+  "record_id": "gsm8k:test:00371",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "14 + 14 + 14 + 14 = 56",
+        "finish_reason": "eos",
+        "tokens": 18,
+        "metrics": {
+          "parsed_prediction": "56",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. On Friday, the store sold 14 pairs of tennis shoes.\n2. On Saturday, they sold double that number, so 14 × 2 = 28 pairs.\n3. On Sunday, they sold one-half the amount that they did the day before, so 28 × 0.5 = 14 pairs.\n4. However, six people returned their pairs because they didn't fit, so we subtract 6 from the total.\n5. The total number of tennis shoes sold by the end of the sale is 14 + 28 + 14 - 6 = 52.\n\nAnswer: 52",
+        "finish_reason": "eos",
+        "tokens": 137,
+        "metrics": {
+          "parsed_prediction": "52",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

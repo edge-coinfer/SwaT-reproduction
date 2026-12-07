@@ -1,0 +1,12 @@
+{
+  "prediction": "Solve for $y$:  \n$3y + 7y = 282 - 8y - 3$  \n$10y = 282 - 8y - 3$  \n$10y + 8y = 279$  \n$18y = 279$  \n$y = 16$",
+  "tokens": 79,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 17,
+  "index": 124,
+  "id": "MATH/train/prealgebra/508",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

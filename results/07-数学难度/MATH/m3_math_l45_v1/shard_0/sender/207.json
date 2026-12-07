@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nSuppose that $f(x)$ and $g(x)$ are functions on $\\mathbb{R}$ such that the range of $f$ is $[-5,3]$, and the range of $g$ is $[-2,1]$.  The range of $f(x) \\cdot g(x)$ is $[a,b]$.  What is the largest possible value of $b$?\n</TASK>\n\n<ANALYSIS>\nTo find the largest possible value of $b$, the upper bound of the range of $f(x) \\cdot g(x)$, we need to consider the product of values from the ranges of $f(x)$ and $g(x)$.  The maximum product will occur when the values of $f(x)$ and $g(x)$ are both at their maximums or both at their minimums, depending on the signs of the values.  However, since the ranges of $f(x)$ and $g(x)$ include both positive and negative values, we need to consider all possible combinations of values from the two ranges to find the maximum product.  A useful consistency check is to consider the product of the maximum positive value of $f(x)$ with the maximum positive value of $g(x)$, and the product of the minimum negative value of $f(x)$ with the minimum negative value of $g(x)$, as these are the two cases that could potentially yield the largest product.  We also need to consider the product of the maximum positive value of $f(x)$ with the minimum negative value of $g(x)$, and the product of the minimum negative value of $f(x)$ with the maximum positive value of $g(x)$, as these could also yield large products.  The largest of these products will be the value of $b$.\n</ANALYSIS>",
+  "finish_reason": "eos",
+  "tokens": 376,
+  "index": 207,
+  "id": "MATH/train/algebra/251",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

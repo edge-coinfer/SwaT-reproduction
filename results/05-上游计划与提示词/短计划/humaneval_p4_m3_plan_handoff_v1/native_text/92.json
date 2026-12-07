@@ -1,0 +1,87 @@
+{
+  "task_id": "HumanEval/92",
+  "conditions": {
+    "empty": {
+      "prediction": "```python\ndef prefix(x, y, z):\n    return any_int(x, y, z)\n```",
+      "answer_ids": [
+        73594,
+        12669,
+        198,
+        750,
+        9252,
+        2075,
+        11,
+        379,
+        11,
+        1147,
+        982,
+        262,
+        470,
+        894,
+        4042,
+        2075,
+        11,
+        379,
+        11,
+        1147,
+        340,
+        73594
+      ],
+      "finish_reason": "eos",
+      "execution": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "plan": {
+      "prediction": "```python\ndef any_int(x, y, z):\n    return (x == y + z) or (y == x + z) or (z == x + y)\n```",
+      "answer_ids": [
+        73594,
+        12669,
+        198,
+        750,
+        894,
+        4042,
+        2075,
+        11,
+        379,
+        11,
+        1147,
+        982,
+        262,
+        470,
+        320,
+        87,
+        621,
+        379,
+        488,
+        1147,
+        8,
+        476,
+        320,
+        88,
+        621,
+        856,
+        488,
+        1147,
+        8,
+        476,
+        320,
+        89,
+        621,
+        856,
+        488,
+        379,
+        340,
+        73594
+      ],
+      "finish_reason": "eos",
+      "execution": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 49,
+  "record_id": "gsm8k:test:00049",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The building has 15 floors, each with 8 units, so the total number of units is 15 × 8 = 120. Since 3/4 of the building is occupied, the number of unoccupied units is 120 - (3/4 × 120) = 120 - 90 = 30. \n\nThe total number of unoccupied units in the building is 30.",
+        "finish_reason": "eos",
+        "tokens": 96,
+        "metrics": {
+          "parsed_prediction": "30",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "1. The building has 15 floors, and each floor contains 8 units.\n2. The building is occupied by 3/4 of the units.\n3. Calculate the total number of units: $15 \\times 8 = 120$.\n4. Calculate the number of occupied units: $120 \\times \\frac{3}{4} = 90$.\n5. Subtract the number of occupied units from the total to find the number of unoccupied units: $120 - 90 = 30$.\n\nThe total number of unoccupied units in the building is 30.",
+        "finish_reason": "eos",
+        "tokens": 133,
+        "metrics": {
+          "parsed_prediction": "30",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

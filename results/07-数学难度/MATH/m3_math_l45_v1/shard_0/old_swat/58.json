@@ -1,0 +1,12 @@
+{
+  "prediction": "The Mumblian alphabet has 5 letters, and every word in the Mumblian language has no more than 3 letters. The total number of possible words is calculated as follows:\n\n- The number of letters in the alphabet is 5.\n- The number of possible letters is 5.\n- The number of possible words with 1 letter is 5.\n- The number of possible words with 2 letters is $5 \\times 5 = 25$.\n- The number of possible words with 3 letters is $5 \\times 5 \\times 5 = 125$.\n\nAdding these together: $5 + 25 + 125 = 155$.\n\nThe total number of possible words is 155.\n\nAnswer: 155",
+  "tokens": 165,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 155,
+  "correct": true,
+  "gold": 155,
+  "index": 58,
+  "id": "MATH/train/prealgebra/918",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

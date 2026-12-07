@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 196,
+  "record_id": "gsm8k:test:00196",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "200 - 4 * 40 = 120",
+        "finish_reason": "eos",
+        "tokens": 15,
+        "metrics": {
+          "parsed_prediction": "120",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Each restaurant receives 2 pounds of carrots, and there are 40 restaurants. So, the total number of pounds of carrots is $ 40 \\times 2 = 80 $ pounds. Since 200 pounds are to be distributed, the number of pounds not used is $ 200 - 80 = 120 $.\n\nFinal answer: 120",
+        "finish_reason": "eos",
+        "tokens": 83,
+        "metrics": {
+          "parsed_prediction": "120",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

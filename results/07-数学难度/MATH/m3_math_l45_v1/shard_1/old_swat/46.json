@@ -1,0 +1,12 @@
+{
+  "prediction": "Each person shook hands with everyone except their spouse. There are 5 couples, so there are 5 spouses. Each person shook hands with 4 others, so the total number of handshakes is $5 \\times 4 = 20$. However, since each handshake involves two people, we divide by 2 to get the total number of handshakes: $20 / 2 = 10$. \n\nFinal answer: 10",
+  "tokens": 94,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 10,
+  "correct": false,
+  "gold": 40,
+  "index": 46,
+  "id": "MATH/train/prealgebra/324",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

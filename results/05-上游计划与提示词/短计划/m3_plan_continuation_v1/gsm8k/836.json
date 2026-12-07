@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 836,
+  "record_id": "gsm8k:test:00836",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Kora made 20 dishes, Rory made 20 + 20 = 40 dishes, and Jada made 2 * 40 = 80 dishes. Together, they made 20 + 40 + 80 = 140 clay dishes.",
+        "finish_reason": "eos",
+        "tokens": 62,
+        "metrics": {
+          "parsed_prediction": "140",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Kora made 20 dishes, Rory made 20 + 20 = 40 dishes, and Jada made 2 * 40 = 80 dishes. Together, they made 20 + 40 + 80 = 140 clay dishes. \n\nAnswer: 140",
+        "finish_reason": "eos",
+        "tokens": 69,
+        "metrics": {
+          "parsed_prediction": "140",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

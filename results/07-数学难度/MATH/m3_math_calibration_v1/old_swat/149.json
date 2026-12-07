@@ -1,0 +1,12 @@
+{
+  "prediction": "Solve for $x$: $\\frac{6x^2 + 1111x + 1}{2x+37} = 3x + 1$.\n\nStep 1: Multiply both sides by $2x + 37$ to eliminate the denominator:\n\n$$\n6x^2 + 1111x + 1 = (3x + 1)(2x + 37)\n$$\n\nStep 2: Expand the right-hand side:\n\n$$\n(3x + 1)(2x + 37) = 6x^2 + 111x + 37\n$$\n\nStep 3: Subtract the right-hand side from both sides:\n\n$$\n6x^2 + 1111x + 1 - (6x^2 + 111x + 37) = 0\n$$\n\n$$\n1000x - 36 = 0\n$$\n\nStep 4: Solve for $x$:\n\n$$\nx = \\frac{36}{1000} = \\frac{9}{250}\n$$\n\nFinal answer: $x = \\frac{9}{250}$",
+  "tokens": 259,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": -18,
+  "index": 149,
+  "id": "MATH/train/algebra/733",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

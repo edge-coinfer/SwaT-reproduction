@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 249,
+  "record_id": "gsm8k:test:00249",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Sue ate 4 times as many cookies as her sister on Monday, so she ate 4 * 5 = 20 cookies on Monday. On Tuesday, she ate twice as many as her sister, so she ate 2 * 5 = 10 cookies. Total calories consumed by Sue: 20 + 10 = 30. Her sister ate 5 cookies on Monday and 13 on Tuesday, so total calories: 5 + 13 = 18. The difference in calories is 30 - 18 = 12. \n\nAnswer: 12",
+        "finish_reason": "eos",
+        "tokens": 128,
+        "metrics": {
+          "parsed_prediction": "12",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Sue ate 4 times as many cookies as her sister on Monday, so she ate 4 × 5 = 20 cookies on Monday. On Tuesday, she ate twice as many as her sister, so she ate 2 × 5 = 10 cookies on Tuesday. Total cookies eaten by Sue: 20 + 10 = 30. Total cookies eaten by her sister: 5 + 13 = 18. The difference in calories: 30 - 18 = 12. Since 1 cookie has 200 calories, Sue consumed 12 × 200 = 2400 calories more than her sister. \n\nAnswer: 2400",
+        "finish_reason": "eos",
+        "tokens": 153,
+        "metrics": {
+          "parsed_prediction": "2400",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nAt the end of a game, each of the five members of a basketball team shake hands with each of the five members of the other team, and all of the players shake hands with the two referees. How many handshakes occur?\n</TASK>\n\n<ANALYSIS>\nThe task involves calculating the total number of handshakes between two basketball teams and their referees. First, we need to calculate the handshakes between the two teams. Each of the five players on one team shakes hands with each of the five players on the other team, resulting in 5 x 5 = 25 handshakes. Next, we consider the handshakes between all players and the two referees. There are 10 players in total (5 on each team), and each player shakes hands with both referees, resulting in 10 x 2 = 20 handshakes. The total number of handshakes is the sum of these two values.\n\nA useful consistency check is to ensure that the number of handshakes between players and referees is correctly calculated by multiplying the number of players by the number of referees. Additionally, the handshakes between the two teams should be verified by confirming that each player on one team shakes hands with each player on the other team.",
+  "finish_reason": "eos",
+  "tokens": 263,
+  "index": 28,
+  "id": "MATH/train/prealgebra/1068",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

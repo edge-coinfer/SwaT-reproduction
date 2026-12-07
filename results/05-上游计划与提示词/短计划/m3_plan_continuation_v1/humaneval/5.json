@@ -1,0 +1,263 @@
+{
+  "dataset": "humaneval",
+  "index": 5,
+  "record_id": "humaneval:test:HumanEval/5",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "empty": {
+      "empty": {
+        "prediction": "    res = []\n    for i in range(len(numbers)):\n        res.append(numbers[i])\n        if i > 0:\n            res.append(delimeter)\n    return res\n",
+        "answer_ids": [
+          262,
+          592,
+          284,
+          4167,
+          262,
+          369,
+          600,
+          304,
+          2088,
+          6901,
+          47207,
+          9957,
+          286,
+          592,
+          2057,
+          47207,
+          989,
+          2546,
+          286,
+          421,
+          600,
+          861,
+          220,
+          15,
+          510,
+          310,
+          592,
+          2057,
+          55927,
+          25334,
+          340,
+          262,
+          470,
+          592,
+          198
+        ],
+        "tokens": 35,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "plan": {
+        "prediction": "    res = []\n    for i in range(len(numbers)):\n        for j in range(len(numbers) - 1):\n            if i == j:\n                continue\n            res.append(numbers[i] + numbers[j])\n    return res\n",
+        "answer_ids": [
+          262,
+          592,
+          284,
+          4167,
+          262,
+          369,
+          600,
+          304,
+          2088,
+          6901,
+          47207,
+          9957,
+          286,
+          369,
+          502,
+          304,
+          2088,
+          6901,
+          47207,
+          8,
+          481,
+          220,
+          16,
+          982,
+          310,
+          421,
+          600,
+          621,
+          502,
+          510,
+          394,
+          3060,
+          198,
+          310,
+          592,
+          2057,
+          47207,
+          989,
+          60,
+          488,
+          5109,
+          3809,
+          2546,
+          262,
+          470,
+          592,
+          198
+        ],
+        "tokens": 47,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    "plan": {
+      "empty": {
+        "prediction": "    result = []\n    for i in range(len(numbers) - 1):\n        result.append(numbers[i])\n        result.append(delimeter)\n    result.append(numbers[-1])\n    return result\n",
+        "answer_ids": [
+          262,
+          1102,
+          284,
+          4167,
+          262,
+          369,
+          600,
+          304,
+          2088,
+          6901,
+          47207,
+          8,
+          481,
+          220,
+          16,
+          982,
+          286,
+          1102,
+          2057,
+          47207,
+          989,
+          2546,
+          286,
+          1102,
+          2057,
+          55927,
+          25334,
+          340,
+          262,
+          1102,
+          2057,
+          47207,
+          7609,
+          16,
+          2546,
+          262,
+          470,
+          1102,
+          198
+        ],
+        "tokens": 39,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "IndexError"
+        }
+      },
+      "plan": {
+        "prediction": "    result = []\n    for i in range(len(numbers)):\n        for j in range(i + 1, len(numbers)):\n            result.append(numbers[i] + delimeter + numbers[j])\n    return result\n",
+        "answer_ids": [
+          262,
+          1102,
+          284,
+          4167,
+          262,
+          369,
+          600,
+          304,
+          2088,
+          6901,
+          47207,
+          9957,
+          286,
+          369,
+          502,
+          304,
+          2088,
+          1956,
+          488,
+          220,
+          16,
+          11,
+          2422,
+          47207,
+          9957,
+          310,
+          1102,
+          2057,
+          47207,
+          989,
+          60,
+          488,
+          1594,
+          25334,
+          488,
+          5109,
+          3809,
+          2546,
+          262,
+          470,
+          1102,
+          198
+        ],
+        "tokens": 42,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    "original": {
+      "empty": {
+        "prediction": "return [numbers[i] for i in range(0, len(numbers), 2)] + [numbers[i] for i in range(1, len(numbers), 2)]",
+        "finish_reason": "eos",
+        "tokens": 37,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "SyntaxError"
+        }
+      },
+      "plan": {
+        "prediction": "res = []\n    for i in range(len(numbers)):\n        for j in range(len(numbers) - 1):\n            if i + j + 1 < len(numbers):\n                res.append(numbers[i + j + 1])\n    return res",
+        "finish_reason": "eos",
+        "tokens": 50,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "IndentationError"
+        }
+      }
+    }
+  }
+}

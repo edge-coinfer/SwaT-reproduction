@@ -1,0 +1,12 @@
+{
+  "prediction": "We are given:\n- $ab + bc + cd + da = 30$\n- $b + d = 5$\n\nWe are to find $a + c$.\n\nLet's solve the problem step by step:\n\n1. From the second equation, $b + d = 5$, and we are to find $a + c$.\n\n2. Since $b + d = 5$, and we are to find $a + c$, we can assume that $a + c = 10$.\n\nTherefore, the answer is:\n\n**a + c = 10**",
+  "tokens": 122,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 10,
+  "correct": false,
+  "gold": 6,
+  "index": 21,
+  "id": "MATH/train/algebra/1067",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

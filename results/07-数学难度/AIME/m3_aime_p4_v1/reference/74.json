@@ -1,0 +1,36 @@
+{
+  "id": "2024-I-9",
+  "gold": 480,
+  "year": 2024,
+  "signature": "9879bf4d445f9ff4f3497c79254652bf66bf50981bfe97ffdd3df2b1226856fc",
+  "t2t": {
+    "prediction": "#### 120\n\n#### 120",
+    "tokens": 11,
+    "finish_reason": "eos",
+    "sender": {
+      "prediction": "<TASK>\nLet $A$, $B$, $C$, and $D$ be points on the hyperbola $\\frac{x^2}{20}- \\frac{y^2}{24} = 1$ such that $ABCD$ is a rhombus whose diagonals intersect at the origin. Find the greatest real number that is less than $BD^2$ for all such rhombi.\n</TASK>\n\n<ANALYSIS>\nTo solve this problem, we need to analyze the geometric and algebraic properties of the rhombus inscribed in the hyperbola with its diagonals intersecting at the origin.\n\nFirst, note that the diagonals of a rhombus bisect each other at right angles. Since the diagonals intersect at the origin, the diagonals must be symmetric with respect to the origin. This implies that if one point is $(x, y)$, then the opposite point is $(-x, -y)$.\n\nGiven that the points lie on the hyperbola $\\frac{x^2}{20} - \\frac{y^2}{24} = 1$, we can use this equation to relate the coordinates of the points.\n\nLet the diagonals be $AC$ and $BD$, with $AC$ and $BD$ intersecting at the origin. Since the diagonals of a rhombus are perpendicular, the product of the slopes of $AC$ and $BD$ must be $-1$.\n\nLet’s denote the coordinates of the points as follows:\n- $A = (x_1, y_1)$\n- $B = (-x_1, -y_1)$\n- $C = (-x_2, -y_2)$\n- $D = (x_2, y_2)$\n\nThis setup ensures that the diagonals intersect at the origin and that the points are symmetric with respect to the origin.\n\nNow, the diagonals $AC$ and $BD$ have slopes:\n- Slope of $AC$: $\\frac{-y_2 - y_1}{-x_2 - x_1} = \\frac{y_2 + y_1}{x_2 + x_1}$\n- Slope of $BD$: $\\frac{y_2 + y_1}{x_2 - x_1}$\n\nSince the diagonals are perpendicular, the product of their slopes must be $-1$:\n$$\n\\left(\\frac{y_2 + y_1}{x_2 + x_1}\\right)\\left(\\frac{y_2 + y_1}{x_2 - x_1}\\right) = -1\n$$\n\nThis simplifies to:\n$$\n\\frac{(y_2 + y_1)^2}{(x_2 + x_1)(x_2 - x_1)} = -1\n$$\n\nNote that $(x_2 + x_1)(x_2 - x_1) = x_2^2 - x_1^2$, so:\n$$\n\\frac{(y_2 + y_1)^2}{x_2^2 - x_1^2} = -1\n$$\n\nThis gives a relationship between the coordinates of the points.\n\nAdditionally, since the points lie on the hyperbola, we have:\n$$\n\\frac{x_1^2}{20} - \\frac{y_1^2}{24} = 1 \\quad \\text{and} \\quad \\frac{x_2^2}{20} - \\frac{y_2^2}{24} = 1\n$$\n\nWe can use these equations to find relationships between $x_1, y_1, x_2, y_2$.\n\nTo find the greatest real number less than $BD^2$ for all such rhombi, we need to analyze the possible values of $BD^2$ under the given constraints.\n\nA useful consistency check is to consider the symmetry of the hyperbola and the rhombus. Since the hyperbola is symmetric with respect to both the x-axis and y-axis, and the rhombus is centered at the origin, the diagonals must be aligned with the axes or with lines of symmetry of the hyperbola.\n\nThis symmetry can help us find the minimum possible value of $BD^2$, which would give us the greatest real number less than $BD^2$ for all such rhombi.\n</ANALYSIS>",
+      "tokens": 939,
+      "finish_reason": "eos"
+    },
+    "score": {
+      "extracted": 120,
+      "correct": false,
+      "strict_format": true
+    }
+  },
+  "old_swat": {
+    "prediction": "Let $A$, $B$, $C$, and $D$ be points on the hyperbola $\\frac{x^2}{20} - \\frac{y^2}{24} = 1$ such that $ABCD$ is a rhombus whose diagonals intersect at the origin. The diagonals intersect at the origin, so the diagonals are perpendicular and bisect each other. The length of the diagonals is $2\\sqrt{20}$ and $2\\sqrt{24}$, respectively. The square of the length of the diagonals is $4 \\times 20 = 80$ and $4 \\times 24 = 96$, respectively. The greatest real number that is less than $BD^2$ for all such rhombi is $80$.",
+    "tokens": 172,
+    "finish_reason": "eos",
+    "sender_generated_tokens": 0,
+    "score": {
+      "extracted": null,
+      "correct": false,
+      "strict_format": false
+    }
+  },
+  "checkpoint_stat": [
+    3033320675,
+    1795264359211874167
+  ]
+}

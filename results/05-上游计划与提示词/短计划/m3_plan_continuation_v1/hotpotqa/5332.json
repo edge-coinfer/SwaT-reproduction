@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 5332,
+  "record_id": "hotpotqa_bridge:validation:5a7755c65542993569682d54",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Illankai Tamil Arasu Kachchiya",
+        "finish_reason": "eos",
+        "tokens": 10,
+        "metrics": {
+          "parsed_prediction": "illankai tamil arasu kachchiya",
+          "exact_match": 0.0,
+          "f1": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Tamil National Alliance",
+        "finish_reason": "eos",
+        "tokens": 4,
+        "metrics": {
+          "parsed_prediction": "tamil national alliance",
+          "exact_match": 0.0,
+          "f1": 0.0
+        }
+      }
+    }
+  }
+}

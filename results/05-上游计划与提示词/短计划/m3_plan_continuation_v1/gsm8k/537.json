@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 537,
+  "record_id": "gsm8k:test:00537",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The first book is 31 mm thick, the second is 50 mm thick, the third is 5 mm less than the second, so 45 mm thick, and the fourth is twice as thick as the first, so 62 mm thick. The total thickness is 31 + 50 + 45 + 62 = 188 mm.",
+        "finish_reason": "eos",
+        "tokens": 81,
+        "metrics": {
+          "parsed_prediction": "188",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The first book is 31 mm thick, the second is 50 mm thick, the third is 5 mm less than the second, so 45 mm thick, and the fourth is twice as thick as the first, so 62 mm thick. Adding these together: 31 + 50 + 45 + 62 = 188 mm. The total thickness of the four books is 188 mm.",
+        "finish_reason": "eos",
+        "tokens": 95,
+        "metrics": {
+          "parsed_prediction": "188",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

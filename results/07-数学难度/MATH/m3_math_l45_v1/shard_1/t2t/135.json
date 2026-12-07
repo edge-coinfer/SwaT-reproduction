@@ -1,0 +1,16 @@
+{
+  "prediction": "#### 19\n\nThe number of lattice points on the graph of the equation $x^2 - y^2 = 47$ is 19.",
+  "tokens": 34,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nA lattice point in the $x,y$-plane is a point both of whose coordinates are integers (not necessarily positive).  How many lattice points lie on the graph of the equation $x^2-y^2=47$?\n</TASK>\n\n<ANALYSIS>\nTo solve this problem, we need to find all integer solutions $(x, y)$ to the equation $x^2 - y^2 = 47$. This equation can be factored as a difference of squares: $(x - y)(x + y) = 47$. Since 47 is a prime number, its only positive integer factor pairs are $(1, 47)$ and $(47, 1)$. We also need to consider the negative factor pairs $(-1, -47)$ and $(-47, -1)$.\n\nFor each factor pair $(a, b)$ such that $a \\cdot b = 47$, we can set up the system of equations:\n$$\nx - y = a \\\\\nx + y = b\n$$\nSolving this system for $x$ and $y$ gives:\n$$\nx = \\frac{a + b}{2}, \\quad y = \\frac{b - a}{2}\n$$\nFor $x$ and $y$ to be integers, $a + b$ and $b - a$ must both be even, which means $a$ and $b$ must have the same parity (both even or both odd). Since 47 is odd, both $a$ and $b$ must be odd. This is true for all factor pairs of 47.\n\nWe can then check each factor pair to see if they yield integer solutions for $x$ and $y$. Each valid pair will correspond to a lattice point on the graph of the equation. The total number of such points will be the answer. A useful consistency check is to ensure that the number of factor pairs (considering both positive and negative factors) is even, as each pair will yield a unique solution.",
+    "tokens": 429,
+    "finish_reason": "eos"
+  },
+  "extracted": null,
+  "correct": false,
+  "gold": 4,
+  "index": 135,
+  "id": "MATH/train/algebra/818",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

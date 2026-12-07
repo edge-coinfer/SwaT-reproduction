@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 527,
+  "record_id": "hotpotqa_bridge:validation:5abaf6865542996cc5e49f3c",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "as Harry Hook in Disney's \"Descendants 2\" and as Sean in \"The Lodge\".",
+        "finish_reason": "eos",
+        "tokens": 20,
+        "metrics": {
+          "parsed_prediction": "as harry hook in disneys descendants 2 and as sean in lodge",
+          "exact_match": 0.0,
+          "f1": 0.15384615384615385
+        }
+      },
+      "plan": {
+        "prediction": "The Lodge",
+        "finish_reason": "eos",
+        "tokens": 2,
+        "metrics": {
+          "parsed_prediction": "lodge",
+          "exact_match": 0.0,
+          "f1": 0.0
+        }
+      }
+    }
+  }
+}

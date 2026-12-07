@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 399,
+  "record_id": "gsm8k:test:00399",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Erica is 30 years old. Erica is 5 years older than Erica, so Alice is 30 + 5 = 35 years old. Alice is 7 years older than Beth, so Beth is 35 - 7 = 28 years old. The difference between the ages of Alice and Erica is 35 - 30 = 5.",
+        "finish_reason": "eos",
+        "tokens": 80,
+        "metrics": {
+          "parsed_prediction": "5",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "We are given that Erica is 30 years old. \n\n- Erica is 5 years older than Erica. So, Erica is 30 years old.\n- Beth is 5 years older than Erica. So, Beth is 30 + 5 = 35 years old.\n- Alice is 7 years older than Beth. So, Alice is 35 + 7 = 42 years old.\n\nThe difference between the ages of Alice and Erica is 42 - 30 = 12.\n\nAnswer: 12",
+        "finish_reason": "eos",
+        "tokens": 114,
+        "metrics": {
+          "parsed_prediction": "12",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

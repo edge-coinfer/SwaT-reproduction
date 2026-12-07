@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 996,
+  "record_id": "gsm8k:test:00996",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Akbar is 3 years old, Alessandro is 4 years old, and Helene is twice as old as the average age of the group. The total age of the children is 20. Let's calculate the age of Wilfred.\n\n1. The total age of the children is 20.\n2. The sum of the ages of Akbar, Alessandro, and Helene is 3 + 4 + Helene's age = 7 + Helene's age.\n3. Helene is twice as old as the average age of the group. The average age of the group is 20 / 4 = 5. Helene is twice as old as 5, so Helene is 10.\n4. The sum of the ages of Akbar, Alessandro, and Helene is 7 + 10 = 17.\n5. The remaining age of Wilfred is 20 - 17 = 3.\n\nTherefore, the age of Wilfred is 3.",
+        "finish_reason": "eos",
+        "tokens": 212,
+        "metrics": {
+          "parsed_prediction": "3",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "We are given that Helene is twice as old as the average age of the group, and the total age of the children is 20. We are also told that Akbar is 3 years old and Alessandro is 4 years old. \n\nFirst, we calculate the total age of the group. The total age is 20, so the remaining age of the children is 20 - 3 - 4 = 13. Since Helene is twice as old as the average age, the average age is 13 / 2 = 6.5. Therefore, Helene is 6.5 years old. \n\nSince the total age is 20, and Akbar and Alessandro are 3 and 4 years old, the remaining age of the children is 13, which is Helene's age. \n\nTherefore, the age of Wilfred is 13 - 6.5 = 6.5. \n\nThe answer is 6.5.",
+        "finish_reason": "eos",
+        "tokens": 208,
+        "metrics": {
+          "parsed_prediction": "6.5",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1143,
+  "record_id": "gsm8k:test:01143",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Tim grows 5 trees.  Each year he collects 6 lemons from each tree.  In a decade, he collects 6 lemons from each tree for 10 years.  So, he collects 6 * 10 = 60 lemons per tree.  Multiply by 5 trees: 60 * 5 = 300 lemons.  Therefore, the answer is 300.",
+        "finish_reason": "eos",
+        "tokens": 91,
+        "metrics": {
+          "parsed_prediction": "300",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Tim grows 5 trees.  Each year he collects 6 lemons from each tree.  In a decade, he collects 5 trees × 6 lemons/tree × 10 years = 300 lemons.  Therefore, the answer is 300.",
+        "finish_reason": "eos",
+        "tokens": 59,
+        "metrics": {
+          "parsed_prediction": "300",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

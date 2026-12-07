@@ -1,0 +1,16 @@
+{
+  "id": "2023-II-2",
+  "index": 52,
+  "year": 2023,
+  "gold": 585,
+  "signature": "86193d06af4da7b85fb71f5c077580cf4ca88bc1448b3c2b4abc4fadc289d4e3",
+  "prompt_tokens": 139,
+  "prediction": "The greatest integer less than $1000$ that is a palindrome in both base ten and base eight is $292$.\n\n#### 292 NUMBER",
+  "tokens": 35,
+  "finish_reason": "eos",
+  "score": {
+    "extracted": null,
+    "correct": false,
+    "strict_format": false
+  }
+}

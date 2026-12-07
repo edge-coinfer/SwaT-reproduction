@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 596,
+  "record_id": "gsm8k:test:00596",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Calculate the total cost of the dental work:\n   - Each implant costs $2000, and George needs 2 implants: $2000 * 2 = $4000\n   - For one implant, a crown costs $500, so the total crown cost is $500\n   - Total cost: $4000 + $500 = $4500\n\n2. Calculate the total hours needed to pay for the dental work:\n   - George works $15 per hour, so the total hours needed is $4500 / $15 = 300 hours\n\nAnswer: 300",
+        "finish_reason": "eos",
+        "tokens": 143,
+        "metrics": {
+          "parsed_prediction": "300",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Calculate the total cost of dental work:\n   - Each implant costs $2000, and George needs 2 implants: $2000 × 2 = $4000\n   - For one implant, a crown costs $500, so the total crown cost is $500\n   - Total cost: $4000 + $500 = $4500\n\n2. Calculate the total hours George needs to work:\n   - He works $15 per hour at a rate of 15 hours per day\n   - Total hours needed: $4500 / $15 = 300 hours\n\nAnswer: 300",
+        "finish_reason": "eos",
+        "tokens": 149,
+        "metrics": {
+          "parsed_prediction": "300",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

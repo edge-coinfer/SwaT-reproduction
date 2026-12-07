@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 693,
+  "record_id": "gsm8k:test:00693",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The comforter had 14 red squares, 4 more blue squares than red squares, so 14 + 4 = 18 blue squares. 6 more green squares than blue squares, so 18 + 6 = 24 green squares. 12 fewer white squares than green squares, so 24 - 12 = 12 white squares. The total number of squares is 14 + 18 + 24 + 12 = 68. The comforter had 68 square feet.",
+        "finish_reason": "eos",
+        "tokens": 117,
+        "metrics": {
+          "parsed_prediction": "68",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Brittany's comforter has 14 red squares, 4 more blue squares than red squares, so 14 + 4 = 18 blue squares. 6 more green squares than blue squares, so 18 + 6 = 24 green squares. 12 fewer white squares than green squares, so 24 - 12 = 12 white squares. The total number of square feet is 14 + 18 + 24 + 12 = 68 square feet. \n\nAnswer: 68",
+        "finish_reason": "eos",
+        "tokens": 119,
+        "metrics": {
+          "parsed_prediction": "68",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

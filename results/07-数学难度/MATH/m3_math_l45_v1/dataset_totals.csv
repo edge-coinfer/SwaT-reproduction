@@ -1,0 +1,5 @@
+method,n,accuracy,total_sender_generated_tokens,total_receiver_output_tokens
+direct_0_6b,400,0.4925,,144103
+old_swat,400,0.1325,0,75205
+sender,400,,130029,
+t2t,400,0.3075,130029,18286

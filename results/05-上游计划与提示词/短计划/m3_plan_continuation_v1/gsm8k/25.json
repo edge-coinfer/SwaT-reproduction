@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 25,
+  "record_id": "gsm8k:test:00025",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Marie ordered:\n- 1 chicken meal at $12\n- 5 packs of milk at $3 each: $15\n- 4 apples at $1.50 each: $6\n- 4 boxes of pizza at $8.50 each: $34\n\nTotal cost: $12 + $15 + $6 + $34 = $67\n\nMarie paid $50, so she must have ordered 4 boxes of pizza at $8.50 each, which is $34, and the remaining $16 is from the other items. Therefore, the number of boxes of pizza is 4.",
+        "finish_reason": "eos",
+        "tokens": 139,
+        "metrics": {
+          "parsed_prediction": "4",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Marie ordered:\n- 1 chicken meal at $12\n- 5 packs of milk at $3 each: $15\n- 4 apples at $1.50 each: $6\n- 4 boxes of pizza at $8.50 each: $34\n\nTotal cost: $12 + $15 + $6 + $34 = $67\n\nMarie paid $50, so she must have ordered 4 boxes of pizza. \n\nAnswer: 4",
+        "finish_reason": "eos",
+        "tokens": 107,
+        "metrics": {
+          "parsed_prediction": "4",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

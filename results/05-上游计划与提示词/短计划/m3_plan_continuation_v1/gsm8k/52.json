@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 52,
+  "record_id": "gsm8k:test:00052",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Calculate the total weight of comic books: 30 comic books × 1/4 pound each = 7.5 pounds.\n2. Calculate the total weight of toys: 7.5 pounds × 2 pounds each = 15 pounds.\n3. Subtract the total weight of comic books from the total weight of toys: 15 pounds - 7.5 pounds = 7.5 pounds.\n4. Since the problem states that he needs to remove 30 comic books, the answer is 7.5 toys. However, since the answer must be an integer, we round it to 7.\n\nFinal answer: 7",
+        "finish_reason": "eos",
+        "tokens": 135,
+        "metrics": {
+          "parsed_prediction": "7",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Calculate the total weight of comic books:  \n   $ 30 \\times \\frac{1}{4} = 7.5 $ pounds.\n\n2. Calculate the total weight of toys:  \n   $ 7.5 \\times \\frac{1}{2} = 3.75 $ pounds.\n\n3. Subtract the total weight of comic books from the total weight of toys:  \n   $ 3.75 - 7.5 = -3.75 $.\n\n4. Since the total weight of toys is less than the weight of comic books, he needs to remove 3 toys.  \n   $ 3 \\times 1 = 3 $.\n\nAnswer: 3",
+        "finish_reason": "eos",
+        "tokens": 147,
+        "metrics": {
+          "parsed_prediction": "3",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

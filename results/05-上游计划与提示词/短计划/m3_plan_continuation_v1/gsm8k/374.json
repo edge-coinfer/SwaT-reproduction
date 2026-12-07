@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 374,
+  "record_id": "gsm8k:test:00374",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Mary has 30 sheep. She gets 1 kg of milk from half of them and 2 kg from the other half every day. Half of 30 is 15, so she gets 15 kg from the first half and 15 kg from the second half. Total milk collected per day is 15 + 15 = 30 kg.",
+        "finish_reason": "eos",
+        "tokens": 79,
+        "metrics": {
+          "parsed_prediction": "30",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Mary has 30 sheep. She gets 1 kg of milk from half of them and 2 kg from the other half every day. Half of 30 is 15, so she gets 15 kg from the first half and 15 kg from the second half. Adding these together, 15 + 15 = 30 kg of milk. \n\nAnswer: 30",
+        "finish_reason": "eos",
+        "tokens": 85,
+        "metrics": {
+          "parsed_prediction": "30",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

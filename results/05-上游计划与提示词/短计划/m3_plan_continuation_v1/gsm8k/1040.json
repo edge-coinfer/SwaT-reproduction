@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1040,
+  "record_id": "gsm8k:test:01040",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Let's solve the problem step by step:\n\n1. On Monday, the post office delivered 425 letters.\n2. On Tuesday, they delivered 17 more than one-fifth as many as Monday.  \n   So, one-fifth of 425 is $ \\frac{425}{5} = 85 $.  \n   Adding 17 gives $ 85 + 17 = 102 $ letters on Tuesday.\n3. On Wednesday, they delivered 5 more than twice as many as Tuesday.  \n   Twice as many as Tuesday is $ 2 \\times 102 = 204 $.  \n   Adding 5 gives $ 204 + 5 = 209 $ letters on Wednesday.\n\nNow, add the letters delivered on Monday, Tuesday, and Wednesday:  \n$ 425 + 102 + 209 = 736 $.\n\nThe post office delivered **736** letters on Monday - Wednesday.",
+        "finish_reason": "eos",
+        "tokens": 213,
+        "metrics": {
+          "parsed_prediction": "736",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Let's solve the problem step by step:\n\n1. On Monday, the post office delivered 425 letters.\n2. On Tuesday, they delivered 17 more than one-fifth as many as Monday.  \n   So, one-fifth of 425 is $ \\frac{425}{5} = 85 $, and 17 more than that is $ 85 + 17 = 102 $.\n3. On Wednesday, they delivered 5 more than twice as many as Tuesday.  \n   So, twice as many as 102 is $ 2 \\times 102 = 204 $, and 5 more than that is $ 204 + 5 = 209 $.\n\nNow, add the letters delivered on Monday, Tuesday, and Wednesday:  \n$ 425 + 102 + 209 = 736 $.\n\nThe post office delivered **736** letters on Monday - Wednesday.",
+        "finish_reason": "eos",
+        "tokens": 216,
+        "metrics": {
+          "parsed_prediction": "736",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

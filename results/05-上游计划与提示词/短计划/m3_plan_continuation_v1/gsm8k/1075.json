@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1075,
+  "record_id": "gsm8k:test:01075",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "# Roses cost $2 each and $15 for a dozen. She bought 15 roses and arrived with 5 dollar bills.\n# Total cost of roses: 15 * $2 = $30\n# Total cost of 1 dozen roses: 15 * $15 = $225\n# Total cost: $30 + $225 = $255\n# She has 5 dollar bills and 5 quarters for change. Total money: 5 * $1 = $5\n# Change: $5 - $255 = -$250\n# She leaves with 5 quarters for change: 5 quarters = $0.50\n# Total change: $0.50\n\n# Answer: 5",
+        "finish_reason": "eos",
+        "tokens": 162,
+        "metrics": {
+          "parsed_prediction": "5",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Roses cost $2 each and $15 for a dozen.  \n2. She bought 15 roses, which is 1 dozen.  \n3. Total cost of roses: $15.  \n4. She arrived with $5 bills.  \n5. She used quarters for change.  \n6. Each quarter is $0.25.  \n7. Total change: $5 - $15 = -$10.  \n8. She left with 10 quarters.  \n\nAnswer: 10",
+        "finish_reason": "eos",
+        "tokens": 108,
+        "metrics": {
+          "parsed_prediction": "10",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

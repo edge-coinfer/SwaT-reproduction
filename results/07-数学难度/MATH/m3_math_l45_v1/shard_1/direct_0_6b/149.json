@@ -1,0 +1,11 @@
+{
+  "prediction": "We are given the functions $ f(x) = x^2 - 2x + m $ and $ g(x) = x^2 - 2x + 4m $, and we are told that $ 2f(4) = g(4) $. Let's compute the values step by step.\n\nFirst, substitute $ x = 4 $ into both functions:\n\n- $ f(4) = 4^2 - 2(4) + m = 16 - 8 + m = 8 + m $\n- $ g(4) = 4^2 - 2(4) + 4m = 16 - 8 + 4m = 8 + 4m $\n\nNow, according to the equation $ 2f(4) = g(4) $, we substitute the expressions for $ f(4) $ and $ g(4) $:\n\n$$\n2(8 + m) = 8 + 4m\n$$\n\nSimplify the left-hand side:\n\n$$\n16 + 2m = 8 + 4m\n$$\n\nSubtract $ 8 + 4m $ from both sides:\n\n$$\n16 - 8 + 2m - 4m = 0\n$$\n\n$$\n8 - 2m = 0\n$$\n\nSolve for $ m $:\n\n$$\n2m = 8 \\quad \\Rightarrow \\quad m = 4\n$$\n\nThe value of $ m $ is:\n\n$$\n\\boxed{4}\n$$",
+  "finish_reason": "eos",
+  "tokens": 326,
+  "extracted": 4,
+  "correct": true,
+  "gold": 4,
+  "index": 149,
+  "id": "MATH/train/algebra/47",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

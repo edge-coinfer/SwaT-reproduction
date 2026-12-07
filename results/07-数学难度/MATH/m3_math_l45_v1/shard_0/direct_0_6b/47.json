@@ -1,0 +1,11 @@
+{
+  "prediction": "We are given the equation of a line in the form $4x + 7y + c = 0$, and we are told that the sum of the $x$- and $y$-intercepts is 22. \n\nTo find the $x$-intercept, set $y = 0$ in the equation:\n\n$$\n4x + c = 0 \\Rightarrow x = -\\frac{c}{4}\n$$\n\nTo find the $y$-intercept, set $x = 0$ in the equation:\n\n$$\n7y + c = 0 \\Rightarrow y = -\\frac{c}{7}\n$$\n\nThe sum of the intercepts is:\n\n$$\n\\left(-\\frac{c}{4}\\right) + \\left(-\\frac{c}{7}\\right) = 22\n$$\n\nTo solve for $c$, find a common denominator:\n\n$$\n-\\frac{7c}{28} - \\frac{4c}{28} = 22 \\Rightarrow -\\frac{11c}{28} = 22\n$$\n\nMultiply both sides by $-28$:\n\n$$\n11c = -22 \\Rightarrow c = -2\n$$\n\n#### -2",
+  "finish_reason": "eos",
+  "tokens": 267,
+  "extracted": -2,
+  "correct": false,
+  "gold": -56,
+  "index": 47,
+  "id": "MATH/train/algebra/168",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

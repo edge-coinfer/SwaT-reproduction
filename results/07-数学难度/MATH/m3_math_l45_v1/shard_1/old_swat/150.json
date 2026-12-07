@@ -1,0 +1,12 @@
+{
+  "prediction": "The mean (average) of the other two numbers is 2008 - 2007 = 1.",
+  "tokens": 26,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 2051,
+  "index": 150,
+  "id": "MATH/train/prealgebra/1044",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

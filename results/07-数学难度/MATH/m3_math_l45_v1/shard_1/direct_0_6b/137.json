@@ -1,0 +1,11 @@
+{
+  "prediction": "To find the average of all integer values of $ M $ such that $ \\frac{M}{56} $ is strictly between $ \\frac{3}{7} $ and $ \\frac{1}{4} $, we first determine the range of $ M $:\n\n$$\n\\frac{3}{7} < \\frac{M}{56} < \\frac{1}{4}\n$$\n\nMultiply all parts by 56:\n\n$$\n\\frac{3}{7} \\cdot 56 < M < \\frac{1}{4} \\cdot 56\n$$\n\n$$\n24 < M < 14\n$$\n\nSince $ M $ must be an integer, the only possible integer values are $ M = 24 $ and $ M = 14 $. However, $ 14 $ is not strictly greater than $ \\frac{3}{7} $, so the only valid integer value is $ M = 24 $.\n\nThe average of $ M $ is:\n\n$$\n\\frac{24}{2} = 12\n$$\n\n#### 12",
+  "finish_reason": "eos",
+  "tokens": 234,
+  "extracted": 12,
+  "correct": false,
+  "gold": 19,
+  "index": 137,
+  "id": "MATH/train/algebra/631",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

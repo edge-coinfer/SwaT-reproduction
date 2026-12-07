@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 653,
+  "record_id": "gsm8k:test:00653",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The problem states that Sally's weekly wage should be $300, but she received $420 in her bank account at the start of the week. Her bank account has $200 at the start, and she has received no other money into her account this week. Therefore, the amount she was withheld from her wage is $300 - $200 = $100.\n\nAnswer: 100",
+        "finish_reason": "eos",
+        "tokens": 90,
+        "metrics": {
+          "parsed_prediction": "100",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The amount withheld from Sally’s wage is $100.",
+        "finish_reason": "eos",
+        "tokens": 13,
+        "metrics": {
+          "parsed_prediction": "100",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

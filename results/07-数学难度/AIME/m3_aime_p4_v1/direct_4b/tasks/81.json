@@ -1,0 +1,16 @@
+{
+  "id": "2024-II-15",
+  "index": 81,
+  "year": 2024,
+  "gold": 315,
+  "signature": "3fb232d76af2d499162e361ab8f14750e6ba11f246189d5a0b2e8cb08fdd1eb7",
+  "prompt_tokens": 254,
+  "prediction": "To solve the problem of finding the number of rectangles that can be formed inside a regular dodecagon (12-gon) where each side of the rectangle lies on either a side or a diagonal of the dodecagon, we need to understand the geometric structure of the dodecagon and how rectangles can be formed using its sides and diagonals.\n\n---\n\n### Step 1: Understand the structure of a regular dodecagon\n\nA regular dodecagon has 12 vertices, and each vertex is equidistant from the center. The sides and diagonals of the dodecagon form various lines that can be used to construct rectangles.\n\nA rectangle is defined by two pairs of parallel lines. In a regular dodecagon, the sides and diagonals can be grouped into sets of parallel lines. The key is to find pairs of parallel lines that can form the sides of a rectangle.\n\n---\n\n### Step 2: Count the number of pairs of parallel lines\n\nIn a regular dodecagon, the sides and diagonals can be grouped into sets of parallel lines. Each set of parallel lines corresponds to a direction in the plane.\n\nThere are 12 sides and diagonals, and they can be grouped into 6 sets of parallel lines (since each direction is repeated twice in a regular polygon with an even number of sides).\n\nEach set of parallel lines contains 2 lines (either sides or diagonals), and we can choose 2 lines from each set to form a rectangle.\n\nSo, for each of the 6 sets of parallel lines, we can choose 2 lines from the 2 available lines in that set.\n\nThe number of ways to choose 2 lines from a set of 2 is:\n\n$$\n\\binom{2}{2} = 1\n$$\n\nSo, for each of the 6 sets, we can form 1 rectangle.\n\nThus, the total number of rectangles is:\n\n$$\n6 \\times 1 = 6\n$$\n\n---\n\n### Final Answer:\n\n#### 6",
+  "tokens": 417,
+  "finish_reason": "eos",
+  "score": {
+    "extracted": 6,
+    "correct": false,
+    "strict_format": true
+  }
+}

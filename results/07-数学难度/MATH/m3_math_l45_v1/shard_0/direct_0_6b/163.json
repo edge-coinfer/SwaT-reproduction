@@ -1,0 +1,11 @@
+{
+  "prediction": "The ball is dropped from a height of 16 meters. It bounces to $\\frac{3}{4}$ of the previous height, and it is caught after the third bounce. \n\n1. First drop: 16 meters.\n2. First bounce: $16 \\times \\frac{3}{4} = 12$ meters.\n3. Second bounce: $12 \\times \\frac{3}{4} = 9$ meters.\n4. Third bounce: $9 \\times \\frac{3}{4} = 6.75$ meters.\n\nTotal distance traveled:  \n$16 + 12 + 9 + 6.75 = 43.75$ meters.\n\nTo the nearest meter:  \n**44 meters.**",
+  "finish_reason": "eos",
+  "tokens": 164,
+  "extracted": null,
+  "correct": false,
+  "gold": 65,
+  "index": 163,
+  "id": "MATH/train/algebra/220",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

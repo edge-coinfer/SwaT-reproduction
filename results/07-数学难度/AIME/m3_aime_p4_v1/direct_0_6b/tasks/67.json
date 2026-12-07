@@ -1,0 +1,16 @@
+{
+  "id": "2024-I-2",
+  "index": 67,
+  "year": 2024,
+  "gold": 25,
+  "signature": "86193d06af4da7b85fb71f5c077580cf4ca88bc1448b3c2b4abc4fadc289d4e3",
+  "prompt_tokens": 125,
+  "prediction": "We are given that:\n\n$$\n\\log_x(y^x) = 10, \\quad \\log_y(x^{4y}) = 10\n$$\n\n### Step 1: Simplify the first equation\n\n$$\n\\log_x(y^x) = 10 \\Rightarrow \\frac{\\ln(y^x)}{\\ln x} = 10 \\Rightarrow \\frac{x \\ln y}{\\ln x} = 10\n$$\n\n### Step 2: Simplify the second equation\n\n$$\n\\log_y(x^{4y}) = 10 \\Rightarrow \\frac{\\ln(x^{4y})}{\\ln y} = 10 \\Rightarrow \\frac{4y \\ln x}{\\ln y} = 10\n$$\n\nNow we have two equations:\n\n1. $\\frac{x \\ln y}{\\ln x} = 10$\n2. $\\frac{4y \\ln x}{\\ln y} = 10$\n\nLet’s denote $a = \\ln x$ and $b = \\ln y$. Then:\n\n1. $\\frac{x \\ln y}{\\ln x} = \\frac{x b}{a} = 10$\n2. $\\frac{4y \\ln x}{\\ln y} = \\frac{4y a}{b} = 10$\n\nLet’s solve these equations.\n\nFrom the first equation:\n\n$$\n\\frac{x b}{a} = 10 \\Rightarrow x = \\frac{10a}{b}\n$$\n\nFrom the second equation:\n\n$$\n\\frac{4y a}{b} = 10 \\Rightarrow y = \\frac{10b}{4a} = \\frac{5b}{2a}\n$$\n\nNow we can compute $xy$:\n\n$$\nxy = \\left(\\frac{10a}{b}\\right)\\left(\\frac{5b}{2a}\\right) = \\frac{10a \\cdot 5b}{b \\cdot 2a} = \\frac{50}{2} = 25\n$$\n\n### Final Answer:\n\n$$\n\\boxed{25}\n$$",
+  "tokens": 456,
+  "finish_reason": "eos",
+  "score": {
+    "extracted": null,
+    "correct": false,
+    "strict_format": false
+  }
+}

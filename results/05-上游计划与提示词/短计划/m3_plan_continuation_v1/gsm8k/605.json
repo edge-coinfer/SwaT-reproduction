@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 605,
+  "record_id": "gsm8k:test:00605",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Patrick earned $15 per hour for 15 hours, totaling $225. In the next two hours, he earned $10 per hour, totaling $20. Adding these together, Patrick earned $245.",
+        "finish_reason": "eos",
+        "tokens": 49,
+        "metrics": {
+          "parsed_prediction": "245",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Patrick sold lemonade for 6 hours. In the first 4 hours, he sold 15 cups per hour at $0.50 per cup, and in the next 2 hours, he sold 10 cups per hour at $0.60 per cup. \n\nFirst, calculate the total cups sold in the first 4 hours:\n15 cups/hour * 4 hours = 60 cups.\n\nThen, calculate the total cups sold in the next 2 hours:\n10 cups/hour * 2 hours = 20 cups.\n\nTotal cups sold = 60 + 20 = 80 cups.\n\nTotal earnings = 80 cups * $0.50 = $40.\n\nAnswer: 40",
+        "finish_reason": "eos",
+        "tokens": 157,
+        "metrics": {
+          "parsed_prediction": "40",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

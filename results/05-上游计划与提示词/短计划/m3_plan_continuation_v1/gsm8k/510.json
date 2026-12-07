@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 510,
+  "record_id": "gsm8k:test:00510",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1500",
+        "finish_reason": "eos",
+        "tokens": 4,
+        "metrics": {
+          "parsed_prediction": "1500",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "To calculate the calorie deficit needed to lose 30 lbs, we first determine the total calories needed to lose 30 lbs. Since each pound of weight loss corresponds to 3500 calories, the total calories needed are:\n\n$$ 30 \\times 3500 = 105,000 \\text{ calories} $$\n\nAndy needs to burn 105,000 calories to lose 30 lbs. Today is December 31st, and his birthday is July 19th. The difference between December 31st and July 19th is 12 weeks and 12 days. \n\n$$ 12 \\times 7 = 84 \\text{ days} $$\n$$ 12 \\times 30 = 360 \\text{ days} $$\n$$ 84 + 360 = 444 \\text{ days} $$\n\nTherefore, the calorie deficit needed is:\n\n$$ 105,000 \\div 444 \\approx 234 \\text{ calories per day} $$\n\nThe final answer is:\n\n$$\n\\boxed{234}\n$$",
+        "finish_reason": "eos",
+        "tokens": 253,
+        "metrics": {
+          "parsed_prediction": "234",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1020,
+  "record_id": "gsm8k:test:01020",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. On Wednesday, John picks 4 bananas.\n2. On Thursday, he picks 6 bananas.\n3. On Friday, he picks triple the number of bananas he did on Wednesday, which is 4 * 3 = 12 bananas.\n4. The total number of bananas he has is 4 + 6 + 12 = 22.\n\nAnswer: 22",
+        "finish_reason": "eos",
+        "tokens": 81,
+        "metrics": {
+          "parsed_prediction": "22",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "1. On Wednesday, John picks 4 bananas.\n2. On Thursday, he picks 6 bananas.\n3. On Friday, he picks triple the number of bananas he did on Wednesday, which is $3 \\times 4 = 12$ bananas.\n4. The total number of bananas John has is $4 + 6 + 12 = 22$.\n\nAnswer: 22",
+        "finish_reason": "eos",
+        "tokens": 84,
+        "metrics": {
+          "parsed_prediction": "22",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

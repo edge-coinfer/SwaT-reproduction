@@ -10,7 +10,7 @@ from pathlib import Path
 import torch
 import torch.nn.functional as F
 from torch.optim import AdamW
-from torch.utils.data import DataLoader
+from torch.utils.data import ConcatDataset, DataLoader, Sampler
 from tqdm.auto import tqdm
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
@@ -51,11 +51,100 @@ from multiagent.train.train_utils import (
 )
 
 
+class BalancedCategorySampler(Sampler[int]):
+    """Draw one shuffled example from every category per sampling round.
+
+    Sources within a category retain their natural row proportions. Smaller
+    categories reshuffle and repeat only after every row in that category has
+    been visited once. A prefix whose length is divisible by the number of
+    categories therefore has exactly equal category counts.
+    """
+
+    def __init__(
+        self,
+        source_lengths: list[int],
+        source_categories: list[str],
+        *,
+        num_samples: int,
+        seed: int,
+        start_offset: int = 0,
+    ) -> None:
+        if len(source_lengths) != len(source_categories):
+            raise ValueError("source lengths and categories must have the same length")
+        self.num_samples = int(num_samples)
+        self.seed = int(seed)
+        self.start_offset = int(start_offset)
+        if self.start_offset < 0:
+            raise ValueError("category sampler start offset must be non-negative")
+        self.iteration = 0
+        self.category_indices: dict[str, list[int]] = {}
+        offset = 0
+        for length, category in zip(source_lengths, source_categories):
+            if length <= 0:
+                raise ValueError(f"empty dataset source in category {category!r}")
+            self.category_indices.setdefault(category, []).extend(range(offset, offset + length))
+            offset += length
+        if not self.category_indices:
+            raise ValueError("balanced category sampling requires at least one category")
+
+    def __len__(self) -> int:
+        return self.num_samples
+
+    def __iter__(self):
+        generator = torch.Generator().manual_seed(self.seed + self.iteration)
+        self.iteration += 1
+        categories = list(self.category_indices)
+        orders: dict[str, list[int]] = {}
+        positions = {category: 0 for category in categories}
+
+        def reshuffle(category: str) -> None:
+            source = self.category_indices[category]
+            permutation = torch.randperm(len(source), generator=generator).tolist()
+            orders[category] = [source[index] for index in permutation]
+            positions[category] = 0
+
+        for category in categories:
+            reshuffle(category)
+
+        produced = 0
+        yielded = 0
+        while yielded < self.num_samples:
+            category_order = torch.randperm(len(categories), generator=generator).tolist()
+            for category_index in category_order:
+                if yielded >= self.num_samples:
+                    break
+                category = categories[category_index]
+                if positions[category] >= len(orders[category]):
+                    reshuffle(category)
+                index = orders[category][positions[category]]
+                positions[category] += 1
+                produced += 1
+                if produced <= self.start_offset:
+                    continue
+                yield index
+                yielded += 1
+
+
 def parse_args():
     parser = argparse.ArgumentParser(description="Train the cross-family cache renderer (prefill emulator)")
     parser.add_argument("--sender-model", required=True)
     parser.add_argument("--receiver-model", required=True)
     parser.add_argument("--datasets", nargs="+", required=True)
+    parser.add_argument(
+        "--dataset-categories",
+        nargs="+",
+        help=(
+            "Optional category label for every --datasets entry. When provided, answer-CE batches "
+            "use exact round-robin category balancing with shuffled rows; sources inside one category "
+            "retain their natural row proportions."
+        ),
+    )
+    parser.add_argument(
+        "--category-sampler-start",
+        type=int,
+        default=0,
+        help="Number of deterministic balanced CE draws to skip when resuming a run.",
+    )
     parser.add_argument("--exclude-answer-message", action="store_true")
     parser.add_argument("--output-dir", required=True)
     parser.add_argument("--limit-per-dataset", type=int)
@@ -205,6 +294,12 @@ def parse_args():
     if args.save_every != -1 and args.save_every < 1:
         parser.error("--save-every must be positive or -1 to disable periodic saves")
     args.datasets = [item for value in args.datasets for item in value.split(",") if item]
+    if args.dataset_categories:
+        args.dataset_categories = [
+            item for value in args.dataset_categories for item in value.split(",") if item
+        ]
+        if len(args.dataset_categories) != len(args.datasets):
+            parser.error("--dataset-categories must contain exactly one label per --datasets entry")
     args.receiver_device = args.receiver_device or args.device
     args.renderer_device = args.renderer_device or args.receiver_device
     if args.renderer_device != args.receiver_device:
@@ -738,7 +833,8 @@ def run_oom_preflight(args, renderer, sender_model, receiver_model, sender_token
         ce_shapes.append((length, length + prefix_length + args.max_trace_length))
     budget = getattr(args, "preflight_max_receiver_tokens", None)
     if budget:
-        ce_shapes = [(length, min(args.max_trace_length, 512)),
+        short_trace = min(args.max_trace_length, 512)
+        ce_shapes = [(min(length, budget - short_trace), short_trace),
                      (min(length, budget - args.max_trace_length), args.max_trace_length),
                      (length, budget - length)]
         ce_shapes = [(c, t) for c, t in ce_shapes if c > 0 and t > 0]
@@ -951,12 +1047,46 @@ def main():
 
     optimizer = AdamW(renderer.parameters(), lr=args.learning_rate, weight_decay=args.weight_decay)
 
-    dataset = load_c2c_dataset_specs(
-        args.datasets,
-        include_answer_message=not args.exclude_answer_message,
-        start=args.start,
-        limit_per_dataset=args.limit_per_dataset,
-    )
+    ce_sampler = None
+    if args.dataset_categories:
+        source_datasets = [
+            load_c2c_dataset_specs(
+                [spec],
+                include_answer_message=not args.exclude_answer_message,
+                start=args.start,
+                limit_per_dataset=args.limit_per_dataset,
+            )
+            for spec in args.datasets
+        ]
+        dataset = ConcatDataset(source_datasets)
+        source_lengths = [len(source) for source in source_datasets]
+        balanced_samples = max(
+            len(dataset),
+            int(args.max_steps or 0) * max(1, int(args.grad_accum_steps)),
+        )
+        ce_sampler = BalancedCategorySampler(
+            source_lengths,
+            args.dataset_categories,
+            num_samples=balanced_samples,
+            seed=args.seed + 2,
+            start_offset=args.category_sampler_start,
+        )
+        category_sizes: dict[str, int] = {}
+        for category, length in zip(args.dataset_categories, source_lengths):
+            category_sizes[category] = category_sizes.get(category, 0) + length
+        print(
+            "answer-CE category-balanced sampling: "
+            + ", ".join(f"{category}={size}" for category, size in category_sizes.items())
+            + f"; draws_per_loader_epoch={balanced_samples}",
+            flush=True,
+        )
+    else:
+        dataset = load_c2c_dataset_specs(
+            args.datasets,
+            include_answer_message=not args.exclude_answer_message,
+            start=args.start,
+            limit_per_dataset=args.limit_per_dataset,
+        )
     kv_collator = CrossFamilyPhase1Collator(
         sender_tokenizer=sender_tokenizer,
         receiver_tokenizer=receiver_tokenizer,
@@ -982,7 +1112,15 @@ def main():
         "kv": DataLoader(dataset, batch_size=args.batch_size, shuffle=True, num_workers=0, collate_fn=kv_collator, pin_memory=False),
     }
     if args.phase_schedule != "kv-only":
-        loaders["ce"] = DataLoader(dataset, batch_size=args.batch_size, shuffle=True, num_workers=0, collate_fn=ce_collator, pin_memory=False)
+        loaders["ce"] = DataLoader(
+            dataset,
+            batch_size=args.batch_size,
+            shuffle=ce_sampler is None,
+            sampler=ce_sampler,
+            num_workers=0,
+            collate_fn=ce_collator,
+            pin_memory=False,
+        )
     if args.dense_batch_fraction > 0 and args.phase_schedule != "kv-only":
         dense_dataset = dataset
         if args.dense_datasets:

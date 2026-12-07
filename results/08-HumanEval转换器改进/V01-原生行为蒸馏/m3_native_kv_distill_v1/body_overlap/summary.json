@@ -1,0 +1,69 @@
+{
+  "flagged_humaneval": [
+    7,
+    23,
+    35,
+    41,
+    53,
+    55
+  ],
+  "other_tasks": 158,
+  "matches_per_split": {
+    "round1_train": 20,
+    "shaped_train": 2,
+    "shaped_validation": 1
+  },
+  "shared_training_mbpp_ids": 209,
+  "scores": {
+    "original": {
+      "full": 44,
+      "unflagged": 38,
+      "flagged": 6
+    },
+    "round1": {
+      "full": 54,
+      "unflagged": 48,
+      "flagged": 6
+    },
+    "native": {
+      "full": 71,
+      "unflagged": 68,
+      "flagged": 3
+    },
+    "m3_docstring_distill_v2": {
+      "full": 64,
+      "unflagged": 58,
+      "flagged": 6
+    },
+    "m3_layer_state_v3": {
+      "full": 55,
+      "unflagged": 49,
+      "flagged": 6
+    },
+    "m3_layer_state_distill_v4": {
+      "full": 50,
+      "unflagged": 46,
+      "flagged": 4
+    },
+    "m3_execution_feedback_v5": {
+      "full": 62,
+      "unflagged": 56,
+      "flagged": 6
+    },
+    "m3_paired_rule_distill_v6": {
+      "full": 62,
+      "unflagged": 56,
+      "flagged": 6
+    },
+    "m3_prefix_scale_v8": {
+      "full": 63,
+      "unflagged": 57,
+      "flagged": 6
+    },
+    "m3_strong_code_teacher_v9": {
+      "full": 70,
+      "unflagged": 64,
+      "flagged": 6
+    }
+  }
+}

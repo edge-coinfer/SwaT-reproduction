@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 896,
+  "record_id": "gsm8k:test:00896",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "profit = 10 * 3 * 25 - 500 = 750 - 500 = 250",
+        "finish_reason": "eos",
+        "tokens": 32,
+        "metrics": {
+          "parsed_prediction": "250",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "John's car payment is $500, and he gets paid $25 an hour. He rents his car out 10 times a month for 3 hours each time, so he gets paid $25 * 10 * 3 = $750. The profit is $750 - $500 = $250. \n\nAnswer: 250",
+        "finish_reason": "eos",
+        "tokens": 83,
+        "metrics": {
+          "parsed_prediction": "250",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

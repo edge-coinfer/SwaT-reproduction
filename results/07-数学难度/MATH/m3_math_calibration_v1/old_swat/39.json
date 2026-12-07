@@ -1,0 +1,12 @@
+{
+  "prediction": "Compute: $\\displaystyle \\frac{66,\\!666^4}{22,\\!222^4}$\n\nWe can simplify the expression by noting that $66,\\!666 = 22,\\!222 \\times 3$, so:\n\n$$\n\\frac{66,\\!666^4}{22,\\!222^4} = \\left( \\frac{22,\\!222 \\times 3}{22,\\!222} \\right)^4 = 3^4 = 81\n$$\n\nFinal answer: 81",
+  "tokens": 135,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 81,
+  "correct": true,
+  "gold": 81,
+  "index": 39,
+  "id": "MATH/train/algebra/865",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

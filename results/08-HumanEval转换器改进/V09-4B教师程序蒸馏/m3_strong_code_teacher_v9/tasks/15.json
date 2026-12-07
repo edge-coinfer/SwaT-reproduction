@@ -1,0 +1,41 @@
+{
+  "task_id": "HumanEval/15",
+  "protocol": "a7b33ba43306c41093c7fd749a270e77be5c813467eeed5a70e3fc7ab3c2fa65",
+  "selected_sha": "281fd80071d74e7e5747a1263b1b28b04e0eb762ab4611291dfb3693c9c45455",
+  "student": {
+    "answer_ids": [
+      750,
+      914,
+      23735,
+      1445,
+      982,
+      262,
+      470,
+      364,
+      6256,
+      5987,
+      4199,
+      1956,
+      8,
+      369,
+      600,
+      304,
+      2088,
+      1445,
+      488,
+      220,
+      16,
+      593
+    ],
+    "prediction": "def string_sequence(n):\n    return ' '.join(str(i) for i in range(n + 1))",
+    "finish_reason": "eos",
+    "execution": {
+      "pass@1": 1.0,
+      "status": "passed"
+    }
+  },
+  "original_pass": 0.0,
+  "native_pass": 1.0,
+  "round1_pass": 1.0,
+  "parent_replay": null
+}

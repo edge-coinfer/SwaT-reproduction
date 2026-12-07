@@ -1,0 +1,12 @@
+{
+  "prediction": "3 × 5 = 15  \n15 ÷ 3 = 5  \n15 + 5 = 20",
+  "tokens": 28,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 110,
+  "index": 18,
+  "id": "MATH/train/prealgebra/415",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

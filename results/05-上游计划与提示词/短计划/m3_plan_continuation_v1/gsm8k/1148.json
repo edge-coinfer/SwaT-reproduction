@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1148,
+  "record_id": "gsm8k:test:01148",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Each child receives 12 / 4 = 3 eggs.",
+        "finish_reason": "eos",
+        "tokens": 14,
+        "metrics": {
+          "parsed_prediction": "3",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Each child receives 12 eggs / 4 children = 3 eggs per child.",
+        "finish_reason": "eos",
+        "tokens": 18,
+        "metrics": {
+          "parsed_prediction": "3",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

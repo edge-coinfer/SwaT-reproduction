@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 882,
+  "record_id": "gsm8k:test:00882",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Kelly has 5 packs of bacon costing $10 each, so the total is 5 * 10 = $50. She has 6 packets of chicken, each costing twice as much as a pack of bacon, so each chicken costs 2 * 10 = $20. The total for chicken is 6 * 20 = $120. She has 3 packs of strawberries, each costing $4, so total is 3 * 4 = $12. She has 7 packs of apples, each costing half the price of a pack of strawberries, so each apple costs 4 / 2 = $2. The total for apples is 7 * 2 = $14. \n\nAdding all the costs: $50 (bacon) + $120 (chicken) + $12 (strawberries) + $14 (apples) = $200. \n\nKelly's budget is $65, so she has $65 - $200 = $35 left. \n\nAnswer: 35",
+        "finish_reason": "eos",
+        "tokens": 229,
+        "metrics": {
+          "parsed_prediction": "35",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Calculate the cost of each item:\n   - Bacon: $10 per pack\n   - Chicken: $10 / 2 = $5 per pack\n   - Strawberry: $4 per pack\n   - Apple: $4 / 2 = $2 per pack\n\n2. Calculate the total cost:\n   - Bacon: 5 packs × $10 = $50\n   - Chicken: 6 packs × $5 = $30\n   - Strawberry: 3 packs × $4 = $12\n   - Apple: 7 packs × $2 = $14\n\n3. Add all costs together:\n   - $50 + $30 + $12 + $14 = $106\n\n4. Subtract from the budget:\n   - $65 - $106 = -$41\n\n5. The answer is $41.",
+        "finish_reason": "eos",
+        "tokens": 188,
+        "metrics": {
+          "parsed_prediction": "41",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

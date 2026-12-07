@@ -1,0 +1,16 @@
+{
+  "prediction": "#### 2\n\nThe value of $k$ is 2.",
+  "tokens": 14,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nHere are two functions: $$\\begin{array}{ccc}\nf(x) & = & 3x^2-2x+ 4\\\\\ng(x) & = & x^2-kx-6\n\\end{array}$$ If $f(10) - g(10) = 10,$ what is the value of $k?$\n</TASK>\n\n<ANALYSIS>\nTo solve for $k$, first compute $f(10)$ and $g(10)$ using the given functions. Substitute $x = 10$ into both $f(x)$ and $g(x)$. Then, set up the equation $f(10) - g(10) = 10$ and solve for $k$. A useful consistency check is to verify that substituting the found value of $k$ back into $g(x)$ and computing $f(10) - g(10)$ indeed results in 10.",
+    "tokens": 209,
+    "finish_reason": "eos"
+  },
+  "extracted": null,
+  "correct": false,
+  "gold": -18,
+  "index": 159,
+  "id": "MATH/train/algebra/1540",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

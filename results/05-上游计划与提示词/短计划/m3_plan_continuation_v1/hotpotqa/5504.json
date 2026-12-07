@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 5504,
+  "record_id": "hotpotqa_bridge:validation:5abd82dc5542993062266cb6",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Alzheimer",
+        "finish_reason": "eos",
+        "tokens": 2,
+        "metrics": {
+          "parsed_prediction": "alzheimer",
+          "exact_match": 0.0,
+          "f1": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "due to the onset and progression of Alzheimer's disease.",
+        "finish_reason": "eos",
+        "tokens": 11,
+        "metrics": {
+          "parsed_prediction": "due to onset and progression of alzheimers disease",
+          "exact_match": 1.0,
+          "f1": 1.0
+        }
+      }
+    }
+  }
+}

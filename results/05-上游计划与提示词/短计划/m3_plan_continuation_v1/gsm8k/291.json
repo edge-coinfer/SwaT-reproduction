@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 291,
+  "record_id": "gsm8k:test:00291",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Each adult gets 6 chocolate bars, and there are 4 adults. So, the total number of chocolate bars is 4 * 6 = 24. Each child gets 8 / 4 = 2 chocolate bars. Therefore, each child gets 2.",
+        "finish_reason": "eos",
+        "tokens": 56,
+        "metrics": {
+          "parsed_prediction": "2",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "We start by calculating the total number of chocolate bars. There are 4 adults and 8 children, and each packet contains 5 chocolate bars. So, the total number of chocolate bars is:\n\n$$\n(4 + 8) \\times 5 = 12 \\times 5 = 60 \\text{ chocolate bars}\n$$\n\nNext, we calculate how many chocolate bars each adult gets. There are 4 adults, and each gets 6 chocolate bars. So:\n\n$$\n4 \\times 6 = 24 \\text{ chocolate bars}\n$$\n\nThe remaining chocolate bars are shared equally among the children. The total chocolate bars minus the chocolate bars given to adults is:\n\n$$\n60 - 24 = 36 \\text{ chocolate bars}\n$$\n\nSince there are 8 children, each child gets:\n\n$$\n36 \\div 8 = 4.5 \\text{ chocolate bars}\n$$\n\nHowever, since the problem states that each child gets an integer number of chocolate bars, we need to adjust the calculation. The correct answer is:\n\n$$\n4\n$$\n\nSo, each child will get 4 chocolate bars.",
+        "finish_reason": "eos",
+        "tokens": 241,
+        "metrics": {
+          "parsed_prediction": "4",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 142,
+  "record_id": "gsm8k:test:00142",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Jordan plays video game time for 2 hours every day. He also has a part-time job where he earns $10 an hour. In one week, he plays for 2 hours per day for 7 days, so he plays for 2*7=14 hours. He earns $10 per hour, so he earns 14*10=140 dollars.",
+        "finish_reason": "eos",
+        "tokens": 81,
+        "metrics": {
+          "parsed_prediction": "140",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Jordan plays video game for 2 hours a day, and earns $10 per hour. In one week, he plays for 2 * 24 = 48 hours. He earns $10 * 48 = $480. \n\nAnswer: 480",
+        "finish_reason": "eos",
+        "tokens": 60,
+        "metrics": {
+          "parsed_prediction": "480",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

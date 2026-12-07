@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1171,
+  "record_id": "gsm8k:test:01171",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Tom has 4 bedrooms in his house, each measuring 20 by 12 feet. The living room is 5 times bigger than one bedroom, so it measures 20 * 5 = 100 feet. The rest of the house is 1000 square feet. \n\nTo find the total area, we add the areas of all rooms and the living room and the rest of the house:\n\n- 4 bedrooms: 4 * (20 * 12) = 960 square feet\n- Living room: 100 square feet\n- Rest of the house: 1000 square feet\n\nTotal area = 960 + 100 + 1000 = 2060 square feet\n\nAnswer: 2060",
+        "finish_reason": "eos",
+        "tokens": 170,
+        "metrics": {
+          "parsed_prediction": "2060",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Tom has 4 bedrooms in his house, each measuring 20 by 12 feet. The living room is 5 times bigger than one bedroom, so it measures 20 × 5 = 100 feet by 12 feet. The rest of the house is 1000 square feet. \n\nTo find the total area, we calculate the area of the bedrooms and add the living room and the rest of the house:\n\n- Area of one bedroom: 20 × 12 = 240 square feet\n- Total area of 4 bedrooms: 4 × 240 = 960 square feet\n- Area of living room: 100 × 12 = 1200 square feet\n- Total area of the house: 960 + 1200 + 1000 = 3160 square feet\n\nThe total area of the house is 3160 square feet.",
+        "finish_reason": "eos",
+        "tokens": 207,
+        "metrics": {
+          "parsed_prediction": "3160",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

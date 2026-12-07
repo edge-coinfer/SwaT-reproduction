@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 223,
+  "record_id": "gsm8k:test:00223",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "15000 * 3 = 45000",
+        "finish_reason": "eos",
+        "tokens": 15,
+        "metrics": {
+          "parsed_prediction": "45000",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The company spends $15,000 on advertising for the first year, and then spends a third of that amount on advertising for the second year. To find the total amount spent, we first calculate the amount for the second year: $15,000 / 3 = $5,000. Adding this to the first year's expenditure gives $15,000 + $5,000 = $20,000. \n\nThe total amount the company spent on advertising for the two years is $20,000.",
+        "finish_reason": "eos",
+        "tokens": 121,
+        "metrics": {
+          "parsed_prediction": "20000",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

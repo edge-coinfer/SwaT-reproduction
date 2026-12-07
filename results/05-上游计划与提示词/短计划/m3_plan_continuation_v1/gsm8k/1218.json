@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1218,
+  "record_id": "gsm8k:test:01218",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "8",
+        "finish_reason": "eos",
+        "tokens": 1,
+        "metrics": {
+          "parsed_prediction": "8",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The escape room requires 45 minutes per student. There are 8 students at a time, so the total time required is 45 minutes * 8 students = 360 minutes. Since the escape room is set up by the teachers, the time required for everyone to try the escape room is 360 minutes. Therefore, the answer is 360.",
+        "finish_reason": "eos",
+        "tokens": 79,
+        "metrics": {
+          "parsed_prediction": "360",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

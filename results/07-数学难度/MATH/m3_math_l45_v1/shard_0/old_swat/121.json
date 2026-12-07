@@ -1,0 +1,12 @@
+{
+  "prediction": "The ratio of the areas of two squares is $\\frac{32}{63}$. After rationalizing the denominator, the ratio of their side lengths can be expressed in the simplified form $\\frac{a\\sqrt{b}}{c}$ where $a$, $b$, and $c$ are integers. The value of the sum $a + b + c$ is 12.",
+  "tokens": 81,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 39,
+  "index": 121,
+  "id": "MATH/train/algebra/149",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

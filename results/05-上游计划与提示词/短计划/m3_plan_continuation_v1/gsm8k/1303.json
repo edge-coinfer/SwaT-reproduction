@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1303,
+  "record_id": "gsm8k:test:01303",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Calculate the total number of holes Nate digs in 14 days: 14 days × 6 holes/day = 84 holes.\n2. Calculate the total number of holes Nate digs in 14 days: 14 days × 6 holes/day = 84 holes.\n3. Calculate the total number of holes Nate digs in 14 days: 14 days × 6 holes/day = 84 holes.\n4. Calculate the total number of holes Nate digs in 14 days: 14 days × 6 holes/day = 84 holes.\n5. Calculate the total number of holes Nate digs in 14 days: 14 days × 6 holes/day = 84 holes.\n6. Calculate the total number of holes Nate digs in 14 days: 14 days × 6 holes/day = 84 holes.\n7. Calculate the total number of holes Nate digs in 14 days: 14 days × 6 holes/day = 84 holes.\n8. Calculate the total number of holes Nate digs in 14 days: 14 days × 6 holes/day = 84 holes.\n9. Calculate the total number of holes Nate digs in 14 days: 14 days × 6 holes/day = 84 holes.\n10. Calculate the total number of holes Nate digs in 14 days: 14 days × 6 holes/day = 84 holes.\n11. Calculate the total number of holes Nate digs in 14 days: 14 days × 6 holes/day = 84 holes.\n12. Calculate the total number of holes Nate digs in 14 days: 14 days × 6 holes/day = 84 holes.\n13. Calculate the total number of holes Nate digs in 14 days: 14 days × 6 holes/day = 84 holes.\n14. Calculate the total number of holes Nate digs in 14 days: 14 days × 6 holes/day = 84 holes.\n15. Calculate the total number of holes Nate digs in 14 days: 14 days × 6 holes/day = 84 holes.\n16. Calculate the total number of holes Nate digs in 14 days: 14 days × 6 holes/day = 84 holes.\n17. Calculate the total number of holes",
+        "finish_reason": "cutoff",
+        "tokens": 512,
+        "metrics": {
+          "parsed_prediction": "17",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Calculate the number of holes Nate digs in 14 days:  \n   $ 14 \\times 6 = 84 $ holes.\n\n2. Calculate the number of holes Nate digs in 9 holes per day:  \n   $ 9 \\times 14 = 126 $ holes.\n\n3. Calculate the total number of holes Nate digs:  \n   $ 84 + 126 = 210 $ holes.\n\n4. Calculate the number of weeks it takes to fill in all the holes:  \n   $ 210 \\div 14 = 15 $ weeks.\n\nAnswer: 15",
+        "finish_reason": "eos",
+        "tokens": 136,
+        "metrics": {
+          "parsed_prediction": "15",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

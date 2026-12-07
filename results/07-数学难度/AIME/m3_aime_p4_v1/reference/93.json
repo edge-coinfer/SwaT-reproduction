@@ -1,0 +1,36 @@
+{
+  "id": "2025-dataset-3",
+  "gold": 117,
+  "year": 2025,
+  "signature": "9879bf4d445f9ff4f3497c79254652bf66bf50981bfe97ffdd3df2b1226856fc",
+  "t2t": {
+    "prediction": "#### 17\n\nThe number of ordered pairs $(x, y)$ is 17.",
+    "tokens": 20,
+    "finish_reason": "eos",
+    "sender": {
+      "prediction": "<TASK>\nFind the number of ordered pairs $(x,y)$, where both $x$ and $y$ are integers between $-100$ and $100$ inclusive, such that $12x^2-xy-6y^2=0$.\n</TASK>\n\n<ANALYSIS>\nTo solve this problem, we start by analyzing the equation $12x^2 - xy - 6y^2 = 0$. This is a quadratic Diophantine equation in two variables. One approach is to treat it as a quadratic in $x$ and solve for $x$ in terms of $y$, or vice versa.\n\nRewriting the equation as a quadratic in $x$:\n\n$$\n12x^2 - xy - 6y^2 = 0\n$$\n\nThis can be treated as:\n\n$$\n12x^2 - yx - 6y^2 = 0\n$$\n\nUsing the quadratic formula for $x$, we get:\n\n$$\nx = \\frac{y \\pm \\sqrt{y^2 + 4 \\cdot 12 \\cdot 6y^2}}{2 \\cdot 12}\n$$\n\nSimplifying the discriminant:\n\n$$\n\\sqrt{y^2 + 288y^2} = \\sqrt{289y^2} = 17|y|\n$$\n\nSo,\n\n$$\nx = \\frac{y \\pm 17|y|}{24}\n$$\n\nThis gives two cases:\n\n1. $x = \\frac{y + 17|y|}{24}$\n2. $x = \\frac{y - 17|y|}{24}$\n\nWe can analyze these cases separately to find integer solutions for $x$ and $y$ within the range $[-100, 100]$.\n\nA useful consistency check is to note that the equation can be factored. Let's try factoring the original equation:\n\n$$\n12x^2 - xy - 6y^2 = 0\n$$\n\nWe look for factors of the form $(ax + by)(cx + dy) = 0$. Expanding:\n\n$$\n(ac)x^2 + (ad + bc)xy + (bd)y^2 = 0\n$$\n\nMatching coefficients:\n\n- $ac = 12$\n- $ad + bc = -1$\n- $bd = -6$\n\nTrying integer values, we find that:\n\n$$\n(3x + 2y)(4x - 3y) = 12x^2 - xy - 6y^2\n$$\n\nSo the equation factors as:\n\n$$\n(3x + 2y)(4x - 3y) = 0\n$$\n\nThis gives two cases:\n\n1. $3x + 2y = 0$\n2. $4x - 3y = 0$\n\nEach of these is a linear Diophantine equation, and we can find all integer solutions $(x, y)$ within the range $[-100, 100]$ for each case and count the total number of ordered pairs.",
+      "tokens": 671,
+      "finish_reason": "eos"
+    },
+    "score": {
+      "extracted": null,
+      "correct": false,
+      "strict_format": false
+    }
+  },
+  "old_swat": {
+    "prediction": "The number of ordered pairs $(x, y)$, where both $x$ and $y$ are integers between $-100$ and $100$ inclusive, such that $12x^2 - xy - 6y^2 = 0$ is 12.",
+    "tokens": 62,
+    "finish_reason": "eos",
+    "sender_generated_tokens": 0,
+    "score": {
+      "extracted": null,
+      "correct": false,
+      "strict_format": false
+    }
+  },
+  "checkpoint_stat": [
+    3033320675,
+    1795264359211874167
+  ]
+}

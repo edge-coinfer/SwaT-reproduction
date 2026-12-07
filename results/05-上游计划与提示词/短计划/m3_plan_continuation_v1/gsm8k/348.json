@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 348,
+  "record_id": "gsm8k:test:00348",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The factory now makes $220 per silo and sells 5 silos a day, so the daily profit is $220 * 5 = $1100. Previously, they made $100 per tractor and sold 10 tractors a day, so the daily profit was $100 * 10 = $1000. The difference is $1100 - $1000 = $100. To find the percentage increase, we calculate (100 / 1000) * 100 = 10%. \n\nFinal answer: 10",
+        "finish_reason": "eos",
+        "tokens": 135,
+        "metrics": {
+          "parsed_prediction": "10",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The factory now makes $220 per silo and sells 5 silos a day, so their daily revenue is $220 * 5 = $1100. Previously, they made $100 per tractor and sold 10 tractors a day, so their daily revenue was $100 * 10 = $1000. The difference is $1100 - $1000 = $100. To find the percentage increase, we calculate (100 / 1000) * 100 = 10%. \n\nFinal answer: 10",
+        "finish_reason": "eos",
+        "tokens": 135,
+        "metrics": {
+          "parsed_prediction": "10",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

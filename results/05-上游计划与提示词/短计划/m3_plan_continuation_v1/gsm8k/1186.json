@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1186,
+  "record_id": "gsm8k:test:01186",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Sam ran 3 miles on Monday, Wednesday and Friday.  On Tuesday and Thursday, Sam ran 5 miles.  Total miles: 3 + 3 + 5 + 5 = 16.  Answer: 16",
+        "finish_reason": "eos",
+        "tokens": 50,
+        "metrics": {
+          "parsed_prediction": "16",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Sam ran 3 miles on Monday, Wednesday and Friday. On Tuesday and Thursday, he ran 5 miles each. \n\nTotal miles = (3 + 3 + 5) + (5 + 5) = 11 + 10 = 21. \n\nAnswer: 21",
+        "finish_reason": "eos",
+        "tokens": 63,
+        "metrics": {
+          "parsed_prediction": "21",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

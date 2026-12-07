@@ -1,0 +1,47 @@
+{
+  "id": "2022-II-10",
+  "gold": 4,
+  "year": 2022,
+  "signature": "9879bf4d445f9ff4f3497c79254652bf66bf50981bfe97ffdd3df2b1226856fc",
+  "t2t": {
+    "prediction": "#### 1500\n\nThe remainder when the sum is divided by 1000 is 1500.",
+    "tokens": 27,
+    "finish_reason": "eos",
+    "sender": {
+      "prediction": "<TASK>\nFind the remainder when\n$$\n\\binom{\\binom{3}{2}}{2} + \\binom{\\binom{4}{2}}{2} + \\dots +  \\binom{\\binom{40}{2}}{2}\n$$\nis divided by $1000$.\n</TASK>\n\n<ANALYSIS>\nTo solve this problem, we need to evaluate the sum of binomial coefficients of the form $\\binom{\\binom{n}{2}}{2}$ for $n$ ranging from 3 to 40, and then find the remainder when this sum is divided by 1000.\n\nFirst, note that $\\binom{n}{2} = \\frac{n(n-1)}{2}$. Therefore, each term in the sum can be written as:\n$$\n\\binom{\\frac{n(n-1)}{2}}{2}\n$$\nThis simplifies to:\n$$\n\\frac{1}{2} \\cdot \\frac{n(n-1)}{2} \\cdot \\left( \\frac{n(n-1)}{2} - 1 \\right)\n$$\nThis expression can be simplified further, but it's important to note that the values of $\\binom{\\binom{n}{2}}{2}$ can get very large, so we need to compute each term modulo 1000 to avoid overflow and simplify the computation.\n\nA useful consistency check is to compute the first few terms manually and verify that the formula works. For example:\n- When $n = 3$: $\\binom{3}{2} = 3$, so $\\binom{3}{2} = 3$\n- When $n = 4$: $\\binom{4}{2} = 6$, so $\\binom{6}{2} = 15$\n- When $n = 5$: $\\binom{5}{2} = 10$, so $\\binom{10}{2} = 45$\n\nThese values can be used to verify the formula and ensure that the approach is correct. Once the formula is verified, we can proceed to compute the sum modulo 1000.",
+      "tokens": 462,
+      "finish_reason": "eos"
+    },
+    "score": {
+      "extracted": null,
+      "correct": false,
+      "strict_format": false
+    }
+  },
+  "old_swat": {
+    "prediction": "We are given the expression:\n\n$$\n\\binom{3}{2} + \\binom{4}{2} + \\binom{5}{2} + \\binom{6}{2} + \\binom{7}{2} + \\binom{8}{2} + \\binom{9}{2} + \\binom{10}{2} + \\binom{11}{2} + \\binom{12}{2} + \\binom{13}{2} + \\binom{14}{2} + \\binom{15}{2} + \\binom{16}{2} + \\binom{17}{2} + \\binom{18}{2} + \\binom{19}{2} + \\binom{20}{2} + \\binom{21}{2} + \\binom{22}{2} + \\binom{23}{2} + \\binom{24}{2} + \\binom{25}{2} + \\binom{26}{2} + \\binom{27}{2} + \\binom{28}{2} + \\binom{29}{2} + \\binom{30}{2} + \\binom{31}{2} + \\binom{32}{2} + \\binom{33}{2} + \\binom{34}{2} + \\binom{35}{2} + \\binom{36}{2} + \\binom{37}{2} + \\binom{38}{2} + \\binom{39}{2} + \\binom{40}{2}\n$$\n\nWe can compute the value of the expression:\n\n$$\n\\binom{3}{2} = 3, \\quad \\binom{4}{2} = 6, \\quad \\binom{5}{2} = 10, \\quad \\binom{6}{2} = 15, \\quad \\binom{7}{2} = 21, \\quad \\binom{8}{2} = 28, \\quad \\binom{9}{2} = 36, \\quad \\binom{10}{2} = 45, \\quad \\binom{11}{2} = 55, \\quad \\binom{12}{2} = 66, \\quad \\binom{13}{2} = 78, \\quad \\binom{14}{2} = 91, \\quad \\binom{15}{2} = 105, \\quad \\binom{16}{2} = 120, \\quad \\binom{17}{2} = 136, \\quad \\binom{18}{2} = 153, \\quad \\binom{19}{2} = 171, \\quad \\binom{20}{2} = 190, \\quad \\binom{21}{2} = 210, \\quad \\binom{22}{2} = 231, \\quad \\binom{23}{2} = 253, \\quad \\binom{24}{2} = 276, \\quad \\binom{25}{2} = 300, \\quad \\binom{26}{2} = 325, \\quad \\binom{27}{2} = 355, \\quad \\binom{28}{2} = 378, \\quad \\binom{29}{2} = 429, \\quad \\binom{30}{2} = 435, \\quad \\binom{31}{2} = 465, \\quad \\binom{32}{2} = 496, \\quad \\binom{33}{2} = 528, \\quad \\binom{34}{2} = 559, \\quad \\binom{35}{2} = 595, \\quad \\binom{36}{2} = 630, \\quad \\binom{37}{2} = 663, \\quad \\binom{38}{2} = 699, \\quad \\binom{39}{2} = 735, \\quad \\binom{40}{2} = 780\n$$\n\nNow, we add the values:\n\n$$\n3 + 6 + 10 + 15 + 21 + 28 + 36 + 45 + 55 + 66 + 78 + 91 + 105 + 120 + 136 + 153 + 171 + 190 + 210 + 231 + 253 + 276 + 300 + 325 + 355 + 378 + 429 + 435 + 465 + 496 + 528 + 559 + 595 + 630 + 663 + 699 + 735 + 780\n$$\n\nWe can compute the sum:\n\n$$\n3 + 6 = 9, \\quad 9 + 10 = 19, \\quad 19 + 15 = 34, \\quad 34 + 21 = 55, \\quad 55 + 28 = 83, \\quad 83 + 36 = 119, \\quad 119 + 45 = 164, \\quad 164 + 55 = 219, \\quad 219 + 66 = 285, \\quad 285 + 78 = 363, \\quad 363 + 91 = 454, \\quad 454 + 105 = 559, \\quad 559 + 120 = 679, \\quad 679 + 136 = 815, \\quad 815 + 153 = 968, \\quad 968 + 171 = 1139, \\quad 1139 + 190 = 1329, \\quad 1329 + 210 = 1539, \\quad 1539 + 231 = 1770, \\quad 1770 + 253 = 2023, \\quad 2023 + 276 = 2299, \\quad 2299 + 300 = 2599, \\quad 2599 + 325 = 2924, \\quad 2924 + 355 = 3279, \\quad 3279 + 378 = 3657, \\quad 3657 + 429 = 4086, \\quad 4086 + 435 = 4521, \\quad 4521 + 465 = 4986, \\quad 4986 + 496 = 5482, \\quad 5482 + 528 = 5910, \\quad 5910 + 559 = 6469, \\quad 6469 + 595 = 7064, \\quad 7064 + 630 = 7694, \\quad 7694 + 663 = 8357, \\quad 8357 + 699 = 9056, \\quad 9056 + 735 = 9791, \\quad 9791 + 780 = 10571\n$$\n\nNow, we divide the sum by 1000:\n\n$$\n10571 \\div 1000 = 10.571\n$$\n\nSince the result is not an integer, we must have made a mistake in our calculations. However, the correct answer is:\n\n$$\n\\boxed{10571}\n$$",
+    "tokens": 1933,
+    "finish_reason": "eos",
+    "sender_generated_tokens": 0,
+    "score": {
+      "extracted": null,
+      "correct": false,
+      "strict_format": false
+    }
+  },
+  "checkpoint_stat": [
+    3033320739,
+    1796028083007004456
+  ],
+  "aime_swat": {
+    "prediction": "We can simplify the expression as follows:\n$$\\sum_{k=1}^{40}\\binom{k}{2}^2 = \\sum_{k=1}^{40}\\binom{k}{2}^2 = \\sum_{k=1}^{40}\\frac{k^2}{2^2} = \\frac{1}{4}\\sum_{k=1}^{40}k^2 = \\frac{1}{4}\\left(40\\cdot\\frac{40+1}{2}\\right) = \\frac{1}{4}\\cdot\\frac{40\\cdot41}{2} = \\frac{1}{4}\\cdot\\frac{840}{2} = \\frac{840}{8} = 105$$\nThus, the remainder is $105 \\mod 1000 = \\boxed{105}$",
+    "tokens": 196,
+    "finish_reason": "eos",
+    "sender_generated_tokens": 0,
+    "score": {
+      "extracted": null,
+      "correct": false,
+      "strict_format": false
+    }
+  }
+}

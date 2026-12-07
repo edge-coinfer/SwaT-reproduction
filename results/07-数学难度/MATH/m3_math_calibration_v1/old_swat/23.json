@@ -1,0 +1,12 @@
+{
+  "prediction": "The difference between two numbers is 9, and the sum of the squares of each number is 153. Let the two numbers be $ x $ and $ y $. Then:\n\n$$\nx - y = 9 \\\\\nx^2 + y^2 = 153\n$$\n\nWe can solve these equations. Adding the two equations:\n\n$$\nx^2 + y^2 + x - y = 162\n$$\n\n$$\nx^2 + y^2 = 153\n$$\n\nNow, we can solve for $ x $ and $ y $:\n\n$$\nx^2 + y^2 = 153 \\\\\nx - y = 9\n$$\n\nLet $ x = y + 9 $. Substitute into the first equation:\n\n$$\n(y + 9)^2 + y^2 = 153 \\\\\ny^2 + 18y + 81 + y^2 = 153 \\\\\n2y^2 + 18y + 81 = 153 \\\\\n2y^2 + 18y - 72 = 0 \\\\\ny^2 + 9y - 36 = 0\n$$\n\nSolving the quadratic equation:\n\n$$\ny = \\frac{-9 \\pm \\sqrt{81 + 144}}{2} = \\frac{-9 \\pm \\sqrt{225}}{2} = \\frac{-9 \\pm 15}{2}\n$$\n\n$$\ny = 3 \\quad \\text{or} \\quad y = -12\n$$\n\nSince the numbers are positive, we take $ y = 3 $, so $ x = 12 $.\n\nThe product of the two numbers is:\n\n$$\nx \\cdot y = 12 \\cdot 3 = 36\n$$\n\nAnswer: 36",
+  "tokens": 400,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 36,
+  "correct": true,
+  "gold": 36,
+  "index": 23,
+  "id": "MATH/train/algebra/1685",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

@@ -1,0 +1,12 @@
+{
+  "prediction": "The expression $4(x^2-2x-2) - 7(x^3-3x-1)$ is fully simplified to $-7x^3 + 10x^2 + 10x + 1$. The sum of the squares of the coefficients is $10^2 + 10^2 + 10^2 + 1^2 = 100 + 100 + 100 + 1 = 301$.",
+  "tokens": 106,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 235,
+  "index": 63,
+  "id": "MATH/train/algebra/271",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

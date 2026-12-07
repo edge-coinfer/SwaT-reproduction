@@ -1,0 +1,16 @@
+{
+  "prediction": "#### -6",
+  "tokens": 3,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nWhat is the sum of all values of $x$ for which $\\sqrt{(x+3)^{2}} = 7$?\n</TASK>\n\n<ANALYSIS>\nThe equation $\\sqrt{(x+3)^{2}} = 7$ involves a square root of a squared term. The square root of a square is the absolute value, so this equation simplifies to $|x + 3| = 7$. This absolute value equation has two solutions: $x + 3 = 7$ and $x + 3 = -7$. Solving these gives $x = 4$ and $x = -10$. The sum of these solutions is $4 + (-10) = -6$.\n\nA useful consistency check is to substitute both solutions back into the original equation to verify that they satisfy it. This ensures that the absolute value was handled correctly and that both solutions are valid.",
+    "tokens": 192,
+    "finish_reason": "eos"
+  },
+  "extracted": -6,
+  "correct": true,
+  "gold": -6,
+  "index": 206,
+  "id": "MATH/train/prealgebra/133",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

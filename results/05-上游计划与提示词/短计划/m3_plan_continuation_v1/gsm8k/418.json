@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 418,
+  "record_id": "gsm8k:test:00418",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Timothy's locker is 16 cubic inches.",
+        "finish_reason": "eos",
+        "tokens": 11,
+        "metrics": {
+          "parsed_prediction": "16",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Start with the given information:\n   - Peter's locker is 5 cubic inches.\n   - Peter's locker is 1/4 as big as Zack's locker.\n   - Zack's locker is half as big as Timothy's locker.\n\n2. Use the relationships to find the size of Timothy's locker:\n   - Since Peter's locker is 1/4 as big as Zack's, and Zack's is half as big as Timothy's, then Peter's locker is 1/4 of Zack's, and Zack's is half of Timothy's.\n   - Therefore, Peter's locker = 1/4 * Zack's locker = 1/4 * (1/2 * Timothy's locker) = 1/8 * Timothy's locker.\n\n3. Solve for Timothy's locker:\n   - Timothy's locker = 8 * Peter's locker = 8 * 5 = 40 cubic inches.\n\nAnswer: 40",
+        "finish_reason": "eos",
+        "tokens": 193,
+        "metrics": {
+          "parsed_prediction": "40",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

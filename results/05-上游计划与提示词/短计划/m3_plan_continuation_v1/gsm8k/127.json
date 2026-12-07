@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 127,
+  "record_id": "gsm8k:test:00127",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Lily and Amy have 75 friends together.",
+        "finish_reason": "eos",
+        "tokens": 11,
+        "metrics": {
+          "parsed_prediction": "75",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Lily made 50 friends, and Amy made 20 more than Lily, so Amy made 70 friends. Together, they made 50 + 70 = 120 friends.",
+        "finish_reason": "eos",
+        "tokens": 44,
+        "metrics": {
+          "parsed_prediction": "120",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

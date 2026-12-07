@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 234,
+  "record_id": "gsm8k:test:00234",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Steve eats 6 per day, and his girlfriend eats twice as much, so Steve eats 12 per day.  He eats 6 per day, so he eats 12 per day.  A vine can produce 3 tomatoes per week, so he needs 12 / 3 = 4 vines.  Therefore, the answer is 4.",
+        "finish_reason": "eos",
+        "tokens": 75,
+        "metrics": {
+          "parsed_prediction": "4",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Steve eats 6 tomatoes per day, and his girlfriend eats twice as much, so he eats 12 tomatoes per day. If a vine produces 3 tomatoes per week, then the number of vines he needs is 6 / 3 = 2.",
+        "finish_reason": "eos",
+        "tokens": 53,
+        "metrics": {
+          "parsed_prediction": "2",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

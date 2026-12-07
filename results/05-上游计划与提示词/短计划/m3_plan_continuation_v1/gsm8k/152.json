@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 152,
+  "record_id": "gsm8k:test:00152",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "10 - 10 * 6 = 4",
+        "finish_reason": "eos",
+        "tokens": 12,
+        "metrics": {
+          "parsed_prediction": "4",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Carl buys 10 packs of cookies, each with 6 cookies.  \n2. Each pack has 6 cookies, so 10 packs × 6 cookies = 60 cookies.  \n3. Each cookie costs $0.10, so 60 cookies × $0.10 = $6.  \n4. Carl pays with a $10 bill, so he receives $10 - $6 = $4 in change.  \n\nFinal answer: 4",
+        "finish_reason": "eos",
+        "tokens": 102,
+        "metrics": {
+          "parsed_prediction": "4",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

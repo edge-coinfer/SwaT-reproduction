@@ -1,0 +1,16 @@
+{
+  "id": "2022-I-4",
+  "index": 9,
+  "year": 2022,
+  "gold": 834,
+  "signature": "86193d06af4da7b85fb71f5c077580cf4ca88bc1448b3c2b4abc4fadc289d4e3",
+  "prompt_tokens": 159,
+  "prediction": "We are given two complex numbers:\n\n- $ w = \\dfrac{\\sqrt{3} + i}{2} $\n- $ z = \\dfrac{-1 + i\\sqrt{3}}{2} $\n\nWe are to find the number of ordered pairs $(r, s)$ of positive integers not exceeding 100 that satisfy the equation:\n\n$$\ni \\cdot w^r = z^s\n$$\n\n---\n\n### Step 1: Simplify the complex numbers\n\nLet’s first note that:\n\n- $ w = \\dfrac{\\sqrt{3} + i}{2} $ is a complex number on the unit circle in the complex plane.\n- $ z = \\dfrac{-1 + i\\sqrt{3}}{2} $ is also a complex number on the unit circle.\n\nWe can observe that:\n\n- $ w = \\cos\\left(\\frac{\\pi}{6}\\right) + i\\sin\\left(\\frac{\\pi}{6}\\right) = e^{i\\pi/6} $\n- $ z = \\cos\\left(-\\frac{\\pi}{3}\\right) + i\\sin\\left(-\\frac{\\pi}{3}\\right) = e^{-i\\pi/3} $\n\nSo:\n\n- $ w = e^{i\\pi/6} $\n- $ z = e^{-i\\pi/3} $\n\n---\n\n### Step 2: Use the equation\n\nWe are given:\n\n$$\ni \\cdot w^r = z^s\n$$\n\nSubstitute the expressions for $ w $ and $ z $:\n\n$$\ni \\cdot e^{i\\pi r/6} = e^{-i\\pi s/3}\n$$\n\nNow, recall that $ i = e^{i\\pi/2} $, so:\n\n$$\ne^{i\\pi/2} \\cdot e^{i\\pi r/6} = e^{-i\\pi s/3}\n$$\n\nCombine the exponents:\n\n$$\ne^{i\\pi/2 + i\\pi r/6} = e^{-i\\pi s/3}\n$$\n\nNow equate the exponents:\n\n$$\n\\frac{\\pi}{2} + \\frac{\\pi r}{6} = -\\frac{\\pi s}{3}\n$$\n\nDivide both sides by $ \\pi $:\n\n$$\n\\frac{1}{2} + \\frac{r}{6} = -\\frac{s}{3}\n$$\n\nMultiply both sides by 6 to eliminate denominators:\n\n$$\n3 + r = -2s\n$$\n\nRewriting:\n\n$$\nr + 3 = -2s \\quad \\Rightarrow \\quad r = -2s - 3\n$$\n\n---\n\n### Step 3: Find valid integer solutions\n\nWe are to find positive integers $ r, s $ such that:\n\n- $ r = -2s - 3 $\n- $ r > 0 $, $ s > 0 $\n\nSo:\n\n$$\n-2s - 3 > 0 \\quad \\Rightarrow \\quad s < -\\frac{3}{2}\n$$\n\nBut $ s $ must be a positive integer, so there are **no solutions**.\n\n---\n\n### Final Answer:\n\n$$\n\\boxed{0}\n$$",
+  "tokens": 679,
+  "finish_reason": "eos",
+  "score": {
+    "extracted": null,
+    "correct": false,
+    "strict_format": false
+  }
+}

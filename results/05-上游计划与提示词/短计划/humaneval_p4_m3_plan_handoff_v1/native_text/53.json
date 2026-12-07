@@ -1,0 +1,91 @@
+{
+  "task_id": "HumanEval/53",
+  "conditions": {
+    "empty": {
+      "prediction": "```python\ndef prefix(x: int, y: int) -> int:\n    \"\"\"Add two numbers x and y\"\"\"\n    return x + y\n```",
+      "answer_ids": [
+        73594,
+        12669,
+        198,
+        750,
+        9252,
+        2075,
+        25,
+        526,
+        11,
+        379,
+        25,
+        526,
+        8,
+        1464,
+        526,
+        510,
+        262,
+        4210,
+        2212,
+        1378,
+        5109,
+        856,
+        323,
+        379,
+        7129,
+        262,
+        470,
+        856,
+        488,
+        379,
+        198,
+        73594
+      ],
+      "finish_reason": "eos",
+      "execution": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "plan": {
+      "prediction": "```python\ndef prefix(x: int, y: int) -> int:\n    \"\"\"Add two numbers x and y\"\"\"\n    return x + y\n```",
+      "answer_ids": [
+        73594,
+        12669,
+        198,
+        750,
+        9252,
+        2075,
+        25,
+        526,
+        11,
+        379,
+        25,
+        526,
+        8,
+        1464,
+        526,
+        510,
+        262,
+        4210,
+        2212,
+        1378,
+        5109,
+        856,
+        323,
+        379,
+        7129,
+        262,
+        470,
+        856,
+        488,
+        379,
+        198,
+        73594
+      ],
+      "finish_reason": "eos",
+      "execution": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    }
+  }
+}

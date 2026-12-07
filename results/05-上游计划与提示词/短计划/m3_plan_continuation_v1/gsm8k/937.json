@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 937,
+  "record_id": "gsm8k:test:00937",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "We are given that each goat needs 5 pounds of hay, and each sheep needs 3 pounds less than twice the amount each goat needs. There are 15 goats and 12 sheep.\n\n1. Calculate the hay needed for goats:\n   - Each goat needs 5 pounds.\n   - There are 15 goats.\n   - Total hay for goats = $15 \\times 5 = 75$ pounds.\n\n2. Calculate the hay needed for sheep:\n   - Each sheep needs 3 pounds less than twice the amount each goat needs.\n   - Twice the amount each goat needs = $2 \\times 5 = 10$ pounds.\n   - 3 pounds less than 10 pounds = $10 - 3 = 7$ pounds.\n   - There are 12 sheep.\n   - Total hay for sheep = $12 \\times 7 = 84$ pounds.\n\n3. Add the hay needed for goats and sheep:\n   - Total hay = $75 + 84 = 159$ pounds.\n\nAnswer: 159",
+        "finish_reason": "eos",
+        "tokens": 228,
+        "metrics": {
+          "parsed_prediction": "159",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "We are given that each goat needs 5 pounds of hay, and each sheep needs 3 pounds less than twice the amount each goat needs. There are 15 goats and 12 sheep.\n\n1. Calculate the hay needed for goats:\n   - Each goat needs 5 pounds.\n   - There are 15 goats.\n   - Total hay for goats: $15 \\times 5 = 75$ pounds.\n\n2. Calculate the hay needed for sheep:\n   - Each sheep needs 3 pounds less than twice the amount each goat needs.\n   - Twice the amount each goat needs is $2 \\times 5 = 10$ pounds.\n   - Subtract 3 pounds: $10 - 3 = 7$ pounds.\n   - There are 12 sheep.\n   - Total hay for sheep: $12 \\times 7 = 84$ pounds.\n\n3. Add the hay needed for goats and sheep:\n   - Total hay: $75 + 84 = 159$ pounds.\n\nAnswer: 159",
+        "finish_reason": "eos",
+        "tokens": 223,
+        "metrics": {
+          "parsed_prediction": "159",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

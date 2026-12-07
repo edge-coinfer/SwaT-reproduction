@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1276,
+  "record_id": "gsm8k:test:01276",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The total length of crepe paper streamers needed is 20 feet on the long side and 15 feet on the short side. The total length is 20 + 15 = 35 feet. Therefore, James needs to buy 35 feet of crepe paper.",
+        "finish_reason": "eos",
+        "tokens": 61,
+        "metrics": {
+          "parsed_prediction": "35",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The total length of crepe paper needed is 20 feet on the long side and 15 feet on the short side. The total length is 20 + 15 = 35 feet. Therefore, James needs to buy 35 feet of crepe paper.",
+        "finish_reason": "eos",
+        "tokens": 59,
+        "metrics": {
+          "parsed_prediction": "35",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

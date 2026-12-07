@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1027,
+  "record_id": "gsm8k:test:01027",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The prices are proportional, so the cost for 8 sandwiches is $12.",
+        "finish_reason": "eos",
+        "tokens": 17,
+        "metrics": {
+          "parsed_prediction": "12",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The prices are proportional, so the cost of the package with 8 sandwiches is 8 times the cost of the package with 2 sandwiches. The first package with 2 sandwiches costs $3, so the cost of the package with 8 sandwiches is $8 * 3 = $24. \n\nThe answer is 24.",
+        "finish_reason": "eos",
+        "tokens": 69,
+        "metrics": {
+          "parsed_prediction": "24",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 351,
+  "record_id": "gsm8k:test:00351",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "April had already bought 100 plant pots from the garden center before she knew how many she needed. She asked for 30 plant pots for the daisies and twice as many for the roses, which is 60. So, she needed 30 + 60 = 90 plant pots. April had already bought 100, so she has 100 - 90 = 10 plant pots left over.",
+        "finish_reason": "eos",
+        "tokens": 96,
+        "metrics": {
+          "parsed_prediction": "10",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "April asked for 30 plant pots for the daisies and twice as many for the roses, which is 60. She had already bought 100 plant pots. The total number of pots needed is 30 + 60 = 90. She had 100 pots, so she has 100 - 90 = 10 left over. \n\nAnswer: 10",
+        "finish_reason": "eos",
+        "tokens": 89,
+        "metrics": {
+          "parsed_prediction": "10",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

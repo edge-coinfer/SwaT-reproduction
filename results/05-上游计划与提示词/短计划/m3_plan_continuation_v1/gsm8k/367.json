@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 367,
+  "record_id": "gsm8k:test:00367",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "# Calculate the number of people kicked out for other reasons\nother_reasons = 50 - 4 * 5 - 3 * 4\n\n# Output the result\nprint(other_reasons)",
+        "finish_reason": "eos",
+        "tokens": 42,
+        "metrics": {
+          "parsed_prediction": "4",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Let $ x $ be the number of people kicked out for refusing to wear masks. Then:\n\n- $ x = 3 $ (refusing to wear masks)\n- $ 4x = 12 $ (refusing to wear masks)\n- $ 4x - 5 = 7 $ (shoplifting)\n- $ 3 \\times 7 = 21 $ (physical violence)\n- Total = 50\n\nSo, the number of people kicked out for other reasons is $ 50 - 21 - 7 - 3 = 19 $.\n\nAnswer: 19",
+        "finish_reason": "eos",
+        "tokens": 127,
+        "metrics": {
+          "parsed_prediction": "19",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

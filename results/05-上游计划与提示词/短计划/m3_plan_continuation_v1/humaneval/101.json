@@ -1,0 +1,133 @@
+{
+  "dataset": "humaneval",
+  "index": 101,
+  "record_id": "humaneval:test:HumanEval/101",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "empty": {
+      "empty": {
+        "prediction": "    return s.split()\n",
+        "answer_ids": [
+          262,
+          470,
+          274,
+          5289,
+          741
+        ],
+        "tokens": 5,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "plan": {
+        "prediction": "    words = s.split()\n    return words\n",
+        "answer_ids": [
+          262,
+          4244,
+          284,
+          274,
+          5289,
+          741,
+          262,
+          470,
+          4244,
+          198
+        ],
+        "tokens": 10,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    "plan": {
+      "empty": {
+        "prediction": "    return [word for word in s.split(',') if word]\n",
+        "answer_ids": [
+          262,
+          470,
+          508,
+          1158,
+          369,
+          3409,
+          304,
+          274,
+          5289,
+          91301,
+          421,
+          3409,
+          921
+        ],
+        "tokens": 13,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "plan": {
+        "prediction": "    return s.split()\n",
+        "answer_ids": [
+          262,
+          470,
+          274,
+          5289,
+          741
+        ],
+        "tokens": 5,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    "original": {
+      "empty": {
+        "prediction": "return s.split()",
+        "finish_reason": "eos",
+        "tokens": 5,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "SyntaxError"
+        }
+      },
+      "plan": {
+        "prediction": "words_string = s.split()\nreturn words_string",
+        "finish_reason": "eos",
+        "tokens": 9,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "SyntaxError"
+        }
+      }
+    }
+  }
+}

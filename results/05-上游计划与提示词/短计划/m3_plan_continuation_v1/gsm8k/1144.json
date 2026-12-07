@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1144,
+  "record_id": "gsm8k:test:01144",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The ratio of men to women on the bus is 5:9. The total number of passengers is 84. The number of men is (5/14)*84 = 30, and the number of women is (9/14)*84 = 54. However, 20 women alight from the bus at the next stop. So, the number of women remaining on the bus is 54 - 20 = 34. \n\nAnswer: 34",
+        "finish_reason": "eos",
+        "tokens": 107,
+        "metrics": {
+          "parsed_prediction": "34",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The ratio of men to women on the bus is 5:9. The total number of passengers is 84. \n\nFirst, find the total number of passengers in the ratio:  \n5 + 9 = 14.  \nSo, the number of men is (5/14) * 84 = 30, and the number of women is (9/14) * 84 = 54.  \n\nThen, 20 women alight from the bus.  \nSo, the number of women remaining on the bus is 54 - 20 = 34.  \n\nAnswer: 34",
+        "finish_reason": "eos",
+        "tokens": 135,
+        "metrics": {
+          "parsed_prediction": "34",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "prediction": "#### 6\n\nThe integers between $ \\sqrt{7} \\approx 2.645 $ and $ \\sqrt{77} \\approx 8.775 $ are 3, 4, 5, 6, 7, and 8. Therefore, the answer is 6.",
+  "tokens": 67,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nHow many integers fall between $\\sqrt7$ and $\\sqrt{77}$ on a number line?\n</TASK>\n\n<ANALYSIS>\nTo solve this problem, we need to determine the range of integers that lie strictly between $\\sqrt{7}$ and $\\sqrt{77}$. \n\nFirst, approximate the values of $\\sqrt{7}$ and $\\sqrt{77}$ to find the interval in which the integers lie. \n\n$\\sqrt{7}$ is approximately 2.645, and $\\sqrt{77}$ is approximately 8.775. \n\nThe integers that fall strictly between these two values are 3, 4, 5, 6, 7, and 8. \n\nA useful consistency check is to ensure that the lower bound is less than the upper bound and that the integers in between are correctly identified. For example, if $\\sqrt{7}$ were approximately 2.5 and $\\sqrt{77}$ were approximately 8.5, the integers between them would still be 3 through 8, so the check confirms that the range is correctly identified.\n</ANALYSIS>",
+    "tokens": 238,
+    "finish_reason": "eos"
+  },
+  "extracted": 6,
+  "correct": true,
+  "gold": 6,
+  "index": 58,
+  "id": "MATH/train/prealgebra/1197",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

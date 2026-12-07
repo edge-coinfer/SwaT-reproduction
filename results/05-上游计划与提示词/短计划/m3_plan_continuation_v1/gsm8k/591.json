@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 591,
+  "record_id": "gsm8k:test:00591",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The Mastiff weighs 44 times as much as the Papillon. The Papillon weighs one-fourth as much as the Dachshund, and the Dachshund weighs twice as much as the Affenpinscher. The Affenpinscher weighs 10 pounds. \n\nCalculating the weights step by step:\n- Dachshund: 10 pounds * 2 = 20 pounds\n- Papillon: 20 pounds / 4 = 5 pounds\n- Mastiff: 5 pounds * 44 = 220 pounds\n\nThe Mastiff weighs 220 pounds.",
+        "finish_reason": "eos",
+        "tokens": 131,
+        "metrics": {
+          "parsed_prediction": "220",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The Mastiff weighs 44 times the weight of the Papillon. The Papillon weighs one-fourth as much as the Dachshund, and the Dachshund weighs twice as much as the Affenpinscher. The Affenpinscher weighs 10 pounds. \n\n1. Dachshund = 2 * 10 = 20 pounds.\n2. Papillon = 1/4 * 20 = 5 pounds.\n3. Mastiff = 44 * 5 = 220 pounds.\n\nAnswer: 220",
+        "finish_reason": "eos",
+        "tokens": 121,
+        "metrics": {
+          "parsed_prediction": "220",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

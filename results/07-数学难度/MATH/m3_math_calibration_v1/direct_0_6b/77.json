@@ -1,0 +1,11 @@
+{
+  "prediction": "To find the value of $ k $, we can substitute the point $(-4, -7)$ into the equations of the lines.\n\nSubstitute $ x = -4 $ and $ y = -7 $ into the equation of line $ m $:\n\n$$\n-7 = 3(-4) + 5\n$$\n\n$$\n-7 = -12 + 5\n$$\n\n$$\n-7 = -7\n$$\n\nThis confirms the point lies on line $ m $.\n\nNow substitute $ x = -4 $ and $ y = -7 $ into the equation of line $ n $:\n\n$$\n-7 = k(-4) - 7\n$$\n\n$$\n-7 = -4k - 7\n$$\n\n$$\n-7 + 7 = -4k\n$$\n\n$$\n0 = -4k\n$$\n\n$$\nk = 0\n$$\n\nThe value of $ k $ is:\n\n$$\n\\boxed{0}\n$$",
+  "finish_reason": "eos",
+  "tokens": 205,
+  "extracted": 0,
+  "correct": true,
+  "gold": 0,
+  "index": 77,
+  "id": "MATH/train/algebra/918",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

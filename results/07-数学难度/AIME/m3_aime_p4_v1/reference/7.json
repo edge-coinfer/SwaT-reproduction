@@ -1,0 +1,36 @@
+{
+  "id": "2022-I-2",
+  "gold": 227,
+  "year": 2022,
+  "signature": "9879bf4d445f9ff4f3497c79254652bf66bf50981bfe97ffdd3df2b1226856fc",
+  "t2t": {
+    "prediction": "#### 81\n\nThe three-digit positive integer $ \\underline{a}\\, \\underline{b}\\, \\underline{c} $ is 81 in base nine, which is equivalent to $ 100a + 10b + c $ in decimal. Solving the equation $ 100a + 10b + c = 81b + 9c + a $, we find that $ a = 81 $. Therefore, the number is 81.",
+    "tokens": 107,
+    "finish_reason": "eos",
+    "sender": {
+      "prediction": "<TASK>\nFind the three-digit positive integer $\\underline{a}\\,\\underline{b}\\,\\underline{c}$ whose representation in base nine is $\\underline{b}\\,\\underline{c}\\,\\underline{a}_{\\,\\text{nine}},$ where $a,$ $b,$ and $c$ are (not necessarily distinct) digits.\n</TASK>\n\n<ANALYSIS>\nWe are given a three-digit number in base ten, $\\underline{a}\\,\\underline{b}\\,\\underline{c}$, which means the number is $100a + 10b + c$ in decimal.\n\nThis same number is also represented in base nine as $\\underline{b}\\,\\underline{c}\\,\\underline{a}_{\\,\\text{nine}}$, which means it is equal to $b \\cdot 9^2 + c \\cdot 9 + a$ in decimal.\n\nSo, we can set up the equation:\n\n$$\n100a + 10b + c = 81b + 9c + a\n$$\n\nSimplifying this equation will help us find the values of $a$, $b$, and $c$ that satisfy the condition.\n\nA useful consistency check is to ensure that the digits $a$, $b$, and $c$ are all valid digits in base nine, meaning they must be between 0 and 8, inclusive. Additionally, since the number is a three-digit number in base ten, $a$ must be between 1 and 8 (since leading zeros are not allowed in base ten).",
+      "tokens": 325,
+      "finish_reason": "eos"
+    },
+    "score": {
+      "extracted": null,
+      "correct": false,
+      "strict_format": false
+    }
+  },
+  "old_swat": {
+    "prediction": "The three-digit positive integer is 123.",
+    "tokens": 11,
+    "finish_reason": "eos",
+    "sender_generated_tokens": 0,
+    "score": {
+      "extracted": null,
+      "correct": false,
+      "strict_format": false
+    }
+  },
+  "checkpoint_stat": [
+    3033320675,
+    1795264359211874167
+  ]
+}

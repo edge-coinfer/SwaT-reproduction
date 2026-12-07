@@ -1,0 +1,11 @@
+{
+  "prediction": "We are given the equation:\n\n$$\n\\frac{Bx - 11}{x^2 - 7x + 10} = \\frac{A}{x - 2} + \\frac{3}{x - 5}.\n$$\n\nFirst, note that the denominator of the left-hand side is $x^2 - 7x + 10$, which factors as:\n\n$$\nx^2 - 7x + 10 = (x - 2)(x - 5).\n$$\n\nSo the equation becomes:\n\n$$\n\\frac{Bx - 11}{(x - 2)(x - 5)} = \\frac{A}{x - 2} + \\frac{3}{x - 5}.\n$$\n\nTo solve for $A$, we can combine the right-hand side over a common denominator:\n\n$$\n\\frac{A}{x - 2} + \\frac{3}{x - 5} = \\frac{A(x - 5) + 3(x - 2)}{(x - 2)(x - 5)}.\n$$\n\nNow equate the two sides:\n\n$$\n\\frac{Bx - 11}{(x - 2)(x - 5)} = \\frac{A(x - 5) + 3(x - 2)}{(x - 2)(x - 5)}.\n$$\n\nSince the denominators are the same, we can equate the numerators:\n\n$$\nBx - 11 = A(x - 5) + 3(x - 2).\n$$\n\nNow expand the right-hand side:\n\n$$\nA(x - 5) + 3(x - 2) = Ax - 5A + 3x - 6 = (A + 3)x - (5A + 6).\n$$\n\nSo the equation becomes:\n\n$$\nBx - 11 = (A + 3)x - (5A + 6).\n$$\n\nNow equate the coefficients of like terms:\n\n- Coefficient of $x$: $B = A + 3$\n- Constant term: $-11 = -5A - 6$\n\nSolve the constant term equation:\n\n$$\n-11 = -5A - 6 \\Rightarrow 5A = -5 \\Rightarrow A = -1.\n$$\n\nNow substitute $A = -1$ into the coefficient of $x$:\n\n$$\nB = -1 + 3 = 2.\n$$\n\nThus, $A + B = -1 + 2 = 1$.\n\nFinal answer:\n\n$$\n\\boxed{1}\n$$",
+  "finish_reason": "eos",
+  "tokens": 556,
+  "extracted": 1,
+  "correct": false,
+  "gold": 5,
+  "index": 183,
+  "id": "MATH/train/algebra/637",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1033,
+  "record_id": "gsm8k:test:01033",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "15 * 3 - 3 * 3 = 18",
+        "finish_reason": "eos",
+        "tokens": 15,
+        "metrics": {
+          "parsed_prediction": "18",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "After expenses, Melissa makes $15 per day for 6 hours a day, which is $90 per day. She also pays $3 for parking each day, which is $3 per day. So, the total pay per day is $90 - $3 = $87. Since she listens to a court case for 6 hours a day, the pay per hour is $87 / 6 = $14.5. Therefore, the answer is 14.5.",
+        "finish_reason": "eos",
+        "tokens": 104,
+        "metrics": {
+          "parsed_prediction": "14.5",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

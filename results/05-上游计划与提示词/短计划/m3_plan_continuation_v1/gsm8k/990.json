@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 990,
+  "record_id": "gsm8k:test:00990",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The air conditioner cools the room 2 degrees an hour on low and 3 degrees an hour on high. The room will warm up at 2 degrees an hour with no air conditioner running. The air conditioner ran on low for 3 hours, then it was turned up to high for 4 hours, and then turned off for 2 hours. Afterward, it was turned off for 2 hours. \n\nThe total cooling effect is 3 hours * 2 degrees/hour = 6 degrees. The total heating effect is 4 hours * 3 degrees/hour = 12 degrees. The total temperature change is 6 - 12 = -6 degrees. \n\nThe final temperature was 6 degrees lower than the starting temperature. \n\nAnswer: 6",
+        "finish_reason": "eos",
+        "tokens": 159,
+        "metrics": {
+          "parsed_prediction": "6",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The air conditioner cools the room at a rate of 2 degrees per hour on low and 3 degrees per hour on high. The room was initially at a temperature of 70 degrees. The air conditioner ran on low for 3 hours, then turned up to high for 4 hours, and was turned off for 2 hours. \n\n1. **Low temperature:** 70 - 2 * 3 = 61 degrees.\n2. **High temperature:** 61 + 3 * 4 = 61 + 12 = 73 degrees.\n3. **Final temperature:** 73 - 2 * 2 = 69 degrees.\n\nThe final temperature was 69 degrees lower than the starting temperature. \n\nAnswer: 69",
+        "finish_reason": "eos",
+        "tokens": 162,
+        "metrics": {
+          "parsed_prediction": "69",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

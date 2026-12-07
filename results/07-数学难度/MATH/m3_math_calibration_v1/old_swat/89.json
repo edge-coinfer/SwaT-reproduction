@@ -1,0 +1,12 @@
+{
+  "prediction": "The expression $x^2 - 16x + 60$ can be written in the form $(x - a)(x - b)$, where $a$ and $b$ are nonnegative integers and $a > b$. Solving for $a$ and $b$, we find that $a = 5$ and $b = 3$. The value of $3b - a$ is $3(3) - 5 = 4$. \n\nAnswer: 4",
+  "tokens": 103,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 4,
+  "correct": false,
+  "gold": 8,
+  "index": 89,
+  "id": "MATH/train/algebra/158",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

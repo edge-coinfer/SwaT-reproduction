@@ -1,0 +1,257 @@
+{
+  "dataset": "humaneval",
+  "index": 155,
+  "record_id": "humaneval:test:HumanEval/155",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "empty": {
+      "empty": {
+        "prediction": "    digits = list(map(int, str(abs(num))))\n    return (len([x for x in digits if x % 2 == 0]), len([x for x in digits if x % 2 != 0]))\n",
+        "answer_ids": [
+          262,
+          18509,
+          284,
+          1140,
+          9147,
+          1548,
+          11,
+          607,
+          30523,
+          8068,
+          22788,
+          262,
+          470,
+          320,
+          2892,
+          2561,
+          87,
+          369,
+          856,
+          304,
+          18509,
+          421,
+          856,
+          1018,
+          220,
+          17,
+          621,
+          220,
+          15,
+          9719,
+          2422,
+          2561,
+          87,
+          369,
+          856,
+          304,
+          18509,
+          421,
+          856,
+          1018,
+          220,
+          17,
+          961,
+          220,
+          15,
+          10907
+        ],
+        "tokens": 46,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 1.0
+        },
+        "execution": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      },
+      "plan": {
+        "prediction": "    count = (num // 2, num % 2)\n    return count\n",
+        "answer_ids": [
+          262,
+          1760,
+          284,
+          320,
+          2413,
+          442,
+          220,
+          17,
+          11,
+          1629,
+          1018,
+          220,
+          17,
+          340,
+          262,
+          470,
+          1760,
+          198
+        ],
+        "tokens": 18,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    "plan": {
+      "empty": {
+        "prediction": "    digits = list(map(int, str(abs(num))))\n    return (len([x for x in digits if x % 2 == 0]), len([x for x in digits if x % 2 != 0]))\n",
+        "answer_ids": [
+          262,
+          18509,
+          284,
+          1140,
+          9147,
+          1548,
+          11,
+          607,
+          30523,
+          8068,
+          22788,
+          262,
+          470,
+          320,
+          2892,
+          2561,
+          87,
+          369,
+          856,
+          304,
+          18509,
+          421,
+          856,
+          1018,
+          220,
+          17,
+          621,
+          220,
+          15,
+          9719,
+          2422,
+          2561,
+          87,
+          369,
+          856,
+          304,
+          18509,
+          421,
+          856,
+          1018,
+          220,
+          17,
+          961,
+          220,
+          15,
+          10907
+        ],
+        "tokens": 46,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 1.0
+        },
+        "execution": {
+          "pass@1": 1.0,
+          "status": "passed"
+        }
+      },
+      "plan": {
+        "prediction": "    count = 0\n    digits = list(str(abs(num)))\n    for digit in digits:\n        if int(digit) % 2 == 0:\n            count += 1\n    return (count, 1 - count)\n",
+        "answer_ids": [
+          262,
+          1760,
+          284,
+          220,
+          15,
+          198,
+          262,
+          18509,
+          284,
+          1140,
+          4199,
+          30523,
+          8068,
+          5929,
+          262,
+          369,
+          15723,
+          304,
+          18509,
+          510,
+          286,
+          421,
+          526,
+          1500,
+          12597,
+          8,
+          1018,
+          220,
+          17,
+          621,
+          220,
+          15,
+          510,
+          310,
+          1760,
+          1421,
+          220,
+          16,
+          198,
+          262,
+          470,
+          320,
+          1830,
+          11,
+          220,
+          16,
+          481,
+          1760,
+          340
+        ],
+        "tokens": 49,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    "original": {
+      "empty": {
+        "prediction": "digits = list(map(lambda x: int(x), str(abs(num)))\n    return (len([x for x in digits if x % 2 == 0]), len([x for x in digits if x % 2 != 0]))",
+        "finish_reason": "eos",
+        "tokens": 50,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "SyntaxError"
+        }
+      },
+      "plan": {
+        "prediction": "digits = list(str(abs(num)))\n    count = (0, 0)\n    for digit in digits:\n        if int(digit) % 2 == 0:\n            count = (count[0] + 1, count[1] + 1)\n        else:\n            count = (count[0] + 1, count[1] + 1)\n    return count",
+        "finish_reason": "eos",
+        "tokens": 82,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "IndentationError"
+        }
+      }
+    }
+  }
+}

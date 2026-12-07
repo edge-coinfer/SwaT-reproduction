@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1272,
+  "record_id": "gsm8k:test:01272",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "# Calculate the cost of the hotel\nhotel_cost = 3 * 80 = 240\n\n# Calculate the cost of the bus trips\nbus_cost = 7 * 10% * 80 = 56\n\n# Total cost\ntotal_cost = hotel_cost + bus_cost = 240 + 56 = 296\n\n# Output the result\noutput = 296\n\n# Output the result in the required format\noutput = 296",
+        "finish_reason": "eos",
+        "tokens": 105,
+        "metrics": {
+          "parsed_prediction": "296",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "1. The hotel cost is $80 for one night.\n2. Each bus trip is 10% of the hotel's cost, so each trip costs $80 * 10% = $8.\n3. Helen rode the bus 7 times, so the total cost for the bus trips is 7 * $8 = $56.\n4. The total cost for the hotel and bus trips is $80 + $56 = $136.\n\nAnswer: 136",
+        "finish_reason": "eos",
+        "tokens": 105,
+        "metrics": {
+          "parsed_prediction": "136",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,235 @@
+{
+  "dataset": "humaneval",
+  "index": 135,
+  "record_id": "humaneval:test:HumanEval/135",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "empty": {
+      "empty": {
+        "prediction": "    for i in range(len(arr) - 1):\n        if arr[i] > arr[i + 1]:\n            return i + 1\n    return -1\n",
+        "answer_ids": [
+          262,
+          369,
+          600,
+          304,
+          2088,
+          6901,
+          10939,
+          8,
+          481,
+          220,
+          16,
+          982,
+          286,
+          421,
+          2890,
+          989,
+          60,
+          861,
+          2890,
+          989,
+          488,
+          220,
+          16,
+          10343,
+          310,
+          470,
+          600,
+          488,
+          220,
+          16,
+          198,
+          262,
+          470,
+          481,
+          16,
+          198
+        ],
+        "tokens": 36,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "plan": {
+        "prediction": "    for i in range(len(arr) - 1):\n        if arr[i] > arr[i + 1]:\n            return i\n    return -1\n",
+        "answer_ids": [
+          262,
+          369,
+          600,
+          304,
+          2088,
+          6901,
+          10939,
+          8,
+          481,
+          220,
+          16,
+          982,
+          286,
+          421,
+          2890,
+          989,
+          60,
+          861,
+          2890,
+          989,
+          488,
+          220,
+          16,
+          10343,
+          310,
+          470,
+          600,
+          198,
+          262,
+          470,
+          481,
+          16,
+          198
+        ],
+        "tokens": 33,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    "plan": {
+      "empty": {
+        "prediction": "    for i in range(len(arr) - 1):\n        if arr[i] > arr[i + 1]:\n            return i\n    return -1\n",
+        "answer_ids": [
+          262,
+          369,
+          600,
+          304,
+          2088,
+          6901,
+          10939,
+          8,
+          481,
+          220,
+          16,
+          982,
+          286,
+          421,
+          2890,
+          989,
+          60,
+          861,
+          2890,
+          989,
+          488,
+          220,
+          16,
+          10343,
+          310,
+          470,
+          600,
+          198,
+          262,
+          470,
+          481,
+          16,
+          198
+        ],
+        "tokens": 33,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "plan": {
+        "prediction": "    for i in range(len(arr) - 1):\n        if arr[i] > arr[i + 1]:\n            return i\n    return -1\n",
+        "answer_ids": [
+          262,
+          369,
+          600,
+          304,
+          2088,
+          6901,
+          10939,
+          8,
+          481,
+          220,
+          16,
+          982,
+          286,
+          421,
+          2890,
+          989,
+          60,
+          861,
+          2890,
+          989,
+          488,
+          220,
+          16,
+          10343,
+          310,
+          470,
+          600,
+          198,
+          262,
+          470,
+          481,
+          16,
+          198
+        ],
+        "tokens": 33,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    "original": {
+      "empty": {
+        "prediction": "for i in range(len(arr) - 1):\n        if arr[i] > arr[i + 1]:\n            return i\n    return -1",
+        "finish_reason": "eos",
+        "tokens": 32,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "IndentationError"
+        }
+      },
+      "plan": {
+        "prediction": "for i in range(len(arr) - 1):\n        if arr[i] > arr[i + 1]:\n            return i\n    return -1",
+        "finish_reason": "eos",
+        "tokens": 32,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "IndentationError"
+        }
+      }
+    }
+  }
+}

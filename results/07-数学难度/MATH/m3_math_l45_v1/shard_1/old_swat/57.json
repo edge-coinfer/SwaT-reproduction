@@ -1,0 +1,12 @@
+{
+  "prediction": "The ball is dropped from 100 feet and rebounds half the distance it falls each time. \n\n1. First drop: 100 feet  \n2. First rebound: 50 feet  \n3. Second rebound: 25 feet  \n4. Third rebound: 12.5 feet  \n5. Fourth rebound: 6.25 feet  \n\nTotal distance traveled: 100 + 50 + 25 + 12.5 + 6.25 = 203.75 feet  \n\nAnswer: 203.75",
+  "tokens": 123,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 275,
+  "index": 57,
+  "id": "MATH/train/algebra/1370",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

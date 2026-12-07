@@ -1,0 +1,11 @@
+{
+  "prediction": "To find the positive difference between the two roots of the quadratic equation $3x^2 - 7x - 8 = 0$, we first use the quadratic formula:\n\n$$\nx = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}\n$$\n\nFor the equation $3x^2 - 7x - 8 = 0$, we have $a = 3$, $b = -7$, and $c = -8$. Plugging these into the quadratic formula:\n\n$$\nx = \\frac{-(-7) \\pm \\sqrt{(-7)^2 - 4(3)(-8)}}{2(3)} = \\frac{7 \\pm \\sqrt{49 + 96}}{6} = \\frac{7 \\pm \\sqrt{145}}{6}\n$$\n\nThe two roots are:\n\n$$\nx_1 = \\frac{7 + \\sqrt{145}}{6}, \\quad x_2 = \\frac{7 - \\sqrt{145}}{6}\n$$\n\nThe positive difference between the roots is:\n\n$$\n\\left| \\frac{7 + \\sqrt{145}}{6} - \\frac{7 - \\sqrt{145}}{6} \\right| = \\frac{2\\sqrt{145}}{6} = \\frac{\\sqrt{145}}{3}\n$$\n\nThus, the answer is $\\frac{\\sqrt{145}}{3}$, where $m = 145$ and $n = 3$. Therefore, $m + n = 145 + 3 = 148$.\n\nFinal answer: 148.",
+  "finish_reason": "eos",
+  "tokens": 372,
+  "extracted": 148,
+  "correct": true,
+  "gold": 148,
+  "index": 75,
+  "id": "MATH/train/algebra/606",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

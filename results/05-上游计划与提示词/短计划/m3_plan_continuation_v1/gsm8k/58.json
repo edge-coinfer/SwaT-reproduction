@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 58,
+  "record_id": "gsm8k:test:00058",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Stephen's final price of groceries is $40.00.  After the delivery fees and tip, the total is $40.00 + $3.00 + $4.00 = $47.00.  The delivery vendor tacked on a 25% fee to his final total, so the final price is $47.00 - $11.25 = $35.75.  After the extra fees, the final price is $35.75.  The delivery vendor charged him $3.00 in delivery fees.  The tip was $4.00.  The total is $35.75.  The final price is $35.75.",
+        "finish_reason": "eos",
+        "tokens": 160,
+        "metrics": {
+          "parsed_prediction": "35.75",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The final price of Stephen's groceries is $40.00.",
+        "finish_reason": "eos",
+        "tokens": 15,
+        "metrics": {
+          "parsed_prediction": "40.00",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

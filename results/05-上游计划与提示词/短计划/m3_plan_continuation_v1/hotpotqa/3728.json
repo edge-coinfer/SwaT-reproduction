@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa",
+  "index": 3728,
+  "record_id": "hotpotqa_bridge:validation:5ae7e8b855429952e35ea9dd",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Let's Make Sure We Kiss Goodbye",
+        "finish_reason": "eos",
+        "tokens": 8,
+        "metrics": {
+          "parsed_prediction": "lets make sure we kiss goodbye",
+          "exact_match": 0.0,
+          "f1": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Shoot Straight from Your Heart",
+        "finish_reason": "eos",
+        "tokens": 5,
+        "metrics": {
+          "parsed_prediction": "shoot straight from your heart",
+          "exact_match": 0.0,
+          "f1": 0.0
+        }
+      }
+    }
+  }
+}

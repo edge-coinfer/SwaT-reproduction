@@ -1,0 +1,11 @@
+{
+  "prediction": "We are given the parabola $ y = x^2 + bx + c $ and the points $ (-1, -11) $ and $ (3, 17) $. We need to find the value of $ c $.\n\n1. Substitute $ x = -1 $ and $ y = -11 $ into the equation:\n   $$\n   -11 = (-1)^2 + b(-1) + c\n   $$\n   Simplify:\n   $$\n   -11 = 1 - b + c\n   $$\n\n2. Substitute $ x = 3 $ and $ y = 17 $ into the equation:\n   $$\n   17 = 3^2 + b(3) + c\n   $$\n   Simplify:\n   $$\n   17 = 9 + 3b + c\n   $$\n\nNow we have a system of two equations:\n$$\n\\begin{cases}\n-11 = 1 - b + c \\\\\n17 = 9 + 3b + c\n\\end{cases}\n$$\n\nSubtract the first equation from the second:\n$$\n17 - (-11) = (9 + 3b + c) - (1 - b + c)\n$$\n$$\n28 = 10 + 4b\n$$\n$$\n4b = 18\n$$\n$$\nb = \\frac{18}{4} = 4.5\n$$\n\nNow substitute $ b = 4.5 $ back into the first equation to find $ c $:\n$$\n-11 = 1 - 4.5 + c\n$$\n$$\n-11 = -3.5 + c\n$$\n$$\nc = -11 + 3.5 = -7.5\n$$\n\nThe value of $ c $ is $ -7.5 $.\n\n#### -7.5",
+  "finish_reason": "eos",
+  "tokens": 408,
+  "extracted": null,
+  "correct": false,
+  "gold": -7,
+  "index": 55,
+  "id": "MATH/train/algebra/1662",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

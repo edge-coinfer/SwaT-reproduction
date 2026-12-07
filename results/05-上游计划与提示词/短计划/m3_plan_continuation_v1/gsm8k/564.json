@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 564,
+  "record_id": "gsm8k:test:00564",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Let's solve the problem step by step:\n\n1. **First week**:  \n   - Judy reads for 15 minutes each night.  \n   - In 15 minutes, she can read $ \\frac{2}{1.5} = \\frac{4}{3} $ pages.  \n   - Total pages in 15 minutes: $ 15 \\times \\frac{4}{3} = 20 $ pages.  \n   - Since she reads 15 minutes each night, in 1 week (7 nights), she reads $ 20 \\times 7 = 140 $ pages.\n\n2. **Second week**:  \n   - She reads 100 pages.  \n   - Total pages in 2 weeks: $ 140 + 100 = 240 $ pages.\n\n**Answer:** 240",
+        "finish_reason": "eos",
+        "tokens": 183,
+        "metrics": {
+          "parsed_prediction": "240",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Let's solve the problem step by step:\n\n1. **First week**:  \n   - Judy reads for 15 minutes each night.  \n   - In 15 minutes, she can read $ \\frac{2}{1.5} = \\frac{4}{3} $ pages.  \n   - So, in 15 minutes, she reads $ \\frac{4}{3} $ pages.  \n   - In 15 minutes, she reads $ \\frac{4}{3} $ pages.  \n   - In 15 minutes, she reads $ \\frac{4}{3} $ pages.  \n   - In 15 minutes, she reads $ \\frac{4}{3} $ pages.  \n   - In 15 minutes, she reads $ \\frac{4}{3} $ pages.  \n   - In 15 minutes, she reads $ \\frac{4}{3} $ pages.  \n   - In 15 minutes, she reads $ \\frac{4}{3} $ pages.  \n   - In 15 minutes, she reads $ \\frac{4}{3} $ pages.  \n   - In 15 minutes, she reads $ \\frac{4}{3} $ pages.  \n   - In 15 minutes, she reads $ \\frac{4}{3} $ pages.  \n   - In 15 minutes, she reads $ \\frac{4}{3} $ pages.  \n   - In 15 minutes, she reads $ \\frac{4}{3} $ pages.  \n   - In 15 minutes, she reads $ \\frac{4}{3} $ pages.  \n   - In 15 minutes, she reads $ \\frac{4}{3} $ pages.  \n   - In 15 minutes, she reads $ \\frac{4}{3} $ pages.  \n   - In 15 minutes, she reads $ \\frac{4}{3} $ pages.  \n   - In 15 minutes, she reads $ \\frac{4}{3} $ pages.  \n   - In 15 minutes, she reads $ \\frac{4}{3} $ pages.  \n   - In 15 minutes, she reads $ \\frac{4}{3} $ pages.  \n   - In 15 minutes, she reads $ \\frac{4}{3} $ pages.  \n   - In 15 minutes,",
+        "finish_reason": "cutoff",
+        "tokens": 512,
+        "metrics": {
+          "parsed_prediction": "15",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

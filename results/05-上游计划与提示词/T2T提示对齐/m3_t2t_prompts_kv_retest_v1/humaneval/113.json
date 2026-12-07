@@ -1,0 +1,118 @@
+{
+  "task_id": "HumanEval/113",
+  "manifest": "ed5f43e8ce76b307c19eab9e205781dcc4e6222d5f5ed835114cd4d4305e1760",
+  "source_ids_digest": "f25e87a7141c57358b0807a1c85d77f01662e20672ccfdb7dbd859964059ab6d",
+  "groups": {
+    "prefill_prefill_trained": {
+      "answer_ids": [
+        262,
+        592,
+        284,
+        4167,
+        262,
+        369,
+        600,
+        304,
+        2088,
+        6901,
+        46046,
+        9957,
+        286,
+        1760,
+        284,
+        220,
+        15,
+        198,
+        286,
+        369,
+        1161,
+        304,
+        18845,
+        989,
+        10343,
+        310,
+        421,
+        1161,
+        87763,
+        3932,
+        394,
+        1760,
+        1421,
+        220,
+        16,
+        198,
+        286,
+        592,
+        2057,
+        4199,
+        11512,
+        1171,
+        262,
+        470,
+        592,
+        198
+      ],
+      "prediction": "    res = []\n    for i in range(len(lst)):\n        count = 0\n        for char in lst[i]:\n            if char.isdigit():\n                count += 1\n        res.append(str(count))\n    return res\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 42434560,
+      "transferred_tokens": 370,
+      "execution": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "decode_prefill_trained": {
+      "answer_ids": [
+        262,
+        470,
+        508,
+        495,
+        11512,
+        8,
+        369,
+        1760,
+        304,
+        10322,
+        3180,
+        46046,
+        5563
+      ],
+      "prediction": "    return [str(count) for count in odd_count(lst)]\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 100237312,
+      "transferred_tokens": 874,
+      "execution": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "RecursionError"
+      }
+    },
+    "decode_decode_trained": {
+      "answer_ids": [
+        262,
+        470,
+        508,
+        495,
+        1956,
+        8,
+        369,
+        600,
+        304,
+        10322,
+        3180,
+        46046,
+        5563
+      ],
+      "prediction": "    return [str(i) for i in odd_count(lst)]\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 100237312,
+      "transferred_tokens": 874,
+      "execution": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "RecursionError"
+      }
+    }
+  }
+}

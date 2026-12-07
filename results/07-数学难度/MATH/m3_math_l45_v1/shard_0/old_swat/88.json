@@ -1,0 +1,12 @@
+{
+  "prediction": "The garden is now a square with side length $ \\frac{50}{2} = 25 $ feet. The area of the square is $ 25 \\times 25 = 625 $ square feet. The original garden area is $ 50 \\times 10 = 500 $ square feet. The difference in area is $ 625 - 500 = 125 $ square feet. \n\nAnswer: 125",
+  "tokens": 103,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 125,
+  "correct": false,
+  "gold": 400,
+  "index": 88,
+  "id": "MATH/train/prealgebra/548",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

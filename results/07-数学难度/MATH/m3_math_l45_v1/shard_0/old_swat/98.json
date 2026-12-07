@@ -1,0 +1,12 @@
+{
+  "prediction": "The product of the digits is $7 \\times 6 \\times 5 \\times 4 \\times 3 \\times 2 = 5040$. The largest five-digit number whose digits have a product equal to 5040 is 72360.",
+  "tokens": 60,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 98752,
+  "index": 98,
+  "id": "MATH/train/prealgebra/899",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

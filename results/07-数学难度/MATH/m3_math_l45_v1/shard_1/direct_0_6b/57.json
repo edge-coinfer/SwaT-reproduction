@@ -1,0 +1,11 @@
+{
+  "prediction": "The ball is dropped from 100 feet, and each time it bounces, it rebounds half the distance it falls. So, the first drop is 100 feet, then the second drop is 50 feet, then the third drop is 25 feet, and the fourth drop is 12.5 feet. \n\nThe total distance traveled when the ball hits the ground the fourth time is the sum of the first four drops:  \n100 + 50 + 25 + 12.5 = 187.5 feet.\n\n#### 187.5",
+  "finish_reason": "eos",
+  "tokens": 127,
+  "extracted": null,
+  "correct": false,
+  "gold": 275,
+  "index": 57,
+  "id": "MATH/train/algebra/1370",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

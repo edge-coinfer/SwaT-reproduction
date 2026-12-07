@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 444,
+  "record_id": "gsm8k:test:00444",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Convert Movie C's length to minutes: 1.25 hours = 1.25 * 60 = 75 minutes.\n2. Movie B was 5 minutes longer than Movie C: 75 + 5 = 80 minutes.\n3. Movie A was one-fourth the length of Movie B: 80 / 4 = 20 minutes.\n4. The answer is 20 minutes.\n\nAnswer: 20",
+        "finish_reason": "eos",
+        "tokens": 98,
+        "metrics": {
+          "parsed_prediction": "20",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Start with the given information:\n   - Movie C was 1.25 hours.\n   - Movie B was 5 minutes longer than Movie C.\n   - Movie A was one-fourth the length of Movie B.\n\n2. Convert Movie C's length to minutes:\n   - 1.25 hours = 1.25 × 60 = 75 minutes.\n\n3. Calculate Movie B's length:\n   - Movie B = Movie C + 5 minutes = 75 + 5 = 80 minutes.\n\n4. Calculate Movie A's length:\n   - Movie A = (1/4) × Movie B = (1/4) × 80 = 20 minutes.\n\n5. The answer is 20 minutes.\n\nAnswer: 20",
+        "finish_reason": "eos",
+        "tokens": 165,
+        "metrics": {
+          "parsed_prediction": "20",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

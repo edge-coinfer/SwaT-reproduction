@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 183,
+  "record_id": "gsm8k:test:00183",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The first runner of the less well-rounded team will run their 400 meter leg in 60 seconds, and each subsequent runner will be 3 seconds faster than the previous runner. This means the time for the first runner is 60 seconds, the second runner is 63 seconds, the third runner is 66 seconds, and the fourth runner is 69 seconds. The total time for the less well-rounded team is 60 + 63 + 66 + 69 = 258 seconds. The first runner of the well-rounded team will run their 400 meter leg in 55 seconds, and each subsequent runner will be 5 seconds faster than the previous runner. This means the time for the first runner is 55 seconds, the second runner is 60 seconds, the third runner is 65 seconds, and the fourth runner is 70 seconds. The total time for the well-rounded team is 55 + 60 + 65 + 70 = 250 seconds. The difference between the two teams' total times is 258 - 250 = 8 seconds. Therefore, the faster team will win by 8 seconds.",
+        "finish_reason": "eos",
+        "tokens": 260,
+        "metrics": {
+          "parsed_prediction": "8",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The first team's members will run their 400 meters in 55 seconds, and the second team's members will run their 400 meters in 60 seconds. The difference between the two teams' times is 55 - 60 = -5 seconds. Since the first team is faster, they will win by 5 seconds. \n\nAnswer: 5",
+        "finish_reason": "eos",
+        "tokens": 80,
+        "metrics": {
+          "parsed_prediction": "5",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

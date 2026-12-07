@@ -1,0 +1,12 @@
+{
+  "prediction": "The equation $9x^2+nx+1=0$ has exactly one solution in $x$ if and only if the discriminant is zero. The discriminant of the quadratic equation $ax^2+bx+c=0$ is given by $D = b^2 - 4ac$. \n\nFor the equation $9x^2+nx+1=0$, the discriminant is:\n$$\nD = n^2 - 4 \\cdot 9 \\cdot 1 = n^2 - 36\n$$\n\nSetting the discriminant equal to zero:\n$$\nn^2 - 36 = 0 \\Rightarrow n^2 = 36 \\Rightarrow n = 6\n$$\n\nThus, the positive value of $n$ is $6$.",
+  "tokens": 164,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 6,
+  "correct": true,
+  "gold": 6,
+  "index": 33,
+  "id": "MATH/train/algebra/233",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

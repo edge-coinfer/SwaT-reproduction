@@ -1,0 +1,16 @@
+{
+  "id": "2024-I-11",
+  "index": 62,
+  "year": 2024,
+  "gold": 371,
+  "signature": "86193d06af4da7b85fb71f5c077580cf4ca88bc1448b3c2b4abc4fadc289d4e3",
+  "prompt_tokens": 151,
+  "prediction": "We are given that each vertex of a regular octagon is independently colored either red or blue with equal probability. The probability that the octagon can be rotated so that all of the blue vertices end up at positions where there were originally red vertices is $\\frac{m}{n}$, where $m$ and $n$ are relatively prime positive integers. We are to find $m + n$.\n\n### Step 1: Total number of colorings\nEach vertex has 2 choices (red or blue), so there are $2^8 = 256$ total colorings.\n\n### Step 2: Favorable colorings\nWe want the number of colorings where all blue vertices are in positions that were originally red. This means that the coloring must be such that the blue vertices are in the same positions as the red ones. Since the octagon is regular and symmetric, this is equivalent to choosing a permutation of the red and blue vertices such that all blue vertices are in the same positions as the red ones.\n\nThere are $8$ positions, and we need to choose 4 positions to be blue. The number of ways to choose 4 positions out of 8 is $\\binom{8}{4} = 70$.\n\n### Step 3: Total favorable colorings\nEach of these 70 colorings corresponds to a valid coloring where all blue vertices are in positions that were originally red. Therefore, there are 70 favorable colorings.\n\n### Step 4: Compute the probability\n$$\n\\text{Probability} = \\frac{70}{256} = \\frac{35}{128}\n$$\n\n### Final Answer:\n$$\n\\boxed{35 + 128 = 163}\n$$",
+  "tokens": 364,
+  "finish_reason": "eos",
+  "score": {
+    "extracted": null,
+    "correct": false,
+    "strict_format": false
+  }
+}

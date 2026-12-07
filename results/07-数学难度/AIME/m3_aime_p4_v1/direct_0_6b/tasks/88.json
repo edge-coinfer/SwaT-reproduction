@@ -1,0 +1,16 @@
+{
+  "id": "2024-II-8",
+  "index": 88,
+  "year": 2024,
+  "gold": 127,
+  "signature": "86193d06af4da7b85fb71f5c077580cf4ca88bc1448b3c2b4abc4fadc289d4e3",
+  "prompt_tokens": 468,
+  "prediction": "The difference $ r_i - r_o $ can be written as $ \\frac{m}{n} $, where $ m $ and $ n $ are relatively prime positive integers. The final answer is:\n\n$$\n\\boxed{11}\n$$",
+  "tokens": 51,
+  "finish_reason": "eos",
+  "score": {
+    "extracted": null,
+    "correct": false,
+    "strict_format": false
+  }
+}

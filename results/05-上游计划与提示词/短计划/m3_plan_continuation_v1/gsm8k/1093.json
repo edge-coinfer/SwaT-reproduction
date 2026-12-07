@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1093,
+  "record_id": "gsm8k:test:01093",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The north and south walls are 10 x 8 feet, and the east and west walls are 5 x 8 feet. The total area of the room is 10 x 8 + 10 x 8 + 5 x 8 + 5 x 8 = 80 + 80 + 40 + 40 = 240 square feet. A gallon of paint covers 20 square feet, so the total number of gallons needed is 240 / 20 = 12 gallons. The cost is 12 gallons x $12 = $144. \n\nThe answer is 144.",
+        "finish_reason": "eos",
+        "tokens": 143,
+        "metrics": {
+          "parsed_prediction": "144",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The room has 4 walls. The north and south walls are 10 x 8 feet, and the east and west walls are 5 x 8 feet. The total area of the room is:\n\n(10 x 8) + (10 x 8) + (5 x 8) + (5 x 8) = 80 + 80 + 40 + 40 = 240 square feet.\n\nEach gallon of paint covers 20 square feet, so the total number of gallons needed is 240 / 20 = 12 gallons.\n\nThe cost of 12 gallons is 12 x $12 = $144.\n\nAnswer: 144",
+        "finish_reason": "eos",
+        "tokens": 156,
+        "metrics": {
+          "parsed_prediction": "144",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

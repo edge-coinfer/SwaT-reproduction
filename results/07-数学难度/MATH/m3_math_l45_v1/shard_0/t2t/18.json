@@ -1,0 +1,16 @@
+{
+  "prediction": "#### 86.8\n\nThe total number of people John surveyed is 86.8.",
+  "tokens": 21,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nJohn surveyed a group of people about their knowledge of rats. To the nearest tenth of a percent, he found that $86.8\\%$ of the people surveyed thought rats carried diseases. Of the people who thought rats carried diseases, $45.7\\%$ said that rats frequently carried rabies. Since rats do not frequently carry rabies, these 21 people were mistaken. How many total people did John survey?\n</TASK>\n\n<ANALYSIS>\nWe are told that 45.7% of the people who thought rats carried diseases said rats frequently carried rabies, and that these 21 people were mistaken. This means that 45.7% of the people who thought rats carried diseases equals 21 people.\n\nFirst, we can find the number of people who thought rats carried diseases by using the percentage and the fact that 45.7% of them equals 21. Then, we can use the overall percentage (86.8%) to find the total number of people surveyed.\n\nA useful consistency check is to ensure that the number of people who thought rats carried diseases is a reasonable number when considering the overall percentage of 86.8%. Additionally, the number of people who said rats frequently carried rabies (21) should be a whole number, which it is, and the percentage should align with the total number of people surveyed.",
+    "tokens": 290,
+    "finish_reason": "eos"
+  },
+  "extracted": null,
+  "correct": false,
+  "gold": 53,
+  "index": 18,
+  "id": "MATH/train/prealgebra/97",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

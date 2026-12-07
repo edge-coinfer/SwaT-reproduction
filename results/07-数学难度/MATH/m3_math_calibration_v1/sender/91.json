@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nLee can make 18 cookies with two cups of flour. How many cookies can he make with three cups of flour?\n</TASK>\n\n<ANALYSIS>\nThe task involves determining the number of cookies Lee can make with a different amount of flour, given a proportional relationship. The key is to recognize that the number of cookies is directly proportional to the amount of flour used. \n\nFirst, find the rate of cookies per cup of flour: 18 cookies / 2 cups = 9 cookies per cup. Then, use this rate to calculate the number of cookies for 3 cups of flour. A useful consistency check is to verify that increasing the amount of flour should result in a proportional increase in the number of cookies. For example, if 2 cups make 18 cookies, then 1 cup makes 9 cookies, and 3 cups should make 27 cookies. This check confirms the proportional relationship holds. \n</ANALYSIS>",
+  "finish_reason": "eos",
+  "tokens": 197,
+  "index": 91,
+  "id": "MATH/train/algebra/290",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

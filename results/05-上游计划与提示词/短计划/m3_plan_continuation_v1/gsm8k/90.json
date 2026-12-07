@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 90,
+  "record_id": "gsm8k:test:00090",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. An adult dinosaur eats 10 lbs of potato salad.\n2. A child eats half as much as an adult, so 5 lbs.\n3. There are 20 adults and 5 children.\n4. Total potato salad needed = (20 adults * 10 lbs) + (5 children * 5 lbs).\n5. Total potato salad needed = 200 + 25 = 225 lbs.\n\nAnswer: 225",
+        "finish_reason": "eos",
+        "tokens": 98,
+        "metrics": {
+          "parsed_prediction": "225",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "1. An adult dinosaur eats 10 lbs of potato salad.\n2. A child eats half as much as an adult, so 5 lbs.\n3. There are 20 adults and 5 children.\n4. Total potato salad needed = (20 adults × 10 lbs) + (5 children × 5 lbs).\n5. Total potato salad needed = 200 + 25 = 225 lbs.\n\nAnswer: 225",
+        "finish_reason": "eos",
+        "tokens": 98,
+        "metrics": {
+          "parsed_prediction": "225",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

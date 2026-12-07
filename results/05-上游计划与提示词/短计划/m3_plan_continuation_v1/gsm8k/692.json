@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 692,
+  "record_id": "gsm8k:test:00692",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "# Calculate the price of the crate\nprice_per_apple = 0.5\nprice_per_banana = price_per_apple * 2\nprice_per_orange = price_per_banana * 3\n\n# Calculate the total price\ntotal_price = 5 * price_per_apple + 12 * price_per_apple + 7 * price_per_banana\n\n# Output the result\nprint(total_price)  # Output: 120",
+        "finish_reason": "eos",
+        "tokens": 98,
+        "metrics": {
+          "parsed_prediction": "120",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The price for a crate of fruit depends on the price of each type of fruit. \n\n- One apple costs $0.5.\n- One banana costs $0.5 / 2 = $0.25.\n- One orange costs $0.25 / 3 = $0.0833.\n\nThe total price for the crate is:\n- 5 bananas: 5 * $0.25 = $1.25\n- 12 apples: 12 * $0.5 = $6.00\n- 7 oranges: 7 * $0.0833 ≈ $0.5831\n\nAdding these together: $1.25 + $6.00 + $0.5831 ≈ $7.8331.\n\nThe price for such a crate of fruit is $7.83.",
+        "finish_reason": "eos",
+        "tokens": 188,
+        "metrics": {
+          "parsed_prediction": "7.83",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

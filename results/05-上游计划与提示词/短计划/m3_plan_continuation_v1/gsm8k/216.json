@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 216,
+  "record_id": "gsm8k:test:00216",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Janeth borrowed $2000 and promised to return it with an additional 10% of the amount. So, the total amount she will return is $2000 + 10% of $2000 = $2000 + $200 = $2200.\n2. She is going to pay $165 a month for 12 months. So, the total amount she will pay is $165 * 12 = $1980.\n3. The remaining balance is the total amount she will return minus the total amount she will pay: $2200 - $1980 = $220.\n4. The remaining balance is $220.\n\nAnswer: 220",
+        "finish_reason": "eos",
+        "tokens": 166,
+        "metrics": {
+          "parsed_prediction": "220",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Janeth borrowed $2000 and promised to return it with an additional 10% of the amount.  \n2. The additional 10% is $2000 × 10% = $200.  \n3. Janeth is paying $165 per month for 12 months.  \n4. The total amount paid is $165 × 12 = $1980.  \n5. The remaining balance is $2000 - $1980 = $20.  \n\nAnswer: 20",
+        "finish_reason": "eos",
+        "tokens": 123,
+        "metrics": {
+          "parsed_prediction": "20",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "prediction": "To find the 100th decimal place of $\\frac{6}{7}$, we first perform the division:\n\n$$\n\\frac{6}{7} = 0.\\overline{857142}\n$$\n\nThis means the decimal repeats every 6 digits: 857142.\n\nSince the repeating cycle is 6 digits long, the 100th decimal place is the same as the 100th digit in the repeating block. To find this, we can compute:\n\n$$\n100 \\mod 6 = 4\n$$\n\nSo the 100th decimal place is the 4th digit in the repeating block \"857142\", which is:\n\n$$\n\\boxed{4}\n$$",
+  "finish_reason": "eos",
+  "tokens": 163,
+  "extracted": 4,
+  "correct": false,
+  "gold": 1,
+  "index": 42,
+  "id": "MATH/train/prealgebra/1030",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

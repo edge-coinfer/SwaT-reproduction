@@ -1,0 +1,74 @@
+{
+  "task_id": "HumanEval/31",
+  "conditions": {
+    "empty": {
+      "prediction": "```python\ndef prefix(n):\n    \"\"\"Return the prefix of the number n as a string.\"\"\"\n    return str(n)\n```",
+      "answer_ids": [
+        73594,
+        12669,
+        198,
+        750,
+        9252,
+        1445,
+        982,
+        262,
+        4210,
+        5598,
+        279,
+        9252,
+        315,
+        279,
+        1372,
+        308,
+        438,
+        264,
+        914,
+        14442,
+        262,
+        470,
+        607,
+        1445,
+        340,
+        73594
+      ],
+      "finish_reason": "eos",
+      "execution": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "plan": {
+      "prediction": "```python\ndef prefix():\n    \"\"\"Return the prefix of the input string.\"\"\"\n    return input()\n```",
+      "answer_ids": [
+        73594,
+        12669,
+        198,
+        750,
+        9252,
+        3932,
+        262,
+        4210,
+        5598,
+        279,
+        9252,
+        315,
+        279,
+        1946,
+        914,
+        14442,
+        262,
+        470,
+        1946,
+        741,
+        73594
+      ],
+      "finish_reason": "eos",
+      "execution": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    }
+  }
+}

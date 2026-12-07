@@ -1,0 +1,8 @@
+{
+  "prediction": "<TASK>\nA particular novel contains $40,\\!000$ words. If the author completed the novel in $80$ hours, on average how many words per hour did she write?\n</TASK>\n\n<ANALYSIS>\nTo find the average number of words per hour, we need to divide the total number of words by the total number of hours spent writing. The total number of words is 40,000, and the total number of hours is 80. \n\nA useful consistency check is to ensure that the result is a reasonable number for the given context. For example, if the result is significantly higher than 500 words per hour, it might indicate an error in the calculation or an unrealistic scenario. Conversely, if the result is much lower than 500, it might suggest that the author wrote very slowly, which could also be a sign of an error.",
+  "finish_reason": "eos",
+  "tokens": 188,
+  "index": 13,
+  "id": "MATH/train/algebra/1094",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

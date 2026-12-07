@@ -1,0 +1,16 @@
+{
+  "prediction": "The length of the longer diagonal is 24 units. Therefore, the final answer is:\n\n#### 24",
+  "tokens": 23,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nA rhombus has sides of length 51 units each and a shorter diagonal of length 48 units. What is the length, in units, of the longer diagonal?\n</TASK>\n\n<ANALYSIS>\nThe rhombus has all sides equal, and the diagonals bisect each other at right angles. We can use the Pythagorean theorem to find the longer diagonal. The shorter diagonal splits the rhombus into two congruent right triangles, each with a hypotenuse of 51 units (the side of the rhombus) and one leg of 24 units (half of the shorter diagonal). The other leg, which is half of the longer diagonal, can be found using the Pythagorean theorem. A useful consistency check is to ensure that the sum of the squares of the diagonals is equal to four times the square of a side (since the diagonals bisect each other at right angles). This is because the four right triangles formed by the diagonals each have legs equal to half of each diagonal and a hypotenuse equal to the side of the rhombus.\n</ANALYSIS>",
+    "tokens": 236,
+    "finish_reason": "eos"
+  },
+  "extracted": 24,
+  "correct": false,
+  "gold": 90,
+  "index": 190,
+  "id": "MATH/train/prealgebra/461",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

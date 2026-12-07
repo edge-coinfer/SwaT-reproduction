@@ -1,0 +1,16 @@
+{
+  "id": "2022-I-4",
+  "index": 9,
+  "year": 2022,
+  "gold": 834,
+  "signature": "3fb232d76af2d499162e361ab8f14750e6ba11f246189d5a0b2e8cb08fdd1eb7",
+  "prompt_tokens": 159,
+  "prediction": "We are given:\n\n$$\nw = \\frac{\\sqrt{3} + i}{2}, \\quad z = \\frac{-1 + i\\sqrt{3}}{2}, \\quad i = \\sqrt{-1}\n$$\n\nWe are to find the number of ordered pairs $(r, s)$ of **positive integers not exceeding 100** that satisfy:\n\n$$\ni \\cdot w^r = z^s\n$$\n\n---\n\n### Step 1: Express $w$ and $z$ in polar form\n\nWe begin by converting $w$ and $z$ to polar form.\n\n#### For $w = \\frac{\\sqrt{3} + i}{2}$:\n\n- Real part: $\\sqrt{3}/2$\n- Imaginary part: $1/2$\n\nThis corresponds to the point $(\\sqrt{3}/2, 1/2)$, which lies on the unit circle at an angle of $\\theta = \\frac{\\pi}{6}$ (since $\\cos(\\pi/6) = \\sqrt{3}/2$, $\\sin(\\pi/6) = 1/2$).\n\nSo:\n\n$$\nw = e^{i\\pi/6}\n$$\n\n#### For $z = \\frac{-1 + i\\sqrt{3}}{2}$:\n\n- Real part: $-1/2$\n- Imaginary part: $\\sqrt{3}/2$\n\nThis corresponds to the point $(-1/2, \\sqrt{3}/2)$, which lies on the unit circle at an angle of $\\theta = \\frac{2\\pi}{3}$ (since $\\cos(2\\pi/3) = -1/2$, $\\sin(2\\pi/3) = \\sqrt{3}/2$).\n\nSo:\n\n$$\nz = e^{i2\\pi/3}\n$$\n\n---\n\n### Step 2: Use the polar forms to compute powers\n\nWe now compute $w^r$ and $z^s$:\n\n$$\nw^r = \\left(e^{i\\pi/6}\\right)^r = e^{i r \\pi/6}\n$$\n$$\nz^s = \\left(e^{i2\\pi/3}\\right)^s = e^{i s 2\\pi/3}\n$$\n\nNow compute $i \\cdot w^r$:\n\n$$\ni = e^{i\\pi/2}, \\quad \\text{so} \\quad i \\cdot w^r = e^{i\\pi/2} \\cdot e^{i r \\pi/6} = e^{i(\\pi/2 + r\\pi/6)}\n$$\n\nSo the equation becomes:\n\n$$\ne^{i(\\pi/2 + r\\pi/6)} = e^{i s 2\\pi/3}\n$$\n\nSince the exponential function is periodic with period $2\\pi$, we equate the angles modulo $2\\pi$:\n\n$$\n\\pi/2 + r\\pi/6 \\equiv s 2\\pi/3 \\pmod{2\\pi}\n$$\n\nMultiply both sides by 6 to eliminate denominators:\n\n$$\n3\\pi + r\\pi \\equiv 4s\\pi \\pmod{12\\pi}\n$$\n\nDivide through by $\\pi$:\n\n$$\n3 + r \\equiv 4s \\pmod{12}\n$$\n\nSo the congruence is:\n\n$$\nr \\equiv 4s - 3 \\pmod{12}\n$$\n\n---\n\n### Step 3: Count the number of valid $(r, s)$ pairs\n\nWe are to find the number of ordered pairs $(r, s)$ of **positive integers not exceeding 100** such that:\n\n$$\nr \\equiv 4s - 3 \\pmod{12}\n$$\n\nLet’s fix $s$ and find the number of $r$ values in $[1, 100]$ that satisfy the congruence.\n\nFor each $s \\in [1, 100]$, we compute:\n\n$$\nr \\equiv 4s - 3 \\pmod{12}\n$$\n\nThis gives a unique residue modulo 12 for each $s$. Since $r$ must be in $[1, 100]$, for each residue $r \\mod 12$, there are:\n\n$$\n\\left\\lfloor \\frac{100}{12} \\right\\rfloor = 8 \\quad \\text{full cycles of 12}\n$$\n\nEach cycle has exactly one value of $r$ that satisfies the congruence for each $s$. So for each $s$, there is **exactly one** value of $r$ in $[1, 100]$ that satisfies the congruence.\n\nThus, there are **100** such ordered pairs $(r, s)$.\n\n---\n\n### Final Answer:\n\n#### 100\n\n$$\n\\boxed{100}\n$$",
+  "tokens": 1052,
+  "finish_reason": "eos",
+  "score": {
+    "extracted": null,
+    "correct": false,
+    "strict_format": false
+  }
+}

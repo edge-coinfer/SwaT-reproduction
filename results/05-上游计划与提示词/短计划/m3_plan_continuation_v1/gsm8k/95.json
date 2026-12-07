@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 95,
+  "record_id": "gsm8k:test:00095",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The problem states that there are 200 Grade 5 students. 2/5 are boys, so there are 2/5 * 200 = 80 boys. 2/3 of the girls are in the girl scout. Let's calculate the number of girls: 200 - 80 = 120 students. 2/3 of the girls are in the girl scout, so 120 * 2/3 = 80. Therefore, the number of girls not in the girl scout is 120 - 80 = 40. \n\nAnswer: 40",
+        "finish_reason": "eos",
+        "tokens": 135,
+        "metrics": {
+          "parsed_prediction": "40",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The problem states that there are 200 Grade 5 students in total. 2/5 are boys, and 2/3 of the girls are in the girl scout. To find the number of girls not in the girl scout, we first calculate the number of boys and girls:\n\n- Number of boys = 2/5 of 200 = 80\n- Number of girls = 200 - 80 = 120\n\nNext, we calculate the number of girls in the girl scout:\n\n- Number of girls in the girl scout = 2/3 of 120 = 80\n\nFinally, the number of girls not in the girl scout is:\n\n- 120 - 80 = 40\n\nAnswer: 40",
+        "finish_reason": "eos",
+        "tokens": 166,
+        "metrics": {
+          "parsed_prediction": "40",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

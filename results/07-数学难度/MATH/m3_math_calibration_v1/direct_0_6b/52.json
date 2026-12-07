@@ -1,0 +1,11 @@
+{
+  "prediction": "One and one-half of what number is 30?\n\nLet the unknown number be $ x $.  \nOne and one-half of $ x $ is $ \\frac{1}{2}x $.  \nSo, $ \\frac{1}{2}x = 30 $.  \n\nSolving for $ x $:  \nMultiply both sides by 2:  \n$ x = 60 $.  \n\n#### 60",
+  "finish_reason": "eos",
+  "tokens": 86,
+  "extracted": 60,
+  "correct": false,
+  "gold": 20,
+  "index": 52,
+  "id": "MATH/train/prealgebra/441",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

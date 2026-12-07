@@ -1,0 +1,11 @@
+{
+  "prediction": "Since the ratio of white to red balls is $3:2$, and there are 9 white balls, we can find the number of red balls by dividing the number of white balls by 3 and then multiplying by 2.\n\n$$\n\\text{Number of red balls} = \\frac{9 \\times 2}{3} = 6\n$$\n\nThe number of red balls is $6$.\n\n#### 6",
+  "finish_reason": "eos",
+  "tokens": 88,
+  "extracted": 6,
+  "correct": true,
+  "gold": 6,
+  "index": 84,
+  "id": "MATH/train/prealgebra/21",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

@@ -1,0 +1,11 @@
+{
+  "prediction": "To find out how many minutes it will take to print 200 pages, we start with the given rate of 17 pages per minute and divide the total pages by this rate:\n\n$$\n\\frac{200}{17} \\approx 11.7647\n$$\n\nSince we need to express the answer to the nearest whole number, we round 11.7647 to 12.\n\n#### 12",
+  "finish_reason": "eos",
+  "tokens": 96,
+  "extracted": 12,
+  "correct": true,
+  "gold": 12,
+  "index": 68,
+  "id": "MATH/train/prealgebra/693",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

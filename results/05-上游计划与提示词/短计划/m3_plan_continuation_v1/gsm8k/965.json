@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 965,
+  "record_id": "gsm8k:test:00965",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The bird's northern and southern homes are 120 miles apart.",
+        "finish_reason": "eos",
+        "tokens": 15,
+        "metrics": {
+          "parsed_prediction": "120",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The bird's journey is as follows:\n\n1. Leaves her home flying in a southerly direction for 10 hours at a speed of 30 miles per hour.\n2. Then, turns direction and flies towards the north for 2 hours at a speed of 18 miles per hour.\n3. Finally, changes direction and flies towards the south for 5 hours at a speed of 22 miles per hour.\n\nCalculating the total distance:\n\n- First leg: $10 \\text{ hours} \\times 30 \\text{ mph} = 300 \\text{ miles}$\n- Second leg: $2 \\text{ hours} \\times 18 \\text{ mph} = 36 \\text{ miles}$\n- Third leg: $5 \\text{ hours} \\times 22 \\text{ mph} = 110 \\text{ miles}$\n\nTotal distance: $300 + 36 + 110 = 446 \\text{ miles}$\n\nThe distance between the bird's northern and southern homes is **446 miles**.",
+        "finish_reason": "eos",
+        "tokens": 235,
+        "metrics": {
+          "parsed_prediction": "446",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

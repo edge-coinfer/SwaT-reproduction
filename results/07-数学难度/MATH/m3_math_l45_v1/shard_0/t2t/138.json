@@ -1,0 +1,16 @@
+{
+  "prediction": "#### 10\n\nThe values of $ x $ are $ n^2 - 150 $, and we need $ x < 0 $. This requires $ n^2 < 150 $. The largest integer $ n $ satisfying this is 10 (since $ 10^2 = 100 < 150 $ and $ 11^2 = 121 < 150 $, and $ 12^2 = 144 < 150 $, etc.). Therefore, there are 10 such negative values of $ x $. #### 10",
+  "tokens": 133,
+  "finish_reason": "eos",
+  "sender": {
+    "prediction": "<TASK>\nFor how many different negative values of $x$ is $\\sqrt{x +150}$ a positive integer?\n</TASK>\n\n<ANALYSIS>\nTo solve this problem, we start by letting $\\sqrt{x + 150} = n$, where $n$ is a positive integer. Squaring both sides gives $x + 150 = n^2$, so $x = n^2 - 150$. \n\nSince we are looking for negative values of $x$, we require $n^2 - 150 < 0$, which simplifies to $n^2 < 150$. Therefore, $n$ must be a positive integer less than $\\sqrt{150}$. \n\nThe next step is to find all positive integers $n$ such that $n^2 < 150$. These values of $n$ will give us corresponding values of $x$, and we need to count how many of these $x$ values are negative.\n\nA useful consistency check is to note that $n$ must be an integer such that $n^2 < 150$, and we can find the largest integer $n$ satisfying this condition. This will help us determine the range of possible values for $n$ and, consequently, the number of valid negative $x$ values.",
+    "tokens": 280,
+    "finish_reason": "eos"
+  },
+  "extracted": 10,
+  "correct": false,
+  "gold": 12,
+  "index": 138,
+  "id": "MATH/train/prealgebra/504",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

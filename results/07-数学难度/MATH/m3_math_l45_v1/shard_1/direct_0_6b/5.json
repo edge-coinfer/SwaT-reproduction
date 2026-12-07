@@ -1,0 +1,11 @@
+{
+  "prediction": "To rationalize the denominator of $\\frac{3}{2\\sqrt[3]{5}}$, we need to eliminate the cube root in the denominator. We can do this by multiplying both the numerator and the denominator by the cube root of 25, since $25 = 5^2$ and the cube root of 25 is $\\sqrt[3]{25}$.\n\n$$\n\\frac{3}{2\\sqrt[3]{5}} \\cdot \\frac{\\sqrt[3]{25}}{\\sqrt[3]{25}} = \\frac{3\\sqrt[3]{25}}{2\\sqrt[3]{125}}\n$$\n\nNow, simplify $\\sqrt[3]{125}$. Since $125 = 5^3$, we have:\n\n$$\n\\sqrt[3]{125} = 5\n$$\n\nSo the expression becomes:\n\n$$\n\\frac{3\\sqrt[3]{25}}{2 \\cdot 5} = \\frac{3\\sqrt[3]{25}}{10}\n$$\n\nNow, identify $A$, $B$, and $C$:\n\n- $A = 3$\n- $B = 25$\n- $C = 10$\n\nWe are to find $A + B + C = 3 + 25 + 10 = 38$.\n\n$$\n\\boxed{38}\n$$",
+  "finish_reason": "eos",
+  "tokens": 303,
+  "extracted": 38,
+  "correct": true,
+  "gold": 38,
+  "index": 5,
+  "id": "MATH/train/algebra/1522",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

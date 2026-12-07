@@ -1,0 +1,96 @@
+{
+  "task": "HumanEval/88",
+  "function": "sort_array",
+  "assertions": 7,
+  "passed": 6,
+  "failed": 1,
+  "full_exception": "IndexError",
+  "finish_reason": "eos",
+  "rows": [
+    {
+      "line": 5,
+      "condition": "assert candidate([]) == [], 'Error'",
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "converted": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "IndexError"
+      }
+    },
+    {
+      "line": 6,
+      "condition": "assert candidate([5]) == [5], 'Error'",
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "converted": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    {
+      "line": 7,
+      "condition": "assert candidate([2, 4, 3, 0, 1, 5]) == [0, 1, 2, 3, 4, 5], 'Error'",
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "converted": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    {
+      "line": 8,
+      "condition": "assert candidate([2, 4, 3, 0, 1, 5, 6]) == [6, 5, 4, 3, 2, 1, 0], 'Error'",
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "converted": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    {
+      "line": 12,
+      "condition": "assert candidate([2, 1]) == [1, 2], 'Error'",
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "converted": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    {
+      "line": 13,
+      "condition": "assert candidate([15, 42, 87, 32, 11, 0]) == [0, 11, 15, 32, 42, 87], 'Error'",
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "converted": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    },
+    {
+      "line": 14,
+      "condition": "assert candidate([21, 14, 23, 11]) == [23, 21, 14, 11], 'Error'",
+      "native": {
+        "pass@1": 1.0,
+        "status": "passed"
+      },
+      "converted": {
+        "pass@1": 1.0,
+        "status": "passed"
+      }
+    }
+  ]
+}

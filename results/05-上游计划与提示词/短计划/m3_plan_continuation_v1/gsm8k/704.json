@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 704,
+  "record_id": "gsm8k:test:00704",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Gerald and Julia divided $100 in the ratio 3:2. Gerald spent $10 on a book, so he had $10 left. The total amount is $100, and the ratio is 3:2. Gerald's share is 3/5 of $100, which is $60. Therefore, he spent $10 on a book, and he had $60 - $10 = $50 left. The answer is $50.",
+        "finish_reason": "eos",
+        "tokens": 106,
+        "metrics": {
+          "parsed_prediction": "50",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Let the total amount be $100. Gerald and Julia divided the money in the ratio 3:2. So, the total parts are 3 + 2 = 5. Gerald's share is 3/5 of $100, which is $60. Julia's share is 2/5 of $100, which is $40. Gerald spent $10 on a book, so he has $60 - $10 = $50 left. \n\nAnswer: 50",
+        "finish_reason": "eos",
+        "tokens": 110,
+        "metrics": {
+          "parsed_prediction": "50",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

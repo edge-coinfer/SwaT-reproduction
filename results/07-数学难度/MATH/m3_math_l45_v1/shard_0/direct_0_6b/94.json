@@ -1,0 +1,11 @@
+{
+  "prediction": "Let's solve the problem step by step:\n\n1. **Let the total work be 1 unit.**\n\n2. **After 6 days, 8 people have completed $\\frac{1}{3}$ of the job.**\n\n   So, the amount of work done in 6 days is:\n   $$\n   \\frac{1}{3}\n   $$\n\n3. **The total work is 1 unit, so the remaining work is $1 - \\frac{1}{3} = \\frac{2}{3}$.**\n\n4. **The number of people working is 8, and they work for 6 days.**\n\n   So, the rate of work is:\n   $$\n   \\frac{1}{3} \\div 6 = \\frac{1}{18} \\text{ units per day}\n   $$\n\n5. **Let $x$ be the number of people needed to complete the remaining $\\frac{2}{3}$ of the job in the remaining $12$ days (since 30 - 6 = 24 days, but we need to ensure the job is completed on time, so we assume 24 days).**\n\n   So, the rate of work with $x$ people is:\n   $$\n   \\frac{2}{3} \\div 24 = \\frac{1}{36} \\text{ units per day}\n   $$\n\n6. **Set the rate equal to the original rate:**\n   $$\n   \\frac{1}{18} = \\frac{1}{36}\n   $$\n\n   This confirms the rate is consistent.\n\n7. **To complete the job in 24 days, the number of people needed is:**\n   $$\n   \\frac{\\frac{2}{3}}{\\frac{1}{36}} = \\frac{2}{3} \\times 36 = 24\n   $$\n\n   So, the least number of people Steve must keep on the job is:\n\n$$\n\\boxed{24}\n$$",
+  "finish_reason": "eos",
+  "tokens": 427,
+  "extracted": 24,
+  "correct": false,
+  "gold": 4,
+  "index": 94,
+  "id": "MATH/train/prealgebra/388",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

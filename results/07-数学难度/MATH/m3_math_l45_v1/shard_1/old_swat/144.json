@@ -1,0 +1,12 @@
+{
+  "prediction": "We are given that point $ C $ is the midpoint of $ \\overline{AB} $, point $ D $ is the midpoint of $ \\overline{AC} $, point $ E $ is the midpoint of $ \\overline{AD} $, and point $ F $ is the midpoint of $ \\overline{AE} $. We are also given that $ AF = 3 $.\n\nSince $ AF $ is the midpoint of $ \\overline{AE} $, and $ AF = 3 $, then $ AE = 6 $.\n\nSince $ AE $ is the midpoint of $ \\overline{AD} $, and $ AE = 6 $, then $ AD = 12 $.\n\nSince $ AD $ is the midpoint of $ \\overline{AC} $, and $ AD = 12 $, then $ AC = 24 $.\n\nSince $ AC $ is the midpoint of $ \\overline{AB} $, and $ AC = 24 $, then $ AB = 48 $.\n\nTherefore, the number of units in the length of $ \\overline{AB} $ is $ 48 $.\n\nAnswer: 48",
+  "tokens": 251,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 48,
+  "correct": true,
+  "gold": 48,
+  "index": 144,
+  "id": "MATH/train/prealgebra/386",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

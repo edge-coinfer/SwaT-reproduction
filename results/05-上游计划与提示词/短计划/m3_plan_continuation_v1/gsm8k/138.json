@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 138,
+  "record_id": "gsm8k:test:00138",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Mark completed the first test in 8 hours at a rate of 5 questions per hour, so he completed $ 5 \\times 8 = 40 $ questions. He completed the second test in 6 hours at the same rate, so he completed $ 5 \\times 6 = 30 $ questions. The total number of questions he completed is $ 40 + 30 = 70 $. The total number of questions in the test is 75 + 100 = 175. The number of questions he left incomplete is $ 175 - 70 = 105 $. \n\nAnswer: 105",
+        "finish_reason": "eos",
+        "tokens": 141,
+        "metrics": {
+          "parsed_prediction": "105",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Mark completed the first test in 8 hours at a rate of 5 questions per hour, so he completed $ 5 \\times 8 = 40 $ questions. He completed the second test in 6 hours at the same rate, so he completed $ 5 \\times 6 = 30 $ questions. The total number of questions he completed is $ 40 + 30 = 70 $. The total number of questions in the test is 75 + 100 = 175. The number of questions he left incomplete is $ 175 - 70 = 105 $. \n\nAnswer: 105",
+        "finish_reason": "eos",
+        "tokens": 141,
+        "metrics": {
+          "parsed_prediction": "105",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

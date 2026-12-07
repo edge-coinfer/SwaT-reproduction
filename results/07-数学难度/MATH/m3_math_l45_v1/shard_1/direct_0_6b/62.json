@@ -1,0 +1,11 @@
+{
+  "prediction": "The landlord needs to label the following apartments:\n\n- First floor: 100 to 125 (125 - 100 + 1 = 26 apartments)\n- Second floor: 200 to 225 (225 - 200 + 1 = 26 apartments)\n\nTotal number of digits required:  \n26 (first floor) + 26 (second floor) = **52 digits**\n\nEach package contains one digit from 0 to 9, so the landlord needs **52 packages**.\n\n#### 52 NUMBER",
+  "finish_reason": "eos",
+  "tokens": 125,
+  "extracted": null,
+  "correct": false,
+  "gold": 52,
+  "index": 62,
+  "id": "MATH/train/prealgebra/746",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

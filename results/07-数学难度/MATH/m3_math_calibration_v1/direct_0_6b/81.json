@@ -1,0 +1,11 @@
+{
+  "prediction": "To find the length of the longest side of the triangle with vertices at (2,2), (5,6), and (6,2), we can use the distance formula:\n\n$$\n\\text{Distance} = \\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}\n$$\n\nFirst, calculate the distance between (2,2) and (5,6):\n\n$$\n\\sqrt{(5 - 2)^2 + (6 - 2)^2} = \\sqrt{3^2 + 4^2} = \\sqrt{9 + 16} = \\sqrt{25} = 5\n$$\n\nNext, calculate the distance between (5,6) and (6,2):\n\n$$\n\\sqrt{(6 - 5)^2 + (2 - 6)^2} = \\sqrt{1^2 + (-4)^2} = \\sqrt{1 + 16} = \\sqrt{17}\n$$\n\nFinally, calculate the distance between (6,2) and (2,2):\n\n$$\n\\sqrt{(2 - 6)^2 + (2 - 2)^2} = \\sqrt{(-4)^2 + 0^2} = \\sqrt{16 + 0} = 4\n$$\n\nThe longest side is the one with length $\\sqrt{17}$, which is approximately 4.123. However, since the problem asks for the number of units in the length of the longest side, we should present the exact value:\n\n$$\n\\text{Longest side length} = \\sqrt{17}\n$$\n\n#### NUMBER\n\n$$\n\\sqrt{17}\n$$",
+  "finish_reason": "eos",
+  "tokens": 362,
+  "extracted": null,
+  "correct": false,
+  "gold": 5,
+  "index": 81,
+  "id": "MATH/train/algebra/1228",
+  "signature": "1eff11342220a6d88e79f470daf2f3676fa7aa5e08356721a505205c9d199cb1"
+}

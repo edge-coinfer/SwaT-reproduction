@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 112,
+  "record_id": "gsm8k:test:00112",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "1. Each teacher has 2 lessons per day and uses the whiteboard in each lesson.\n2. The whiteboard is cleaned 3 times per lesson.\n3. The total number of lessons per day is 2 lessons × 2 teachers = 4 lessons.\n4. The total number of cleanings per day is 4 lessons × 3 cleanings per lesson = 12 cleanings.\n5. The answer is 12.",
+        "finish_reason": "eos",
+        "tokens": 91,
+        "metrics": {
+          "parsed_prediction": "12",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "1. Each teacher has 2 lessons per day.\n2. There are 4 teachers, so total lessons per day = 4 × 2 = 8 lessons.\n3. Each lesson uses the whiteboard 3 times.\n4. Total number of cleanings = 8 × 3 = 24 cleanings.\n\nAnswer: 24",
+        "finish_reason": "eos",
+        "tokens": 72,
+        "metrics": {
+          "parsed_prediction": "24",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

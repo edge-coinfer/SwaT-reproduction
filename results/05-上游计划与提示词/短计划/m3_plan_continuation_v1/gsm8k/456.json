@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 456,
+  "record_id": "gsm8k:test:00456",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "15 + 60% of 15 = 15 + 9 = 24\n24 + 24 = 48\n48 + 48 = 96",
+        "finish_reason": "eos",
+        "tokens": 44,
+        "metrics": {
+          "parsed_prediction": "96",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The problem states that there are 15 red cards and 60% more green cards. Let's calculate the number of green cards:\n\n- 60% more than 15 red cards is $ 15 \\times 1.6 = 24 $.\n- The total number of cards is $ 15 + 24 = 39 $.\n- Yellow cards are as many as the sum of red and green cards, so $ 39 $.\n- The total number of cards of all mentioned colors is $ 15 + 24 + 39 = 78 $.\n\nAnswer: 78",
+        "finish_reason": "eos",
+        "tokens": 135,
+        "metrics": {
+          "parsed_prediction": "78",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

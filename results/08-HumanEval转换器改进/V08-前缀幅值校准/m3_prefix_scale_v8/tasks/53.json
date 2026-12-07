@@ -1,0 +1,46 @@
+{
+  "task_id": "HumanEval/53",
+  "protocol": "f634a3e9a42bed61b98cfabb1fd773266829190dfe0ce41d96cd312e450caa3c",
+  "selected_sha": "e3af1dc03cb4f74afdc9ff5101f7b806461d6ee319f76be722ec852e341872c1",
+  "student": {
+    "answer_ids": [
+      750,
+      912,
+      2075,
+      25,
+      526,
+      11,
+      379,
+      25,
+      526,
+      8,
+      1464,
+      526,
+      510,
+      262,
+      4210,
+      2212,
+      1378,
+      5109,
+      856,
+      323,
+      379,
+      14442,
+      262,
+      470,
+      856,
+      488,
+      379
+    ],
+    "prediction": "def add(x: int, y: int) -> int:\n    \"\"\"Add two numbers x and y.\"\"\"\n    return x + y",
+    "finish_reason": "eos",
+    "execution": {
+      "pass@1": 1.0,
+      "status": "passed"
+    }
+  },
+  "original_pass": 1.0,
+  "native_pass": 0.0,
+  "round1_pass": 1.0,
+  "parent_replay": null
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 82,
+  "record_id": "gsm8k:test:00082",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Grace weighs 125 pounds. Alex weighs 4 times less than 4 times Grace's weight. So, 4 * 125 = 500. Alex's weight is 500 - 2 = 498 pounds. Together, their combined weight is 125 + 498 = 623 pounds.",
+        "finish_reason": "eos",
+        "tokens": 77,
+        "metrics": {
+          "parsed_prediction": "623",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Grace weighs 125 pounds. Alex weighs 2 pounds less than 4 times Grace's weight. So, Alex's weight is $ 4 \\times 125 - 2 = 500 - 2 = 498 $ pounds. Together, their combined weight is $ 125 + 498 = 623 $ pounds. \n\nAnswer: 623",
+        "finish_reason": "eos",
+        "tokens": 87,
+        "metrics": {
+          "parsed_prediction": "623",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

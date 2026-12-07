@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 1180,
+  "record_id": "gsm8k:test:01180",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The company sold 4000 gallons of milk at $3.5 per gallon, totaling $14,000. However, 2/5 of the milk passed the expiry date, so only 2/5 of the total milk was sold. The remaining 3/5 was returned to the company. The refund amount is calculated as follows:\n\n1. Calculate the total milk sold: $14,000 * 3/5 = $8,400.\n2. Subtract the milk returned: $8,400 - $2,520 = $5,880.\n\nThe refund amount is $5,880.",
+        "finish_reason": "eos",
+        "tokens": 142,
+        "metrics": {
+          "parsed_prediction": "5880",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The company sold 4000 gallons of milk at $3.5 per gallon, totaling $14,000. However, 2/5 of the milk passed the expiry date, so only 3/5 of the milk was sold. The refund amount is calculated as follows:\n\n- Total milk sold: $14,000\n- Milk sold after expiry: $14,000 * (3/5) = $8,400\n- Refund amount: $8,400\n\nThe refund amount is $8,400.\n\nAnswer: 8400",
+        "finish_reason": "eos",
+        "tokens": 132,
+        "metrics": {
+          "parsed_prediction": "8400",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

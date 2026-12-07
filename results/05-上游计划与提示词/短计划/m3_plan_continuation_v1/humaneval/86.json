@@ -1,0 +1,229 @@
+{
+  "dataset": "humaneval",
+  "index": 86,
+  "record_id": "humaneval:test:HumanEval/86",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "empty": {
+      "empty": {
+        "prediction": "    words = s.split()\n    res = []\n    for word in words:\n        res.append(sorted(word))\n    return ' '.join(res)\n",
+        "answer_ids": [
+          262,
+          4244,
+          284,
+          274,
+          5289,
+          741,
+          262,
+          592,
+          284,
+          4167,
+          262,
+          369,
+          3409,
+          304,
+          4244,
+          510,
+          286,
+          592,
+          2057,
+          44386,
+          17008,
+          1171,
+          262,
+          470,
+          364,
+          6256,
+          5987,
+          4590,
+          340
+        ],
+        "tokens": 29,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "TypeError"
+        }
+      },
+      "plan": {
+        "prediction": "    s = list(s)\n    for i in range(len(s)):\n        for j in range(i + 1, len(s)):\n            if s[i] > s[j]:\n                s[i], s[j] = s[j], s[i]\n    return ''.join(s)\n",
+        "answer_ids": [
+          262,
+          274,
+          284,
+          1140,
+          1141,
+          340,
+          262,
+          369,
+          600,
+          304,
+          2088,
+          6901,
+          1141,
+          9957,
+          286,
+          369,
+          502,
+          304,
+          2088,
+          1956,
+          488,
+          220,
+          16,
+          11,
+          2422,
+          1141,
+          9957,
+          310,
+          421,
+          274,
+          989,
+          60,
+          861,
+          274,
+          3809,
+          10343,
+          394,
+          274,
+          989,
+          1125,
+          274,
+          3809,
+          60,
+          284,
+          274,
+          3809,
+          1125,
+          274,
+          989,
+          921,
+          262,
+          470,
+          42863,
+          5987,
+          1141,
+          340
+        ],
+        "tokens": 56,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    "plan": {
+      "empty": {
+        "prediction": "    words = s.split()\n    for word in words:\n        word = ''.join(sorted(word))\n    return ' '.join(words)\n",
+        "answer_ids": [
+          262,
+          4244,
+          284,
+          274,
+          5289,
+          741,
+          262,
+          369,
+          3409,
+          304,
+          4244,
+          510,
+          286,
+          3409,
+          284,
+          42863,
+          5987,
+          44386,
+          17008,
+          1171,
+          262,
+          470,
+          364,
+          6256,
+          5987,
+          36289,
+          340
+        ],
+        "tokens": 27,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      },
+      "plan": {
+        "prediction": "    words = s.split()\n    words.sort()\n    return ' '.join(words)\n",
+        "answer_ids": [
+          262,
+          4244,
+          284,
+          274,
+          5289,
+          741,
+          262,
+          4244,
+          10614,
+          741,
+          262,
+          470,
+          364,
+          6256,
+          5987,
+          36289,
+          340
+        ],
+        "tokens": 17,
+        "finish_reason": "eos",
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "AssertionError"
+        }
+      }
+    },
+    "original": {
+      "empty": {
+        "prediction": "words = s.split()\n    res = []\n    for word in words:\n        res.append(sorted(word))\n    return ' '.join(res)",
+        "finish_reason": "eos",
+        "tokens": 29,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "IndentationError"
+        }
+      },
+      "plan": {
+        "prediction": "s = s.split()\n    s = ''.join(sorted(s))\n    return s",
+        "finish_reason": "eos",
+        "tokens": 17,
+        "metrics": {
+          "pass_at_1": 0.0
+        },
+        "execution": {
+          "pass@1": 0.0,
+          "status": "failed",
+          "exception_type": "IndentationError"
+        }
+      }
+    }
+  }
+}

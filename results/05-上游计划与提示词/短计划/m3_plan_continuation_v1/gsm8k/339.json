@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 339,
+  "record_id": "gsm8k:test:00339",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "# Farmer Brown has 60 animals on his farm, all either chickens or cows.\n# He has twice as many chickens as cows.\n\n# Let the number of cows be x.\n# Then the number of chickens is 2x.\n\n# Total animals = number of cows + number of chickens = x + 2x = 3x.\n# Given that total animals = 60, so 3x = 60 => x = 20.\n\n# Number of cows = x = 20\n# Number of chickens = 2x = 40\n\n# Total legs = number of cows * 2 + number of chickens * 4 = 20 * 2 + 40 * 4 = 40 + 160 = 200.\n\n# Final answer: 200\nAnswer: 200",
+        "finish_reason": "eos",
+        "tokens": 180,
+        "metrics": {
+          "parsed_prediction": "200",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "Farmer Brown has 60 animals on his farm, all either chickens or cows. He has twice as many chickens as cows. Let's solve this step by step:\n\n1. Let the number of cows be $ x $.\n2. Since he has twice as many chickens as cows, the number of chickens is $ 2x $.\n3. The total number of animals is $ x + 2x = 3x $.\n4. We are told that the total number of animals is 60, so:\n   $$\n   3x = 60\n   $$\n5. Solving for $ x $:\n   $$\n   x = \\frac{60}{3} = 20\n   $$\n6. Therefore, the number of cows is 20 and the number of chickens is $ 2 \\times 20 = 40 $.\n7. The total number of legs is:\n   $$\n   20 \\times 2 + 40 \\times 4 = 40 + 160 = 200\n   $$\n\nThe answer is 200.",
+        "finish_reason": "eos",
+        "tokens": 240,
+        "metrics": {
+          "parsed_prediction": "200",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "2024-II-15",
+  "index": 81,
+  "year": 2024,
+  "gold": 315,
+  "signature": "86193d06af4da7b85fb71f5c077580cf4ca88bc1448b3c2b4abc4fadc289d4e3",
+  "prompt_tokens": 254,
+  "prediction": "The number of rectangles that can be formed inside a fixed regular dodecagon where each side of the rectangle lies on either a side or a diagonal of the dodecagon is:\n\n#### 120\n\nThus, the final answer is:\n\n#### 120",
+  "tokens": 56,
+  "finish_reason": "eos",
+  "score": {
+    "extracted": 120,
+    "correct": false,
+    "strict_format": true
+  }
+}

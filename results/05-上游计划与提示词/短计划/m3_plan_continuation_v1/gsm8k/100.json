@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 100,
+  "record_id": "gsm8k:test:00100",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The fourth friend pressed on the doorbell 60 times. The third friend pressed on the doorbell 10 times more than the fourth friend, so 60 + 10 = 70. The second friend pressed on the doorbell 1/4 more than the first friend, so 20 + 5 = 25. The first friend pressed on the doorbell 20 times. Adding all these together: 20 + 25 + 70 + 60 = 175. The doorbell made 175 doorbell rings.",
+        "finish_reason": "eos",
+        "tokens": 125,
+        "metrics": {
+          "parsed_prediction": "175",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "The fourth friend pressed on the doorbell 60 times.  \nThe third friend pressed on the doorbell 10 times more than the fourth friend:  \n60 + 10 = 70.  \nThe second friend pressed on the doorbell 1/4 more than the first friend:  \n20 + 1/4 * 20 = 25.  \nThe first friend pressed on the doorbell 20 times.  \n\nTotal doorbell rings:  \n20 + 25 + 70 + 60 = 175.  \n\nAnswer: 175",
+        "finish_reason": "eos",
+        "tokens": 128,
+        "metrics": {
+          "parsed_prediction": "175",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

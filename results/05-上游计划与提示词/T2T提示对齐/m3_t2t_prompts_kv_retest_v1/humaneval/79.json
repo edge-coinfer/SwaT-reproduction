@@ -1,0 +1,64 @@
+{
+  "task_id": "HumanEval/79",
+  "manifest": "ed5f43e8ce76b307c19eab9e205781dcc4e6222d5f5ed835114cd4d4305e1760",
+  "source_ids_digest": "8498fc9f86b9fc4ffc9987a62e04f64e8648470c00bb5e239b8a7643f2cfc511",
+  "groups": {
+    "prefill_prefill_trained": {
+      "answer_ids": [
+        262,
+        470,
+        9544,
+        71100,
+        340
+      ],
+      "prediction": "    return bin(decimal)\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 38420480,
+      "transferred_tokens": 335,
+      "execution": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "AssertionError"
+      }
+    },
+    "decode_prefill_trained": {
+      "answer_ids": [
+        262,
+        470,
+        607,
+        71100,
+        2346,
+        31761,
+        71100,
+        1171
+      ],
+      "prediction": "    return str(decimal_to_binary(decimal))\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 100810752,
+      "transferred_tokens": 879,
+      "execution": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "RecursionError"
+      }
+    },
+    "decode_decode_trained": {
+      "answer_ids": [
+        262,
+        470,
+        7868,
+        71100,
+        340
+      ],
+      "prediction": "    return binary(decimal)\n",
+      "finish_reason": "eos",
+      "receiver_cache_bytes": 100810752,
+      "transferred_tokens": 879,
+      "execution": {
+        "pass@1": 0.0,
+        "status": "failed",
+        "exception_type": "NameError"
+      }
+    }
+  }
+}

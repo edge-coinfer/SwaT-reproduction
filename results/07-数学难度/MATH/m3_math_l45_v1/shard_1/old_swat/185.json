@@ -1,0 +1,12 @@
+{
+  "prediction": "The total number of diagonals in a regular polygon with $ n $ sides is given by the formula $ \\frac{n(n-3)}{2} $. \n\nGiven that the total number of diagonals is 9, we have:\n\n$$\n\\frac{n(n-3)}{2} = 9\n$$\n\nSolving for $ n $:\n\n$$\nn(n-3) = 18\n$$\n\n$$\nn^2 - 3n - 18 = 0\n$$\n\n$$\nn = \\frac{3 \\pm \\sqrt{9 + 72}}{2} = \\frac{3 \\pm \\sqrt{81}}{2} = \\frac{3 \\pm 9}{2}\n$$\n\n$$\nn = \\frac{12}{2} = 6 \\quad \\text{or} \\quad n = \\frac{-6}{2} = -3\n$$\n\nSince $ n $ must be a positive integer, we take $ n = 6 $.\n\nThe answer is 6.",
+  "tokens": 222,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": 6,
+  "correct": true,
+  "gold": 6,
+  "index": 185,
+  "id": "MATH/train/algebra/1437",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

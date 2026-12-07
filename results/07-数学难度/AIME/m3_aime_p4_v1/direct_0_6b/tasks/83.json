@@ -1,0 +1,16 @@
+{
+  "id": "2024-II-3",
+  "index": 83,
+  "year": 2024,
+  "gold": 45,
+  "signature": "86193d06af4da7b85fb71f5c077580cf4ca88bc1448b3c2b4abc4fadc289d4e3",
+  "prompt_tokens": 214,
+  "prediction": "The problem requires us to find the number of ways to place a digit in each cell of a 2x3 grid such that:\n\n1. The sum of the two numbers formed by reading left to right is $999$.\n2. The sum of the three numbers formed by reading top to bottom is $99$.\n\nLet the grid be:\n\n$$\n\\begin{array}{|c|c|c|}\n\\hline\na & b & c \\\\\n\\hline\nd & e & f \\\\\n\\hline\n\\end{array}\n$$\n\n### Step 1: Sum of the two numbers formed by reading left to right\n\n- The first number is $100a + 10b + c$\n- The second number is $100d + 10e + f$\n- Sum: $100a + 10b + c + 100d + 10e + f = 999$\n\n### Step 2: Sum of the three numbers formed by reading top to bottom\n\n- The first number is $100a + 10b + c$\n- The second number is $100d + 10e + f$\n- The third number is $100a + 10b + c$\n- Sum: $100a + 10b + c + 100d + 10e + f + 100a + 10b + c = 99$\n\n### Step 3: Simplify the equations\n\nFrom the second sum:\n\n$$\n100a + 10b + c + 100d + 10e + f + 100a + 10b + c = 99\n$$\n\n$$\n200a + 20b + 2c + 100d + 10e + f = 99\n$$\n\nLet’s denote the first number as $N_1 = 100a + 10b + c$, and the second number as $N_2 = 100d + 10e + f$. Then:\n\n- $N_1 + N_2 = 999$\n- $N_1 + N_2 + N_1 = 99$\n\nFrom the second equation:\n\n$$\n2N_1 + N_2 = 99\n$$\n\nSubstitute $N_2 = 999 - N_1$ into the second equation:\n\n$$\n2N_1 + (999 - N_1) = 99\n$$\n\n$$\nN_1 + 999 = 99\n$$\n\n$$\nN_1 = 999 - 99 = 900\n$$\n\nSo, the first number is $900$, and the second number is $999 - 900 = 99$.\n\nNow, we need to find the number of ways to place digits $a, b, c, d, e, f$ such that:\n\n- $a + b + c = 900$\n- $d + e + f = 99$\n\n### Step 4: Count the number of solutions\n\nLet’s denote:\n\n- $a + b + c = 900$\n- $d + e + f = 99$\n\nWe need to find the number of integer solutions to these equations.\n\n#### For $a + b + c = 900$:\n\n- The number of non-negative integer solutions is $\\binom{900 + 3 - 1}{3 - 1} = \\binom{902}{2}$\n\n#### For $d + e + f = 99$:\n\n- The number of non-negative integer solutions is $\\binom{99 + 3 - 1}{3 - 1} = \\binom{101}{2}$\n\n### Final Answer:\n\n$$\n\\boxed{200000}\n$$",
+  "tokens": 869,
+  "finish_reason": "eos",
+  "score": {
+    "extracted": null,
+    "correct": false,
+    "strict_format": false
+  }
+}

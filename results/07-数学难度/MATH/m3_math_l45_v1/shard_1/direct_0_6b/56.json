@@ -1,0 +1,11 @@
+{
+  "prediction": "To determine the number of matches in an 8-person round-robin tennis tournament, where each player plays every other player exactly once, we can use the following formula:\n\n$$\n\\text{Number of matches} = \\binom{n}{2} = \\frac{n(n-1)}{2}\n$$\n\nHere, $ n = 8 $:\n\n$$\n\\binom{8}{2} = \\frac{8 \\times 7}{2} = 28\n$$\n\nThe final answer is:\n\n#### 28",
+  "finish_reason": "eos",
+  "tokens": 111,
+  "extracted": 28,
+  "correct": true,
+  "gold": 28,
+  "index": 56,
+  "id": "MATH/train/prealgebra/1025",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

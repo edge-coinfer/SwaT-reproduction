@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 267,
+  "record_id": "gsm8k:test:00267",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "The oil takes 20 minutes to heat up to 300 degrees.  It then takes 40% longer for the oil to heat up to 400 degrees, which is 20 + 40% of 20 = 28 minutes.  After warming the oil it takes 5 minutes less to cook than it took to warm up the oil, which is 28 - 5 = 23 minutes.  The total time from starting the oil to having cooked chicken is 23 minutes.  The answer is 23.",
+        "finish_reason": "eos",
+        "tokens": 121,
+        "metrics": {
+          "parsed_prediction": "23",
+          "exact_match": 0.0
+        }
+      },
+      "plan": {
+        "prediction": "The oil takes 20 minutes to heat up to 300 degrees. It then takes 40% longer for the oil to heat up to 400 degrees, which is 20 + 40% of 20 = 28 minutes. After warming the oil, it takes 5 minutes less to cook than it took to warm up the oil, so 28 - 5 = 23 minutes. The total time from starting the oil to having cooked chicken is 23 minutes. \n\nAnswer: 23",
+        "finish_reason": "eos",
+        "tokens": 116,
+        "metrics": {
+          "parsed_prediction": "23",
+          "exact_match": 0.0
+        }
+      }
+    }
+  }
+}

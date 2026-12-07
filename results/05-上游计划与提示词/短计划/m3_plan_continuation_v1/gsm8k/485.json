@@ -1,0 +1,28 @@
+{
+  "dataset": "gsm8k",
+  "index": 485,
+  "record_id": "gsm8k:test:00485",
+  "signature": "b64640d06980f733f17d6ef73c9136531d29347d9565b27e2244b260f51c3550",
+  "modes": {
+    "original": {
+      "empty": {
+        "prediction": "Let the cost of her shoes be $80. Then, the cost of her handbag is $20 less than 3 times as much as her shoes cost. So, the cost of her handbag is 3 * $80 - $20 = 240 - $20 = $220. Therefore, the answer is $220.",
+        "finish_reason": "eos",
+        "tokens": 79,
+        "metrics": {
+          "parsed_prediction": "220",
+          "exact_match": 1.0
+        }
+      },
+      "plan": {
+        "prediction": "Let the cost of her shoes be $80.  \nAccording to the problem, her handbag cost $20 less than 3 times as much as her shoes cost.  \nSo, the cost of her handbag is $3 × $80 - $20 = $240 - $20 = $220.  \n\nAnswer: 220",
+        "finish_reason": "eos",
+        "tokens": 78,
+        "metrics": {
+          "parsed_prediction": "220",
+          "exact_match": 1.0
+        }
+      }
+    }
+  }
+}

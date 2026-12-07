@@ -1,0 +1,11 @@
+{
+  "prediction": "To find the length of the longer diagonal in a rhombus, we can use the formula for the diagonals of a rhombus:\n\n$$\nd_1 = 2 \\times \\text{side} \\times \\sin\\left(\\frac{\\theta}{2}\\right)\n$$\n$$\nd_2 = 2 \\times \\text{side} \\times \\cos\\left(\\frac{\\theta}{2}\\right)\n$$\n\nGiven:\n- Side length = 51 units\n- Shorter diagonal = 48 units\n\nWe can use the shorter diagonal to find the angle $\\theta$:\n\n$$\n48 = 2 \\times 51 \\times \\sin\\left(\\frac{\\theta}{2}\\right)\n$$\n$$\n\\sin\\left(\\frac{\\theta}{2}\\right) = \\frac{48}{102} = \\frac{8}{17}\n$$\n\nNow, use the shorter diagonal to find the longer diagonal:\n\n$$\nd_2 = 2 \\times 51 \\times \\cos\\left(\\frac{\\theta}{2}\\right)\n$$\n$$\nd_2 = 102 \\times \\cos\\left(\\frac{\\theta}{2}\\right)\n$$\n\nSince $\\cos\\left(\\frac{\\theta}{2}\\right) = \\sqrt{1 - \\sin^2\\left(\\frac{\\theta}{2}\\right)}$:\n\n$$\n\\cos\\left(\\frac{\\theta}{2}\\right) = \\sqrt{1 - \\left(\\frac{8}{17}\\right)^2} = \\sqrt{1 - \\frac{64}{289}} = \\sqrt{\\frac{225}{289}} = \\frac{15}{17}\n$$\n\n$$\nd_2 = 102 \\times \\frac{15}{17} = \\frac{1530}{17} = 90\n$$\n\nThe length of the longer diagonal is:\n\n$$\n\\boxed{90}\n$$",
+  "finish_reason": "eos",
+  "tokens": 434,
+  "extracted": 90,
+  "correct": true,
+  "gold": 90,
+  "index": 190,
+  "id": "MATH/train/prealgebra/461",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

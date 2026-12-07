@@ -1,0 +1,11 @@
+{
+  "prediction": "To find the greatest integer less than 100 for which the greatest common divisor (GCD) of that integer and 12 is 4, we need to find the largest integer $ n < 100 $ such that $ \\gcd(n, 12) = 4 $.\n\nWe know that $ \\gcd(n, 12) = 4 $ implies that both $ n $ and 12 are divisible by 4, and their GCD is exactly 4. This means $ n $ must be a multiple of 4, and the GCD of $ n $ and 12 must be 4.\n\nLet’s find such a number:\n\n- The multiples of 4 less than 100 are: 4, 8, 12, 16, 20, 24, 28, 32, 36, 40, 44, 48, 52, 56, 60, 64, 68, 72, 76, 80, 84, 88, 92.\n- Among these, we need the largest one less than 100.\n\nThe largest such number is **92**.\n\n#### 92",
+  "finish_reason": "eos",
+  "tokens": 275,
+  "extracted": 92,
+  "correct": true,
+  "gold": 92,
+  "index": 42,
+  "id": "MATH/train/prealgebra/13",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}

@@ -1,0 +1,12 @@
+{
+  "prediction": "The smallest positive integer $ x $ that, when multiplied by 400, produces a product that is a multiple of 576 is 12.",
+  "tokens": 34,
+  "finish_reason": "eos",
+  "sender_generated_tokens": 0,
+  "extracted": null,
+  "correct": false,
+  "gold": 36,
+  "index": 178,
+  "id": "MATH/train/prealgebra/659",
+  "signature": "1c245628f4c9e50a61068be8bb1250e6631e71286a9ce8021d0df59916dc8af4"
+}
